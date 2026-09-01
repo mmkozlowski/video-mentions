@@ -54,6 +54,30 @@ def gradient_text(text, fnt, size_wh, c1=ACCENT, c2=MAGENTA):
 def pill(draw, box, radius, fill):
     draw.rounded_rectangle(box, radius=radius, fill=fill)
 
+def tag_layer(text, w, h, margin=22):
+    """Etykieta w rogu PASMA ze zdjęciem — „PRZED" / „PO" na planszy porównawczej.
+
+    Warstwa ma rozmiar pasma, nie całego kadru. Dzięki temu `frame916.py`
+    nakłada ją tym samym przesunięciem co zdjęcie i etykieta trzyma się swojego
+    kadru, gdy zmieni się układ planszy — inaczej przy każdej korekcie wysokości
+    pasma trzeba by przeliczać drugą, niezależną pozycję.
+
+    Pigułka jest nieprzezroczysta, bo zdjęcia wnętrz bywają prawie białe —
+    sam biały tekst na takim tle znika (ta sama przyczyna, co przy planszach
+    w `headline()`).
+    """
+    img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    fnt = font("Poppins-Bold.ttf", 30)
+    tr = 3
+    tw, _, b = measure(d, text, fnt, tr)
+    pad_x, ph = 26, 62
+    box = (margin, margin, margin + tw + pad_x * 2, margin + ph)
+    pill(d, box, ph // 2, BG + (235,))
+    draw_tracked(d, (margin + pad_x, margin + (ph - (b[3] - b[1])) // 2 - b[1]),
+                 text, fnt, TEXT, tr)
+    return img
+
 def eyebrow(img, text, y=54, margin=54):
     """Mały nagłówek w kapitalikach — lewy górny róg, para dla znaku po prawej."""
     d = ImageDraw.Draw(img)

@@ -6,6 +6,7 @@ Dwa formaty:
 
 - **01–12 — narracyjne**: lektor PL + podkład, plansze brandowe, konstrukcja ból → koszt starej metody → rozwiązanie → CTA.
 - **13–14 — POV „jak to robię”**: bez lektora, ekran laptopa filmowany telefonem, jedna przyklejona plansza. Wygląda jak film użytkownika — mocniejsze organicznie, słabsze jako klasyczna reklama.
+- **15–19 — transformacja przed/po**: bohaterem jest PRAWDZIWA para zdjęć klienta w tym samym kadrze, a nie ujęcie aktorskie. Spot 19 otwiera się rozmową na telefonie zamiast planszą.
 
 | Plik | Narzędzie | Czas | Co pokazuje | Gdzie użyć |
 |---|---|---|---|---|
@@ -23,6 +24,11 @@ Dwa formaty:
 | `12-kreator-oferty.mp4` | Kreator oferty | 20 s | Biurko w wydrukach → cztery kroki kreatora → gotowe ogłoszenie (hook 34, sustain 92) | Kampania na kreator oferty; kontrast objętości pracy |
 | `13-pov-rzut-3d.mp4` | Rzut 3D z kartki | 30 s | POV: wgranie rzutu → wybór stylu → licznik → izometria. Bez lektora (hook 37, sustain 100 — najwyższy w bibliotece) | Organiczne Reels/TikTok — format „jak to robię”, wygląda jak film użytkownika |
 | `14-pov-home-staging.mp4` | Home Staging | 30 s | POV: zagracony pokój → wariant światła → licznik → gotowe zdjęcie. Bez lektora (hook 40, sustain 97 — najlepszy hook wśród długich spotów) | Organiczne Reels/TikTok; najmocniejsza transformacja przed/po |
+| `15-nie-dodalismy-mebla.mp4` | Home Staging | 29 s | „Nie dodaliśmy ani jednego mebla” → plansza PRZED/PO na tych samych meblach → siatka zdjęć wejściowych i wynikowych | Kampania na home staging; rozbraja zarzut „to oszustwo” |
+| `16-skrzynka-narzedzi.mp4` | całe Studio AI | 26 s | „Agencie, nie przewijaj” → cztery transformacje po jednej frazie (zdjęcie, rzut, pusty pokój, działka) → agent zamyka laptopa | Zimny ruch; przekrój całego produktu, nie jednego narzędzia |
+| `17-ile-masz-zakladek.mp4` | całe Studio AI | 26 s | „Ile masz otwartych zakładek?” → staccato narzędzi → to samo w jednym miejscu | Meta/TikTok — najagresywniejszy wariant przekrojowy |
+| `18-potencjal-dzialki.mp4` | Działki | 24 s | Zaznaczenie granic i wizualizacja zabudowy na tym samym zdjęciu z drona; plansza oznaczona „WIZUALIZACJA” | Kampania na działki — dwa narzędzia w jednym łuku |
+| `19-rozmowa-klient-czeka.mp4` | całe Studio AI | 24 s | Otwarcie rozmową na telefonie („kiedy będzie ogłoszenie?” / „2–3 dni”) → koszt czekania → transformacje | Zimny ruch; hook czyta się jak cudza wiadomość, nie jak reklama |
 
 ## Skąd to pochodzi
 

@@ -17,10 +17,13 @@ jednego klienta/produktu leżą w `projects/<nazwa>/ai/`, nie tutaj.
 - [Autentyczność bije gładkość](memory/autentycznosc-bije-gladkosc.md) — przy własnym nagraniu potknięcia i oddechy zostają; próg cięcia pauz 1,10 s, nie 0,30 s; otwarcie i finał to kadr, nie czarna plansza; długość ustępuje kompletności dowodu
 - [Opis do rolki: krótko i na luzie](memory/opis-do-rolki-pisz-krotko-i-na-luzie.md) — zaczynaj od dwóch zdań; pointa potrzebuje własnej linii; żadnej listy tego, co widać w materiale; zdanie o niedoskonałości zostaje zawsze
 - [Prośby o głośność tłumacz na decybele](memory/prosby-o-glosnosc-tlumacz-na-decybele.md) — „ścisz o 2 %" to −0,18 dB, czyli poniżej progu słyszalności; procent = kierunek, nie mnożnik; raportuj w dB
+- [Morf z pary zdjęć](memory/morf-z-pary-zdjec.md) — transformację przed/po rób jako `start_image` + `end_image` z PRAWDZIWEJ pary; `minimax_h3` 2K za 10 kr; poziomego wyniku nie przycinaj do 9:16
+- [Hook messengerowy](memory/hook-messenger.md) — rozmowa na telefonie daje ból i ruch w klatce zerowej naraz; czat od 200 px, dolny odstęp 190 px, wariant `-chat` jako ujęcie
 - [Nigdy nie rozciągaj kadru](memory/nigdy-nie-rozciagaj-kadru.md) — `scale=W:H` na innych proporcjach deformuje; blur-fill albo czysty crop
 
 ## Decyzje (ADR)
 
 - [Ekran produktu z HTML zamiast nagrań i generacji](decisions/2026-07-30-ekran-produktu-z-html.md) — 2026-07-30
 - [Oznaczanie treści AI — trzy warstwy, znak tylko na starcie](decisions/2026-08-02-oznaczanie-tresci-ai.md) — 2026-08-02
+- [Kampania „całe Studio AI" (ADR projektowy)](../projects/adresflow/ai/decisions/2026-09-01-kampania-cale-studio-ai.md) — 2026-09-01
 - [Pipeline shortów z telefonu (ADR projektowy)](../projects/shorts%20IG/ai/decisions/2026-08-19-pipeline-shortow-z-telefonu.md) — 2026-08-19

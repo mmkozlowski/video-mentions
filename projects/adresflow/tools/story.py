@@ -100,6 +100,12 @@ def _silence_bounds(path, db, d):
             bounds.append((prev, s))
             prev = e
     bounds.append((prev, total))
+    # Gdy nagranie KOŃCZY SIĘ ciszą, ostatnia domknięta granica ma zerową
+    # długość i `detect_phrases` melduje o jedną frazę za dużo — scenariusz
+    # zgodny z tekstem wygląda wtedy na rozjechany. Odrzucamy taki ogon,
+    # bo nie ma w nim ani słowa; 0,05 s to próg poniżej jednej klatki przy 30 fps.
+    if len(bounds) > 1 and bounds[-1][1] - bounds[-1][0] < 0.05:
+        bounds.pop()
     return bounds
 
 
@@ -178,6 +184,38 @@ VO_TEXT = {
     "oferta": "Oferta w Wordzie, zdjęcia osobno. Opis pisany od zera. Godzina roboty "
               "na jedno mieszkanie. Cztery kroki. Adres, dane, zdjęcia, opis. Gotowe "
               "ogłoszenie do wysłania. Wejdź na Adres Flow. Piętnaście kredytów za darmo.",
+    # ── Kampania „całe Studio AI", nie sam rzut 3D (2026-09-01) ───────────
+    # Wspólny mianownik: dowodem jest TRANSFORMACJA ZDJĘCIA, a nie opis funkcji.
+    # Zdania są krótkie i kropkowane, bo lektor pauzuje na kropce pewniej niż
+    # na przecinku — przecinek potrafi się nie rozdzielić i rozjeżdża napisy.
+    "meble":  "Nie dodaliśmy ani jednego mebla. Ta sama sofa. Ten sam stół. "
+              "Ta sama szafka. Zmieniło się tylko światło i porządek. Nie chodzi "
+              "o to, żeby stworzyć inne mieszkanie. Tylko o to, żeby pokazać je "
+              "z najlepszej strony. Wgrywasz zdjęcia. Dostajesz je gotowe do "
+              "ogłoszenia. Nie okłamujesz. Pokazujesz lepiej. Wejdź na Adres Flow. "
+              "Piętnaście kredytów za darmo.",
+    "skrzynka": "Agencie. Nie przewijaj. Pokażę ci coś, czego nie zrobi twój "
+                "ce er em. Zwykłe zdjęcie mieszkania. Kartka z odręcznym rzutem. "
+                "Pusty pokój bez mebli. Działka, na której klient widzi samą trawę. "
+                "To nie jest kolejny system do ofert. To skrzynka z narzędziami dla "
+                "agenta. Wejdź na Adres Flow. Piętnaście kredytów za darmo.",
+    "zakladki": "Agencie. Ile masz teraz otwartych zakładek? Wycena. Mapa. "
+                "Księga wieczysta. Zdjęcia. Grafika. A gdyby to wszystko było "
+                "w jednym miejscu? Home staging ze zwykłego zdjęcia. Rzut trzy de "
+                "z kartki. Zabudowa działki. Po co ci dziesięć narzędzi, skoro "
+                "możesz mieć jedno? Wejdź na Adres Flow. Piętnaście kredytów za darmo.",
+    # Hook messengerowy: spot otwiera się CUDZĄ rozmową, nie produktem.
+    # Ruch w klatce zerowej robią kropki „pisze…", treść — termin, który boli.
+    "czekanie": "Klient pyta o ogłoszenie. Odpowiadasz: dwa albo trzy dni. "
+                "Zdjęcia. Opis. Grafika. A on w tym czasie dzwoni gdzie indziej. "
+                "Wgraj zdjęcia do Adres Flow. Home staging w minutę. Rzut trzy de "
+                "z kartki. Gotowe zanim odpiszesz na wiadomość. Wejdź na Adres Flow. "
+                "Piętnaście kredytów za darmo.",
+    "potencjal": "Widzisz tylko działkę? Twój klient też. Pokaż mu granice. "
+                 "A potem pokaż, co może na niej powstać. Dom. Podjazd. Ogród. "
+                 "To wciąż ta sama działka. Tylko widać na niej przyszłość. "
+                 "Nie sprzedawaj metrów kwadratowych. Sprzedawaj możliwości. "
+                 "Wejdź na Adres Flow. Piętnaście kredytów za darmo.",
 }
 
 SHOTS = {
@@ -204,6 +242,36 @@ SHOTS = {
     "ekran-kw":   "screen-kw.mp4",
     "ekran-wyc":  "screen-wycena.mp4",
     "ekran-of":   "screen-oferta.mp4",
+    "ekran-wa":   "screen-wa-oferta-chat.mp4",  # hook: rozmowa bez planszy
+
+    # ── Transformacje przed/po ────────────────────────────────────────────
+    # Morfy wygenerowane z PRAWDZIWEJ pary zdjęć AdresFlow (start_image =
+    # zdjęcie przed, end_image = zdjęcie po), więc pierwsza i ostatnia klatka
+    # to realny materiał, a model dorabia tylko przejście między nimi.
+    #
+    # Wszystkie są POZIOME i przechodzą przez `frame916.py`, bo `build_video()`
+    # przycina do 9:16 po środku — na zdjęciu wnętrza zostawiłoby to 31 %
+    # szerokości i wycięło pół pokoju. Stąd `frame-*.mp4` w build/screens/.
+    "hs-salon":     "frame-hs1.mp4",
+    "hs-kuchnia":   "frame-hs2.mp4",
+    "hs-cegla":     "frame-hs3.mp4",
+    "hs-czwarty":   "frame-hs4.mp4",
+    "remont-pokoj": "frame-remont.mp4",
+    "dzialka-dom":  "frame-dzialka.mp4",
+    "dzialka-dron": "frame-dron.mp4",
+    "rzut-3d":      "frame-rzut.mp4",
+    # Plansze porównawcze — dwa nieruchome kadry jeden nad drugim.
+    # To na nich widz sprawdza meble sztuka po sztuce, a nie na morfie.
+    "hs-salon-cmp":   "frame-hs1-split.mp4",
+    "hs-kuchnia-cmp": "frame-hs2-split.mp4",
+    "remont-cmp":     "frame-remont-split.mp4",
+    "dzialka-cmp":    "frame-dzialka-split.mp4",
+    # Siatki zdjęć: wejście i wynik.
+    "gal-przed": "frame-galeria-przed.mp4",
+    "gal-po":    "frame-galeria-po.mp4",
+    # Nowe ujęcia aktorskie.
+    "laptop": "raw-laptop-zamyka.mp4",   # agent zamyka laptopa i patrzy w kamerę
+    "noc":    "raw-agent-noc.mp4",       # agent nocą przy monitorze, stos wydruków
 }
 
 # Scenariusze kampanii. Każdy: własny plik lektora `vo-<klucz>.mp3` w assets/voice/
@@ -327,6 +395,122 @@ STORIES = {
         {"lines": ["Gotowe ogłoszenie", "do wysłania."],     "accent": 1, "shot": "ekran-of"},
         {"lines": ["Wejdź na AdresFlow."],                   "accent": 0, "shot": "tablet"},
         {"lines": ["15 kredytów", "za darmo."],              "accent": 0, "shot": "tablet"},
+    ]},
+
+    # ── Kampania „całe Studio AI" (2026-09-01) ───────────────────────────
+    # Różnica wobec spotów wyżej: bohaterem nie jest ujęcie aktorskie, tylko
+    # PRAWDZIWA para zdjęć klienta. Dlatego prawie każda fraza siedzi na
+    # transformacji albo na planszy porównawczej, a ujęcia z ludźmi są
+    # wyłącznie klamrą.
+
+    # Home staging — najmocniejszy zarzut wobec branży („to oszustwo")
+    # rozbrojony wprost: pokazujemy, że meble są te same.
+    "meble": {
+     "eyebrow": "HOME STAGING AI",
+     "end": ("AdresFlow", "Home staging z Twojego zdjęcia", "Odbierz 15 kredytów"),
+     "script": [
+        {"lines": ["Nie dodaliśmy", "ani jednego mebla."],   "accent": 1, "shot": "hs-salon"},
+        {"lines": ["Ta sama sofa."],                         "accent": 0, "shot": "hs-salon-cmp"},
+        {"lines": ["Ten sam stół."],                         "accent": 0, "shot": "hs-salon-cmp"},
+        {"lines": ["Ta sama szafka."],                       "accent": 0, "shot": "hs-salon-cmp"},
+        {"lines": ["Zmieniło się", "światło i porządek."],   "accent": 1, "shot": "hs-kuchnia"},
+        {"lines": ["Nie chodzi o to,", "żeby zrobić inne."], "accent": 0, "shot": "hs-cegla"},
+        {"lines": ["Tylko żeby pokazać", "to z najlepszej strony."], "accent": 1, "shot": "hs-cegla"},
+        {"lines": ["Wgrywasz zdjęcia."],                     "accent": 0, "shot": "gal-przed"},
+        {"lines": ["Dostajesz gotowe."],                     "accent": 1, "shot": "gal-po"},
+        {"lines": ["Nie okłamujesz."],                       "accent": 0, "shot": "hs-czwarty"},
+        {"lines": ["Pokazujesz lepiej."],                    "accent": 1, "shot": "hs-czwarty"},
+        # Lektor robi pauzę WEWNĄTRZ „Adres Flow" (nazwa jest zapisana jako dwa
+        # słowa, żeby nie przeczytał jej po angielsku), więc CTA rozpada się na
+        # dwie frazy. Napisy idą za tym wielokropkiem zamiast walczyć z głosem.
+        {"lines": ["Wejdź na…"],                             "accent": 0, "shot": "hs-kuchnia"},
+        {"lines": ["…AdresFlow."],                           "accent": 1, "shot": "hs-kuchnia"},
+        {"lines": ["15 kredytów", "za darmo."],              "accent": 1, "shot": "hs-kuchnia"},
+    ]},
+
+    # Przekrojowy pod zimny ruch — otwarcie zakazem („nie przewijaj"),
+    # potem cztery transformacje po jednej frazie każda.
+    "skrzynka": {
+     "eyebrow": "STUDIO AI",
+     "end": ("AdresFlow", "Skrzynka z narzędziami dla agenta", "Odbierz 15 kredytów"),
+     "script": [
+        {"lines": ["Agencie."],                              "accent": 0, "shot": "noc"},
+        {"lines": ["Nie przewijaj."],                        "accent": 1, "shot": "noc"},
+        {"lines": ["Pokażę Ci coś,", "czego nie zrobi CRM."], "accent": 1, "shot": "noc"},
+        {"lines": ["Zwykłe zdjęcie."],                       "accent": 0, "shot": "hs-salon"},
+        {"lines": ["Kartka z rzutem."],                      "accent": 0, "shot": "rzut-3d"},
+        {"lines": ["Pusty pokój."],                          "accent": 0, "shot": "remont-pokoj"},
+        {"lines": ["Działka z trawą."],                      "accent": 0, "shot": "dzialka-dom"},
+        {"lines": ["To nie jest", "kolejny system."],        "accent": 1, "shot": "laptop"},
+        {"lines": ["To skrzynka narzędzi", "dla agenta."],   "accent": 1, "shot": "laptop"},
+        {"lines": ["Wejdź na AdresFlow."],                   "accent": 0, "shot": "laptop"},
+        {"lines": ["15 kredytów", "za darmo."],              "accent": 1, "shot": "laptop"},
+    ]},
+
+    # Ból „dziesięć otwartych zakładek" — staccato nazw narzędzi na jednym
+    # ujęciu, potem to samo w jednym miejscu.
+    "zakladki": {
+     "eyebrow": "STUDIO AI",
+     "end": ("AdresFlow", "Wszystko w jednym miejscu", "Odbierz 15 kredytów"),
+     "script": [
+        {"lines": ["Agencie."],                              "accent": 0, "shot": "noc"},
+        {"lines": ["Ile masz teraz", "otwartych zakładek?"], "accent": 1, "shot": "noc"},
+        {"lines": ["Wycena."],                               "accent": 0, "shot": "ekran-wyc"},
+        {"lines": ["Mapa."],                                 "accent": 0, "shot": "dzialka-cmp"},
+        {"lines": ["Księga wieczysta."],                     "accent": 0, "shot": "ekran-kw"},
+        {"lines": ["Zdjęcia."],                              "accent": 0, "shot": "gal-przed"},
+        {"lines": ["Grafika."],                              "accent": 0, "shot": "wydruki"},
+        {"lines": ["A gdyby to było", "w jednym miejscu?"],  "accent": 1, "shot": "laptop"},
+        {"lines": ["Home staging", "ze zwykłego zdjęcia."],  "accent": 1, "shot": "hs-salon"},
+        {"lines": ["Rzut 3D", "z kartki."],                  "accent": 1, "shot": "rzut-3d"},
+        {"lines": ["Zabudowa działki."],                     "accent": 1, "shot": "dzialka-dom"},
+        {"lines": ["Po co Ci 10 narzędzi,", "skoro możesz mieć jedno?"], "accent": 1, "shot": "laptop"},
+        {"lines": ["Wejdź na AdresFlow."],                   "accent": 0, "shot": "laptop"},
+        {"lines": ["15 kredytów", "za darmo."],              "accent": 0, "shot": "laptop"},
+    ]},
+
+    # Otwarcie rozmową na telefonie — ekran z `screens/messenger/`, nie ujeciem.
+    # Klip hooka jest dłuższy (7,2 s) niż przypisane mu frazy, więc `build_video()`
+    # go ściśnie; to jest zamierzone — przyspieszona rozmowa czyta się lepiej niż
+    # zwolniona (patrz MAX_SLOW).
+    "czekanie": {
+     "eyebrow": "STUDIO AI",
+     "end": ("AdresFlow", "Ogłoszenie gotowe w minuty", "Odbierz 15 kredytów"),
+     "script": [
+        {"lines": ["Klient pyta", "o ogłoszenie."],          "accent": 1, "shot": "ekran-wa"},
+        {"lines": ["Odpowiadasz:", "dwa albo trzy dni."],    "accent": 1, "shot": "ekran-wa"},
+        {"lines": ["Zdjęcia."],                             "accent": 0, "shot": "gal-przed"},
+        {"lines": ["Opis."],                                 "accent": 0, "shot": "wydruki"},
+        {"lines": ["Grafika."],                              "accent": 0, "shot": "noc"},
+        {"lines": ["A on w tym czasie", "dzwoni gdzie indziej."], "accent": 1, "shot": "noc"},
+        {"lines": ["Wgraj zdjęcia."],                       "accent": 0, "shot": "hs-salon"},
+        {"lines": ["Home staging", "w minutę."],            "accent": 1, "shot": "hs-kuchnia"},
+        {"lines": ["Rzut 3D", "z kartki."],                  "accent": 1, "shot": "rzut-3d"},
+        {"lines": ["Gotowe, zanim", "odpiszesz."],           "accent": 1, "shot": "laptop"},
+        {"lines": ["Wejdź na AdresFlow."],                  "accent": 0, "shot": "laptop"},
+        {"lines": ["15 kredytów", "za darmo."],             "accent": 0, "shot": "laptop"},
+    ]},
+
+    # Działka — dwa narzędzia w jednym łuku: zaznaczenie granic (za darmo)
+    # i wizualizacja zabudowy. Plansza porównawcza niesie oznaczenie
+    # „WIZUALIZACJA", bo pokazujemy stan, którego jeszcze nie ma.
+    "potencjal": {
+     "eyebrow": "DZIAŁKI AI",
+     "end": ("AdresFlow", "Pokaż potencjał działki", "Odbierz 15 kredytów"),
+     "script": [
+        {"lines": ["Widzisz tylko", "działkę?"],             "accent": 1, "shot": "dzialka-dron"},
+        {"lines": ["Twój klient też."],                      "accent": 0, "shot": "dzialka-dron"},
+        {"lines": ["Pokaż mu granice."],                     "accent": 1, "shot": "dzialka-cmp"},
+        {"lines": ["A potem pokaż,", "co może powstać."],    "accent": 1, "shot": "dzialka-dom"},
+        {"lines": ["Dom."],                                  "accent": 0, "shot": "dzialka-dom"},
+        {"lines": ["Podjazd."],                              "accent": 0, "shot": "dzialka-dom"},
+        {"lines": ["Ogród."],                                "accent": 0, "shot": "dzialka-dom"},
+        {"lines": ["To wciąż", "ta sama działka."],          "accent": 1, "shot": "spacer"},
+        {"lines": ["Tylko widać", "na niej przyszłość."],    "accent": 1, "shot": "spacer"},
+        {"lines": ["Nie sprzedawaj", "metrów kwadratowych."], "accent": 1, "shot": "budowa"},
+        {"lines": ["Sprzedawaj możliwości."],                "accent": 1, "shot": "budowa"},
+        {"lines": ["Wejdź na AdresFlow."],                   "accent": 0, "shot": "spacer"},
+        {"lines": ["15 kredytów", "za darmo."],              "accent": 0, "shot": "spacer"},
     ]},
 }
 

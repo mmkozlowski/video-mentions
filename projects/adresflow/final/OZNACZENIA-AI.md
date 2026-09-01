@@ -20,6 +20,11 @@ Podstawa: **art. 50 ust. 4 AI Act** (rozporządzenie 2024/1689), stosowany od **
 | `12-kreator-oferty.mp4` | ujęcia wideo wygenerowane przez Higgsfield (seedance / veo); lektor syntetyczny (ElevenLabs przez text2speech_v2) |
 | `13-pov-rzut-3d.mp4` | zdjęcia przekształcone przez AdresFlow (home staging / rzut 3D) |
 | `14-pov-home-staging.mp4` | zdjęcia przekształcone przez AdresFlow (home staging / rzut 3D) |
+| `15-nie-dodalismy-mebla.mp4` | ujęcia wideo wygenerowane przez Higgsfield (seedance / veo); lektor syntetyczny (ElevenLabs przez text2speech_v2); zdjęcia przekształcone przez AdresFlow (home staging / rzut 3D) |
+| `16-skrzynka-narzedzi.mp4` | ujęcia wideo wygenerowane przez Higgsfield (seedance / veo); lektor syntetyczny (ElevenLabs przez text2speech_v2); zdjęcia przekształcone przez AdresFlow (home staging / rzut 3D) |
+| `17-ile-masz-zakladek.mp4` | ujęcia wideo wygenerowane przez Higgsfield (seedance / veo); lektor syntetyczny (ElevenLabs przez text2speech_v2); zdjęcia przekształcone przez AdresFlow (home staging / rzut 3D) |
+| `18-potencjal-dzialki.mp4` | ujęcia wideo wygenerowane przez Higgsfield (seedance / veo); lektor syntetyczny (ElevenLabs przez text2speech_v2); zdjęcia przekształcone przez AdresFlow (home staging / rzut 3D) |
+| `19-rozmowa-klient-czeka.mp4` | ujęcia wideo wygenerowane przez Higgsfield (seedance / veo); lektor syntetyczny (ElevenLabs przez text2speech_v2); zdjęcia przekształcone przez AdresFlow (home staging / rzut 3D) |
 
 ## Co zrobić przy publikacji
 

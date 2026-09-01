@@ -21,7 +21,16 @@ Przy generowaniu reklam wideo przez Higgsfield MCP obowiązują trzy twarde ogra
 
 6. **Weryfikuj mowę Whisperem, nie na oko.** W systemie jest `whisper` (homebrew): `ffmpeg -i klip.mp4 -vn -ar 16000 -ac 1 /tmp/a.wav && whisper /tmp/a.wav --model base --output_format txt --fp16 False`. Klatki nie powiedzą, czy model mówi to, co miał.
 
-Dodatkowo `generate_video` przy pierwszym wywołaniu podpowiada preset zamiast generować; trzeba powtórzyć z `declined_preset_id`.
+Dodatkowo `generate_video` przy pierwszym wywołaniu podpowiada preset zamiast
+generować; trzeba powtórzyć z `declined_preset_id`. **Dotyczy to również
+`generate_video_batch`** — tam część pozycji wraca jako `submission_failed`
+z `preset_recommendation`, a reszta przechodzi normalnie; ponawiaj wyłącznie
+odbite, z `declined_preset_id` z odpowiedzi.
+
+7. **`generate_audio_batch` wymaga `variant`, choć nie ma go w schemacie.**
+Wywołanie `text2speech_v2` bez `variant: "elevenlabs"` wraca z 422
+(`missing: variant`). W `generate_audio` (pojedynczym) pole jest udokumentowane,
+w batchu nie — dopisz je ręcznie.
 
 **Why:** te trzy rzeczy wychodzą dopiero po nieudanym wywołaniu, a przy 10 kredytach na koncie każda pomyłka w planowaniu budżetu kosztuje cały test.
 
@@ -38,6 +47,15 @@ Dodatkowo `generate_video` przy pierwszym wywołaniu podpowiada preset zamiast g
 | `seedance_2_0` | 5 s / 720p | 17,5–23 |
 | `seedance_2_0` | 6–7 s / 720p | 27–31 |
 | `text2speech_v2` (elevenlabs) | jedna wypowiedź | 0,3 |
+| `minimax_h3` | 5 s / **2560×1440**, start+end | 10 |
+| `kling3_0` | 5 s / pro / `sound: off`, start+end | 8,75 |
+| `flux_3_video` | 5 s / 1080p, start+end | **45** |
+
+**Modele z rolą `end_image` mają dziś 5 s, nie wymuszone 8 s.** Punkt 2 wyżej
+(`veo3_1_lite` i jego `duration: 8`) przestał być ograniczeniem całej kategorii —
+`minimax_h3`, `kling3_0` i `flux_3_video` przyjmują dowolną długość z zakresu.
+Do morfa przed/po wybieraj `minimax_h3`: 2K za 1,25 kredyta więcej niż `kling3_0`.
+Szczegóły: [[morf-z-pary-zdjec]].
 
 **`get_cost` bywa niewiarygodny** — przy obrazach `nano_banana` pokazywał 2 kredyty, a partia 4 obrazów plus 8 linii lektora zjadła 58. Licz po `balance` przed i po, nie po preflight.
 
