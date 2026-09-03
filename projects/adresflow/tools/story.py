@@ -39,6 +39,12 @@ import brand  # noqa: E402  (paleta, fonty, komponenty plansz)
 
 W, H = 1080, 1920
 MAX_SLOW = 1.15   # powyżej tego spowolnienie widać jako slow motion i gasi hook
+# Lustrzany limit dla drugiej strony. Przez długi czas go NIE BYŁO i to jest
+# pułapka: `MAX_SLOW` pilnował tylko spowolnienia, więc ujęcie dłuższe od swojej
+# frazy było przyspieszane bez żadnej granicy. Przy staccato („Wycena." — 0,93 s)
+# celującym w 14-sekundowy ekran produktu wychodziło x15 i obraz migał.
+# Powyżej tego progu NIE przyspieszamy, tylko TNIEMY — tak jak zrobiłby montażysta.
+MAX_FAST = 1.60
 ZOOM = 1.30       # zbliżenie w drugiej części ujęcia (zamiast spowalniania)
 TAIL = 3.20       # endcard po ostatniej frazie
 AI_MARK_IN  = 0.35  # oznaczenie treści AI — wchodzi od razu…
@@ -194,12 +200,12 @@ VO_TEXT = {
               "z najlepszej strony. Wgrywasz zdjęcia. Dostajesz je gotowe do "
               "ogłoszenia. Nie okłamujesz. Pokazujesz lepiej. Wejdź na Adres Flow. "
               "Piętnaście kredytów za darmo.",
-    "skrzynka": "Agencie. Nie przewijaj. Pokażę ci coś, czego nie zrobi twój "
+    "skrzynka": "Agencie nieruchomości. Nie przewijaj. Pokażę ci coś, czego nie zrobi twój "
                 "ce er em. Zwykłe zdjęcie mieszkania. Kartka z odręcznym rzutem. "
                 "Pusty pokój bez mebli. Działka, na której klient widzi samą trawę. "
                 "To nie jest kolejny system do ofert. To skrzynka z narzędziami dla "
                 "agenta. Wejdź na Adres Flow. Piętnaście kredytów za darmo.",
-    "zakladki": "Agencie. Ile masz teraz otwartych zakładek? Wycena. Mapa. "
+    "zakladki": "Agencie nieruchomości. Ile masz teraz otwartych zakładek? Wycena. Mapa. "
                 "Księga wieczysta. Zdjęcia. Grafika. A gdyby to wszystko było "
                 "w jednym miejscu? Home staging ze zwykłego zdjęcia. Rzut trzy de "
                 "z kartki. Zabudowa działki. Po co ci dziesięć narzędzi, skoro "
@@ -434,7 +440,7 @@ STORIES = {
      "eyebrow": "STUDIO AI",
      "end": ("AdresFlow", "Skrzynka z narzędziami dla agenta", "Odbierz 15 kredytów"),
      "script": [
-        {"lines": ["Agencie."],                              "accent": 0, "shot": "noc"},
+        {"lines": ["Agencie", "nieruchomości."],             "accent": 1, "shot": "noc"},
         {"lines": ["Nie przewijaj."],                        "accent": 1, "shot": "noc"},
         {"lines": ["Pokażę Ci coś,", "czego nie zrobi CRM."], "accent": 1, "shot": "noc"},
         {"lines": ["Zwykłe zdjęcie."],                       "accent": 0, "shot": "hs-salon"},
@@ -453,7 +459,7 @@ STORIES = {
      "eyebrow": "STUDIO AI",
      "end": ("AdresFlow", "Wszystko w jednym miejscu", "Odbierz 15 kredytów"),
      "script": [
-        {"lines": ["Agencie."],                              "accent": 0, "shot": "noc"},
+        {"lines": ["Agencie", "nieruchomości."],             "accent": 1, "shot": "noc"},
         {"lines": ["Ile masz teraz", "otwartych zakładek?"], "accent": 1, "shot": "noc"},
         {"lines": ["Wycena."],                               "accent": 0, "shot": "ekran-wyc"},
         {"lines": ["Mapa."],                                 "accent": 0, "shot": "dzialka-cmp"},
@@ -608,7 +614,25 @@ def build_video(tl, total, key):
             pts = want / have
             base_v = (f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},"
                       f"fps=30,setsar=1,eq=saturation=1.06:contrast=1.04")
-            if pts <= MAX_SLOW:
+            if have / want > MAX_FAST:
+                # Za DUŻO materiału na slot. Przyspieszenie ponad MAX_FAST czyta
+                # się jak przewijanie, a nie jak montaż, więc bierzemy wycinek
+                # o długości `want * MAX_FAST` i puszczamy go w tempie MAX_FAST.
+                #
+                # Wycinek z KOŃCA ujęcia, bo tam siedzi wynik: dojechana
+                # transformacja przed/po, gotowy ekran produktu, domknięty gest
+                # aktora. W slocie krótszym niż dwie sekundy widz i tak nie
+                # przeczyta procesu — ma zobaczyć rezultat.
+                take = want * MAX_FAST
+                ss = max(0.0, have - take)
+                subprocess.run(["ffmpeg", "-y", "-v", "error",
+                    "-ss", f"{ss:.3f}", "-t", f"{take:.3f}", "-i", src,
+                    "-filter_complex",
+                    f"[0:v]{base_v},setpts={1 / MAX_FAST:.5f}*(PTS-STARTPTS),"
+                    f"trim=0:{want:.3f}[v]",
+                    "-map", "[v]", "-c:v", "libx264", "-crf", "18",
+                    "-preset", "medium", "-pix_fmt", "yuv420p", out], check=True)
+            elif pts <= MAX_SLOW:
                 # mieści się w dopuszczalnym spowolnieniu — jedno ujęcie
                 subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", src,
                     "-filter_complex",

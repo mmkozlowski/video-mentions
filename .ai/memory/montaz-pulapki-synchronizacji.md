@@ -25,3 +25,21 @@ Cztery niezależne przyczyny rozjazdu obraz/dźwięk, wszystkie wyłapane dopier
 - klatka z gotowego spotu w chwili `T` kontra klatka ze źródła w `T − start_ścieżki`.
 
 Kadrowanie: przebitki w dzielonym ekranie tnij **od górnej krawędzi** — wycinek ze środka ucinał zawodnikom głowy.
+
+**Limit tempa musi być OBUSTRONNY.** `story.py` od początku miał `MAX_SLOW`
+(próg, powyżej którego spowolnienie czyta się jak slow motion), ale nie miał
+odpowiednika dla przyspieszenia — ujęcie dłuższe od swojej frazy było ściskane
+bez żadnej granicy. Wyszło to dopiero przy staccato: fraza „Wycena." (0,93 s)
+celująca w 14-sekundowy ekran produktu dała **x15** i obraz migał. Teraz
+`MAX_FAST = 1.60`, a powyżej progu ujęcie jest **cięte, nie przyspieszane** —
+wycinek `want * MAX_FAST` z KOŃCA materiału, bo tam siedzi wynik (dojechana
+transformacja, gotowy ekran, domknięty gest). W slocie krótszym niż dwie sekundy
+widz i tak nie przeczyta procesu.
+
+**Chrome spotu i treść ekranu produktu spotykają się dopiero w ffmpeg.**
+Kompozycje HTML miały górny margines 96 px, a para pigułek brandowych sięga
+ok. 190 px — pasek aplikacji i przewinięta treść siadały pod pigułkami. Żadna
+bramka tego nie łapie, bo obie warstwy powstają w innych narzędziach i żadna
+nie wie o drugiej. Widać to na spocie 11 od lipca. Margines w `screens/assets/app.css`
+to teraz `208px 60px 96px`; po zmianie trzeba puścić `sync-css.sh`, `check`
+na wszystkich ekranach i przebudować spoty, które ich używają.

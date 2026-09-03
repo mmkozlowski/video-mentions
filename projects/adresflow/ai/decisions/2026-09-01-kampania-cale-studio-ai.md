@@ -148,6 +148,34 @@ nie jest kosmetyka: dokument ma odpowiadać temu, co realnie publikujemy. Teraz
 spot, którego nie ma z czego zbudować, ale leży w `final/`, wchodzi do dokumentów
 mierzony po pliku docelowym.
 
+## Odbiór właściciela (2026-09-03) — trzy błędy, trzy naprawy u źródła
+
+**1. Lektor czytał „Agencie." po angielsku („Agency").** Pojedyncze polskie słowo
+otwierające tekst nie daje modelowi z czego rozpoznać języka. Naprawa: polski
+kontekst w tym samym zdaniu — „Agencie nieruchomości." Dotyczy spotów 16 i 17,
+oba lektory przegenerowane (2 kredyty). Weryfikacja Whisperem **modelem `small`**:
+`base` mylił poprawne „CRM" z „cykl" i zgłaszał błąd, którego nie było.
+
+**2. Ujęcia szarpały, bo `build_video()` nie miał limitu przyspieszenia.**
+`MAX_SLOW` pilnował tylko spowolnienia; w drugą stronę ujęcie było ściskane bez
+granicy. Zmierzone w spocie 17: ekran wyceny **x15,1**, księga wieczysta **x10,4**,
+biurko z wydrukami x4,7. Dodany `MAX_FAST = 1.60`; powyżej progu ujęcie jest
+**cięte, nie przyspieszane** — wycinek z KOŃCA materiału, bo tam siedzi wynik.
+Po zmianie żadne ujęcie w pięciu spotach nie przekracza x1,6.
+
+**3. Chrome spotu siadał na treści ekranów produktu.** Kompozycje HTML miały
+górny margines 96 px, a para pigułek brandowych sięga ok. 190 px. **To był błąd
+wcześniejszy** — widać go na spocie 11 od lipca (przycisk „Pobierz transakcje"
+za pigułką). Nie łapie go żadna bramka, bo obie warstwy powstają w innych
+narzędziach i spotykają się dopiero w ffmpeg. Margines w `screens/assets/app.css`
+podniesiony do `208px 60px 96px`; przy okazji przebudowane spoty **10–12**, które
+miały tę samą wadę.
+
+**Nie było błędem:** brak lektora w spotach 13–14. Format POV z założenia nie ma
+narracji — cała treść siedzi w przyklejonej planszy, a ścieżka to sam podkład
+(zmierzone −16,4 dB, czyli normalny poziom). Gdyby wersja z lektorem miała
+powstać, jest to nowy spot, nie poprawka istniejącego.
+
 ## Czego świadomie nie zrobiliśmy
 
 - **Film 3 (wirtualny remont „ruina → nowoczesne wnętrze") nie powstał.** Nie ma

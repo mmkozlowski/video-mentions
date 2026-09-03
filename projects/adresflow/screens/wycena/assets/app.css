@@ -82,7 +82,14 @@ body {
 .frame {
   position: absolute;
   inset: 0;
-  padding: 96px 60px;
+  /* Górny margines 208 px, nie 96 px. Ekran nie jest oglądany samodzielnie —
+     spot dokłada nad nim parę pigułek brandowych (eyebrow + znak marki),
+     które sięgają ok. 190 px. Przy 96 px pasek aplikacji ekranu i przewinięta
+     treść siadały pod tymi pigułkami: widać to na spocie 11 od lipca
+     (przycisk „Pobierz transakcje" za pigułką „WYCENA NIERUCHOMOŚCI").
+     Kolizji nie łapie żadna bramka, bo obie warstwy powstają w innych
+     narzędziach i spotykają się dopiero w ffmpeg. */
+  padding: 208px 60px 96px;
   display: flex;
   flex-direction: column;
 }

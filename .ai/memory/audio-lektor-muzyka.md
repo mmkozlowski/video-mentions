@@ -29,6 +29,15 @@ takiego spotu wymaga ponownego dubbingu ujęcia, nie nowego TTS.
 | **Harrison ✅** | 46,3 Hz | 7,3 |
 | Marcus (poprzedni) | 40,4 Hz | 6,4 — brzmiał płasko |
 
+**Pojedyncze polskie słowo na starcie bywa czytane PO ANGIELSKU.** „Agencie."
+jako pierwsze zdanie ElevenLabs przeczytał jako angielskie „Agency" — model nie
+ma z czego rozpoznać języka, bo słowo stoi samo. Naprawa: daj mu polski kontekst
+w tym samym zdaniu („Agencie nieruchomości."), nie zapis fonetyczny. Dotyczy
+każdego krótkiego otwarcia — a otwarcie to dokładnie ta sekunda, w której widz
+decyduje, czy zostaje. **Weryfikuj Whisperem z modelem `small`**: `base` myli
+polskie końcówki i skróty (czytał poprawne „CRM" jako „cykl"), więc potrafi
+zgłosić błąd, którego nie ma.
+
 **Wykrzykniki w tekście nie naprawiają płaskiego głosu** — emfaza podniosła Marcusa z 6,4 na 6,9, czyli w granicach szumu. Płaskość siedzi w barwie, nie w interpunkcji.
 
 **Zmiana głosu wymusza korektę scenariuszy** — każdy głos pauzuje inaczej, więc zmienia się liczba wykrytych fraz (przy przejściu Marcus → Harrison: `story` 6→7, `hs` i `dz` 5→6). `story.py` zatrzymuje się i wypisuje granice, gdy scenariusz się nie zgadza.
