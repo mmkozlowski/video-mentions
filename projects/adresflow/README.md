@@ -16,6 +16,7 @@ dla agentów nieruchomości. Kod aplikacji: `~/Repo/adresflow-v2`.
 | `assets/music/` | `music.mp3` (wybrany podkład) + `library/` (YouTube Audio Library) | tak |
 | `assets/photos/` | zdjęcia produktowe: home staging przed/po, działki, rzuty | tak |
 | `assets/reference/` | inspiracje i materiały poglądowe | tak |
+| `final/static/` | statyczne kreacje do feedu + rejestr AI | tak |
 | `screens/` | ekrany produktu jako kompozycje HTML → wideo; `messenger/` to hook rozmowy, generowany przez `tools/messenger.py` | tak |
 | `tools/` | pipeline montażu (Python + ffmpeg + Pillow) | tak |
 | `build/` | wszystko odtwarzalne: złożone spoty, warstwy, cache, ekrany | **nie** |
@@ -100,7 +101,8 @@ python3 tools/story.py                 # spoty narracyjne → build/
 python3 tools/render.py                # krótkie warianty → build/
 python3 tools/pov.py                   # spoty POV: grade + muzyka → build/
 python3 tools/finalize.py              # weryfikacja + kopia do final/
-python3 tools/reframe.py               # kadry 1:1 i 16:9 z gotowych pionów
+python3 tools/reframe.py               # kadry 1:1, 4:5 i 16:9 z gotowych pionów
+python3 tools/posters.py               # statyczne kreacje → final/static/ (0 kredytów)
 ```
 
 **`python3` musi mieć Pillow.** Na tej maszynie ma go tylko
