@@ -181,10 +181,16 @@ generacja byłaby fałszywym dowodem jakości narzędzia. Czego brakuje:
 
 ## Otwarte
 
-- **Spot 01 został na 30 kredytach.** Agentka MÓWI „trzydzieści darmowych
-  kredytów" w samym ujęciu, więc napis 15 kłóciłby się z tym, co słychać.
-  Do decyzji: ponowny dubbing `raw-ugc-agentka.mp4` z nową kwotą albo wycofanie
-  spotu z kampanii. Pozostałe 13 spotów mówi 15.
+- ~~**Spot 01 został na 30 kredytach.**~~ **NIEAKTUALNE (2026-09-03).**
+  Transkrypcja `vo-ugc.mp3` (20,45 s, Whisper `small`, pełne pokrycie) pokazuje,
+  że agentka **w ogóle nie mówi o kredytach** — dub kończy się na „Pusta działka,
+  już widzisz dom." Plansza końcowa mówi 15 i nic jej nie przeczy. Wpis pochodził
+  najpewniej z wcześniejszej wersji dubbingu, wymienionej później; blokował spot
+  bez powodu.
+
+- **Spot 01 mówi „ponad tysiąc złotych", spoty 02 i 08 mówią „899 zł"** — dwie
+  różne kwoty za to samo u konkurencji, w jednej bibliotece. Do ujednolicenia
+  przed płatną kampanią, razem ze źródłem (niżej).
 
 - **Brak eksportu PDF w produkcie** — spot 12 mówi „gotowe ogłoszenie do wysłania",
   bo krok 4 kreatora daje tylko *Kopiuj / .txt / podgląd / stronę HTML*.
