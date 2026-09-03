@@ -55,3 +55,14 @@ dotyczy — obraz nadal zmienia się fraza po frazie.
 
 Nie „naprawiaj" tego, dając pustą listę `lines` pierwszej frazie: plansza ląduje
 wtedy na tej krótszej z dwóch i wisi 0,45 s, czyli poniżej progu czytelności.
+
+**Przerwany render zostawia plik, który wygląda na gotowy.** `reframe.py` pisał
+wprost do pliku docelowego, więc zabicie procesu w połowie zostawiało `.mp4`
+z poprawną nazwą i niezerowym rozmiarem, ale bez atomu `moov` — w listingu nie do
+odróżnienia od zdrowego spotu, a nie do odtworzenia. Przy 24 spotach × 4 kadry
+takich plików były cztery i wyszły dopiero przy kontroli `ffprobe` po fakcie.
+Teraz render idzie do `<nazwa>.part.mp4` i podmienia cel przez `os.replace()`
+dopiero po sukcesie. **Rozszerzenie pliku tymczasowego musi zostać `.mp4`** —
+po nim ffmpeg wybiera muxer, a `dst + ".part"` daje „Unable to choose an output
+format". Po każdym masowym przekładaniu kadrów przepuść komplet przez `ffprobe`;
+`finalize.py` sprawdza dekoder tylko na masterach.
