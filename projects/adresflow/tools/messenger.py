@@ -40,10 +40,10 @@ OUT = os.path.join(ROOT, "build", "screens")
 CHATS = {
     # 1. Klient czeka na ogłoszenie — najczystszy ból „czasu do rynku".
     "wa-oferta": {
-        "name": "Klient — mieszkanie Piękna",
+        "name": "Klient — Piękna 12",
         "status": "online",
         "msgs": [
-            ("in",  "Dzień dobry, kiedy będzie ogłoszenie z tym mieszkaniem?", "9:41"),
+            ("in",  "Kiedy będzie ogłoszenie na stronach z moim mieszkaniem? Śpieszy mi się.", "9:41"),
             ("typ-out", "", ""),
             ("out", "Potrzebuję 2–3 dni na zdjęcia i opis.", "9:41"),
             ("typ-in", "", ""),
@@ -57,12 +57,12 @@ CHATS = {
     #     na przygaszonym ekranie — dokładnie to, co widzi u siebie dziesięć razy
     #     dziennie — i dopiero potem rozmowa się otwiera.
     "wa-notif": {
-        "name": "Klient — mieszkanie Piękna",
+        "name": "Klient — Piękna 12",
         "status": "online",
-        "notif": {"app": "Wiadomości", "who": "Klient — mieszkanie Piękna",
-                  "body": "Dzień dobry, kiedy będzie ogłoszenie z tym mieszkaniem?"},
+        "notif": {"app": "Wiadomości", "who": "Klient — Piękna 12",
+                  "body": "Kiedy będzie ogłoszenie na stronach z moim mieszkaniem? Śpieszy mi się."},
         "msgs": [
-            ("in",  "Dzień dobry, kiedy będzie ogłoszenie z tym mieszkaniem?", "9:41"),
+            ("in",  "Kiedy będzie ogłoszenie na stronach z moim mieszkaniem? Śpieszy mi się.", "9:41"),
             ("typ-out", "", ""),
             ("out", "Potrzebuję 2–3 dni na zdjęcia i opis.", "9:41"),
             ("typ-in", "", ""),
@@ -71,6 +71,24 @@ CHATS = {
         "punch": ["OFERTA NIE PRZEPADA", "PRZEZ CENĘ."],
         "punch_accent": 1,
         "kicker": "Przepada przez czekanie.",
+    },
+    # 1b. Pytanie o wycenę — najczęstszy pierwszy kontakt, na który agent nie ma
+    #     szybkiej odpowiedzi. Miasto celowo Katowice, nie Słupsk: adres
+    #     „ul. Piękna 12, Katowice" jest na WSZYSTKICH ekranach produktu
+    #     (kw, wycena, oferta), a widz ogląda spoty jeden po drugim.
+    "wa-wycena": {
+        "name": "Klient — Piękna 12",
+        "status": "online",
+        "msgs": [
+            ("in",  "Dzień dobry, na ile możemy wycenić mieszkanie 3-pokojowe w Katowicach?", "11:04"),
+            ("typ-out", "", ""),
+            ("out", "Muszę sprawdzić podobne oferty. Odezwę się jutro.", "11:06"),
+            ("typ-in", "", ""),
+            ("in",  "Jutro? Sąsiad dostał wycenę od ręki.", "11:07"),
+        ],
+        "punch": ["NIE ZGADUJESZ.", "SPRAWDZASZ."],
+        "punch_accent": 1,
+        "kicker": "Ceny z aktów notarialnych, nie z ogłoszeń.",
     },
     # 2. Agent do agenta — ból kosztu i terminu u grafika.
     "wa-grafik": {
@@ -104,7 +122,7 @@ CHATS = {
     },
     # 4. Działka — ból „klient nie widzi tego, co ty".
     "wa-dzialka": {
-        "name": "Klient — działka Sosnowa",
+        "name": "Klient — Sosnowa 4",
         "status": "online",
         "msgs": [
             ("in",  "Byliśmy wczoraj na tej działce.", "12:20"),
