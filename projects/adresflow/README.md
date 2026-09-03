@@ -10,7 +10,7 @@ dla agentów nieruchomości. Kod aplikacji: `~/Repo/adresflow-v2`.
 | | Co tam jest | W gicie |
 |---|---|---|
 | `final/` | 19 gotowych spotów 1080×1920 + `README.md` z indeksem | tak |
-| `final/1x1/`, `final/16x9/` | te same spoty w kwadracie i poziomie | **nie** — `reframe.py` |
+| `final/1x1/`, `final/4x5/`, `final/16x9/` | te same spoty w kwadracie, feedzie Meta i poziomie | **nie** — `reframe.py` |
 | `assets/shots/` | ujęcia z Higgsfielda (`raw-*.mp4`) — kupione za kredyty | tak |
 | `assets/voice/` | lektorzy (`vo-*.mp3`) + testy głosów | tak |
 | `assets/music/` | `music.mp3` (wybrany podkład) + `library/` (YouTube Audio Library) | tak |
@@ -22,7 +22,11 @@ dla agentów nieruchomości. Kod aplikacji: `~/Repo/adresflow-v2`.
 
 ## Kadry
 
-Każdy spot wychodzi w trzech kadrach, do `final/9x16/`, `final/1x1/`, `final/16x9/`.
+Każdy spot wychodzi w czterech kadrach: master `final/` (9:16) plus wyprowadzone
+`final/1x1/`, `final/4x5/` i `final/16x9/`.
+
+**4:5 (1080×1350) to najwyższy kadr dopuszczalny w feedzie Meta** — zajmuje
+więcej ekranu niż kwadrat i, w odróżnieniu od 9:16, nie jest tam przycinany.
 
 **Cały materiał źródłowy jest pionowy** (720×1280 albo 1440×2560) — nie mamy ani
 jednego ujęcia poziomego. To determinuje sposób przekładania:
