@@ -29,14 +29,25 @@ takiego spotu wymaga ponownego dubbingu ujęcia, nie nowego TTS.
 | **Harrison ✅** | 46,3 Hz | 7,3 |
 | Marcus (poprzedni) | 40,4 Hz | 6,4 — brzmiał płasko |
 
-**Pojedyncze polskie słowo na starcie bywa czytane PO ANGIELSKU.** „Agencie."
-jako pierwsze zdanie ElevenLabs przeczytał jako angielskie „Agency" — model nie
-ma z czego rozpoznać języka, bo słowo stoi samo. Naprawa: daj mu polski kontekst
-w tym samym zdaniu („Agencie nieruchomości."), nie zapis fonetyczny. Dotyczy
-każdego krótkiego otwarcia — a otwarcie to dokładnie ta sekunda, w której widz
-decyduje, czy zostaje. **Weryfikuj Whisperem z modelem `small`**: `base` myli
-polskie końcówki i skróty (czytał poprawne „CRM" jako „cykl"), więc potrafi
-zgłosić błąd, którego nie ma.
+**Wołacz na starcie jest pułapką — synteza spłaszcza go do mianownika albo do
+angielskiego.** Zmierzone na trzech wariantach tego samego zawołania:
+
+| Tekst | Co realnie słychać |
+|---|---|
+| „Agencie." | **„Agency"** (angielski) |
+| „Agencie nieruchomości." | **„Agencja nieruchomości"** (mianownik) |
+| „Hej, agencie nieruchomości." | **„Agencja Nieruchomości"** |
+| **„Słuchaj, agencie nieruchomości."** ✅ | „agencie nieruchomości" |
+
+Dodanie rzeczownika nie wystarcza — trzeba **czasownika w trybie rozkazującym
+przed wołaczem**. Wtedy model ma jednoznaczną składnię i przestaje normalizować.
+Kosztem jest przecinek, który potrafi rozbić frazę na dwie (u nas: „Słuchaj," +
+„agencie nieruchomości."); rozwiązuje to jedna plansza na obie frazy przez
+`caption_runs()`.
+
+**Weryfikuj Whisperem z modelem `small`**, nie `base`: `base` myli polskie
+końcówki i skróty (czytał poprawne „CRM" jako „cykl"), więc zgłasza błędy,
+których nie ma — i odwrotnie, przepuszcza mianownik jako wołacz.
 
 **Wykrzykniki w tekście nie naprawiają płaskiego głosu** — emfaza podniosła Marcusa z 6,4 na 6,9, czyli w granicach szumu. Płaskość siedzi w barwie, nie w interpunkcji.
 

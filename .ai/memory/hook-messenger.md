@@ -15,6 +15,20 @@ Format trafia w oba czynniki, które podnoszą zmierzony `hook_score`
 zerowej** — pulsujące kropki „pisze…". Pierwsza wiadomość musi być widoczna od
 razu; przy pustym komunikatorze przez pół sekundy hook przepada.
 
+**Nad rozmową NIE KŁADZIEMY napisów.** Plansza lektora siedzi na y=1330, czyli
+dokładnie na ostatnich chmurkach — a czat jest jedynym ujęciem, które widz
+CZYTA. Tekst na tekście wygrywa tylko jeden i przegrywa oba; narrację niesie
+głos. Do frazy „każdy agent to przeżywa" jest osobny plik `-blur`: ta sama
+rozmowa rozmyta, więc treść przestaje mieć znaczenie (o to chodzi w tej frazie),
+a plansza dostaje wolne miejsce.
+
+**Rozmowy nie wolno ciąć od końca.** `build_video()` przy nadmiarze materiału
+bierze domyślnie wycinek z KOŃCA, bo tam siedzi wynik — ale w rozmowie treść
+narasta od pierwszej klatki i wycinek z końca startuje w środku wymiany zdań:
+widz słyszy „Odpowiadasz…" i widzi odpowiedź na pytanie, którego nie było.
+Stąd `HEAD_SHOTS` w `story.py`. Rozmowa potrzebuje też **więcej czasu niż
+transformacja** — 6,87 s przy `T_MSG = 1,85`, bo czytania nie da się przewinąć.
+
 **Cztery rzeczy, które trzeba ustawić, i żadna nie jest oczywista:**
 
 1. **Czat zaczyna się od 200 px, nie od 0.** Para pigułek brandowych (eyebrow +

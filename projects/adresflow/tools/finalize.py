@@ -57,6 +57,7 @@ AI_MAP = {
     "17b-ile-masz-zakladek.mp4":         ["ujecia", "lektor", "zdjecia"],
     "18b-potencjal-dzialki.mp4":         ["ujecia", "lektor", "zdjecia"],
     "19b-rozmowa-klient-czeka.mp4":      ["ujecia", "lektor", "zdjecia"],
+    "20-zamiast-programu-graficznego.mp4": ["ujecia", "lektor", "zdjecia"],
 }
 
 DISCLOSURE = ("Materiał zawiera treści wygenerowane przez sztuczną inteligencję "
@@ -157,6 +158,12 @@ SPOTS = [
     ("adresflow-czekanie-b.mp4", "19b-rozmowa-klient-czeka.mp4", "całe Studio AI",
      "Hook B: „Twój klient właśnie pisze do konkurencji.” — dalej jak 19",
      "Test A/B z 19; zagrożenie zamiast opisu sytuacji"),
+    # Kąt „jedno miejsce zamiast edytorów grafiki" (2026-09-03).
+    ("adresflow-canva.mp4", "20-zamiast-programu-graficznego.mp4", "Zaznacz działkę",
+     "Obrys i tabliczka działki → „kiedyś robiłeś to w programie graficznym, "
+     "kilka godzin i trzeba było być grafikiem” → trzy kliknięcia i reszta narzędzi",
+     "Kampania „odłóż edytory grafiki”; bohaterem narzędzie ZA DARMO. "
+     "Copy nie wymienia żadnej marki — patrz komentarz w STORIES"),
 ]
 
 

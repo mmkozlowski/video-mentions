@@ -382,8 +382,12 @@ TICKS = ('<svg class="ticks" viewBox="0 0 24 14" fill="none">'
 # Rytm rozmowy. Wiadomość, którą widz ma PRZECZYTAĆ, potrzebuje ok. 1,5 s;
 # wskaźnik „pisze…" krócej, bo nie niesie treści — ma tylko budować napięcie.
 T_FIRST = 0.0    # pierwsza wiadomość jest w kadrze od zera (ruch = kropki)
-T_MSG = 1.35     # odstęp po wiadomości z tekstem
-T_TYP = 0.80     # odstęp po wskaźniku „pisze…"
+# Tempo rozmowy ROZLUŹNIONE (2026-09-03) po odbiorze: przy 1,35 s na wiadomość
+# hook trzeba było potem ściskać w montażu, a rozmowa jest jedynym ujęciem,
+# które widz CZYTA — nie da się jej przewinąć jak transformacji. Przy 1,85 s
+# sama rozmowa trwa 6,85 s i wchodzi do spotu w tempie naturalnym.
+T_MSG = 1.85     # odstęp po wiadomości z tekstem
+T_TYP = 1.10     # odstęp po wskaźniku „pisze…"
 T_PUNCH = 0.95   # od ostatniej wiadomości do planszy
 T_TAIL = 1.95    # ile plansza zostaje w kadrze
 
@@ -518,11 +522,23 @@ def render(key, punch_at=None):
          "--quality", "high", "--output", full],
         cwd=os.path.join(ROOT, "screens"), check=True)
     if punch_at:
+        chat = os.path.join(OUT, f"screen-{key}-chat.mp4")
         subprocess.run(
             ["ffmpeg", "-y", "-v", "error", "-i", full, "-t", f"{punch_at:.3f}",
              "-c:v", "libx264", "-crf", "18", "-preset", "medium",
              "-pix_fmt", "yuv420p", "-r", "30", "-fps_mode", "cfr", "-an",
-             os.path.join(OUT, f"screen-{key}-chat.mp4")], check=True)
+             chat], check=True)
+        # Trzeci plik: ta sama rozmowa ROZMAZANA. Służy jednej frazie —
+        # „każdy agent to przeżywa" — czyli momentowi, w którym treść wiadomości
+        # przestaje mieć znaczenie, a liczy się sam fakt, że taka wymiana zdań
+        # jest wszędzie ta sama. Rozmycie robi jeszcze jedno: zdejmuje z kadru
+        # tekst, więc plansza lektora nie musi z nim konkurować o miejsce.
+        subprocess.run(
+            ["ffmpeg", "-y", "-v", "error", "-i", chat,
+             "-vf", "gblur=sigma=26,eq=brightness=-0.10:saturation=0.92",
+             "-c:v", "libx264", "-crf", "20", "-preset", "medium",
+             "-pix_fmt", "yuv420p", "-r", "30", "-fps_mode", "cfr", "-an",
+             os.path.join(OUT, f"screen-{key}-blur.mp4")], check=True)
 
 
 if __name__ == "__main__":

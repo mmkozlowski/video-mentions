@@ -58,6 +58,16 @@ MUS_RATIO = 4     # stopień ścisznięcia (8 brzmiało jak wyciszenie)
 # Zamiast tego wycinamy z oryginału fragment odpowiadający czasowi w timeline.
 SYNC_SHOTS = {"agentka"}
 
+# Ujęcia, których treść NARASTA od pierwszej klatki. Gdy trzeba je skrócić,
+# bierzemy POCZĄTEK, nie koniec.
+#
+# Domyślnie cięcie idzie od końca, bo tam siedzi wynik: dojechana transformacja
+# przed/po, gotowy ekran produktu, domknięty gest aktora. Ale rozmowa na
+# telefonie tak nie działa — wycinek z końca startuje w środku wymiany zdań
+# i widz widzi odpowiedź na pytanie, którego nie było. Dokładnie to zepsuło
+# spot 19: czat zaczynał się od 0,84 s i „Odpowiadasz…" wisiało bez pytania.
+HEAD_SHOTS = {"ekran-wa", "ekran-wa-blur", "ekran-of"}
+
 
 def music_offset(path, need):
     """Najgłośniejszy fragment utworu o długości `need`.
@@ -200,22 +210,23 @@ VO_TEXT = {
               "z najlepszej strony. Wgrywasz zdjęcia. Dostajesz je gotowe do "
               "ogłoszenia. Nie okłamujesz. Pokazujesz lepiej. Wejdź na Adres Flow. "
               "Piętnaście kredytów za darmo.",
-    "skrzynka": "Agencie nieruchomości. Nie przewijaj. Pokażę ci coś, czego nie zrobi twój "
+    "skrzynka": "Słuchaj, agencie nieruchomości. Nie przewijaj. Pokażę ci coś, czego nie zrobi twój "
                 "ce er em. Zwykłe zdjęcie mieszkania. Kartka z odręcznym rzutem. "
                 "Pusty pokój bez mebli. Działka, na której klient widzi samą trawę. "
                 "To nie jest kolejny system do ofert. To skrzynka z narzędziami dla "
                 "agenta. Wejdź na Adres Flow. Piętnaście kredytów za darmo.",
-    "zakladki": "Agencie nieruchomości. Ile masz teraz otwartych zakładek? Wycena. Mapa. "
+    "zakladki": "Słuchaj, agencie nieruchomości. Ile masz teraz otwartych zakładek? Wycena. Mapa. "
                 "Księga wieczysta. Zdjęcia. Grafika. A gdyby to wszystko było "
                 "w jednym miejscu? Home staging ze zwykłego zdjęcia. Rzut trzy de "
                 "z kartki. Zabudowa działki. Po co ci dziesięć narzędzi, skoro "
                 "możesz mieć jedno? Wejdź na Adres Flow. Piętnaście kredytów za darmo.",
     # Hook messengerowy: spot otwiera się CUDZĄ rozmową, nie produktem.
     # Ruch w klatce zerowej robią kropki „pisze…", treść — termin, który boli.
-    "czekanie": "Klient pyta o ogłoszenie. Odpowiadasz: dwa albo trzy dni. "
-                "Zdjęcia. Opis. Grafika. A on w tym czasie dzwoni gdzie indziej. "
-                "Wgraj zdjęcia do Adres Flow. Home staging w minutę. Rzut trzy de "
-                "z kartki. Gotowe zanim odpiszesz na wiadomość. Wejdź na Adres Flow. "
+    "czekanie": "Klient pyta o ogłoszenie. Odpowiadasz: potrzebuję dwóch albo "
+                "trzech dni. A on woli popytać gdzie indziej. Każdy agent to "
+                "przeżywa. Czekanie na zdjęcia. Na opis. Na grafikę. Wgraj zdjęcia "
+                "do Adres Flow. Home staging w minutę. Rzut trzy de z kartki. "
+                "Gotowe zanim odpiszesz na wiadomość. Wejdź na Adres Flow. "
                 "Piętnaście kredytów za darmo.",
     # ── Warianty B: ten sam korpus, inny HOOK (2026-09-03) ───────────────
     # Do testu A/B. Zmienia się wyłącznie pierwsze zdanie albo dwa — korpus,
@@ -250,10 +261,20 @@ VO_TEXT = {
                    "przyszłość. Nie sprzedawaj metrów kwadratowych. Sprzedawaj "
                    "możliwości. Wejdź na Adres Flow. Piętnaście kredytów za darmo.",
     "czekanie-b": "Twój klient właśnie pisze do konkurencji. Bo czeka na twoje "
-                  "zdjęcia. Zdjęcia. Opis. Grafika. A on w tym czasie dzwoni gdzie "
-                  "indziej. Wgraj zdjęcia do Adres Flow. Home staging w minutę. "
-                  "Rzut trzy de z kartki. Gotowe zanim odpiszesz na wiadomość. "
-                  "Wejdź na Adres Flow. Piętnaście kredytów za darmo.",
+                  "zdjęcia. A ty potrzebujesz dwóch albo trzech dni. Każdy agent "
+                  "to przeżywa. Czekanie na zdjęcia. Na opis. Na grafikę. Wgraj "
+                  "zdjęcia do Adres Flow. Home staging w minutę. Rzut trzy de "
+                  "z kartki. Gotowe zanim odpiszesz na wiadomość. Wejdź na Adres "
+                  "Flow. Piętnaście kredytów za darmo.",
+    # Nowy kąt: nie „mamy funkcje", ale „odłóż programy graficznę".
+    # Bohaterem jest Zaznacz działkę — narzędzie ZA DARMO, którego efekt każdy
+    # agent robił kiedyś ręcznie w edytorze grafiki.
+    "canva": "Obrys działki na zdjęciu. Tabliczka z adresem i ceną. Kiedyś "
+             "robiłeś to w programie graficznym. Kilka godzin, żeby wyglądało "
+             "znośnie. I trzeba było być grafikiem. Teraz trzy kliknięcia. "
+             "To samo z home stagingiem. Z rzutem trzy de. Z zabudową działki. "
+             "Jedno miejsce zamiast pięciu programów. Wejdź na Adres Flow. "
+             "Piętnaście kredytów za darmo.",
     "potencjal": "Widzisz tylko działkę? Twój klient też. Pokaż mu granice. "
                  "A potem pokaż, co może na niej powstać. Dom. Podjazd. Ogród. "
                  "To wciąż ta sama działka. Tylko widać na niej przyszłość. "
@@ -285,7 +306,8 @@ SHOTS = {
     "ekran-kw":   "screen-kw.mp4",
     "ekran-wyc":  "screen-wycena.mp4",
     "ekran-of":   "screen-oferta.mp4",
-    "ekran-wa":   "screen-wa-oferta-chat.mp4",  # hook: rozmowa bez planszy
+    "ekran-wa":      "screen-wa-oferta-chat.mp4",  # hook: rozmowa bez planszy
+    "ekran-wa-blur": "screen-wa-oferta-blur.mp4",  # ta sama rozmowa rozmyta
 
     # ── Transformacje przed/po ────────────────────────────────────────────
     # Morfy wygenerowane z PRAWDZIWEJ pary zdjęć AdresFlow (start_image =
@@ -484,6 +506,13 @@ STORIES = {
      "eyebrow": "STUDIO AI",
      "end": ("AdresFlow", "Skrzynka z narzędziami dla agenta", "Odbierz 15 kredytów"),
      "script": [
+        # Lektor pauzuje po „Słuchaj," — dwie frazy, ale JEDNA plansza:
+        # `caption_runs()` scala sąsiednie napisy o tej samej treści, więc karta
+        # wisi przez całe zawołanie. Samo „Słuchaj…" na osobnej planszy przez
+        # pół sekundy czytałoby się jak usterka.
+        # („Słuchaj," jest w tekście nie dla rytmu, a dlatego, że bez niego
+        # synteza czyta „agencie" jako angielskie „Agency" — zmierzone.)
+        {"lines": ["Agencie", "nieruchomości."],             "accent": 1, "shot": "noc"},
         {"lines": ["Agencie", "nieruchomości."],             "accent": 1, "shot": "noc"},
         {"lines": ["Nie przewijaj."],                        "accent": 1, "shot": "noc"},
         {"lines": ["Pokażę Ci coś,", "czego nie zrobi CRM."], "accent": 1, "shot": "noc"},
@@ -527,18 +556,25 @@ STORIES = {
      "eyebrow": "STUDIO AI",
      "end": ("AdresFlow", "Ogłoszenie gotowe w minuty", "Odbierz 15 kredytów"),
      "script": [
-        {"lines": ["Klient pyta", "o ogłoszenie."],          "accent": 1, "shot": "ekran-wa"},
-        {"lines": ["Odpowiadasz:", "dwa albo trzy dni."],    "accent": 1, "shot": "ekran-wa"},
-        {"lines": ["Zdjęcia."],                             "accent": 0, "shot": "gal-przed"},
-        {"lines": ["Opis."],                                 "accent": 0, "shot": "wydruki"},
-        {"lines": ["Grafika."],                              "accent": 0, "shot": "noc"},
-        {"lines": ["A on w tym czasie", "dzwoni gdzie indziej."], "accent": 1, "shot": "noc"},
-        {"lines": ["Wgraj zdjęcia."],                       "accent": 0, "shot": "hs-salon"},
-        {"lines": ["Home staging", "w minutę."],            "accent": 1, "shot": "hs-kuchnia"},
+        # Nad rozmową NIE MA napisów. Plansza lektora siedzi na y=1330, czyli
+        # dokładnie na ostatnich chmurkach — a rozmowa jest jedynym ujęciem,
+        # które widz czyta. Tekst na tekście wygrywa tylko jeden i przegrywa
+        # oba. Narrację niesie tu głos, a nie plansza.
+        {"lines": [],                                        "accent": 0, "shot": "ekran-wa"},
+        {"lines": [],                                        "accent": 0, "shot": "ekran-wa"},
+        {"lines": [],                                        "accent": 0, "shot": "ekran-wa"},
+        # Rozmycie zdejmuje z kadru tekst i robi miejsce dla planszy — a przy
+        # okazji mówi „nieważne, kto to napisał, ważne że każdemu".
+        {"lines": ["Każdy agent", "to przeżywa."],           "accent": 1, "shot": "ekran-wa-blur"},
+        {"lines": ["Czekanie", "na zdjęcia."],               "accent": 1, "shot": "gal-przed"},
+        {"lines": ["Na opis."],                              "accent": 0, "shot": "wydruki"},
+        {"lines": ["Na grafikę."],                           "accent": 0, "shot": "noc"},
+        {"lines": ["Wgraj zdjęcia."],                        "accent": 0, "shot": "hs-salon"},
+        {"lines": ["Home staging", "w minutę."],             "accent": 1, "shot": "hs-kuchnia"},
         {"lines": ["Rzut 3D", "z kartki."],                  "accent": 1, "shot": "rzut-3d"},
         {"lines": ["Gotowe, zanim", "odpiszesz."],           "accent": 1, "shot": "laptop"},
-        {"lines": ["Wejdź na AdresFlow."],                  "accent": 0, "shot": "laptop"},
-        {"lines": ["15 kredytów", "za darmo."],             "accent": 0, "shot": "laptop"},
+        {"lines": ["Wejdź na AdresFlow."],                   "accent": 0, "shot": "laptop"},
+        {"lines": ["15 kredytów", "za darmo."],              "accent": 0, "shot": "laptop"},
     ]},
 
     # ── Warianty B — patrz komentarz przy VO_TEXT ────────────────────────
@@ -621,16 +657,46 @@ STORIES = {
      "eyebrow": "STUDIO AI",
      "end": ("AdresFlow", "Ogłoszenie gotowe w minuty", "Odbierz 15 kredytów"),
      "script": [
-        {"lines": ["Twój klient właśnie", "pisze do konkurencji."], "accent": 1, "shot": "ekran-wa"},
-        {"lines": ["Bo czeka", "na Twoje zdjęcia."],         "accent": 1, "shot": "ekran-wa"},
-        {"lines": ["Zdjęcia."],                              "accent": 0, "shot": "gal-przed"},
-        {"lines": ["Opis."],                                 "accent": 0, "shot": "wydruki"},
-        {"lines": ["Grafika."],                              "accent": 0, "shot": "noc"},
-        {"lines": ["A on w tym czasie", "dzwoni gdzie indziej."], "accent": 1, "shot": "noc"},
+        # Nad rozmową bez napisów — patrz komentarz w wariancie A.
+        {"lines": [],                                        "accent": 0, "shot": "ekran-wa"},
+        {"lines": [],                                        "accent": 0, "shot": "ekran-wa"},
+        {"lines": [],                                        "accent": 0, "shot": "ekran-wa"},
+        {"lines": [],                                        "accent": 0, "shot": "ekran-wa"},
+        {"lines": ["Każdy agent", "to przeżywa."],           "accent": 1, "shot": "ekran-wa-blur"},
+        {"lines": ["Czekanie", "na zdjęcia."],               "accent": 1, "shot": "gal-przed"},
+        {"lines": ["Na opis."],                              "accent": 0, "shot": "wydruki"},
+        {"lines": ["Na grafikę."],                           "accent": 0, "shot": "noc"},
         {"lines": ["Wgraj zdjęcia."],                        "accent": 0, "shot": "hs-salon"},
         {"lines": ["Home staging", "w minutę."],             "accent": 1, "shot": "hs-kuchnia"},
         {"lines": ["Rzut 3D", "z kartki."],                  "accent": 1, "shot": "rzut-3d"},
         {"lines": ["Gotowe, zanim", "odpiszesz."],           "accent": 1, "shot": "laptop"},
+        {"lines": ["Wejdź na AdresFlow."],                   "accent": 0, "shot": "laptop"},
+        {"lines": ["15 kredytów", "za darmo."],              "accent": 0, "shot": "laptop"},
+    ]},
+
+    # Nowy kąt: „odłóż edytory grafiki, rób to z jednego miejsca".
+    # Bohaterem jest Zaznacz działkę — narzędzie ZA DARMO, którego efekt agent
+    # robił kiedyś ręcznie: obrys, tabliczka, eksport, poprawki.
+    #
+    # UWAGA copy: świadomie NIE wymieniamy Canvy ani żadnej marki z nazwy.
+    # Nazwanie konkurenta czyni z tego reklamę porównawczą — w UE legalną, ale
+    # tylko gdy jest obiektywna i nie dyskredytuje, a regulaminy Meta i TikToka
+    # dokładają swoje ograniczenia. „Program graficzny" nosi ten sam sens bez
+    # tej ekspozycji. Podmiana na markę to decyzja właściciela, nie montażu.
+    "canva": {
+     "eyebrow": "ZAZNACZ DZIAŁKĘ",
+     "end": ("AdresFlow", "Dziesięć narzędzi w jednym miejscu", "Odbierz 15 kredytów"),
+     "script": [
+        {"lines": ["Obrys działki", "na zdjęciu."],          "accent": 1, "shot": "dzialka-cmp"},
+        {"lines": ["Tabliczka z adresem", "i ceną."],        "accent": 1, "shot": "dzialka-cmp"},
+        {"lines": ["Kiedyś robiłeś to", "w programie graficznym."], "accent": 1, "shot": "noc"},
+        {"lines": ["Kilka godzin,", "żeby wyglądało znośnie."], "accent": 1, "shot": "wydruki"},
+        {"lines": ["I trzeba było", "być grafikiem."],       "accent": 1, "shot": "wydruki"},
+        {"lines": ["Teraz trzy kliknięcia."],                "accent": 1, "shot": "dzialka-cmp"},
+        {"lines": ["To samo", "z home stagingiem."],         "accent": 1, "shot": "hs-salon"},
+        {"lines": ["Z rzutem 3D."],                          "accent": 0, "shot": "rzut-3d"},
+        {"lines": ["Z zabudową działki."],                   "accent": 0, "shot": "dzialka-dom"},
+        {"lines": ["Jedno miejsce", "zamiast pięciu programów."], "accent": 1, "shot": "laptop"},
         {"lines": ["Wejdź na AdresFlow."],                   "accent": 0, "shot": "laptop"},
         {"lines": ["15 kredytów", "za darmo."],              "accent": 0, "shot": "laptop"},
     ]},
@@ -781,12 +847,13 @@ def build_video(tl, total, key):
                 # się jak przewijanie, a nie jak montaż, więc bierzemy wycinek
                 # o długości `want * MAX_FAST` i puszczamy go w tempie MAX_FAST.
                 #
-                # Wycinek z KOŃCA ujęcia, bo tam siedzi wynik: dojechana
-                # transformacja przed/po, gotowy ekran produktu, domknięty gest
-                # aktora. W slocie krótszym niż dwie sekundy widz i tak nie
-                # przeczyta procesu — ma zobaczyć rezultat.
+                # Domyślnie wycinek z KOŃCA ujęcia, bo tam siedzi wynik:
+                # dojechana transformacja przed/po, gotowy ekran produktu,
+                # domknięty gest aktora. W slocie krótszym niż dwie sekundy widz
+                # i tak nie przeczyta procesu — ma zobaczyć rezultat.
+                # Wyjątek: HEAD_SHOTS, gdzie treść narasta od pierwszej klatki.
                 take = want * MAX_FAST
-                ss = max(0.0, have - take)
+                ss = 0.0 if g["shot"] in HEAD_SHOTS else max(0.0, have - take)
                 subprocess.run(["ffmpeg", "-y", "-v", "error",
                     "-ss", f"{ss:.3f}", "-t", f"{take:.3f}", "-i", src,
                     "-filter_complex",
