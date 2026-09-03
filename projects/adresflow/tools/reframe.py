@@ -89,7 +89,15 @@ def main(names):
         print(f"\n— {fmt} ({w}x{h}):")
         for f in src_files:
             dst = os.path.join(out_dir, f)
-            reframe(os.path.join(FINAL, f), dst, w, h)
+            src = os.path.join(FINAL, f)
+            # Pomijamy kadry AKTUALNE. Bez tego każdy przebieg liczy od nowa
+            # komplet (25 spotów x 3 kadry to kilkanaście minut), więc po
+            # zmianie jednego spotu i tak kusi, żeby uruchomić to na wybranych
+            # plikach — a wtedy łatwo zapomnieć o którymś.
+            if is_playable(dst) and os.path.getmtime(dst) >= os.path.getmtime(src):
+                print(f"   {f:42} bez zmian")
+                continue
+            reframe(src, dst, w, h)
             ok = "" if is_playable(dst) else "  ⚠️ NIE DA SIĘ ODTWORZYĆ"
             print(f"   {f:42} {dur(dst):5.1f}s{ok}")
 

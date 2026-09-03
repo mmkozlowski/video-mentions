@@ -45,6 +45,14 @@ W, H = 1080, 1920
 # Napisy w `brand.py` startują od y=1330, a znak AI siedzi jeszcze niżej —
 # przy wyśrodkowaniu pasmo wchodziłoby pod pierwszą linię napisu.
 HERO_CY = 0.41
+
+# Pasmo musi się zmieścić między dolną krawędzią chrome a górną krawędzią
+# napisu. Dla źródła 16:9 (pasmo 608 px) to nie jest żadne ograniczenie, ale
+# rzut 3D jest KWADRATEM: przy pełnej szerokości pasmo ma 1080 px i sięga do
+# 1327 px, czyli 61 px pod pierwszą linię napisu. Wychodziło to na siedmiu
+# spotach naraz i nie widać tego na stopklatce bez napisu.
+BAND_TOP_MIN = 210
+BAND_BOTTOM_MAX = 1250
 PUSH = 1.07        # najazd na pasmie przez całą długość ujęcia
 BLUR = 46          # rozmycie tła; niżej niż 40 i widać, co jest na tle
 BG_DIM = -0.26     # przyciemnienie tła, żeby odciąć je od ostrego pasma
@@ -128,19 +136,48 @@ def band_height(src_w, src_h, band_w=W):
     return h - (h % 2)
 
 
+def hero_band(src):
+    """Położenie i rozmiar pasma ze zdjęciem: (x, y, szerokość, wysokość).
+
+    Wydzielone, bo z tej samej funkcji korzysta bramka `check.py` — inaczej
+    kontrola liczyłaby geometrię po własnym wzorze i po pierwszej zmianie
+    układu przestałaby pilnować tego, co faktycznie powstaje.
+    """
+    sw, sh = size(src)
+    bw = W
+    bh = band_height(sw, sh, bw)
+
+    # Za wysokie pasmo ZWĘŻAMY, zamiast je przycinać — przycięcie zabrałoby
+    # boki pokoju, czyli dokładnie ten dowód „ten sam kadr", o który chodzi.
+    avail = BAND_BOTTOM_MAX - BAND_TOP_MIN
+    if bh > avail:
+        bh = avail - (avail % 2)
+        bw = int(round(bh * sw / sh))
+        bw -= bw % 2
+
+    y = int(H * HERO_CY) - bh // 2
+    y = max(BAND_TOP_MIN, min(y, BAND_BOTTOM_MAX - bh))
+    return (W - bw) // 2, y, bw, bh
+
+
+def split_band(src):
+    """Dolna krawędź pary pasm w układzie `split`."""
+    bh = band_height(*size(src), SPLIT_W)
+    total = bh * 2 + SPLIT_GAP
+    top = int(H * SPLIT_CY) - total // 2
+    return top, total
+
+
 def hero(key, cfg):
     src = os.path.join(SHOTS, cfg["src"])
-    sw, sh = size(src)
-    bh = band_height(sw, sh)
-    cy = int(H * HERO_CY)
-    y = cy - bh // 2
+    x, y, bw, bh = hero_band(src)
     d = dur(src)
 
     # Najazd liczony z numeru klatki (`on`), nie z zegara — dzięki temu ujęcie
     # jest deterministyczne i identyczne przy każdym przebiegu.
-    zoom = (f"scale={int(W * PUSH * 2)}:-2,"
+    zoom = (f"scale={int(bw * PUSH * 2)}:-2,"
             f"zoompan=z='min({PUSH},1+{PUSH - 1:.4f}*on/(30*{d:.3f}))':d=1:"
-            f"x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s={W}x{bh}:fps=30")
+            f"x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s={bw}x{bh}:fps=30")
 
     out = os.path.join(OUT, f"frame-{key}.mp4")
     run(["-i", src, "-filter_complex",
@@ -148,7 +185,7 @@ def hero(key, cfg):
          f"[b]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},"
          f"gblur=sigma={BLUR},eq=brightness={BG_DIM}:saturation=1.18[bg];"
          f"[f]{zoom},setsar=1[fg];"
-         f"[bg][fg]overlay=0:{y},fps=30,setsar=1[v]",
+         f"[bg][fg]overlay={x}:{y},fps=30,setsar=1[v]",
          "-map", "[v]", "-an", "-r", "30", "-fps_mode", "cfr",
          "-c:v", "libx264", "-crf", "18", "-preset", "medium",
          "-pix_fmt", "yuv420p", out])

@@ -58,6 +58,7 @@ AI_MAP = {
     "18b-potencjal-dzialki.mp4":         ["ujecia", "lektor", "zdjecia"],
     "19b-rozmowa-klient-czeka.mp4":      ["ujecia", "lektor", "zdjecia"],
     "20-zamiast-programu-graficznego.mp4": ["ujecia", "lektor", "zdjecia"],
+    "21-powiadomienie.mp4":              ["ujecia", "lektor", "zdjecia"],
 }
 
 DISCLOSURE = ("Materiał zawiera treści wygenerowane przez sztuczną inteligencję "
@@ -164,6 +165,10 @@ SPOTS = [
      "kilka godzin i trzeba było być grafikiem” → trzy kliknięcia i reszta narzędzi",
      "Kampania „odłóż edytory grafiki”; bohaterem narzędzie ZA DARMO. "
      "Copy nie wymienia żadnej marki — patrz komentarz w STORIES"),
+    ("adresflow-powiadomienie.mp4", "21-powiadomienie.mp4", "całe Studio AI",
+     "Otwarcie banerem powiadomienia na wygaszonym ekranie → rozmowa się "
+     "otwiera → koszt czekania → transformacje",
+     "Zimny ruch; najbardziej „własny ekran” hook w bibliotece"),
 ]
 
 

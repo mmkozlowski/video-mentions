@@ -66,7 +66,7 @@ SYNC_SHOTS = {"agentka"}
 # telefonie tak nie działa — wycinek z końca startuje w środku wymiany zdań
 # i widz widzi odpowiedź na pytanie, którego nie było. Dokładnie to zepsuło
 # spot 19: czat zaczynał się od 0,84 s i „Odpowiadasz…" wisiało bez pytania.
-HEAD_SHOTS = {"ekran-wa", "ekran-wa-blur", "ekran-of"}
+HEAD_SHOTS = {"ekran-wa", "ekran-wa-notif", "ekran-wa-blur", "ekran-of"}
 
 
 def music_offset(path, need):
@@ -269,6 +269,13 @@ VO_TEXT = {
     # Nowy kąt: nie „mamy funkcje", ale „odłóż programy graficznę".
     # Bohaterem jest Zaznacz działkę — narzędzie ZA DARMO, którego efekt każdy
     # agent robił kiedyś ręcznie w edytorze grafiki.
+    "powiadomienie": "Słuchaj, agencie nieruchomości. Zobacz tę wiadomość. "
+                     "Klient pyta o ogłoszenie. Odpowiadasz: potrzebuję dwóch albo "
+                     "trzech dni. A on woli popytać gdzie indziej. Każdy agent to "
+                     "przeżywa. Czekanie na zdjęcia. Na opis. Na grafikę. Wgraj "
+                     "zdjęcia do Adres Flow. Home staging w minutę. Rzut trzy de "
+                     "z kartki. Gotowe zanim odpiszesz na wiadomość. Wejdź na "
+                     "Adres Flow. Piętnaście kredytów za darmo.",
     "canva": "Obrys działki na zdjęciu. Tabliczka z adresem i ceną. Kiedyś "
              "robiłeś to w programie graficznym. Kilka godzin, żeby wyglądało "
              "znośnie. I trzeba było być grafikiem. Teraz trzy kliknięcia. "
@@ -308,6 +315,8 @@ SHOTS = {
     "ekran-of":   "screen-oferta.mp4",
     "ekran-wa":      "screen-wa-oferta-chat.mp4",  # hook: rozmowa bez planszy
     "ekran-wa-blur": "screen-wa-oferta-blur.mp4",  # ta sama rozmowa rozmyta
+    # Powiadomienie na wygaszonym ekranie, po nim otwiera się ta sama rozmowa.
+    "ekran-wa-notif": "screen-wa-notif-chat.mp4",
 
     # ── Transformacje przed/po ────────────────────────────────────────────
     # Morfy wygenerowane z PRAWDZIWEJ pary zdjęć AdresFlow (start_image =
@@ -662,6 +671,35 @@ STORIES = {
         {"lines": [],                                        "accent": 0, "shot": "ekran-wa"},
         {"lines": [],                                        "accent": 0, "shot": "ekran-wa"},
         {"lines": [],                                        "accent": 0, "shot": "ekran-wa"},
+        {"lines": ["Każdy agent", "to przeżywa."],           "accent": 1, "shot": "ekran-wa-blur"},
+        {"lines": ["Czekanie", "na zdjęcia."],               "accent": 1, "shot": "gal-przed"},
+        {"lines": ["Na opis."],                              "accent": 0, "shot": "wydruki"},
+        {"lines": ["Na grafikę."],                           "accent": 0, "shot": "noc"},
+        {"lines": ["Wgraj zdjęcia."],                        "accent": 0, "shot": "hs-salon"},
+        {"lines": ["Home staging", "w minutę."],             "accent": 1, "shot": "hs-kuchnia"},
+        {"lines": ["Rzut 3D", "z kartki."],                  "accent": 1, "shot": "rzut-3d"},
+        {"lines": ["Gotowe, zanim", "odpiszesz."],           "accent": 1, "shot": "laptop"},
+        {"lines": ["Wejdź na AdresFlow."],                   "accent": 0, "shot": "laptop"},
+        {"lines": ["15 kredytów", "za darmo."],              "accent": 0, "shot": "laptop"},
+    ]},
+
+    # Otwarcie POWIADOMIENIEM: baner na wygaszonym ekranie, dopiero potem
+    # otwiera się rozmowa. Widz rozpoznaje ten kadr, zanim zdąży pomyśleć, że
+    # ogląda reklamę — a powiadomienie ma tę przewagę nad samą rozmową, że jest
+    # jednym zdaniem, więc czyta się je w całości w ułamku sekundy.
+    #
+    # Pierwsze sześć fraz idzie na JEDNYM ujęciu (powiadomienie + rozmowa to
+    # jeden klip), bez napisów — patrz komentarz w „czekanie".
+    "powiadomienie": {
+     "eyebrow": "STUDIO AI",
+     "end": ("AdresFlow", "Ogłoszenie gotowe w minuty", "Odbierz 15 kredytów"),
+     "script": [
+        {"lines": [],                                        "accent": 0, "shot": "ekran-wa-notif"},
+        {"lines": [],                                        "accent": 0, "shot": "ekran-wa-notif"},
+        {"lines": [],                                        "accent": 0, "shot": "ekran-wa-notif"},
+        {"lines": [],                                        "accent": 0, "shot": "ekran-wa-notif"},
+        {"lines": [],                                        "accent": 0, "shot": "ekran-wa-notif"},
+        {"lines": [],                                        "accent": 0, "shot": "ekran-wa-notif"},
         {"lines": ["Każdy agent", "to przeżywa."],           "accent": 1, "shot": "ekran-wa-blur"},
         {"lines": ["Czekanie", "na zdjęcia."],               "accent": 1, "shot": "gal-przed"},
         {"lines": ["Na opis."],                              "accent": 0, "shot": "wydruki"},

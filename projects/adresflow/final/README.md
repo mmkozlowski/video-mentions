@@ -35,6 +35,7 @@ Dwa formaty:
 | `18b-potencjal-dzialki.mp4` | Działki | 27 s | Hook B: „Klient obejrzał działkę i nie oddzwonił.” — dalej jak 18 | Test A/B z 18; strata, która już się wydarzyła |
 | `19b-rozmowa-klient-czeka.mp4` | całe Studio AI | 28 s | Hook B: „Twój klient właśnie pisze do konkurencji.” — dalej jak 19 | Test A/B z 19; zagrożenie zamiast opisu sytuacji |
 | `20-zamiast-programu-graficznego.mp4` | Zaznacz działkę | 27 s | Obrys i tabliczka działki → „kiedyś robiłeś to w programie graficznym, kilka godzin i trzeba było być grafikiem” → trzy kliknięcia i reszta narzędzi | Kampania „odłóż edytory grafiki”; bohaterem narzędzie ZA DARMO. Copy nie wymienia żadnej marki — patrz komentarz w STORIES |
+| `21-powiadomienie.mp4` | całe Studio AI | 31 s | Otwarcie banerem powiadomienia na wygaszonym ekranie → rozmowa się otwiera → koszt czekania → transformacje | Zimny ruch; najbardziej „własny ekran” hook w bibliotece |
 
 ## Skąd to pochodzi
 

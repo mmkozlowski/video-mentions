@@ -91,6 +91,7 @@ Szczegóły: [`tools/README.md`](tools/README.md) · ekrany produktu:
 ## Odtworzenie od zera
 
 ```bash
+python3 tools/check.py                 # BRAMKA — puść ją przed każdą wysyłką
 ./screens/render.sh                    # ekrany HTML → build/screens/  (0 kredytów)
 python3 tools/messenger.py --all       # hooki messengerowe → build/screens/ (0 kredytów)
 python3 tools/frame916.py              # ujęcia poziome → piony → build/screens/
@@ -139,6 +140,30 @@ realia branży: [`ai/realia-agenta-nieruchomosci.md`](ai/realia-agenta-nieruchom
 - **`screens/sync-css.sh` rozsyła arkusze do projektów kompozycji** — projekty
   nie współdzielą `assets/`, bo ścieżka `../assets/` 404-uje w Studio. Uruchom go
   po każdej zmianie w `screens/assets/*.css`.
+
+## Bramka jakości — `tools/check.py`
+
+**Puszczaj ją przed każdą wysyłką.** Sprawdza to, czego nie widać na
+stopklatce, a co i tak wychodzi przy odbiorze:
+
+| Co liczy | Co złapało |
+|---|---|
+| napis kontra lektor (Whisper + rdzenie słów) | synteza czytająca „agencie" jako „Agency" |
+| tempo każdego ujęcia | ekran wyceny lecący ×15 |
+| geometria napisu | kwadratowe pasmo rzutu 3D wchodzące pod napis na 7 spotach |
+| napis nad ujęciem, które samo jest tekstem | plansza na czacie |
+| pas interfejsu Reels (dolne 15 %) | napis pod przyciskami aplikacji |
+| plik, rozdzielczość, klatkaż, audio, wpis w `AI_MAP` | uszkodzony render, brak wpisu w rejestrze AI |
+
+Czego **nie** robi: porównanie napisu z lektorem jest heurystyką na rdzeniach
+słów, więc łapie gruby rozjazd, a nie literówkę czy złą odmianę. „✓" znaczy
+„nic nie odpadło od sensu", nie „copy jest poprawne".
+
+```bash
+python3 tools/check.py            # całość (z Whisperem, wolne)
+python3 tools/check.py --quick    # bez Whispera, sekundy
+python3 tools/check.py meble      # jeden spot
+```
 
 ## Materiał do dosłania z produkcji
 

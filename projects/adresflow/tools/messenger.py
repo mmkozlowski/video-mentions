@@ -53,6 +53,25 @@ CHATS = {
         "punch_accent": 1,
         "kicker": "Przepada przez czekanie.",
     },
+    # 1a. Ten sam ból, ale otwarty POWIADOMIENIEM. Widz najpierw widzi baner
+    #     na przygaszonym ekranie — dokładnie to, co widzi u siebie dziesięć razy
+    #     dziennie — i dopiero potem rozmowa się otwiera.
+    "wa-notif": {
+        "name": "Klient — mieszkanie Piękna",
+        "status": "online",
+        "notif": {"app": "Wiadomości", "who": "Klient — mieszkanie Piękna",
+                  "body": "Dzień dobry, kiedy będzie ogłoszenie z tym mieszkaniem?"},
+        "msgs": [
+            ("in",  "Dzień dobry, kiedy będzie ogłoszenie z tym mieszkaniem?", "9:41"),
+            ("typ-out", "", ""),
+            ("out", "Potrzebuję 2–3 dni na zdjęcia i opis.", "9:41"),
+            ("typ-in", "", ""),
+            ("in",  "2–3 dni? To ja popytam gdzie indziej.", "9:42"),
+        ],
+        "punch": ["OFERTA NIE PRZEPADA", "PRZEZ CENĘ."],
+        "punch_accent": 1,
+        "kicker": "Przepada przez czekanie.",
+    },
     # 2. Agent do agenta — ból kosztu i terminu u grafika.
     "wa-grafik": {
         "name": "Agnieszka — biuro",
@@ -274,6 +293,57 @@ HTML = """<!doctype html>
         justify-content: center;
       }}
 
+      /* ── Powiadomienie ──────────────────────────────────────────────────
+         Ekran przygaszony, baner zjeżdża z góry. Przygaszenie zamiast rozmycia,
+         bo `filter: blur()` na całym poddrzewie potrafi kosztować kilkanaście
+         klatek na sekundę w renderze, a efekt „ekran w stanie spoczynku" daje
+         tak samo dobrze. */
+      .veil {{
+        position: absolute;
+        inset: 0;
+        background: rgba(8, 9, 13, 0.86);
+      }}
+      .notif {{
+        position: absolute;
+        left: 44px;
+        right: 44px;
+        top: 250px;
+        background: rgba(246, 245, 243, 0.97);
+        border-radius: 46px;
+        padding: 34px 40px;
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.55);
+      }}
+      .notif-top {{
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        margin-bottom: 16px;
+      }}
+      .notif-icon {{
+        width: 56px;
+        height: 56px;
+        border-radius: 16px;
+        background: #25d366;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }}
+      .notif-app {{
+        font-size: 26px;
+        font-weight: 600;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: #5b6b74;
+      }}
+      .notif-time {{ margin-left: auto; font-size: 26px; color: #5b6b74; }}
+      .notif-who {{ font-size: 38px; font-weight: 600; color: #111b21; }}
+      .notif-body {{
+        font-size: 36px;
+        line-height: 1.3;
+        color: #1f2c33;
+        margin-top: 8px;
+      }}
+
       /* ── Pointa ─────────────────────────────────────────────────────────
          Rozmowa nie przyciemnia się pod półprzezroczystą warstwą, tylko GAŚNIE
          do zera. Półprzezroczysta plansza wygląda podobnie, ale bramka liczy
@@ -354,6 +424,7 @@ HTML = """<!doctype html>
           </div>
         </div>
 
+{notif_html}
         <div class="punch" id="wa-punch">
 {punch_lines}
           <div class="punch-kicker">{kicker}</div>
@@ -389,6 +460,10 @@ T_FIRST = 0.0    # pierwsza wiadomość jest w kadrze od zera (ruch = kropki)
 T_MSG = 1.85     # odstęp po wiadomości z tekstem
 T_TYP = 1.10     # odstęp po wskaźniku „pisze…"
 T_PUNCH = 0.95   # od ostatniej wiadomości do planszy
+# Faza powiadomienia doklejana PRZED rozmową (tylko warianty z kluczem `notif`).
+# 2,6 s to tyle, ile trzeba, żeby przeczytać baner i zdążyć poczuć, że to własny
+# telefon — krócej czyta się jak błysk, dłużej jak martwy kadr.
+T_NOTIF = 2.60
 T_TAIL = 1.95    # ile plansza zostaje w kadrze
 
 
@@ -406,10 +481,11 @@ def initials(name):
 def build(key):
     cfg = CHATS[key]
     msgs = cfg["msgs"]
+    notif = cfg.get("notif")
 
     # ── rozkład czasu ────────────────────────────────────────────────────────
     # Liczymy najpierw, bo `data-duration` musi znać sumę, zanim powstanie HTML.
-    times, t = [], T_FIRST
+    times, t = [], T_FIRST + (T_NOTIF if notif else 0.0)
     for kind, _, _ in msgs:
         times.append(t)
         t += T_TYP if kind.startswith("typ") else T_MSG
@@ -442,7 +518,7 @@ def build(key):
                 f'            </div>')
 
         at = times[i]
-        if at <= 0.001:
+        if at <= (T_NOTIF if notif else 0.0) + 0.001 and not notif:
             # Widoczna od startu: tylko ustawiamy stan, bez animacji wejścia.
             js.append(f'      tl.set("#{eid}", {{ opacity: 1, y: 0, scale: 1 }}, 0);')
         else:
@@ -466,6 +542,45 @@ def build(key):
                 js.append(
                     f'      tl.to("#{eid}", {{ opacity: 0, scale: 0.9, duration: 0.16 }},'
                     f' {times[i + 1] - 0.06:.2f});')
+
+    # ── powiadomienie ────────────────────────────────────────────────────────
+    notif_html = ""
+    if notif:
+        notif_html = (
+            '        <div class="veil" id="wa-veil"></div>\n'
+            '        <div class="notif" id="wa-notif">\n'
+            '          <div class="notif-top">\n'
+            '            <div class="notif-icon">\n'
+            '              <svg width="30" height="30" viewBox="0 0 24 24" fill="#ffffff">\n'
+            '                <path d="M20 2H4a2 2 0 0 0-2 2v18l4-4h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2z"/>\n'
+            '              </svg>\n'
+            '            </div>\n'
+            f'            <div class="notif-app">{notif["app"]}</div>\n'
+            '            <div class="notif-time">teraz</div>\n'
+            '          </div>\n'
+            f'          <div class="notif-who">{notif["who"]}</div>\n'
+            f'          <div class="notif-body">{notif["body"]}</div>\n'
+            '        </div>')
+        # Baner zjeżdża z góry i odjeżdża, gdy rozmowa się otwiera. Przygaszenie
+        # gaśnie ułamek sekundy PÓŹNIEJ niż baner — inaczej czat rozjaśnia się
+        # zanim powiadomienie zniknie i przez moment widać oba naraz.
+        # Czat jest w fazie powiadomienia WYGASZONY, nie tylko przyciemniony.
+        # Bramka liczy nachodzenie na prostokątach i nie wie, że warstwa nad
+        # spodem jest nieprzezroczysta — każda chmurka pod spodem to
+        # `text_occluded`. Wizualnie wychodzi na to samo: baner na ciemnym
+        # ekranie czyta się jak powiadomienie na wygaszonym telefonie.
+        js.append('      tl.set("#wa-veil", { opacity: 1 }, 0);')
+        js.append('      tl.set(".wa", { opacity: 0 }, 0);')
+        js.append(f'      tl.to(".wa", {{ opacity: 1, duration: 0.34,\n'
+                  f'        ease: "power2.out" }}, {T_NOTIF - 0.24:.2f});')
+        js.append('      tl.fromTo("#wa-notif", { opacity: 0, y: -90 },\n'
+                  '        { opacity: 1, y: 0, duration: 0.42, ease: "back.out(1.4)" }, 0.18);')
+        js.append(f'      tl.to("#wa-notif", {{ opacity: 0, y: -70, duration: 0.30,\n'
+                  f'        ease: "power2.in" }}, {T_NOTIF - 0.42:.2f});')
+        js.append(f'      tl.to("#wa-veil", {{ opacity: 0, duration: 0.34,\n'
+                  f'        ease: "power2.out" }}, {T_NOTIF - 0.24:.2f});')
+    else:
+        js.append('      tl.set("#wa-punch", { opacity: 0 }, 0);')
 
     # ── plansza-pointa ───────────────────────────────────────────────────────
     punch_lines = []
@@ -491,7 +606,7 @@ def build(key):
     html = HTML.format(
         name=cfg["name"], status=cfg["status"], initials=initials(cfg["name"]),
         dur=dur, rows="\n".join(rows), punch_lines="\n".join(punch_lines),
-        kicker=cfg["kicker"], js="\n".join(js))
+        kicker=cfg["kicker"], js="\n".join(js), notif_html=notif_html)
 
     os.makedirs(PROJ, exist_ok=True)
     with open(os.path.join(PROJ, "index.html"), "w", encoding="utf-8") as f:
