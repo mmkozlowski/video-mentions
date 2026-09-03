@@ -5,6 +5,11 @@ Generuje `../../tools/posters.py`. Zmiana copy nie kosztuje kredytów.
 | Plik | Format | Rodzaj | Treści AI |
 |---|---|---|---|
 | `hs-pary.png` | 1080×1350 | zestawienie przed/po | zdjęcia przekształcone przez AdresFlow |
+| `hs-pary-pion.png` | 1080×1920 | zestawienie przed/po | zdjęcia przekształcone przez AdresFlow |
+| `dzialka-pary-pion.png` | 1080×1920 | zestawienie przed/po | zdjęcia przekształcone przez AdresFlow |
+| `wa-oferta-pion.png` | 1080×1920 | zrzut rozmowy na cały kadr | brak — kompozycja HTML |
+| `wa-wycena-pion.png` | 1080×1920 | zrzut rozmowy na cały kadr | brak — kompozycja HTML |
+| `artykul-pion.png` | 1080×1920 | układ artykułu (mobile) | zdjęcia przekształcone przez AdresFlow |
 | `hs-pary-kwadrat.png` | 1080×1080 | zestawienie przed/po | zdjęcia przekształcone przez AdresFlow |
 | `dzialka-pary.png` | 1080×1080 | zestawienie przed/po | zdjęcia przekształcone przez AdresFlow |
 | `remont-pary.png` | 1080×1080 | zestawienie przed/po | zdjęcia przekształcone przez AdresFlow |

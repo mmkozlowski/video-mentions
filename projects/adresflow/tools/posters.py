@@ -45,6 +45,14 @@ ACCENT_INK = (91, 33, 182)
 MARGIN = 64
 AI_NOTE = "Zdjęcia przekształcone przez AI"
 
+
+# Kadr 9:16 idzie do Stories i Reels, gdzie DOLNY pas zasłania interfejs
+# aplikacji (pole „wyślij wiadomość", przyciski). Ta sama zasada, co przy
+# napisach w spotach: element, którego nie widać, nie istnieje. W kadrach
+# feedowych (1:1, 4:5) interfejs nie wchodzi w grafikę, więc zapas wynosi zero.
+def safe_bottom(H):
+    return 230 if H >= 1900 else 0
+
 # Krój seryfowy do kreacji artykułowej. Poppins jest krojem MARKI i każdy tekst
 # nim złożony czyta się jak reklama — a ta kreacja ma czytać się jak tekst.
 # Lora leży w repo razem z Poppinsem, bo build ma być powtarzalny na innej
@@ -88,7 +96,7 @@ def rounded(im, radius=18):
 
 def footer(d, img, W, H, cta, ai=True):
     """Stopka: kreska, CTA, znak AI. Zawsze na dole, zawsze tak samo."""
-    y = H - MARGIN - 96
+    y = H - MARGIN - 96 - safe_bottom(H)
     if ai:
         # NAD kreską, nie obok CTA: linia CTA bywa długa i oba napisy wchodziły
         # na siebie. Znak ma być czytelny, bo to obowiązek, a nie ozdoba.
@@ -139,7 +147,7 @@ def pairs_poster(key, cfg):
     # Przy jednej parze zdjęcia zajmowały jedną trzecią kreacji, a reszta była
     # pustym białym polem — w feedzie to wygląda na pomyłkę, nie na oddech.
     # `fit_cover` przycina, więc wyższy kadr nie deformuje zdjęcia.
-    avail = (H - MARGIN - 96 - 60) - top
+    avail = (H - MARGIN - 96 - 60 - safe_bottom(H)) - top
     ch = (avail - (rows - 1) * 24) // rows
     ch = max(200, min(ch, int(cw * 1.25)))
     for i, (a, b) in enumerate(cfg["pairs"]):
@@ -193,7 +201,8 @@ def chat_full_poster(key, cfg):
     f_head = brand.font("Poppins-Bold.ttf", size)
     lh = int(size * 1.20)
     block = lh * len(cfg["head"]) + 52
-    ty = by + (band_h - block) // 2
+    # Tekst wyśrodkowany w części paska NAD zapasem, nie w całym pasku.
+    ty = by + ((band_h - safe_bottom(H)) - block) // 2
     for i, line in enumerate(cfg["head"]):
         if i == cfg.get("accent", -1):
             g = brand.gradient_text(line, f_head,
@@ -316,7 +325,7 @@ def article_poster(key, cfg):
     f_body = serif(32, "Regular")
     body_lines = wrap(d, " ".join(cfg["body"]), f_body, cw)
     body_h = len(body_lines) * 46 + 30
-    ch = max(240, H - MARGIN - 92 - body_h - y - 28)
+    ch = max(240, H - MARGIN - 92 - safe_bottom(H) - body_h - y - 28)
     img.alpha_composite(rounded(fit_cover(os.path.join(PHOTOS, cfg["photo"]), cw, ch), 10),
                         (MARGIN, y))
     f_cap = brand.font("Poppins-Medium.ttf", 22)
@@ -329,7 +338,7 @@ def article_poster(key, cfg):
         y += 46
 
     # Stopka: oznaczenie materiału + marka. Dopiero tutaj.
-    fy = H - MARGIN - 52
+    fy = H - MARGIN - 52 - safe_bottom(H)
     d.line([(MARGIN, fy - 22), (W - MARGIN, fy - 22)], fill=RULE, width=2)
     f_foot = brand.font("Poppins-Bold.ttf", 24)
     brand.draw_tracked(d, (MARGIN, fy), "MATERIAŁ PROMOCYJNY", f_foot, MUTED, 3)
@@ -376,6 +385,58 @@ POSTERS = {
                   ("przed2.webp", "po2.webp"),
                   ("przed3.webp", "po3.webp")],
         "cta": "Home staging z Twojego zdjęcia · 15 kredytów na start",
+    },
+    # ── Kadr 9:16 — Stories, Reels, cały ekran telefonu ──────────────────
+    # Najwyższy kadr, jaki daje telefon: mieści o wiersz więcej par i pełny
+    # akapit tekstu. Dół ma zapas 230 px pod interfejs aplikacji.
+    "hs-pary-pion": {
+        "kind": "pairs", "size": (1080, 1920),
+        "left": "TAK BYŁO", "right": "60 SEKUND PÓŹNIEJ",
+        "pairs": [("przed1.webp", "po1.webp"),
+                  ("przed2.webp", "po2.webp"),
+                  ("przed3.webp", "po3.webp"),
+                  ("przed-CZxYyuvD.webp", "po-CF8Pn4Vn.webp")],
+        "cta": "Home staging z Twojego zdjęcia · 15 kredytów na start",
+    },
+    # Nagłówki NEUTRALNE, bo wiersze pokazują dwa RÓŻNE narzędzia: zabudowę
+    # działki i wirtualny remont. „WIZUALIZACJA ZABUDOWY" nad pustym pokojem
+    # zamienionym w salon byłaby po prostu nieprawdą — kolumna opisuje wszystkie
+    # wiersze naraz, więc albo jedno narzędzie na kreację, albo etykieta ogólna.
+    "dzialka-pary-pion": {
+        "kind": "pairs", "size": (1080, 1920),
+        "left": "PRZED", "right": "PO",
+        "pairs": [("dzialka.jpg", "dzialka_po.png"),
+                  ("remont_przed.webp", "remont_po-kopia.jpg")],
+        "cta": "Zabudowa działki i wirtualny remont · granice działki za 0 kredytów",
+    },
+    "wa-oferta-pion": {
+        "kind": "chat-full", "clip": "screen-wa-oferta-chat.mp4", "at": 6.4,
+        "size": (1080, 1920), "band": 0.34,
+        "head": ["Klient nie czeka", "trzech dni."], "accent": 1,
+        "cta": "Ogłoszenie gotowe w minuty · 15 kredytów na start",
+    },
+    "wa-wycena-pion": {
+        "kind": "chat-full", "clip": "screen-wa-wycena-chat.mp4", "at": 6.4,
+        "size": (1080, 1920), "band": 0.34,
+        "head": ["Sąsiad dostał wycenę", "od ręki."], "accent": 1,
+        "cta": "Ceny z aktów notarialnych · wycena za 0 kredytów",
+    },
+    "artykul-pion": {
+        "kind": "article", "size": (1080, 1920),
+        "section": "NIERUCHOMOŚCI",
+        "head": ["Agent robił to", "w pięciu programach.", "Teraz robi w jednym."],
+        "meta": "4 min czytania",
+        "photo": "po1.webp",
+        "caption": "Zdjęcie po home stagingu — meble te same, zmieniło się światło i porządek.",
+        "body": ["Zdjęcia z telefonu, rzut na kartce, granice działki obrysowane",
+                 "w edytorze grafiki — przez lata standard w pracy agenta.",
+                 "AdresFlow łączy te zadania w jedno narzędzie: home staging ze",
+                 "zwykłego zdjęcia, do dziesięciu zdjęć w sześćdziesiąt sekund.",
+                 "Rzut 3D powstaje z odręcznego szkicu, etap po etapie: szkic,",
+                 "kolorowy plan 2D, render. Na zdjęciu pustej działki można",
+                 "obrysować granice i pokazać, co może na niej stanąć.",
+                 "Wycena pobiera ceny z aktów notarialnych, a nie z ogłoszeń —",
+                 "razem z księgą wieczystą jest dostępna bez opłat."],
     },
     "hs-pary-kwadrat": {
         "kind": "pairs", "size": (1080, 1080),

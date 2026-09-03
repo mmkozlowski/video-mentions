@@ -16,7 +16,7 @@ dla agentów nieruchomości. Kod aplikacji: `~/Repo/adresflow-v2`.
 | `assets/music/` | `music.mp3` (wybrany podkład) + `library/` (YouTube Audio Library) | tak |
 | `assets/photos/` | zdjęcia produktowe: home staging przed/po, działki, rzuty | tak |
 | `assets/reference/` | inspiracje i materiały poglądowe | tak |
-| `final/static/` | statyczne kreacje do feedu + rejestr AI | tak |
+| `final/static/` | statyczne kreacje: 9:16 (Stories/Reels), 4:5 i 1:1 + rejestr AI | tak |
 | `screens/` | ekrany produktu jako kompozycje HTML → wideo; `messenger/` to hook rozmowy, generowany przez `tools/messenger.py` | tak |
 | `tools/` | pipeline montażu (Python + ffmpeg + Pillow) | tak |
 | `build/` | wszystko odtwarzalne: złożone spoty, warstwy, cache, ekrany | **nie** |
