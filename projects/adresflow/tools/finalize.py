@@ -51,6 +51,12 @@ AI_MAP = {
     "17-ile-masz-zakladek.mp4":          ["ujecia", "lektor", "zdjecia"],
     "18-potencjal-dzialki.mp4":          ["ujecia", "lektor", "zdjecia"],
     "19-rozmowa-klient-czeka.mp4":       ["ujecia", "lektor", "zdjecia"],
+    # Warianty B — ten sam materiał, inny hook. Skład AI identyczny z parą A.
+    "15b-nie-dodalismy-mebla.mp4":       ["ujecia", "lektor", "zdjecia"],
+    "16b-skrzynka-narzedzi.mp4":         ["ujecia", "lektor", "zdjecia"],
+    "17b-ile-masz-zakladek.mp4":         ["ujecia", "lektor", "zdjecia"],
+    "18b-potencjal-dzialki.mp4":         ["ujecia", "lektor", "zdjecia"],
+    "19b-rozmowa-klient-czeka.mp4":      ["ujecia", "lektor", "zdjecia"],
 }
 
 DISCLOSURE = ("Materiał zawiera treści wygenerowane przez sztuczną inteligencję "
@@ -132,6 +138,25 @@ SPOTS = [
      "Otwarcie rozmową na telefonie („kiedy będzie ogłoszenie?” / „2–3 dni”) → "
      "koszt czekania → transformacje",
      "Zimny ruch; hook czyta się jak cudza wiadomość, nie jak reklama"),
+    # ── Warianty B: ten sam korpus, mocniejszy hook (2026-09-03) ─────────
+    # Numeracja „15b" obok „15" celowo — para stoi obok siebie w katalogu,
+    # więc widać, co z czym testujemy. Plansza końcowa i CTA identyczne;
+    # jedyna zmienna to pierwsze zdanie.
+    ("adresflow-meble-b.mp4", "15b-nie-dodalismy-mebla.mp4", "Home Staging",
+     "Hook B: „Dlaczego po tym ogłoszeniu nikt nie dzwoni?” — dalej jak 15",
+     "Test A/B z 15; otwarcie stratą zamiast zapowiedzią"),
+    ("adresflow-skrzynka-b.mp4", "16b-skrzynka-narzedzi.mp4", "całe Studio AI",
+     "Hook B: „Ile ofert straciłeś przez czekanie na grafika?” — dalej jak 16",
+     "Test A/B z 16; pytanie o poniesiony koszt zamiast zakazu"),
+    ("adresflow-zakladki-b.mp4", "17b-ile-masz-zakladek.mp4", "całe Studio AI",
+     "Hook B: „Ile czasu zeszło Ci dziś na przeklikiwaniu?” — dalej jak 17",
+     "Test A/B z 17; ból czasu zamiast liczby zakładek"),
+    ("adresflow-potencjal-b.mp4", "18b-potencjal-dzialki.mp4", "Działki",
+     "Hook B: „Klient obejrzał działkę i nie oddzwonił.” — dalej jak 18",
+     "Test A/B z 18; strata, która już się wydarzyła"),
+    ("adresflow-czekanie-b.mp4", "19b-rozmowa-klient-czeka.mp4", "całe Studio AI",
+     "Hook B: „Twój klient właśnie pisze do konkurencji.” — dalej jak 19",
+     "Test A/B z 19; zagrożenie zamiast opisu sytuacji"),
 ]
 
 

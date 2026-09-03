@@ -43,3 +43,15 @@ bramka tego nie łapie, bo obie warstwy powstają w innych narzędziach i żadna
 nie wie o drugiej. Widać to na spocie 11 od lipca. Margines w `screens/assets/app.css`
 to teraz `208px 60px 96px`; po zmianie trzeba puścić `sync-css.sh`, `check`
 na wszystkich ekranach i przebudować spoty, które ich używają.
+
+**Jedna myśl wypowiedziana jako dwie frazy potrzebuje JEDNEJ planszy.**
+Lektor mówi „Ceny z aktów notarialnych." i „Nie z ogłoszeń." jako dwie frazy;
+dwie kolejne plansze czytają się jak dwa urwane kawałki, bo pierwsza połowa
+myśli gaśnie dokładnie wtedy, gdy pada druga. Przypisanie tego samego napisu
+obu frazom bez scalania daje mrugnięcie (wygaszenie na `en - 0,10` i ponowne
+wejście po przerwie międzyfrazowej). Rozwiązanie w `story.py`: `caption_runs()`
+scala SĄSIEDNIE frazy o identycznym napisie w jedno ciągłe okno. Ujęć to nie
+dotyczy — obraz nadal zmienia się fraza po frazie.
+
+Nie „naprawiaj" tego, dając pustą listę `lines` pierwszej frazie: plansza ląduje
+wtedy na tej krótszej z dwóch i wisi 0,45 s, czyli poniżej progu czytelności.

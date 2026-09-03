@@ -25,6 +25,11 @@ Podstawa: **art. 50 ust. 4 AI Act** (rozporządzenie 2024/1689), stosowany od **
 | `17-ile-masz-zakladek.mp4` | ujęcia wideo wygenerowane przez Higgsfield (seedance / veo); lektor syntetyczny (ElevenLabs przez text2speech_v2); zdjęcia przekształcone przez AdresFlow (home staging / rzut 3D) |
 | `18-potencjal-dzialki.mp4` | ujęcia wideo wygenerowane przez Higgsfield (seedance / veo); lektor syntetyczny (ElevenLabs przez text2speech_v2); zdjęcia przekształcone przez AdresFlow (home staging / rzut 3D) |
 | `19-rozmowa-klient-czeka.mp4` | ujęcia wideo wygenerowane przez Higgsfield (seedance / veo); lektor syntetyczny (ElevenLabs przez text2speech_v2); zdjęcia przekształcone przez AdresFlow (home staging / rzut 3D) |
+| `15b-nie-dodalismy-mebla.mp4` | ujęcia wideo wygenerowane przez Higgsfield (seedance / veo); lektor syntetyczny (ElevenLabs przez text2speech_v2); zdjęcia przekształcone przez AdresFlow (home staging / rzut 3D) |
+| `16b-skrzynka-narzedzi.mp4` | ujęcia wideo wygenerowane przez Higgsfield (seedance / veo); lektor syntetyczny (ElevenLabs przez text2speech_v2); zdjęcia przekształcone przez AdresFlow (home staging / rzut 3D) |
+| `17b-ile-masz-zakladek.mp4` | ujęcia wideo wygenerowane przez Higgsfield (seedance / veo); lektor syntetyczny (ElevenLabs przez text2speech_v2); zdjęcia przekształcone przez AdresFlow (home staging / rzut 3D) |
+| `18b-potencjal-dzialki.mp4` | ujęcia wideo wygenerowane przez Higgsfield (seedance / veo); lektor syntetyczny (ElevenLabs przez text2speech_v2); zdjęcia przekształcone przez AdresFlow (home staging / rzut 3D) |
+| `19b-rozmowa-klient-czeka.mp4` | ujęcia wideo wygenerowane przez Higgsfield (seedance / veo); lektor syntetyczny (ElevenLabs przez text2speech_v2); zdjęcia przekształcone przez AdresFlow (home staging / rzut 3D) |
 
 ## Co zrobić przy publikacji
 

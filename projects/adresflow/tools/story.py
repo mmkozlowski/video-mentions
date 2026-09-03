@@ -217,6 +217,43 @@ VO_TEXT = {
                 "Wgraj zdjęcia do Adres Flow. Home staging w minutę. Rzut trzy de "
                 "z kartki. Gotowe zanim odpiszesz na wiadomość. Wejdź na Adres Flow. "
                 "Piętnaście kredytów za darmo.",
+    # ── Warianty B: ten sam korpus, inny HOOK (2026-09-03) ───────────────
+    # Do testu A/B. Zmienia się wyłącznie pierwsze zdanie albo dwa — korpus,
+    # ujęcia, plansza końcowa i CTA są identyczne z wariantem A, więc różnica
+    # w wynikach da się przypisać hookowi, a nie czemuś innemu.
+    #
+    # Kierunek wzięty ze zmierzonych otwarć (`.ai/memory/copy-i-hook.md`):
+    # ból odbiorcy bije opis produktu, a pytanie bije stwierdzenie. Warianty A
+    # otwierały się zapowiedzią („Nie dodaliśmy ani jednego mebla."), B otwierają
+    # się stratą, którą agent już poniósł.
+    "meble-b": "Dlaczego po tym ogłoszeniu nikt nie dzwoni? Nie dodaliśmy ani "
+               "jednego mebla. Ta sama sofa. Ten sam stół. Ta sama szafka. "
+               "Zmieniło się tylko światło i porządek. Nie chodzi o to, żeby "
+               "stworzyć inne mieszkanie. Tylko o to, żeby pokazać je z najlepszej "
+               "strony. Wgrywasz zdjęcia. Dostajesz je gotowe do ogłoszenia. "
+               "Nie okłamujesz. Pokazujesz lepiej. Wejdź na Adres Flow. "
+               "Piętnaście kredytów za darmo.",
+    "skrzynka-b": "Ile ofert straciłeś przez czekanie na grafika? Nie przewijaj. "
+                  "Pokażę ci coś, czego nie zrobi twój ce er em. Zwykłe zdjęcie "
+                  "mieszkania. Kartka z odręcznym rzutem. Pusty pokój bez mebli. "
+                  "Działka, na której klient widzi samą trawę. To nie jest kolejny "
+                  "system do ofert. To skrzynka z narzędziami dla agenta. Wejdź na "
+                  "Adres Flow. Piętnaście kredytów za darmo.",
+    "zakladki-b": "Ile czasu zeszło ci dziś na przeklikiwaniu? Wycena. Mapa. "
+                  "Księga wieczysta. Zdjęcia. Grafika. A gdyby to wszystko było "
+                  "w jednym miejscu? Home staging ze zwykłego zdjęcia. Rzut trzy de "
+                  "z kartki. Zabudowa działki. Po co ci dziesięć narzędzi, skoro "
+                  "możesz mieć jedno? Wejdź na Adres Flow. Piętnaście kredytów za darmo.",
+    "potencjal-b": "Klient obejrzał działkę i nie oddzwonił. Bo widział samą trawę. "
+                   "Pokaż mu granice. A potem pokaż, co może na niej powstać. Dom. "
+                   "Podjazd. Ogród. To wciąż ta sama działka. Tylko widać na niej "
+                   "przyszłość. Nie sprzedawaj metrów kwadratowych. Sprzedawaj "
+                   "możliwości. Wejdź na Adres Flow. Piętnaście kredytów za darmo.",
+    "czekanie-b": "Twój klient właśnie pisze do konkurencji. Bo czeka na twoje "
+                  "zdjęcia. Zdjęcia. Opis. Grafika. A on w tym czasie dzwoni gdzie "
+                  "indziej. Wgraj zdjęcia do Adres Flow. Home staging w minutę. "
+                  "Rzut trzy de z kartki. Gotowe zanim odpiszesz na wiadomość. "
+                  "Wejdź na Adres Flow. Piętnaście kredytów za darmo.",
     "potencjal": "Widzisz tylko działkę? Twój klient też. Pokaż mu granice. "
                  "A potem pokaż, co może na niej powstać. Dom. Podjazd. Ogród. "
                  "To wciąż ta sama działka. Tylko widać na niej przyszłość. "
@@ -382,8 +419,12 @@ STORIES = {
         {"lines": ["Klient pyta,", "ile warte jest mieszkanie."], "accent": 1, "shot": "niewiem"},
         {"lines": ["Zgadujesz albo", "dzwonisz po kolegach."],    "accent": 0, "shot": "niewiem"},
         {"lines": ["Wpisujesz adres."],                          "accent": 0, "shot": "ekran-wyc"},
-        {"lines": ["Ceny z aktów", "notarialnych."],             "accent": 1, "shot": "ekran-wyc"},
-        {"lines": ["Nie z ogłoszeń."],                           "accent": 1, "shot": "ekran-wyc"},
+        # Cały kontrast na JEDNEJ planszy, wchodzącej na pointę.
+        # Rozbity na dwie kolejne plansze („Ceny z aktów notarialnych." znika,
+        # zostaje samo „Nie z ogłoszeń.") czytał się jak urwane zdanie — pierwsza
+        # połowa myśli gaśnie dokładnie wtedy, gdy pada druga.
+        {"lines": ["Ceny z aktów notarialnych.", "Nie z ogłoszeń."], "accent": 1, "shot": "ekran-wyc"},
+        {"lines": ["Ceny z aktów notarialnych.", "Nie z ogłoszeń."], "accent": 1, "shot": "ekran-wyc"},
         {"lines": ["Mediana, rozkład,", "transakcje z okolicy."], "accent": 0, "shot": "ekran-wyc"},
         {"lines": ["Za zero kredytów."],                         "accent": 1, "shot": "ekran-wyc"},
         {"lines": ["Odbierz 15 kredytów", "na start."],          "accent": 0, "shot": "tablet"},
@@ -396,8 +437,11 @@ STORIES = {
         {"lines": ["Opis pisany", "od zera."],               "accent": 0, "shot": "wydruki"},
         {"lines": ["Godzina roboty", "na jedno mieszkanie."], "accent": 1, "shot": "wydruki"},
         {"lines": ["Cztery kroki."],                         "accent": 1, "shot": "ekran-of"},
-        {"lines": ["Adres, dane,", "zdjęcia…"],              "accent": 0, "shot": "ekran-of"},
-        {"lines": ["…opis."],                                "accent": 0, "shot": "ekran-of"},
+        # To samo co przy wycenie: wyliczanka rozbita na dwie plansze
+        # („Adres, dane, zdjęcia…" / „…opis.") czyta się jak dwa urwane kawałki.
+        # Wielokropek tego nie ratuje — cała lista wchodzi na ostatnie słowo.
+        {"lines": ["Adres, dane,", "zdjęcia, opis."],        "accent": 1, "shot": "ekran-of"},
+        {"lines": ["Adres, dane,", "zdjęcia, opis."],        "accent": 1, "shot": "ekran-of"},
         {"lines": ["Gotowe ogłoszenie", "do wysłania."],     "accent": 1, "shot": "ekran-of"},
         {"lines": ["Wejdź na AdresFlow."],                   "accent": 0, "shot": "tablet"},
         {"lines": ["15 kredytów", "za darmo."],              "accent": 0, "shot": "tablet"},
@@ -497,6 +541,100 @@ STORIES = {
         {"lines": ["15 kredytów", "za darmo."],             "accent": 0, "shot": "laptop"},
     ]},
 
+    # ── Warianty B — patrz komentarz przy VO_TEXT ────────────────────────
+    # Plansze końcowe i CTA celowo IDENTYCZNE z wariantami A: w teście A/B
+    # zmienną ma być hook, a nie wszystko naraz.
+    "meble-b": {
+     "eyebrow": "HOME STAGING AI",
+     "end": ("AdresFlow", "Home staging z Twojego zdjęcia", "Odbierz 15 kredytów"),
+     "script": [
+        {"lines": ["Dlaczego po tym ogłoszeniu", "nikt nie dzwoni?"], "accent": 1, "shot": "hs-salon"},
+        {"lines": ["Nie dodaliśmy", "ani jednego mebla."],   "accent": 1, "shot": "hs-salon"},
+        {"lines": ["Ta sama sofa."],                         "accent": 0, "shot": "hs-salon-cmp"},
+        {"lines": ["Ten sam stół."],                         "accent": 0, "shot": "hs-salon-cmp"},
+        {"lines": ["Ta sama szafka."],                       "accent": 0, "shot": "hs-salon-cmp"},
+        {"lines": ["Zmieniło się", "światło i porządek."],   "accent": 1, "shot": "hs-kuchnia"},
+        {"lines": ["Nie chodzi o to,", "żeby zrobić inne."], "accent": 0, "shot": "hs-cegla"},
+        {"lines": ["Tylko żeby pokazać", "to z najlepszej strony."], "accent": 1, "shot": "hs-cegla"},
+        {"lines": ["Wgrywasz zdjęcia."],                     "accent": 0, "shot": "gal-przed"},
+        {"lines": ["Dostajesz gotowe."],                     "accent": 1, "shot": "gal-po"},
+        {"lines": ["Nie okłamujesz."],                       "accent": 0, "shot": "hs-czwarty"},
+        {"lines": ["Pokazujesz lepiej."],                    "accent": 1, "shot": "hs-czwarty"},
+        {"lines": ["Wejdź na AdresFlow."],                   "accent": 0, "shot": "hs-kuchnia"},
+        {"lines": ["15 kredytów", "za darmo."],              "accent": 1, "shot": "hs-kuchnia"},
+    ]},
+    "skrzynka-b": {
+     "eyebrow": "STUDIO AI",
+     "end": ("AdresFlow", "Skrzynka z narzędziami dla agenta", "Odbierz 15 kredytów"),
+     "script": [
+        {"lines": ["Ile ofert straciłeś", "przez czekanie na grafika?"], "accent": 1, "shot": "noc"},
+        {"lines": ["Nie przewijaj."],                        "accent": 1, "shot": "noc"},
+        {"lines": ["Pokażę Ci coś,", "czego nie zrobi CRM."], "accent": 1, "shot": "noc"},
+        {"lines": ["Zwykłe zdjęcie."],                       "accent": 0, "shot": "hs-salon"},
+        {"lines": ["Kartka z rzutem."],                      "accent": 0, "shot": "rzut-3d"},
+        {"lines": ["Pusty pokój."],                          "accent": 0, "shot": "remont-pokoj"},
+        {"lines": ["Działka z trawą."],                      "accent": 0, "shot": "dzialka-dom"},
+        {"lines": ["To nie jest", "kolejny system."],        "accent": 1, "shot": "laptop"},
+        {"lines": ["To skrzynka narzędzi", "dla agenta."],   "accent": 1, "shot": "laptop"},
+        {"lines": ["Wejdź na AdresFlow."],                   "accent": 0, "shot": "laptop"},
+        {"lines": ["15 kredytów", "za darmo."],              "accent": 1, "shot": "laptop"},
+    ]},
+    "zakladki-b": {
+     "eyebrow": "STUDIO AI",
+     "end": ("AdresFlow", "Wszystko w jednym miejscu", "Odbierz 15 kredytów"),
+     "script": [
+        {"lines": ["Ile czasu dziś zeszło", "na przeklikiwaniu?"], "accent": 1, "shot": "noc"},
+        {"lines": ["Wycena."],                               "accent": 0, "shot": "ekran-wyc"},
+        {"lines": ["Mapa."],                                 "accent": 0, "shot": "dzialka-cmp"},
+        {"lines": ["Księga wieczysta."],                     "accent": 0, "shot": "ekran-kw"},
+        {"lines": ["Zdjęcia."],                              "accent": 0, "shot": "gal-przed"},
+        {"lines": ["Grafika."],                              "accent": 0, "shot": "wydruki"},
+        {"lines": ["A gdyby to było", "w jednym miejscu?"],  "accent": 1, "shot": "laptop"},
+        {"lines": ["Home staging", "ze zwykłego zdjęcia."],  "accent": 1, "shot": "hs-salon"},
+        {"lines": ["Rzut 3D", "z kartki."],                  "accent": 1, "shot": "rzut-3d"},
+        {"lines": ["Zabudowa działki."],                     "accent": 1, "shot": "dzialka-dom"},
+        {"lines": ["Po co Ci 10 narzędzi,", "skoro możesz mieć jedno?"], "accent": 1, "shot": "laptop"},
+        {"lines": ["Wejdź na AdresFlow."],                   "accent": 0, "shot": "laptop"},
+        {"lines": ["15 kredytów", "za darmo."],              "accent": 0, "shot": "laptop"},
+    ]},
+    "potencjal-b": {
+     "eyebrow": "DZIAŁKI AI",
+     "end": ("AdresFlow", "Pokaż potencjał działki", "Odbierz 15 kredytów"),
+     "script": [
+        {"lines": ["Klient obejrzał działkę", "i nie oddzwonił."], "accent": 1, "shot": "dzialka-dron"},
+        {"lines": ["Bo widział", "samą trawę."],             "accent": 1, "shot": "dzialka-dron"},
+        {"lines": ["Pokaż mu granice."],                     "accent": 1, "shot": "dzialka-cmp"},
+        # Lektor pauzuje na przecinku — napisy idą za nim wielokropkiem.
+        {"lines": ["A potem pokaż…"],                        "accent": 0, "shot": "dzialka-dom"},
+        {"lines": ["…co może powstać."],                     "accent": 1, "shot": "dzialka-dom"},
+        {"lines": ["Dom."],                                  "accent": 0, "shot": "dzialka-dom"},
+        {"lines": ["Podjazd."],                              "accent": 0, "shot": "dzialka-dom"},
+        {"lines": ["Ogród."],                                "accent": 0, "shot": "dzialka-dom"},
+        {"lines": ["To wciąż", "ta sama działka."],          "accent": 1, "shot": "spacer"},
+        {"lines": ["Tylko widać", "na niej przyszłość."],    "accent": 1, "shot": "spacer"},
+        {"lines": ["Nie sprzedawaj", "metrów kwadratowych."], "accent": 1, "shot": "budowa"},
+        {"lines": ["Sprzedawaj możliwości."],                "accent": 1, "shot": "budowa"},
+        {"lines": ["Wejdź na AdresFlow."],                   "accent": 0, "shot": "spacer"},
+        {"lines": ["15 kredytów", "za darmo."],              "accent": 0, "shot": "spacer"},
+    ]},
+    "czekanie-b": {
+     "eyebrow": "STUDIO AI",
+     "end": ("AdresFlow", "Ogłoszenie gotowe w minuty", "Odbierz 15 kredytów"),
+     "script": [
+        {"lines": ["Twój klient właśnie", "pisze do konkurencji."], "accent": 1, "shot": "ekran-wa"},
+        {"lines": ["Bo czeka", "na Twoje zdjęcia."],         "accent": 1, "shot": "ekran-wa"},
+        {"lines": ["Zdjęcia."],                              "accent": 0, "shot": "gal-przed"},
+        {"lines": ["Opis."],                                 "accent": 0, "shot": "wydruki"},
+        {"lines": ["Grafika."],                              "accent": 0, "shot": "noc"},
+        {"lines": ["A on w tym czasie", "dzwoni gdzie indziej."], "accent": 1, "shot": "noc"},
+        {"lines": ["Wgraj zdjęcia."],                        "accent": 0, "shot": "hs-salon"},
+        {"lines": ["Home staging", "w minutę."],             "accent": 1, "shot": "hs-kuchnia"},
+        {"lines": ["Rzut 3D", "z kartki."],                  "accent": 1, "shot": "rzut-3d"},
+        {"lines": ["Gotowe, zanim", "odpiszesz."],           "accent": 1, "shot": "laptop"},
+        {"lines": ["Wejdź na AdresFlow."],                   "accent": 0, "shot": "laptop"},
+        {"lines": ["15 kredytów", "za darmo."],              "accent": 0, "shot": "laptop"},
+    ]},
+
     # Działka — dwa narzędzia w jednym łuku: zaznaczenie granic (za darmo)
     # i wizualizacja zabudowy. Plansza porównawcza niesie oznaczenie
     # „WIZUALIZACJA", bo pokazujemy stan, którego jeszcze nie ma.
@@ -557,16 +695,40 @@ def make_brand(key, cfg):
     brand.ai_mark().save(f"{OV}/ai-mark.png")   # wspólna dla wszystkich spotów
 
 
+def caption_runs(tl):
+    """Frazy scalone w PRZEBIEGI napisu — sąsiednie frazy o tym samym napisie
+    dostają jedno, ciągłe okno.
+
+    Po co: jedna myśl bywa wypowiadana jako dwie frazy („Ceny z aktów
+    notarialnych." + „Nie z ogłoszeń."). Rozbita na dwie kolejne plansze czyta
+    się jak dwa urwane kawałki — pierwsza połowa gaśnie dokładnie wtedy, gdy
+    pada druga. Przypisanie tego samego napisu obu frazom bez scalania dawało
+    mrugnięcie: wygaszenie na `en - 0,10` i ponowne wejście 0,3 s później.
+
+    Ujęć to NIE dotyczy — te nadal idą fraza po frazie, bo obraz ma się zmieniać
+    częściej niż tekst.
+    """
+    runs = []
+    for seg in tl:
+        if runs and runs[-1]["lines"] == seg["lines"] \
+                and runs[-1]["accent"] == seg["accent"]:
+            runs[-1]["end"] = seg["end"]
+        else:
+            runs.append({"lines": seg["lines"], "accent": seg["accent"],
+                         "start": seg["start"], "end": seg["end"]})
+    return runs
+
+
 def make_line_overlays(tl, key):
     """Napisy jako osobne warstwy — rozmiar dobrany do najdłuższej linii."""
     meta = {}
-    for i, seg in enumerate(tl):
-        if not seg["lines"]:
+    for i, run in enumerate(caption_runs(tl)):
+        if not run["lines"]:
             continue
-        size = brand.fit_size(seg["lines"])
+        size = brand.fit_size(run["lines"])
         line_h = int(size * 1.30) + 18 + 16
-        for j, txt in enumerate(seg["lines"]):
-            img, m = brand.line_layer(txt, size, accent=(j == seg["accent"]),
+        for j, txt in enumerate(run["lines"]):
+            img, m = brand.line_layer(txt, size, accent=(j == run["accent"]),
                                       y_center=1330 + j * line_h)
             img.save(f"{TMP}/{key}-seg{i}-{j}.png")
             meta[f"{i}-{j}"] = m
@@ -684,11 +846,11 @@ def compose(tl, meta, base, audio, total, key, music=None):
     inputs += ["-loop", "1", "-t", f"{total + 0.6}", "-i", f"{OV}/ai-mark.png"]
 
     layers, idx = [], 3
-    for i, seg in enumerate(tl):
-        for j, _ in enumerate(seg["lines"]):
+    for i, run in enumerate(caption_runs(tl)):
+        for j, _ in enumerate(run["lines"]):
             inputs += ["-loop", "1", "-t", f"{total + 0.6}",
                        "-i", f"{TMP}/{key}-seg{i}-{j}.png"]
-            layers.append((idx, meta[f"{i}-{j}"], seg["start"] + j * 0.10, seg["end"]))
+            layers.append((idx, meta[f"{i}-{j}"], run["start"] + j * 0.10, run["end"]))
             idx += 1
 
     f = [f"[0:v]fps=30,setsar=1[base];"]

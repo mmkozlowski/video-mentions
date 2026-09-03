@@ -27,6 +27,9 @@ FINAL = os.path.join(ROOT, "final")
 FORMATS = {
     "1x1":  (1080, 1080),
     "16x9": (1920, 1080),
+    # 4:5 to najwyższy dopuszczalny kadr w feedzie Meta — zajmuje więcej ekranu
+    # niż kwadrat, a w przeciwieństwie do 9:16 nie jest przycinany w feedzie.
+    "4x5":  (1080, 1350),
 }
 
 

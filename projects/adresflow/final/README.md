@@ -29,6 +29,11 @@ Dwa formaty:
 | `17-ile-masz-zakladek.mp4` | całe Studio AI | 28 s | „Ile masz otwartych zakładek?” → staccato narzędzi → to samo w jednym miejscu | Meta/TikTok — najagresywniejszy wariant przekrojowy |
 | `18-potencjal-dzialki.mp4` | Działki | 24 s | Zaznaczenie granic i wizualizacja zabudowy na tym samym zdjęciu z drona; plansza oznaczona „WIZUALIZACJA” | Kampania na działki — dwa narzędzia w jednym łuku |
 | `19-rozmowa-klient-czeka.mp4` | całe Studio AI | 24 s | Otwarcie rozmową na telefonie („kiedy będzie ogłoszenie?” / „2–3 dni”) → koszt czekania → transformacje | Zimny ruch; hook czyta się jak cudza wiadomość, nie jak reklama |
+| `15b-nie-dodalismy-mebla.mp4` | Home Staging | 31 s | Hook B: „Dlaczego po tym ogłoszeniu nikt nie dzwoni?” — dalej jak 15 | Test A/B z 15; otwarcie stratą zamiast zapowiedzią |
+| `16b-skrzynka-narzedzi.mp4` | całe Studio AI | 28 s | Hook B: „Ile ofert straciłeś przez czekanie na grafika?” — dalej jak 16 | Test A/B z 16; pytanie o poniesiony koszt zamiast zakazu |
+| `17b-ile-masz-zakladek.mp4` | całe Studio AI | 27 s | Hook B: „Ile czasu zeszło Ci dziś na przeklikiwaniu?” — dalej jak 17 | Test A/B z 17; ból czasu zamiast liczby zakładek |
+| `18b-potencjal-dzialki.mp4` | Działki | 27 s | Hook B: „Klient obejrzał działkę i nie oddzwonił.” — dalej jak 18 | Test A/B z 18; strata, która już się wydarzyła |
+| `19b-rozmowa-klient-czeka.mp4` | całe Studio AI | 24 s | Hook B: „Twój klient właśnie pisze do konkurencji.” — dalej jak 19 | Test A/B z 19; zagrożenie zamiast opisu sytuacji |
 
 ## Skąd to pochodzi
 
