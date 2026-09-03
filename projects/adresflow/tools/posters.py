@@ -17,7 +17,7 @@ import os
 import subprocess
 import sys
 
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageFont
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, ".."))
@@ -44,6 +44,15 @@ ACCENT_INK = (91, 33, 182)
 
 MARGIN = 64
 AI_NOTE = "Zdjęcia przekształcone przez AI"
+
+# Krój seryfowy do kreacji artykułowej. Poppins jest krojem MARKI i każdy tekst
+# nim złożony czyta się jak reklama — a ta kreacja ma czytać się jak tekst.
+# Lora leży w repo razem z Poppinsem, bo build ma być powtarzalny na innej
+# maszynie; systemowa Georgia byłaby wygodniejsza i nieprzenośna.
+def serif(size, weight="Regular"):
+    f = ImageFont.truetype(os.path.join(HERE, "fonts", "Lora.ttf"), size)
+    f.set_variation_by_name(weight)
+    return f
 
 
 def draw_header(d, img, handle="@adresflow", y=MARGIN):
@@ -146,6 +155,64 @@ def pairs_poster(key, cfg):
     return out, rows
 
 
+def chat_full_poster(key, cfg):
+    """Zrzut rozmowy NA CAŁY KADR + pasek z pointą u dołu.
+
+    Różnica wobec wariantu z nagłówkiem marki: tutaj nic nie zdradza reklamy,
+    dopóki widz nie dojdzie do paska. Kreacja ma czytać się jak zrzut ekranu
+    podesłany przez znajomego — a zrzut ekranu nie ma białego marginesu ani
+    logo u góry.
+
+    Rozmowa jest w kadrze wideo dosunięta do dołu, więc sklejamy pasek nagłówka
+    z pasem OSTATNICH wiadomości: pointę niesie ostatnia wiadomość i to ona musi
+    wylądować tuż nad paskiem.
+    """
+    W, H = cfg.get("size", (1080, 1350))
+    src = os.path.join(SCREENS, cfg["clip"])
+    if not os.path.exists(src):
+        raise SystemExit(f"Brak {src} — uruchom: python3 tools/messenger.py --all")
+    frame = os.path.join(TMP, f"{key}-frame.png")
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-ss", f'{cfg["at"]}',
+                    "-i", src, "-frames:v", "1", frame], check=True)
+    full = Image.open(frame).convert("RGB")
+
+    band_h = int(H * cfg.get("band", 0.30))
+    head_h = 220
+    msgs_h = H - band_h - head_h
+    img = Image.new("RGBA", (W, H), PAPER + (255,))
+    img.paste(full.crop((0, 200, 1080, 200 + head_h)), (0, 0))
+    # Do 1580, nie do 1750: między ostatnią chmurką a paskiem wpisywania jest
+    # 190 px dolnego odstępu (dodanego, żeby w Reels wiadomość nie wpadła pod
+    # interfejs). W statyku ten odstęp to pusty beż nad paskiem marki.
+    img.paste(full.crop((0, 1580 - msgs_h, 1080, 1580)), (0, head_h))
+    d = ImageDraw.Draw(img)
+
+    by = H - band_h
+    d.rectangle([0, by, W, H], fill=brand.BG + (255,))
+    size = brand.fit_size(cfg["head"], start=76, max_w=W - MARGIN * 2)
+    f_head = brand.font("Poppins-Bold.ttf", size)
+    lh = int(size * 1.20)
+    block = lh * len(cfg["head"]) + 52
+    ty = by + (band_h - block) // 2
+    for i, line in enumerate(cfg["head"]):
+        if i == cfg.get("accent", -1):
+            g = brand.gradient_text(line, f_head,
+                                    (int(d.textlength(line, font=f_head)) + 8,
+                                     int(size * 1.4)))
+            img.alpha_composite(g, (MARGIN, ty + i * lh))
+        else:
+            d.text((MARGIN, ty + i * lh), line, font=f_head, fill=brand.TEXT)
+    f_cta = brand.font("Poppins-Medium.ttf", 30)
+    cy = ty + len(cfg["head"]) * lh + 14
+    d.text((MARGIN, cy), cfg["cta"], font=f_cta, fill=brand.TEXT2)
+    lg = brand.logo_mark(58)
+    img.alpha_composite(lg, (W - MARGIN - 58, cy - 8))
+
+    out = os.path.join(OUT, f"{key}.png")
+    img.convert("RGB").save(out, quality=95)
+    return out, 1
+
+
 def chat_poster(key, cfg):
     """Zrzut rozmowy jako dowód + jedno zdanie pointy.
 
@@ -206,72 +273,93 @@ def chat_poster(key, cfg):
 
 
 def article_poster(key, cfg):
-    """Karta advertorialowa — NIE imitacja portalu.
+    """Kreacja w układzie ARTYKUŁU, tak jak wygląda on na telefonie.
 
-    Świadomie nie udaje artykułu w mediach: bez nazwy redakcji, bez daty
-    publikacji, bez nazwiska dziennikarza, z etykietą „MATERIAŁ WŁASNY"
-    u góry. Grafika, która wygląda na tekst redakcyjny, jest sfabrykowaną
-    prasą — a jeśli podszywa się pod istniejący tytuł, to podszycie się pod
-    cudzą markę. Gdy powstanie prawdziwa publikacja, jej zrzut zastąpi tę
-    kreację i będzie wart dziesięć razy więcej.
+    Nie ma tu znaku marki u góry i to jest celowe: nagłówek marki na samej
+    górze zdradza reklamę, zanim widz przeczyta pierwsze zdanie, i kreacja
+    przestaje działać. Marka wchodzi na końcu, tam gdzie w tekście redakcyjnym
+    stoi stopka.
+
+    Czego tu NIE MA i nie będzie: nazwy istniejącej redakcji, jej logo, adresu
+    ani nazwiska dziennikarza. Nazwa cudzego tytułu na naszej grafice to
+    podszycie się pod jego markę, a wymyślony autor to wymyślony człowiek —
+    jedno i drugie zostawia po sobie ślad, którego nie da się odkręcić.
+    Dopisek „materiał promocyjny" u dołu jest z tego samego powodu obowiązkowy:
+    reklama musi dać się rozpoznać jako reklama.
     """
     W, H = cfg.get("size", (1080, 1350))
     img = Image.new("RGBA", (W, H), PAPER + (255,))
     d = ImageDraw.Draw(img)
 
-    f_kicker = brand.font("Poppins-Bold.ttf", 26)
-    label = "MATERIAŁ WŁASNY ADRESFLOW"
-    tw = int(d.textlength(label, font=f_kicker))
-    brand.pill(d, [MARGIN, MARGIN, MARGIN + tw + 56, MARGIN + 58], 29,
-               brand.ACCENT + (28,))
-    d.text((MARGIN + 28, MARGIN + 13), label, font=f_kicker, fill=ACCENT_INK)
+    # Nadtytuł działu — tak jak w serwisie, wersalikami i z rozstrzeleniem.
+    f_kick = brand.font("Poppins-Bold.ttf", 26)
+    brand.draw_tracked(d, (MARGIN, MARGIN + 4), cfg["section"], f_kick,
+                       ACCENT_INK, 4)
 
-    y = MARGIN + 100
-    size = brand.fit_size(cfg["head"], start=78, max_w=W - MARGIN * 2)
-    f_head = brand.font("Poppins-Bold.ttf", size)
-    for i, line in enumerate(cfg["head"]):
-        ly = y + i * int(size * 1.22)
-        if i == cfg.get("accent", -1):
-            g = brand.gradient_text(line, f_head,
-                                    (int(d.textlength(line, font=f_head)) + 8,
-                                     int(size * 1.4)))
-            img.alpha_composite(g, (MARGIN, ly))
-        else:
-            d.text((MARGIN, ly), line, font=f_head, fill=INK)
-    y += len(cfg["head"]) * int(size * 1.22) + 26
-
-    f_lead = brand.font("Poppins-Medium.ttf", 34)
-    for line in cfg["lead"]:
-        d.text((MARGIN, y), line, font=f_lead, fill=MUTED)
-        y += 48
-    y += 22
-
-    # Zdjęcie dostaje RESZTĘ miejsca, a nie stałe 9:16. Przy stałej wysokości
-    # wypunktowanie wychodziło poza kadr i ostatnie zdanie było ucięte w połowie
-    # — czyli dokładnie w miejscu, w którym pada twarda liczba.
-    cw = W - MARGIN * 2
-    bullets_h = len(cfg["bullets"]) * 50 + 30
-    ch = max(220, H - MARGIN - 96 - 60 - bullets_h - y - 30)
-    img.alpha_composite(rounded(fit_cover(os.path.join(PHOTOS, cfg["photo"]), cw, ch)),
-                        (MARGIN, y))
-    y += ch + 30
-
-    # Stopień pisma DOBIERANY do najdłuższego punktu, nie stały. Przy 32 px
-    # pierwszy punkt („do 10 zdjęć w 60 sekund") wychodził poza prawy margines
-    # i ucinał się dokładnie na liczbie, czyli na tym, po co tam jest.
-    bul_w = W - MARGIN * 2 - 38
-    bul_size = 32
-    while bul_size > 22:
-        f_bul = brand.font("Poppins-SemiBold.ttf", bul_size)
-        if max(d.textlength(b, font=f_bul) for b in cfg["bullets"]) <= bul_w:
+    y = MARGIN + 62
+    size = 74
+    while size > 46:
+        f_head = serif(size, "Bold")
+        if max(d.textlength(l, font=f_head) for l in cfg["head"]) <= W - MARGIN * 2:
             break
-        bul_size -= 1
-    for b in cfg["bullets"]:
-        d.ellipse([MARGIN + 4, y + 13, MARGIN + 18, y + 27], fill=brand.ACCENT)
-        d.text((MARGIN + 38, y), b, font=f_bul, fill=INK)
-        y += 50
+        size -= 2
+    lh = int(size * 1.24)
+    for i, line in enumerate(cfg["head"]):
+        d.text((MARGIN, y + i * lh), line, font=f_head, fill=INK)
+    y += len(cfg["head"]) * lh + 16
 
-    footer(d, img, W, H, cfg["cta"])
+    f_meta = brand.font("Poppins-Medium.ttf", 26)
+    d.text((MARGIN, y), cfg["meta"], font=f_meta, fill=MUTED)
+    y += 52
+
+    cw = W - MARGIN * 2
+    f_body = serif(32, "Regular")
+    body_lines = wrap(d, " ".join(cfg["body"]), f_body, cw)
+    body_h = len(body_lines) * 46 + 30
+    ch = max(240, H - MARGIN - 92 - body_h - y - 28)
+    img.alpha_composite(rounded(fit_cover(os.path.join(PHOTOS, cfg["photo"]), cw, ch), 10),
+                        (MARGIN, y))
+    f_cap = brand.font("Poppins-Medium.ttf", 22)
+    y += ch + 10
+    d.text((MARGIN, y), cfg["caption"], font=f_cap, fill=MUTED)
+    y += 42
+
+    for line in body_lines:
+        d.text((MARGIN, y), line, font=f_body, fill=(55, 65, 81))
+        y += 46
+
+    # Stopka: oznaczenie materiału + marka. Dopiero tutaj.
+    fy = H - MARGIN - 52
+    d.line([(MARGIN, fy - 22), (W - MARGIN, fy - 22)], fill=RULE, width=2)
+    f_foot = brand.font("Poppins-Bold.ttf", 24)
+    brand.draw_tracked(d, (MARGIN, fy), "MATERIAŁ PROMOCYJNY", f_foot, MUTED, 3)
+    f_dom = brand.font("Poppins-Bold.ttf", 30)
+    dw = int(d.textlength("adresflow.com", font=f_dom))
+    d.text((W - MARGIN - dw, fy - 4), "adresflow.com", font=f_dom, fill=INK)
+    return _save(img, key)
+
+
+def wrap(d, text, fnt, width):
+    """Łamanie akapitu na wiersze mieszczące się w zadanej szerokości.
+
+    Ręczne dzielenie tekstu w słowniku wygląda na wygodne, dopóki nie zmieni się
+    stopień pisma albo szerokość kolumny — wtedy ostatnie słowo każdego wiersza
+    wychodzi poza kadr i nikt tego nie zauważa, bo copy „przecież było dobre".
+    """
+    out, line = [], ""
+    for word in text.split():
+        probe = f"{line} {word}".strip()
+        if d.textlength(probe, font=fnt) <= width or not line:
+            line = probe
+        else:
+            out.append(line)
+            line = word
+    if line:
+        out.append(line)
+    return out
+
+
+def _save(img, key):
     out = os.path.join(OUT, f"{key}.png")
     img.convert("RGB").save(out, quality=95)
     return out, 1
@@ -309,42 +397,56 @@ POSTERS = {
         "cta": "Wirtualny remont · 15 kredytów na start",
     },
     "wa-oferta-statyk": {
-        "kind": "chat", "clip": "screen-wa-oferta-chat.mp4", "at": 6.4,
+        "kind": "chat-full", "clip": "screen-wa-oferta-chat.mp4", "at": 6.4,
         "head": ["Klient nie czeka", "trzech dni."], "accent": 1,
         "cta": "Ogłoszenie gotowe w minuty · 15 kredytów na start",
     },
     "wa-wycena-statyk": {
-        "kind": "chat", "clip": "screen-wa-wycena-chat.mp4", "at": 6.4,
+        "kind": "chat-full", "clip": "screen-wa-wycena-chat.mp4", "at": 6.4,
         "head": ["Sąsiad dostał wycenę", "od ręki."], "accent": 1,
         "cta": "Ceny z aktów notarialnych · wycena za 0 kredytów",
     },
     "artykul": {
         "kind": "article",
-        "head": ["Dziesięć narzędzi,", "które agent robił", "w pięciu programach."],
-        "accent": 2,
-        "lead": ["AdresFlow to studio AI dla agentów nieruchomości:",
-                 "home staging, rzuty 3D, wizualizacje działek, wyceny",
-                 "z rejestru transakcji i księgi wieczyste — w jednym miejscu."],
+        "section": "NIERUCHOMOŚCI",
+        "head": ["Agent robił to", "w pięciu programach.", "Teraz robi w jednym."],
+        "meta": "4 min czytania",
         "photo": "po1.webp",
-        "bullets": ["Home staging ze zwykłego zdjęcia — do 10 zdjęć w 60 sekund",
-                    "Rzut 3D z odręcznej kartki, etap po etapie",
-                    "Wycena z aktów notarialnych i granice działki — za darmo"],
-        "cta": "15 kredytów na start · bez karty",
+        "caption": "Zdjęcie po home stagingu — meble te same, zmieniło się światło i porządek.",
+        "body": ["Zdjęcia z telefonu, rzut na kartce, granice działki obrysowane",
+                 "w edytorze grafiki — przez lata standard w pracy agenta. AdresFlow",
+                 "łączy te zadania w jedno narzędzie: home staging ze zwykłego zdjęcia",
+                 "(do 10 zdjęć w 60 sekund), rzut 3D z odręcznego szkicu, wizualizację",
+                 "zabudowy działki, a także wycenę z aktów notarialnych i księgę",
+                 "wieczystą — te dwa ostatnie bez opłat."],
+    },
+    "artykul-kwadrat": {
+        "kind": "article", "size": (1080, 1080),
+        "section": "NIERUCHOMOŚCI",
+        "head": ["Agent robił to", "w pięciu programach."],
+        "meta": "4 min czytania",
+        "photo": "po3.webp",
+        "caption": "Home staging: te same meble, inne światło i porządek.",
+        "body": ["AdresFlow łączy w jednym narzędziu home staging, rzuty 3D,",
+                 "wizualizacje działek, wycenę z aktów notarialnych i księgi",
+                 "wieczyste. Dwa ostatnie bez opłat."],
     },
 }
 
-KINDS = {"pairs": pairs_poster, "chat": chat_poster, "article": article_poster}
+KINDS = {"pairs": pairs_poster, "chat": chat_poster,
+         "chat-full": chat_full_poster, "article": article_poster}
 
 
 KIND_LABEL = {
     "pairs": "zestawienie przed/po",
     "chat": "zrzut rozmowy",
-    "article": "karta advertorialowa",
+    "chat-full": "zrzut rozmowy na cały kadr",
+    "article": "układ artykułu (mobile)",
 }
 # Skład AI kreacji. Zrzut rozmowy jest HTML-em — nie jest treścią AI, tak samo
 # jak ekrany produktu w spotach. Nie oznaczamy wszystkiego jak leci, bo
 # rozmycie granicy osłabia przekaz i utrudnia obronę rejestru.
-AI_KIND = {"pairs": True, "article": True, "chat": False}
+AI_KIND = {"pairs": True, "article": True, "chat": False, "chat-full": False}
 
 
 def write_readme(made):
@@ -364,9 +466,13 @@ def write_readme(made):
         "przekształconymi przez AI mają znak w kadrze; przy publikacji włącz "
         "dodatkowo przełącznik treści AI na platformie — tak samo jak przy "
         "spotach (`../OZNACZENIA-AI.md`).",
-        "- **`artykul.png` NIE jest artykułem prasowym** i nie ma nim być: bez "
-        "nazwy redakcji, bez daty, bez autora, z etykietą „MATERIAŁ WŁASNY”. "
-        "Gdy powstanie prawdziwa publikacja, jej zrzut zastąpi tę kreację.",
+        "- **`artykul.png` jest w uk\u0142adzie artyku\u0142u** \u2014 tak jak wygl\u0105da on na "
+        "telefonie \u2014 i to jest zamierzone: znak marki u g\u00f3ry zdradza\u0142by reklam\u0119, "
+        "zanim widz przeczyta pierwsze zdanie. Nie ma tam natomiast nazwy \u017cadnej "
+        "istniej\u0105cej redakcji, jej logo ani nazwiska dziennikarza \u2014 cudzy tytu\u0142 "
+        "na naszej grafice to podszycie si\u0119 pod jego mark\u0119, a wymy\u015blony autor to "
+        "wymy\u015blony cz\u0142owiek. Dopisek **MATERIA\u0141 PROMOCYJNY** u do\u0142u jest "
+        "obowi\u0105zkowy: reklama musi da\u0107 si\u0119 rozpozna\u0107 jako reklama.",
         "- **60 sekund** ma pokrycie w `data.ts` — Home Staging: "
         "\u201edo 10 zdj\u0119\u0107 w 60 sekund\u201d.",
         "- Pary przed/po to **prawdziwe wyniki AdresFlow**, nie generacje "
