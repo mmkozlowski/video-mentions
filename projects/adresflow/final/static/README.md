@@ -11,6 +11,7 @@ Generuje `../../tools/posters.py`. Zmiana copy nie kosztuje kredytów.
 | `wa-wycena-pion.png` | 1080×1920 | zrzut rozmowy na cały kadr | brak — kompozycja HTML |
 | `artykul-pion.png` | 1080×1920 | układ artykułu (mobile) | zdjęcia przekształcone przez AdresFlow |
 | `hs-pary-kwadrat.png` | 1080×1080 | zestawienie przed/po | zdjęcia przekształcone przez AdresFlow |
+| `pusty-pary.png` | 1080×1350 | zestawienie przed/po | zdjęcia przekształcone przez AdresFlow |
 | `dzialka-pary.png` | 1080×1080 | zestawienie przed/po | zdjęcia przekształcone przez AdresFlow |
 | `remont-pary.png` | 1080×1080 | zestawienie przed/po | zdjęcia przekształcone przez AdresFlow |
 | `wa-oferta-statyk.png` | 1080×1350 | zrzut rozmowy na cały kadr | brak — kompozycja HTML |

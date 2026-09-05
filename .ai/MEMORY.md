@@ -19,6 +19,7 @@ jednego klienta/produktu leżą w `projects/<nazwa>/ai/`, nie tutaj.
 - [Prośby o głośność tłumacz na decybele](memory/prosby-o-glosnosc-tlumacz-na-decybele.md) — „ścisz o 2 %" to −0,18 dB, czyli poniżej progu słyszalności; procent = kierunek, nie mnożnik; raportuj w dB
 - [Morf z pary zdjęć](memory/morf-z-pary-zdjec.md) — transformację przed/po rób jako `start_image` + `end_image` z PRAWDZIWEJ pary; `minimax_h3` 2K za 10 kr; poziomego wyniku nie przycinaj do 9:16
 - [Hook messengerowy](memory/hook-messenger.md) — rozmowa na telefonie daje ból i ruch w klatce zerowej naraz; czat od 200 px, dolny odstęp 190 px, wariant `-chat` jako ujęcie
+- [Dźwięk krótszy niż obraz](memory/dzwiek-krotszy-niz-obraz.md) — render obrazu i dźwięku w JEDNYM wywołaniu ffmpeg przy 26 wejściach obcina ścieżkę; `loudnorm` podnosi sample rate do 96 kHz; metadane kłamią, mierz zdekodowaną długość
 - [Nigdy nie rozciągaj kadru](memory/nigdy-nie-rozciagaj-kadru.md) — `scale=W:H` na innych proporcjach deformuje; blur-fill albo czysty crop
 
 ## Decyzje (ADR)

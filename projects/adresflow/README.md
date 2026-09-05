@@ -116,6 +116,22 @@ Kolejność ma znaczenie: `story.py` bierze ujęcia z `build/screens/`, więc
 Nowy spot zwykle **nie wymaga nowych generacji** — sprawdź najpierw
 `assets/shots/` i `assets/photos/`.
 
+## Dźwięk: dwie pułapki, które nie dają się zauważyć
+
+**Nie renderuj obrazu i dźwięku jednym wywołaniem ffmpeg.** Przy 26 wejściach
+(bazowe wideo, chrome, znak AI, ~21 warstw napisów, lektor, podkład) ffmpeg
+oddawał ścieżkę **21,3 s zamiast 27,44 s** — lektor kończył się sześć sekund
+przed obrazem. `compose()` robi to teraz w trzech krokach: obraz bez audio →
+dźwięk osobno → `-c copy` mux.
+
+**Po każdym `loudnorm` dawaj `aresample`.** Filtr podnosi sample rate (u nas
+44,1 → 96 kHz), a AAC 96 kHz część dekoderów odtwarza w złym tempie. Dotyczyło
+to wszystkich 27 spotów.
+
+**Metadane kłamią.** `ffprobe` czyta długość z kontenera i pokazywał poprawne
+27,44 s przy ścieżce, która dekodowała się do 21,3 s. `compose()` mierzy teraz
+zdekodowaną długość i przerywa build przy różnicy ponad 0,5 s.
+
 ## Zasady, które kosztowały kredyty
 
 - Kredyty idą **wyłącznie** na generacje (ujęcia, głos). Typografia, plansze,

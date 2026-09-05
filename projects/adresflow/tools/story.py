@@ -204,8 +204,13 @@ VO_TEXT = {
     # Wspólny mianownik: dowodem jest TRANSFORMACJA ZDJĘCIA, a nie opis funkcji.
     # Zdania są krótkie i kropkowane, bo lektor pauzuje na kropce pewniej niż
     # na przecinku — przecinek potrafi się nie rozdzielić i rozjeżdża napisy.
-    "meble":  "Nie dodaliśmy ani jednego mebla. Ta sama sofa. Ten sam stół. "
-              "Ta sama szafka. Zmieniło się tylko światło i porządek. Nie chodzi "
+    # Copy przepisane pod materiał v2 (2026-09-05). Stara wersja mówiła
+    # „zmieniło się TYLKO światło i porządek" — na starych zdjęciach to była
+    # prawda co do przecinka, na nowych już nie: gdzieniegdzie znika komoda
+    # albo zmienia się kolor tapicerki. „Zniknął bałagan i przyszło światło"
+    # opisuje to, co widać, i nie obiecuje więcej.
+    "meble":  "Nie dodaliśmy ani jednego mebla. Ta sama kanapa. Ten sam stół. "
+              "Ta sama kuchnia. Zniknął bałagan i przyszło światło. Nie chodzi "
               "o to, żeby stworzyć inne mieszkanie. Tylko o to, żeby pokazać je "
               "z najlepszej strony. Wgrywasz zdjęcia. Dostajesz je gotowe do "
               "ogłoszenia. Nie okłamujesz. Pokazujesz lepiej. Wejdź na Adres Flow. "
@@ -339,23 +344,23 @@ SHOTS = {
     # Wszystkie są POZIOME i przechodzą przez `frame916.py`, bo `build_video()`
     # przycina do 9:16 po środku — na zdjęciu wnętrza zostawiłoby to 31 %
     # szerokości i wycięło pół pokoju. Stąd `frame-*.mp4` w build/screens/.
-    "hs-salon":     "frame-hs1.mp4",
-    "hs-kuchnia":   "frame-hs2.mp4",
-    "hs-cegla":     "frame-hs3.mp4",
-    "hs-czwarty":   "frame-hs4.mp4",
-    "remont-pokoj": "frame-remont.mp4",
+    "hs-salon":     "frame-hs1-v2.mp4",
+    "hs-kuchnia":   "frame-hs2-v2.mp4",
+    "hs-cegla":     "frame-hs3-v2.mp4",
+    "hs-czwarty":   "frame-hs4-v2.mp4",
+    "remont-pokoj": "frame-remont1-v2.mp4",
     "dzialka-dom":  "frame-dzialka.mp4",
     "dzialka-dron": "frame-dron.mp4",
-    "rzut-3d":      "frame-rzut.mp4",
+    "rzut-3d":      "frame-rzut3d-1.mp4",
     # Plansze porównawcze — dwa nieruchome kadry jeden nad drugim.
     # To na nich widz sprawdza meble sztuka po sztuce, a nie na morfie.
-    "hs-salon-cmp":   "frame-hs1-split.mp4",
-    "hs-kuchnia-cmp": "frame-hs2-split.mp4",
+    "hs-salon-cmp":   "frame-hs1-v2-split.mp4",
+    "hs-kuchnia-cmp": "frame-hs2-v2-split.mp4",
     "remont-cmp":     "frame-remont-split.mp4",
     "dzialka-cmp":    "frame-dzialka-split.mp4",
     # Siatki zdjęć: wejście i wynik.
-    "gal-przed": "frame-galeria-przed.mp4",
-    "gal-po":    "frame-galeria-po.mp4",
+    "gal-przed": "frame-galeria-przed-v2.mp4",
+    "gal-po":    "frame-galeria-po-v2.mp4",
     # ── Materiał v2 (2026-09-05) ──────────────────────────────────────────
     # Nowe pary od właściciela: 4000x2252 zamiast 1600x900 i mocniejsza
     # transformacja. Stare klucze zostają, bo zbudowano na nich spoty 15–21.
@@ -531,10 +536,10 @@ STORIES = {
      "end": ("AdresFlow", "Home staging z Twojego zdjęcia", "Odbierz 15 kredytów"),
      "script": [
         {"lines": ["Nie dodaliśmy", "ani jednego mebla."],   "accent": 1, "shot": "hs-salon"},
-        {"lines": ["Ta sama sofa."],                         "accent": 0, "shot": "hs-salon-cmp"},
+        {"lines": ["Ta sama kanapa."],                       "accent": 0, "shot": "hs-salon-cmp"},
         {"lines": ["Ten sam stół."],                         "accent": 0, "shot": "hs-salon-cmp"},
-        {"lines": ["Ta sama szafka."],                       "accent": 0, "shot": "hs-salon-cmp"},
-        {"lines": ["Zmieniło się", "światło i porządek."],   "accent": 1, "shot": "hs-kuchnia"},
+        {"lines": ["Ta sama kuchnia."],                      "accent": 0, "shot": "hs-salon-cmp"},
+        {"lines": ["Zniknął bałagan,", "przyszło światło."], "accent": 1, "shot": "hs-kuchnia"},
         {"lines": ["Nie chodzi o to,", "żeby zrobić inne."], "accent": 0, "shot": "hs-cegla"},
         {"lines": ["Tylko żeby pokazać", "to z najlepszej strony."], "accent": 1, "shot": "hs-cegla"},
         {"lines": ["Wgrywasz zdjęcia."],                     "accent": 0, "shot": "gal-przed"},
@@ -635,10 +640,10 @@ STORIES = {
      "script": [
         {"lines": ["Dlaczego po tym ogłoszeniu", "nikt nie dzwoni?"], "accent": 1, "shot": "hs-salon"},
         {"lines": ["Nie dodaliśmy", "ani jednego mebla."],   "accent": 1, "shot": "hs-salon"},
-        {"lines": ["Ta sama sofa."],                         "accent": 0, "shot": "hs-salon-cmp"},
+        {"lines": ["Ta sama kanapa."],                       "accent": 0, "shot": "hs-salon-cmp"},
         {"lines": ["Ten sam stół."],                         "accent": 0, "shot": "hs-salon-cmp"},
-        {"lines": ["Ta sama szafka."],                       "accent": 0, "shot": "hs-salon-cmp"},
-        {"lines": ["Zmieniło się", "światło i porządek."],   "accent": 1, "shot": "hs-kuchnia"},
+        {"lines": ["Ta sama kuchnia."],                      "accent": 0, "shot": "hs-salon-cmp"},
+        {"lines": ["Zniknął bałagan,", "przyszło światło."], "accent": 1, "shot": "hs-kuchnia"},
         {"lines": ["Nie chodzi o to,", "żeby zrobić inne."], "accent": 0, "shot": "hs-cegla"},
         {"lines": ["Tylko żeby pokazać", "to z najlepszej strony."], "accent": 1, "shot": "hs-cegla"},
         {"lines": ["Wgrywasz zdjęcia."],                     "accent": 0, "shot": "gal-przed"},
@@ -1015,10 +1020,18 @@ def build_video(tl, total, key):
 
 
 def build_audio(vo_path, total, key):
-    """Lektor jest JEDNYM plikiem — dokładamy tylko ciszę pod endcard."""
+    """Lektor jest JEDNYM plikiem — dokładamy tylko ciszę pod endcard.
+
+    `loudnorm` PODNOSI SAMPLE RATE — filtr pracuje wewnętrznie w wyższej
+    częstotliwości i taką oddaje na wyjściu (u nas 96 kHz z materiału 44,1 kHz).
+    Dokumentacja ffmpeg każe dawać po nim `aresample`; bez tego kontener dostaje
+    AAC 96 kHz, a część dekoderów odtwarza go w złym tempie: ścieżka kończy się
+    o kilka sekund za wcześnie i dźwięk rozjeżdża się z obrazem. Metadane pliku
+    wyglądają przy tym POPRAWNIE, więc `ffprobe` niczego nie zgłasza.
+    """
     out = f"{TMP}/{key}-voice.m4a"
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", vo_path,
-                    "-af", f"loudnorm=I=-16:TP=-1.5:LRA=11,apad,atrim=0:{total:.3f}",
+                    "-af", f"loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000,apad,atrim=0:{total:.3f}",
                     "-c:a", "aac", "-b:a", "192k", out], check=True)
     return out
 
@@ -1068,35 +1081,81 @@ def compose(tl, meta, base, audio, total, key, music=None):
     fc = "".join(f).rstrip(";")
     final = os.path.join(BUILD, f"adresflow-{key}.mp4")
 
-    cmd = ["ffmpeg", "-y", "-v", "error", *inputs, "-i", audio]
-    a_idx = idx
-    if music and os.path.exists(music):
-        cmd += ["-i", music]
-        m_idx = a_idx + 1
-        # ducking: podkład ścisza się pod lektorem (sidechaincompress)
-        off = music_offset(music, total + 0.6)
-        fc += (f";[{m_idx}:a]atrim={off:.2f},asetpts=PTS-STARTPTS,"
-               f"aloop=loop=-1:size=2e9,atrim=0:{total + 0.6:.3f},"
-               f"volume={MUS_VOL},afade=t=in:st=0:d=0.35,"
-               f"afade=t=out:st={total - 0.6:.3f}:d=1.0[mus];"
-               f"[{a_idx}:a]asplit[vo1][vosc];"
-               f"[mus][vosc]sidechaincompress=threshold={MUS_THRESH}:ratio={MUS_RATIO}:"
-               f"attack=8:release=260[duck];"
-               f"[vo1][duck]amix=inputs=2:duration=first:normalize=0,"
-               f"loudnorm=I=-14:TP=-1.5:LRA=11[aout]")
-        cmd += ["-filter_complex", fc, "-map", f"[{chain}]", "-map", "[aout]"]
-    else:
-        cmd += ["-filter_complex", fc, "-map", f"[{chain}]", "-map", f"{a_idx}:a"]
-
+    # ── OBRAZ ─────────────────────────────────────────────────────────────
+    # Ścieżka dźwiękowa powstaje ODDZIELNIE (niżej), a nie w tym samym
+    # wywołaniu. Powód jest zmierzony, nie estetyczny: przy 24 wejściach
+    # `-loop 1` obok dwóch wejść audio ffmpeg oddawał ścieżkę KRÓTSZĄ od
+    # zadanej — plik raportował 27,44 s, a dekodował się do 21,3 s, czyli
+    # lektor kończył się o sześć sekund przed obrazem. Ten sam łańcuch filtrów
+    # uruchomiony na samych dwóch wejściach audio daje poprawne 27,4 s.
+    # Metadane pliku wyglądały przy tym prawidłowo, więc ani `ffprobe`, ani
+    # bramka niczego nie zgłaszały — wychodziło dopiero przy odsłuchu.
+    #
     # CFR wymuszony jawnie. Bez tego wyjście wychodzi VFR: przy kilkunastu
     # wejściach `-loop 1` (chrome + linie napisów) ffmpeg dobiera klatkaż tak,
     # że obraz robi się dłuższy od lektora — napisy, wypalone na sztywnych
     # czasach, rozjeżdżają się ze słowami, a endcard puchnie z 3,2 s do kilku.
-    cmd += ["-r", "30", "-fps_mode", "cfr", "-t", f"{total:.3f}",
-            "-c:v", "libx264", "-crf", "18", "-preset", "medium", "-pix_fmt", "yuv420p",
-            "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", final]
-    subprocess.run(cmd, check=True)
+    silent = os.path.join(TMP, f"{key}-silent.mp4")
+    subprocess.run(["ffmpeg", "-y", "-v", "error", *inputs,
+                    "-filter_complex", fc, "-map", f"[{chain}]", "-an",
+                    "-r", "30", "-fps_mode", "cfr", "-t", f"{total:.3f}",
+                    "-c:v", "libx264", "-crf", "18", "-preset", "medium",
+                    "-pix_fmt", "yuv420p", silent], check=True)
+
+    # ── DŹWIĘK ────────────────────────────────────────────────────────────
+    mixed = os.path.join(TMP, f"{key}-mix.m4a")
+    if music and os.path.exists(music):
+        off = music_offset(music, total + 0.6)
+        afc = (f"[1:a]atrim={off:.2f},asetpts=PTS-STARTPTS,"
+               f"aloop=loop=-1:size=2e9,atrim=0:{total + 0.6:.3f},"
+               f"volume={MUS_VOL},afade=t=in:st=0:d=0.35,"
+               f"afade=t=out:st={total - 0.6:.3f}:d=1.0[mus];"
+               f"[0:a]asplit[vo1][vosc];"
+               f"[mus][vosc]sidechaincompress=threshold={MUS_THRESH}:ratio={MUS_RATIO}:"
+               f"attack=8:release=260[duck];"
+               f"[vo1][duck]amix=inputs=2:duration=first:normalize=0,"
+               f"loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[aout]")
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", audio, "-i", music,
+                        "-filter_complex", afc, "-map", "[aout]",
+                        "-t", f"{total:.3f}", "-c:a", "aac", "-b:a", "192k",
+                        "-ar", "48000", mixed], check=True)
+    else:
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", audio,
+                        "-af", "aresample=48000", "-t", f"{total:.3f}",
+                        "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
+                        mixed], check=True)
+
+    # ── ZŁOŻENIE ──────────────────────────────────────────────────────────
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", silent, "-i", mixed,
+                    "-map", "0:v", "-map", "1:a", "-c", "copy",
+                    "-movflags", "+faststart", final], check=True)
+
+    # Kontrola po fakcie: metadane potrafią kłamać, więc porównujemy DŁUGOŚĆ
+    # ZDEKODOWANEJ ścieżki z długością obrazu. To jedyny sposób, w jaki ten
+    # błąd dawał się zauważyć bez odsłuchu.
+    got = _decoded_audio_len(final)
+    if abs(got - total) > 0.5:
+        raise SystemExit(
+            f"{key}: ścieżka dźwiękowa ma {got:.2f} s zamiast {total:.2f} s "
+            f"— obraz i dźwięk się rozjadą. Nie kopiuję do final/.")
     return final
+
+
+def _decoded_audio_len(path):
+    """Ile REALNIE trwa dźwięk po zdekodowaniu.
+
+    `ffprobe` czyta długość z metadanych kontenera, a te potrafią być
+    poprawne przy uszkodzonej ścieżce. Jedyna wiarygodna miara to
+    przepuszczenie audio przez dekoder i policzenie tego, co wyszło.
+    """
+    out = subprocess.run(
+        ["ffmpeg", "-v", "error", "-i", path, "-vn", "-f", "null", "-",
+         "-stats_period", "1000"], capture_output=True, text=True)
+    del out
+    wav = os.path.join(TMP, "declen.wav")
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", path, "-vn",
+                    "-ar", "16000", "-ac", "1", wav], check=True)
+    return dur(wav)
 
 
 def brand_pop(st, base, d=0.30):

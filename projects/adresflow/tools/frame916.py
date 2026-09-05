@@ -139,6 +139,13 @@ PLAN = {
     # najmniej dwóch mieszkań, więc copy mówi „wgrywasz zdjęcia", a nie
     # „zdjęcia całego mieszkania" — brakujący pakiet 10 par z jednego lokalu
     # jest wypisany w README jako materiał do dosłania.
+    # Siatki na materiale v2 (2026-09-05).
+    "galeria-przed-v2": {"mode": "grid", "dur": 3.6, "cols": 2, "dir": "photos-v2",
+                         "photos": ["HomeStaging 1a.jpg", "HomeStaging 2a.jpg",
+                                    "HomeStaging 3a.jpg", "HomeStaging 4a.jpg"]},
+    "galeria-po-v2":    {"mode": "grid", "dur": 3.6, "cols": 2, "dir": "photos-v2",
+                         "photos": ["HomeStaging 1b.png", "HomeStaging 2b.png",
+                                    "HomeStaging 3b.png", "HomeStaging 4b.jpg"]},
     "galeria-przed": {"mode": "grid", "dur": 3.6, "cols": 2,
                       "photos": ["przed1.webp", "przed2.webp",
                                  "przed3.webp", "przed-CZxYyuvD.webp"]},
@@ -318,7 +325,8 @@ def grid(key, cfg):
     """
     d = cfg.get("dur", 4.2)
     cols = cfg.get("cols", 2)
-    photos = [os.path.join(PHOTOS, p) for p in cfg["photos"]]
+    base = os.path.join(ROOT, "assets", cfg.get("dir", "photos"))
+    photos = [os.path.join(base, p) for p in cfg["photos"]]
     n = len(photos)
     rows = (n + cols - 1) // cols
 

@@ -152,9 +152,10 @@ def pairs_poster(key, cfg):
     ch = max(200, min(ch, int(cw * 1.25)))
     for i, (a, b) in enumerate(cfg["pairs"]):
         ry = top + i * (ch + 24)
-        img.alpha_composite(rounded(fit_cover(os.path.join(PHOTOS, a), cw, ch)),
+        base = os.path.join(ROOT, "assets", cfg.get("dir", "photos"))
+        img.alpha_composite(rounded(fit_cover(os.path.join(base, a), cw, ch)),
                             (MARGIN, ry))
-        img.alpha_composite(rounded(fit_cover(os.path.join(PHOTOS, b), cw, ch)),
+        img.alpha_composite(rounded(fit_cover(os.path.join(base, b), cw, ch)),
                             (MARGIN + cw + 28, ry))
 
     footer(d, img, W, H, cfg["cta"])
@@ -326,7 +327,8 @@ def article_poster(key, cfg):
     body_lines = wrap(d, " ".join(cfg["body"]), f_body, cw)
     body_h = len(body_lines) * 46 + 30
     ch = max(240, H - MARGIN - 92 - safe_bottom(H) - body_h - y - 28)
-    img.alpha_composite(rounded(fit_cover(os.path.join(PHOTOS, cfg["photo"]), cw, ch), 10),
+    img.alpha_composite(rounded(fit_cover(
+        os.path.join(ROOT, "assets", cfg.get("dir", "photos"), cfg["photo"]), cw, ch), 10),
                         (MARGIN, y))
     f_cap = brand.font("Poppins-Medium.ttf", 22)
     y += ch + 10
@@ -378,24 +380,25 @@ POSTERS = {
     # Wzorzec „how it started / 40 seconds later" — układ sprawdzony w tej
     # kategorii. „60 sekund" to nie chwyt: `data.ts` opisuje Home Staging jako
     # „do 10 zdjęć w 60 sekund".
+    # Materiał v2 (2026-09-05): 4000x2252 zamiast 1600x900.
     "hs-pary": {
-        "kind": "pairs",
+        "kind": "pairs", "dir": "photos-v2",
         "left": "TAK BYŁO", "right": "60 SEKUND PÓŹNIEJ",
-        "pairs": [("przed1.webp", "po1.webp"),
-                  ("przed2.webp", "po2.webp"),
-                  ("przed3.webp", "po3.webp")],
+        "pairs": [("HomeStaging 1a.jpg", "HomeStaging 1b.png"),
+                  ("HomeStaging 2a.jpg", "HomeStaging 2b.png"),
+                  ("HomeStaging 3a.jpg", "HomeStaging 3b.png")],
         "cta": "Home staging z Twojego zdjęcia · 15 kredytów na start",
     },
     # ── Kadr 9:16 — Stories, Reels, cały ekran telefonu ──────────────────
     # Najwyższy kadr, jaki daje telefon: mieści o wiersz więcej par i pełny
     # akapit tekstu. Dół ma zapas 230 px pod interfejs aplikacji.
     "hs-pary-pion": {
-        "kind": "pairs", "size": (1080, 1920),
+        "kind": "pairs", "size": (1080, 1920), "dir": "photos-v2",
         "left": "TAK BYŁO", "right": "60 SEKUND PÓŹNIEJ",
-        "pairs": [("przed1.webp", "po1.webp"),
-                  ("przed2.webp", "po2.webp"),
-                  ("przed3.webp", "po3.webp"),
-                  ("przed-CZxYyuvD.webp", "po-CF8Pn4Vn.webp")],
+        "pairs": [("HomeStaging 1a.jpg", "HomeStaging 1b.png"),
+                  ("HomeStaging 2a.jpg", "HomeStaging 2b.png"),
+                  ("HomeStaging 3a.jpg", "HomeStaging 3b.png"),
+                  ("HomeStaging 4a.jpg", "HomeStaging 4b.jpg")],
         "cta": "Home staging z Twojego zdjęcia · 15 kredytów na start",
     },
     # Nagłówki NEUTRALNE, bo wiersze pokazują dwa RÓŻNE narzędzia: zabudowę
@@ -426,7 +429,7 @@ POSTERS = {
         "section": "NIERUCHOMOŚCI",
         "head": ["Agent robił to", "w pięciu programach.", "Teraz robi w jednym."],
         "meta": "4 min czytania",
-        "photo": "po1.webp",
+        "photo": "HomeStaging 1b.png", "dir": "photos-v2",
         "caption": "Zdjęcie po home stagingu — meble te same, zmieniło się światło i porządek.",
         "body": ["Zdjęcia z telefonu, rzut na kartce, granice działki obrysowane",
                  "w edytorze grafiki — przez lata standard w pracy agenta.",
@@ -439,11 +442,22 @@ POSTERS = {
                  "razem z księgą wieczystą jest dostępna bez opłat."],
     },
     "hs-pary-kwadrat": {
-        "kind": "pairs", "size": (1080, 1080),
+        "kind": "pairs", "size": (1080, 1080), "dir": "photos-v2",
         "left": "TAK BYŁO", "right": "60 SEKUND PÓŹNIEJ",
-        "pairs": [("przed1.webp", "po1.webp"),
-                  ("przed-CZxYyuvD.webp", "po-CF8Pn4Vn.webp")],
+        "pairs": [("HomeStaging 1a.jpg", "HomeStaging 1b.png"),
+                  ("HomeStaging 4a.jpg", "HomeStaging 4b.jpg")],
         "cta": "Home staging z Twojego zdjęcia · 15 kredytów na start",
+    },
+    # Nowa kreacja na v2: ten sam kadr w stanie PUSTYM i URZĄDZONYM.
+    # Możliwa dopiero teraz, bo „Pusty Pokój" przyszedł z produkcji jako te
+    # same ujęcia co home staging.
+    "pusty-pary": {
+        "kind": "pairs", "size": (1080, 1350), "dir": "photos-v2",
+        "left": "PUSTY POKÓJ", "right": "PO ARANŻACJI",
+        "pairs": [("PustyPokoj 1b.png", "HomeStaging 1b.png"),
+                  ("PustyPokoj 2b.png", "HomeStaging 2b.png"),
+                  ("PustyPokoj 3b.png", "HomeStaging 3b.png")],
+        "cta": "Pusty pokój i home staging · 15 kredytów na start",
     },
     "dzialka-pary": {
         "kind": "pairs", "size": (1080, 1080), "ratio": 0.66,
@@ -472,7 +486,7 @@ POSTERS = {
         "section": "NIERUCHOMOŚCI",
         "head": ["Agent robił to", "w pięciu programach.", "Teraz robi w jednym."],
         "meta": "4 min czytania",
-        "photo": "po1.webp",
+        "photo": "HomeStaging 1b.png", "dir": "photos-v2",
         "caption": "Zdjęcie po home stagingu — meble te same, zmieniło się światło i porządek.",
         "body": ["Zdjęcia z telefonu, rzut na kartce, granice działki obrysowane",
                  "w edytorze grafiki — przez lata standard w pracy agenta. AdresFlow",
@@ -486,7 +500,7 @@ POSTERS = {
         "section": "NIERUCHOMOŚCI",
         "head": ["Agent robił to", "w pięciu programach."],
         "meta": "4 min czytania",
-        "photo": "po3.webp",
+        "photo": "HomeStaging 3b.png", "dir": "photos-v2",
         "caption": "Home staging: te same meble, inne światło i porządek.",
         "body": ["AdresFlow łączy w jednym narzędziu home staging, rzuty 3D,",
                  "wizualizacje działek, wycenę z aktów notarialnych i księgi",

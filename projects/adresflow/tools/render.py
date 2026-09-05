@@ -60,7 +60,7 @@ def _music_mix(music, total, vo_idx, mus_idx):
             f"[mus][vosc]sidechaincompress=threshold={story.MUS_THRESH}:"
             f"ratio={story.MUS_RATIO}:attack=8:release=260[duck];"
             f"[vo1][duck]amix=inputs=2:duration=first:normalize=0,"
-            f"loudnorm=I=-14:TP=-1.5:LRA=11[aout]")
+            f"loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[aout]")
 
 
 def probe_dur(path):
@@ -219,11 +219,16 @@ def build(ver):
     if has_vo:
         cmd += ["-i", vo]
         total = dur + end_d - 0.45
+        # `tpad` przedłuża OSTATNIĄ KLATKĘ, a `-t total` (niżej) przycina wyjście
+        # do długości ścieżki. Bez tego `xfade` kończył obraz wcześniej niż
+        # lektora: w spocie 06 obraz miał 10,80 s przy dźwięku 12,24 s, więc
+        # przez ostatnie 1,4 s leciało samo CTA nad pustym kadrem. Metadane
+        # kontenera pokazywały przy tym 12,24 s, więc nic tego nie zgłaszało.
         fc = (f"[0:v][1:v]xfade=transition=fade:duration=0.45:offset={dur - 0.45:.3f},"
-              f"format=yuv420p[v];"
+              f"tpad=stop_mode=clone:stop_duration=3,format=yuv420p[v];"
               f"[2:a]adelay=200|200,afade=t=in:st=0:d=0.25,"
               f"afade=t=out:st={vo_d - 0.25:.3f}:d=0.25,"
-              f"loudnorm=I=-16:TP=-1.5:LRA=11,apad,atrim=0:{total:.3f}[a]")
+              f"loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000,apad,atrim=0:{total:.3f}[a]")
         music = MUSIC
         if os.path.exists(music):
             cmd += ["-i", music]
@@ -237,8 +242,10 @@ def build(ver):
         cmd += ["-filter_complex",
                 f"[0:v][1:v]xfade=transition=fade:duration=0.45:offset={dur - 0.45:.3f},"
                 f"format=yuv420p[v]", "-map", "[v]"]
-    cmd += ["-c:v", "libx264", "-crf", "18", "-preset", "medium",
-            "-movflags", "+faststart", final]
+    cmd += ["-c:v", "libx264", "-crf", "18", "-preset", "medium"]
+    if has_vo:
+        cmd += ["-t", f"{total:.3f}"]
+    cmd += ["-movflags", "+faststart", final]
     subprocess.run(cmd, check=True)
     os.remove(body); os.remove(endm)
     d = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
