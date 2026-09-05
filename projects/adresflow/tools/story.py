@@ -276,6 +276,19 @@ VO_TEXT = {
                      "zdjęcia do Adres Flow. Home staging w minutę. Rzut trzy de "
                      "z kartki. Gotowe zanim odpiszesz na wiadomość. Wejdź na "
                      "Adres Flow. Piętnaście kredytów za darmo.",
+    # Dwa filmy zbudowane na materiale v2 (2026-09-05).
+    # „znikanie" gra tym, że pusty pokój i home staging to TEN SAM kadr —
+    # trzy stany jednego zdjęcia, więc przejście jest prawdziwe, a nie
+    # zestawione z dwóch różnych mieszkań.
+    "znikanie": "Patrz, co dzieje się z tym pokojem. Meble znikają jedne po "
+                "drugich. Zostają same ściany. A teraz uwaga. Wracają. Tylko "
+                "zupełnie inne. To samo zdjęcie i dwa narzędzia. Pusty pokój "
+                "pokazuje metraż. Home staging pokazuje potencjał. Wejdź na "
+                "Adres Flow. Piętnaście kredytów za darmo.",
+    "rozdzka": "Dotknij zdjęcia. I to wszystko. Bałagan znika. Światło się "
+               "poprawia. Mieszkanie wygląda tak, jak powinno. Bez fotografa. "
+               "Bez grafika. Bez czekania trzech dni. Wejdź na Adres Flow. "
+               "Piętnaście kredytów za darmo.",
     "canva": "Obrys działki na zdjęciu. Tabliczka z adresem i ceną. Kiedyś "
              "robiłeś to w programie graficznym. Kilka godzin, żeby wyglądało "
              "znośnie. I trzeba było być grafikiem. Teraz trzy kliknięcia. "
@@ -343,6 +356,33 @@ SHOTS = {
     # Siatki zdjęć: wejście i wynik.
     "gal-przed": "frame-galeria-przed.mp4",
     "gal-po":    "frame-galeria-po.mp4",
+    # ── Materiał v2 (2026-09-05) ──────────────────────────────────────────
+    # Nowe pary od właściciela: 4000x2252 zamiast 1600x900 i mocniejsza
+    # transformacja. Stare klucze zostają, bo zbudowano na nich spoty 15–21.
+    "hs1-v2": "frame-hs1-v2.mp4",
+    "hs2-v2": "frame-hs2-v2.mp4",
+    "hs3-v2": "frame-hs3-v2.mp4",
+    "hs4-v2": "frame-hs4-v2.mp4",
+    "hs1-v2-cmp": "frame-hs1-v2-split.mp4",
+    "hs2-v2-cmp": "frame-hs2-v2-split.mp4",
+    "remont1-v2": "frame-remont1-v2.mp4",
+    "remont2-v2": "frame-remont2-v2.mp4",
+    # Łańcuch trzech stanów JEDNEGO kadru: zagracone → puste → urządzone.
+    "znika1":  "frame-znika1.mp4",
+    "stawia1": "frame-stawia1.mp4",
+    "znika2":  "frame-znika2.mp4",
+    "stawia2": "frame-stawia2.mp4",
+    "pusty-cmp": "frame-pusty1-split.mp4",
+    # Rendery 3D rzutów — prawdziwy wynik produktu, orbita kamery.
+    "rzut3d-1": "frame-rzut3d-1.mp4",
+    "rzut3d-2": "frame-rzut3d-2.mp4",
+    "rzut3d-3": "frame-rzut3d-3.mp4",
+    # Odsłonięcia różdżką — liczone lokalnie z pary zdjęć, 0 kredytów.
+    "wand-hs1":    "frame-wand-hs1.mp4",
+    "wand-hs2":    "frame-wand-hs2.mp4",
+    "wand-remont": "frame-wand-remont.mp4",
+    "wand-pusty":  "frame-wand-pusty.mp4",
+
     # Nowe ujęcia aktorskie.
     "laptop": "raw-laptop-zamyka.mp4",   # agent zamyka laptopa i patrzy w kamerę
     "noc":    "raw-agent-noc.mp4",       # agent nocą przy monitorze, stos wydruków
@@ -710,6 +750,47 @@ STORIES = {
         {"lines": ["Gotowe, zanim", "odpiszesz."],           "accent": 1, "shot": "laptop"},
         {"lines": ["Wejdź na AdresFlow."],                   "accent": 0, "shot": "laptop"},
         {"lines": ["15 kredytów", "za darmo."],              "accent": 0, "shot": "laptop"},
+    ]},
+
+    # ── Materiał v2: meble znikają i wracają ─────────────────────────────
+    # Cała siła tego spotu polega na tym, że to JEDEN kadr w trzech stanach.
+    # Pusty pokój i home staging przyszły z produkcji jako to samo ujęcie,
+    # więc widz nie ogląda dwóch różnych mieszkań podanych obok siebie.
+    "znikanie": {
+     "eyebrow": "PUSTY POKÓJ + HOME STAGING",
+     "end": ("AdresFlow", "Jedno zdjęcie, dwa narzędzia", "Odbierz 15 kredytów"),
+     "script": [
+        {"lines": ["Patrz, co dzieje się", "z tym pokojem."],  "accent": 1, "shot": "znika1"},
+        {"lines": ["Meble znikają", "jedne po drugich."],      "accent": 1, "shot": "znika1"},
+        {"lines": ["Zostają same ściany."],                    "accent": 1, "shot": "pusty-cmp"},
+        {"lines": ["A teraz uwaga."],                          "accent": 0, "shot": "stawia1"},
+        {"lines": ["Wracają."],                                "accent": 1, "shot": "stawia1"},
+        {"lines": ["Tylko zupełnie inne."],                    "accent": 1, "shot": "stawia1"},
+        {"lines": ["To samo zdjęcie.", "Dwa narzędzia."],      "accent": 1, "shot": "hs1-v2-cmp"},
+        {"lines": ["Pusty pokój", "pokazuje metraż."],         "accent": 1, "shot": "znika2"},
+        {"lines": ["Home staging", "pokazuje potencjał."],     "accent": 1, "shot": "stawia2"},
+        {"lines": ["Wejdź na AdresFlow."],                     "accent": 0, "shot": "hs2-v2"},
+        {"lines": ["15 kredytów", "za darmo."],                "accent": 0, "shot": "hs2-v2"},
+    ]},
+
+    # ── Materiał v2: różdżka ─────────────────────────────────────────────
+    # Odsłonięcie liczone lokalnie (`tools/wand.py`), nie modelem. Przekaz
+    # jest inny niż w „znikaniu": tam widać PROCES, tu SPRAWCZOŚĆ — jedno
+    # dotknięcie i zmiana rozchodzi się falą.
+    "rozdzka": {
+     "eyebrow": "HOME STAGING AI",
+     "end": ("AdresFlow", "Jedno dotknięcie zdjęcia", "Odbierz 15 kredytów"),
+     "script": [
+        {"lines": ["Dotknij zdjęcia."],                        "accent": 1, "shot": "wand-hs1"},
+        {"lines": ["I to wszystko."],                          "accent": 1, "shot": "wand-hs1"},
+        {"lines": ["Bałagan znika."],                          "accent": 1, "shot": "wand-hs2"},
+        {"lines": ["Światło się poprawia."],                   "accent": 1, "shot": "wand-hs2"},
+        {"lines": ["Mieszkanie wygląda tak,", "jak powinno."], "accent": 1, "shot": "wand-remont"},
+        {"lines": ["Bez fotografa."],                          "accent": 0, "shot": "noc"},
+        {"lines": ["Bez grafika."],                            "accent": 0, "shot": "wydruki"},
+        {"lines": ["Bez czekania", "trzech dni."],             "accent": 1, "shot": "laptop"},
+        {"lines": ["Wejdź na AdresFlow."],                     "accent": 0, "shot": "laptop"},
+        {"lines": ["15 kredytów", "za darmo."],                "accent": 0, "shot": "laptop"},
     ]},
 
     # Nowy kąt: „odłóż edytory grafiki, rób to z jednego miejsca".

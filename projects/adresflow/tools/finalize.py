@@ -59,6 +59,11 @@ AI_MAP = {
     "19b-rozmowa-klient-czeka.mp4":      ["ujecia", "lektor", "zdjecia"],
     "20-zamiast-programu-graficznego.mp4": ["ujecia", "lektor", "zdjecia"],
     "21-powiadomienie.mp4":              ["ujecia", "lektor", "zdjecia"],
+    # Materiał v2. „23-rozdzka" ma odsłonięcie liczone LOKALNIE z pary zdjęć,
+    # więc nie ma tam generowanego ujęcia — AI siedzi wyłącznie w samych
+    # zdjęciach wynikowych AdresFlow i w lektorze.
+    "22-meble-znikaja.mp4":              ["ujecia", "lektor", "zdjecia"],
+    "23-rozdzka.mp4":                    ["lektor", "zdjecia", "ujecia"],
 }
 
 DISCLOSURE = ("Materiał zawiera treści wygenerowane przez sztuczną inteligencję "
@@ -169,6 +174,15 @@ SPOTS = [
      "Otwarcie banerem powiadomienia na wygaszonym ekranie → rozmowa się "
      "otwiera → koszt czekania → transformacje",
      "Zimny ruch; najbardziej „własny ekran” hook w bibliotece"),
+    # ── Materiał v2 (2026-09-05) ─────────────────────────────────────────
+    ("adresflow-znikanie.mp4", "22-meble-znikaja.mp4", "Pusty pokój + Home Staging",
+     "Meble znikają jedne po drugich → zostają same ściany → wracają "
+     "urządzone. Trzy stany JEDNEGO kadru, nie trzy różne mieszkania",
+     "Najmocniejszy efekt w bibliotece; pokazuje dwa narzędzia w jednym łuku"),
+    ("adresflow-rozdzka.mp4", "23-rozdzka.mp4", "Home Staging",
+     "Dotknięcie zdjęcia → zmiana rozchodzi się falą ze świecącym czołem "
+     "→ mieszkanie gotowe. Efekt liczony lokalnie, bez generacji",
+     "Krótki, dynamiczny; pokazuje SPRAWCZOŚĆ zamiast procesu"),
 ]
 
 

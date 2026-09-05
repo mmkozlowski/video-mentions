@@ -146,7 +146,9 @@ def band_bottom(shot_name):
     cfg = frame916.PLAN.get(key)
     if not cfg:
         return None
-    src = os.path.join(frame916.SHOTS, cfg["src"]) if "src" in cfg else None
+    # `src_path` zna oba katalogi źródeł (assets/shots i build/wand); sklejanie
+    # ścieżki ręcznie działało, dopóki wszystkie ujęcia leżały w jednym miejscu.
+    src = frame916.src_path(cfg["src"]) if "src" in cfg else None
     if cfg["mode"] == "hero":
         _, y, _, bh = frame916.hero_band(src)
         return y + bh

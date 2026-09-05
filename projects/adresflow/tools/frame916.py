@@ -84,7 +84,47 @@ PLAN = {
     # (`.ai/memory/copy-i-hook.md`), a plansza porównawcza jest nieruchoma.
     "dron":    {"src": "raw-dron-wznos.mp4",    "mode": "hero"},
 
+    # ── Materiał v2 (2026-09-05) ─────────────────────────────────────────
+    # Nowe pary dostarczone przez właściciela: 4000x2252 zamiast 1600x900
+    # i wyraźnie mocniejsza transformacja. Stare `hs1..hs4` zostają w PLAN,
+    # bo zbudowano na nich spoty, które jeszcze mogą wrócić do porównania.
+    "hs1-v2":     {"src": "raw-v2-hs1.mp4",     "mode": "hero"},
+    "hs2-v2":     {"src": "raw-v2-hs2.mp4",     "mode": "hero"},
+    "hs3-v2":     {"src": "raw-v2-hs3.mp4",     "mode": "hero"},
+    "hs4-v2":     {"src": "raw-v2-hs4.mp4",     "mode": "hero"},
+    "remont1-v2": {"src": "raw-v2-remont1.mp4", "mode": "hero"},
+    "remont2-v2": {"src": "raw-v2-remont2.mp4", "mode": "hero"},
+
+    # Łańcuch „wszystko znika → wszystko wraca". Trzy stany JEDNEGO kadru:
+    # zagracone → puste → urządzone. Pusty pokój i home staging przyszły
+    # z produkcji jako ten sam kadr, więc przejście jest prawdziwe, a nie
+    # zestawione z dwóch różnych mieszkań.
+    "znika1":  {"src": "raw-v2-znika1.mp4",  "mode": "hero"},
+    "stawia1": {"src": "raw-v2-stawia1.mp4", "mode": "hero"},
+    "znika2":  {"src": "raw-v2-znika2.mp4",  "mode": "hero"},
+    "stawia2": {"src": "raw-v2-stawia2.mp4", "mode": "hero"},
+
+    # Rendery 3D rzutów — PRAWDZIWY wynik produktu, orbita kamery wokół
+    # modelu. Lepsze niż cokolwiek, co dało się wygenerować z pojedynczej
+    # klatki, więc zastępują morf `rzut`.
+    "rzut3d-1": {"src": "raw-rzut3d-render1.mp4", "mode": "hero"},
+    "rzut3d-2": {"src": "raw-rzut3d-render2.mp4", "mode": "hero"},
+    "rzut3d-3": {"src": "raw-rzut3d-render3.mp4", "mode": "hero"},
+
+    # Odsłonięcia różdżką (`tools/wand.py`, 0 kredytów). Źródło leży w
+    # build/wand/, nie w assets/shots/ — to materiał ODTWARZALNY z pary zdjęć.
+    "wand-hs1":    {"src": "wand-hs1-wand.mp4",    "mode": "hero"},
+    "wand-hs2":    {"src": "wand-hs2-wand.mp4",    "mode": "hero"},
+    "wand-hs3":    {"src": "wand-hs3-wand.mp4",    "mode": "hero"},
+    "wand-hs4":    {"src": "wand-hs4-wand.mp4",    "mode": "hero"},
+    "wand-remont": {"src": "wand-remont-wand.mp4", "mode": "hero"},
+    "wand-pusty":  {"src": "wand-pusty-wand.mp4",  "mode": "hero"},
+
     # Plansze porównawcze — z pierwszej i ostatniej klatki tego samego morfa.
+    "hs1-v2-split": {"src": "raw-v2-hs1.mp4",       "mode": "split", "dur": 3.2},
+    "hs2-v2-split": {"src": "raw-v2-hs2.mp4",       "mode": "split", "dur": 3.2},
+    "pusty1-split": {"src": "raw-v2-znika1.mp4",    "mode": "split", "dur": 3.2,
+                     "labels": ("Z MEBLAMI", "PUSTY POKÓJ")},
     "hs1-split":    {"src": "raw-hs1-morph.mp4",    "mode": "split", "dur": 3.2},
     "hs2-split":    {"src": "raw-hs2-morph.mp4",    "mode": "split", "dur": 3.2},
     "remont-split": {"src": "raw-remont-morph.mp4", "mode": "split", "dur": 3.2,
@@ -108,6 +148,25 @@ PLAN = {
 }
 
 
+WAND = os.path.join(ROOT, "build", "wand")
+
+
+def src_path(name):
+    """Ujęcie źródłowe — z `assets/shots/` albo z `build/wand/`.
+
+    Dwa katalogi, bo dwie różne rzeczy: `assets/` to materiał kupiony za
+    kredyty albo dostarczony przez klienta, `build/wand/` to efekt liczony
+    z pary zdjęć i odtwarzalny jednym poleceniem. Ścieżka względna typu
+    `../wand/...` wyglądała na szybsze rozwiązanie, ale rozwija się względem
+    `assets/`, więc trafia w nieistniejący katalog.
+    """
+    for base in (SHOTS, WAND):
+        p = os.path.join(base, name)
+        if os.path.exists(p):
+            return p
+    raise SystemExit(f"Brak ujęcia '{name}' w assets/shots/ ani build/wand/")
+
+
 def dur(p):
     return float(subprocess.run(
         ["ffprobe", "-v", "error", "-show_entries", "format=duration",
@@ -115,12 +174,18 @@ def dur(p):
 
 
 def size(p):
+    """Wymiary obrazu. Odporne na pusty ogon po separatorze — przy części
+    plików ffprobe zwraca „1600x900x", więc podział na „x" daje trzy pola
+    i naiwne rozpakowanie wywala się dopiero na konkretnym materiale."""
     out = subprocess.run(
         ["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",
          "stream=width,height", "-of", "csv=p=0:s=x", p],
         capture_output=True, text=True).stdout.strip()
-    w, h = out.split("x")
-    return int(w), int(h)
+    parts = [x for x in out.split("x") if x.strip()]
+    if len(parts) < 2:
+        raise SystemExit(f"ffprobe nie podał wymiarów dla {p} — plik uszkodzony "
+                         f"albo nie jest wideo (zwrócił: {out!r})")
+    return int(parts[0]), int(parts[1])
 
 
 def run(args):
@@ -169,7 +234,7 @@ def split_band(src):
 
 
 def hero(key, cfg):
-    src = os.path.join(SHOTS, cfg["src"])
+    src = src_path(cfg["src"])
     x, y, bw, bh = hero_band(src)
     d = dur(src)
 
@@ -206,7 +271,7 @@ def _endpoints(src):
 
 
 def split(key, cfg):
-    src = os.path.join(SHOTS, cfg["src"])
+    src = src_path(cfg["src"])
     sw, sh = size(src)
     bh = band_height(sw, sh, SPLIT_W)
     d = cfg.get("dur", 3.2)

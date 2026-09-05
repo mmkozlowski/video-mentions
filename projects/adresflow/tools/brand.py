@@ -78,11 +78,23 @@ def tag_layer(text, w, h, margin=22):
                  text, fnt, TEXT, tr)
     return img
 
-def eyebrow(img, text, y=54, margin=54):
-    """Mały nagłówek w kapitalikach — lewy górny róg, para dla znaku po prawej."""
+def eyebrow(img, text, y=54, margin=54, max_w=560):
+    """Mały nagłówek w kapitalikach — lewy górny róg, para dla znaku po prawej.
+
+    Pigułka rośnie z tekstem, więc długi eyebrow nie ucina się sam — wjeżdża
+    pod znak marki po prawej i to ON go przykrywa. Dlatego stopień pisma
+    i rozstrzelenie DOBIERAMY do `max_w`: znak zaczyna się ok. 674 px, więc
+    560 px zostawia między nimi wyraźny odstęp.
+    """
     d = ImageDraw.Draw(img)
-    fnt = font("Poppins-SemiBold.ttf", 32)
-    tracking = 5
+    size, tracking = 32, 5
+    while size > 20:
+        fnt = font("Poppins-SemiBold.ttf", size)
+        if measure(d, text, fnt, tracking)[0] <= max_w:
+            break
+        size -= 1
+        tracking = max(2, tracking - 0.15)
+    fnt = font("Poppins-SemiBold.ttf", size)
     tw, th, _ = measure(d, text, fnt, tracking)
     pad_x = 34
     bw, bh = tw + pad_x * 2, 126  # bh zrównane z watermarkiem

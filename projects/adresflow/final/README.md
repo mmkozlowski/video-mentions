@@ -36,6 +36,8 @@ Dwa formaty:
 | `19b-rozmowa-klient-czeka.mp4` | całe Studio AI | 28 s | Hook B: „Twój klient właśnie pisze do konkurencji.” — dalej jak 19 | Test A/B z 19; zagrożenie zamiast opisu sytuacji |
 | `20-zamiast-programu-graficznego.mp4` | Zaznacz działkę | 27 s | Obrys i tabliczka działki → „kiedyś robiłeś to w programie graficznym, kilka godzin i trzeba było być grafikiem” → trzy kliknięcia i reszta narzędzi | Kampania „odłóż edytory grafiki”; bohaterem narzędzie ZA DARMO. Copy nie wymienia żadnej marki — patrz komentarz w STORIES |
 | `21-powiadomienie.mp4` | całe Studio AI | 31 s | Otwarcie banerem powiadomienia na wygaszonym ekranie → rozmowa się otwiera → koszt czekania → transformacje | Zimny ruch; najbardziej „własny ekran” hook w bibliotece |
+| `22-meble-znikaja.mp4` | Pusty pokój + Home Staging | 23 s | Meble znikają jedne po drugich → zostają same ściany → wracają urządzone. Trzy stany JEDNEGO kadru, nie trzy różne mieszkania | Najmocniejszy efekt w bibliotece; pokazuje dwa narzędzia w jednym łuku |
+| `23-rozdzka.mp4` | Home Staging | 18 s | Dotknięcie zdjęcia → zmiana rozchodzi się falą ze świecącym czołem → mieszkanie gotowe. Efekt liczony lokalnie, bez generacji | Krótki, dynamiczny; pokazuje SPRAWCZOŚĆ zamiast procesu |
 
 ## Skąd to pochodzi
 

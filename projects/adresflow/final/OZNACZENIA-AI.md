@@ -32,6 +32,8 @@ Podstawa: **art. 50 ust. 4 AI Act** (rozporządzenie 2024/1689), stosowany od **
 | `19b-rozmowa-klient-czeka.mp4` | ujęcia wideo wygenerowane przez Higgsfield (seedance / veo); lektor syntetyczny (ElevenLabs przez text2speech_v2); zdjęcia przekształcone przez AdresFlow (home staging / rzut 3D) |
 | `20-zamiast-programu-graficznego.mp4` | ujęcia wideo wygenerowane przez Higgsfield (seedance / veo); lektor syntetyczny (ElevenLabs przez text2speech_v2); zdjęcia przekształcone przez AdresFlow (home staging / rzut 3D) |
 | `21-powiadomienie.mp4` | ujęcia wideo wygenerowane przez Higgsfield (seedance / veo); lektor syntetyczny (ElevenLabs przez text2speech_v2); zdjęcia przekształcone przez AdresFlow (home staging / rzut 3D) |
+| `22-meble-znikaja.mp4` | ujęcia wideo wygenerowane przez Higgsfield (seedance / veo); lektor syntetyczny (ElevenLabs przez text2speech_v2); zdjęcia przekształcone przez AdresFlow (home staging / rzut 3D) |
+| `23-rozdzka.mp4` | lektor syntetyczny (ElevenLabs przez text2speech_v2); zdjęcia przekształcone przez AdresFlow (home staging / rzut 3D); ujęcia wideo wygenerowane przez Higgsfield (seedance / veo) |
 
 ## Co zrobić przy publikacji
 
