@@ -31,6 +31,11 @@ export const ALPHA = {
   "stoper-40-do-5": ["16x9", "9x16"],
 };
 
+// Sceny tylko w wybranych formatach (domyślnie: wszystkie z FORMATS).
+export const ONLY_FORMATS = {
+  "how-we-edit-video": ["16x9"],
+};
+
 export function scenes() {
   return fs
     .readdirSync(HERE)
@@ -41,7 +46,7 @@ export function scenes() {
 export function variants(only) {
   const list = [];
   for (const scene of only && only.length ? only : scenes()) {
-    for (const f of Object.keys(FORMATS)) {
+    for (const f of ONLY_FORMATS[scene] || Object.keys(FORMATS)) {
       list.push({ scene, f, alpha: false, name: `${scene}-${f}` });
       if ((ALPHA[scene] || []).includes(f)) list.push({ scene, f, alpha: true, name: `${scene}-${f}-alpha` });
     }

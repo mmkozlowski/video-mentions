@@ -1,0 +1,504 @@
+<!doctype html>
+<html lang="pl" class="__HTMLCLASS__">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=__W__, height=__H__" />
+    <title>flowbiz — jak montujemy video</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800;9..40,900&display=block" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      /* ── Flow montażu jako seria plansz w stylu wstawek YouTube
+         (projects/youtube/Animation flowbiz youtube/CLAUDE.md + SPEC.html). Każda plansza
+         pokazuje inny z 12 wzorców ruchu z katalogu SPEC — podpis efektu w lewym dolnym rogu.
+         Film do zamkniętej społeczności: bez planszy reklamowej, tylko małe logo w rogu.
+         Tylko 16:9 (Discord). */
+      :root {
+        --bg: #0a0a08;
+        --plate: #0d0d0b;
+        --surface: #13110d;
+        --amber: #f5a623;
+        --light: #faf8f0;
+        --muted: #8a8378;
+        --line: #3a3630;
+        --red: #c0553a;
+        --green: #6baa6b;
+      }
+      * { box-sizing: border-box; }
+      html, body { margin: 0; padding: 0; background: var(--bg); overflow: hidden; }
+      #root { position: relative; overflow: hidden; font-family: "DM Sans", sans-serif; color: var(--light); -webkit-font-smoothing: antialiased; }
+      .stage { position: absolute; inset: 0; background: radial-gradient(ellipse 60% 55% at 50% 45%, rgba(245, 166, 35, 0.06), transparent 70%), var(--bg); }
+      .grid {
+        position: absolute; inset: 0;
+        background-image: linear-gradient(rgba(245, 166, 35, 0.04) 1px, transparent 1px), linear-gradient(90deg, rgba(245, 166, 35, 0.04) 1px, transparent 1px);
+        background-size: 100px 100px;
+      }
+      .corner-logo { position: absolute; right: 64px; bottom: 44px; width: 120px; height: 36px; opacity: 0; }
+
+      .board { position: absolute; inset: 0; opacity: 0; }
+      .pill {
+        position: absolute; left: 132px; top: 110px; display: inline-flex; align-items: center;
+        background: var(--plate); border: 1.5px solid rgba(245, 166, 35, 0.32); padding: 12px 28px;
+        font-size: 24px; font-weight: 700; letter-spacing: 0.18em; color: var(--amber);
+      }
+      .ln { position: absolute; overflow: hidden; }
+      .ln > span { display: inline-block; font-weight: 900; letter-spacing: -0.028em; line-height: 1.06; white-space: nowrap; }
+      .board > .ln { left: 132px; top: 184px; height: 100px; }
+      .board > .ln > span { font-size: 84px; }
+      .amber { color: var(--amber); }
+      .rule { position: absolute; left: 132px; top: 300px; height: 8px; width: 300px; background: var(--amber); box-shadow: 0 0 34px rgba(245, 166, 35, 0.45); transform-origin: left center; }
+      .sub { position: absolute; left: 132px; top: 330px; font-size: 30px; font-weight: 600; color: var(--muted); opacity: 0; }
+      .fx {
+        position: absolute; left: 132px; bottom: 50px; font-size: 18px; font-weight: 600; letter-spacing: 0.22em; color: var(--muted); opacity: 0;
+      }
+      .fx b { color: var(--amber); font-weight: 700; margin-right: 10px; }
+      .plate { background: var(--plate); border: 1.5px solid rgba(245, 166, 35, 0.3); }
+
+      /* 0. Karta tytułowa — wyśrodkowana, jak e01-08 */
+      #b-title .pill { left: 50%; top: 250px; transform: translateX(-50%); font-size: 28px; padding: 13px 30px; }
+      #b-title > .ln { left: 0; right: 0; text-align: center; height: 126px; }
+      #b-title > .ln > span { font-size: 112px; }
+      #t-l1 { top: 350px !important; }
+      #t-l2 { top: 470px !important; }
+      #b-title .rule { left: 50%; width: 470px; margin-left: -235px; top: 622px; transform-origin: center; }
+      #b-title .sub { left: 0; right: 0; top: 676px; text-align: center; font-size: 34px; font-weight: 700; color: var(--light); }
+      #b-title .badge {
+        position: absolute; left: 50%; top: 790px; transform: translateX(-50%); opacity: 0;
+        background: var(--plate); border: 1.5px solid rgba(245, 166, 35, 0.34); padding: 16px 30px;
+        font-size: 24px; font-weight: 600; letter-spacing: 0.12em; color: var(--muted);
+      }
+
+      /* 1. Ścieżka panoramiczna + odjazd kamery */
+      #pan-cam { position: absolute; left: 0; top: 500px; width: 1920px; height: 240px; transform-origin: 960px 110px; }
+      #pan-track { position: absolute; left: 720px; top: 0; width: 2880px; height: 220px; }
+      #pan-track svg { position: absolute; left: 0; top: 0; width: 2880px; height: 220px; overflow: visible; }
+      .pan-line-bg { stroke: var(--line); stroke-width: 3; fill: none; }
+      .pan-line { stroke: var(--amber); stroke-width: 4; fill: none; stroke-dasharray: 100; }
+      .station { position: absolute; top: 0; width: 480px; height: 220px; padding: 28px 30px; opacity: 0.35; }
+      .station .no { font-size: 22px; font-weight: 700; letter-spacing: 0.14em; color: var(--amber); }
+      .station b { display: block; margin-top: 12px; font-size: 44px; font-weight: 800; }
+      .station i { display: block; margin-top: 10px; font-style: normal; font-size: 26px; font-weight: 500; color: var(--muted); }
+      .station.on { border: 2px solid var(--amber); }
+
+      /* 2. Maszyna do pisania + skreślenie */
+      #tw { position: absolute; left: 132px; right: 132px; top: 440px; height: 250px; padding: 44px 50px; }
+      #tw .label { font-size: 20px; font-weight: 600; letter-spacing: 0.22em; color: var(--muted); }
+      #tw-text { margin-top: 26px; font-size: 46px; font-weight: 600; line-height: 1.4; white-space: nowrap; }
+      #tw-text .seg { position: relative; display: inline-block; white-space: pre; }
+      #tw-text .cut { color: var(--muted); font-weight: 500; }
+      #tw-text .strike { position: absolute; left: 0; right: 0; top: 52%; height: 5px; background: var(--red); transform: scaleX(0); transform-origin: left center; }
+      #tw-note { position: absolute; left: 132px; top: 740px; font-size: 34px; font-weight: 700; opacity: 0; }
+
+      /* 3. Licznik */
+      .counter { position: absolute; top: 440px; width: 780px; height: 320px; padding: 40px 48px; }
+      .counter .label { font-size: 20px; font-weight: 600; letter-spacing: 0.22em; color: var(--muted); }
+      .counter .num { margin-top: 18px; font-size: 150px; font-weight: 900; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; line-height: 1; }
+      #c-script { left: 132px; }
+      #c-rec { left: 1008px; }
+      #c-note { position: absolute; left: 132px; top: 810px; font-size: 34px; font-weight: 700; opacity: 0; }
+
+      /* 4. Rozjazd zlepka */
+      .card { position: absolute; top: 470px; width: 384px; height: 300px; padding: 34px 32px; }
+      .card .no { font-size: 20px; font-weight: 700; letter-spacing: 0.16em; color: var(--amber); }
+      .card b { display: block; margin-top: 16px; font-size: 38px; font-weight: 800; line-height: 1.1; }
+      .card i { display: block; margin-top: 14px; font-style: normal; font-size: 24px; font-weight: 500; line-height: 1.35; color: var(--muted); }
+
+      /* 5. Narodziny na środku */
+      .born { position: absolute; top: 780px; width: 300px; height: 160px; padding: 24px 24px; opacity: 0; }
+      .born .no { font-size: 18px; font-weight: 700; letter-spacing: 0.14em; color: var(--amber); }
+      .born b { display: block; margin-top: 10px; font-size: 32px; font-weight: 800; }
+      .born i { display: block; margin-top: 8px; font-style: normal; font-size: 21px; font-weight: 500; color: var(--muted); }
+
+      /* 6. Wycieraczka */
+      #wipe { position: absolute; left: 132px; top: 430px; width: 1656px; height: 380px; overflow: hidden; }
+      .half { position: absolute; top: 0; width: 828px; height: 380px; padding: 44px 50px; }
+      .half .label { font-size: 20px; font-weight: 600; letter-spacing: 0.22em; color: var(--muted); }
+      .half .sample { margin-top: 70px; font-size: 40px; font-weight: 700; color: var(--amber); }
+      .half .verdict { margin-top: 50px; font-size: 30px; font-weight: 700; }
+      #h-left { left: 0; background: var(--plate); }
+      #h-right-wrap { position: absolute; left: 828px; top: 0; width: 828px; height: 380px; overflow: hidden; }
+      #h-right { left: 0; background: var(--surface); }
+      #h-right .sample { filter: blur(1.6px); text-shadow: 2px 0 0 rgba(192, 85, 58, 0.55), -2px 0 0 rgba(107, 170, 107, 0.35); }
+      #wipe-edge { position: absolute; left: 0; top: 0; width: 3px; height: 380px; background: var(--amber); box-shadow: 0 0 20px rgba(245, 166, 35, 0.7); }
+      #wipe-note { position: absolute; left: 132px; top: 850px; font-size: 32px; font-weight: 700; opacity: 0; }
+
+      /* 7. Układ radialny */
+      #dial { position: absolute; left: 260px; top: 420px; width: 480px; height: 480px; }
+      #dial svg { position: absolute; inset: 0; width: 100%; height: 100%; transform: rotate(-90deg); overflow: visible; }
+      .dial-bg { fill: none; stroke: var(--line); stroke-width: 2.4; }
+      .dial-arc { fill: none; stroke: var(--amber); stroke-width: 3; stroke-dasharray: 100; stroke-linecap: round; }
+      #needle { position: absolute; left: 238px; top: 60px; width: 4px; height: 180px; background: var(--amber); transform-origin: 50% 100%; box-shadow: 0 0 14px rgba(245, 166, 35, 0.6); }
+      #dial-core { position: absolute; left: 165px; top: 165px; width: 150px; height: 150px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 64px; font-weight: 900; color: var(--amber); }
+      .stop { position: absolute; font-size: 26px; font-weight: 700; padding: 10px 18px; white-space: nowrap; opacity: 0.4; }
+      #loop-text { position: absolute; left: 1000px; top: 480px; width: 800px; }
+      #loop-text .q { font-size: 44px; font-weight: 800; line-height: 1.2; opacity: 0; }
+      #loop-text .q + .q { margin-top: 34px; }
+      #loop-text .quote { color: var(--muted); font-weight: 600; font-size: 34px; }
+
+      /* 8. Sprężyna */
+      .chips { position: absolute; left: 132px; right: 132px; top: 440px; display: flex; flex-wrap: wrap; gap: 20px; }
+      .chip { padding: 20px 30px; font-size: 38px; font-weight: 800; opacity: 0; }
+      .chip em { font-style: normal; font-weight: 500; font-size: 26px; color: var(--muted); margin-left: 10px; }
+
+      /* 9. Typografia kinetyczna */
+      .kin { position: absolute; left: 0; right: 0; top: 500px; text-align: center; opacity: 0; }
+      .kin .ln { position: relative; display: inline-block; height: 120px; }
+      .kin .ln > span { font-size: 96px; }
+      .kin .w { display: inline-block; margin: 0 14px; }
+
+      /* 10. Rozlewanie */
+      #grow { position: absolute; left: 132px; top: 420px; width: 420px; height: 150px; padding: 34px 40px; overflow: hidden; }
+      #grow .gl { position: absolute; left: 40px; top: 34px; opacity: 0; }
+      #grow .gl .no { font-size: 20px; font-weight: 700; letter-spacing: 0.16em; color: var(--amber); }
+      #grow .gl b { display: block; margin-top: 12px; font-size: 52px; font-weight: 900; letter-spacing: -0.02em; white-space: nowrap; }
+      #grow-note { position: absolute; left: 132px; top: 780px; font-size: 32px; font-weight: 700; opacity: 0; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="__ID__" data-start="0" data-duration="64" data-width="__W__" data-height="__H__" data-fps="30" style="width: __W__px; height: __H__px">
+      <div class="stage" data-layout-ignore></div>
+      <div class="grid" data-layout-ignore></div>
+
+      <section id="m-clip" class="clip" data-start="0" data-duration="64" data-track-index="1" style="position: absolute; inset: 0">
+        <div class="board" id="b-title">
+          <div class="pill">JAK TO ROBIMY</div>
+          <div class="ln" id="t-l1"><span>Jak montujemy</span></div>
+          <div class="ln" id="t-l2"><span class="amber">video</span></div>
+          <div class="rule"></div>
+          <div class="sub">skrypty, plansze i skąd bierzemy pomysły</div>
+          <div class="badge">MONTAŻ WIDEO</div>
+          <div class="fx"><b>EFEKT</b>WJAZD SPOD MASKI · BELKA</div>
+        </div>
+
+        <div class="board" id="b-spot">
+          <div class="pill">01 · 9:16</div>
+          <div class="ln"><span>Spot AI</span></div>
+          <div class="rule"></div>
+          <div class="sub">reklamy z generatora</div>
+          <div id="pan-cam"><div id="pan-track"></div></div>
+          <div class="fx"><b>01 + 03</b>ŚCIEŻKA PANORAMICZNA · ODJAZD KAMERY</div>
+        </div>
+
+        <div class="board" id="b-short">
+          <div class="pill">02 · 9:16</div>
+          <div class="ln"><span>Short z telefonu</span></div>
+          <div class="rule"></div>
+          <div class="sub">gadana głowa + przebitki</div>
+          <div id="tw" class="plate"><div class="label">TRANSKRYPCJA · WHISPER CO SŁOWO</div><div id="tw-text"></div></div>
+          <div id="tw-note">Pauzy wylatują, <span class="amber">oś dźwięku zostaje</span></div>
+          <div class="fx"><b>07 + 08</b>MASZYNA DO PISANIA · SKREŚLENIE</div>
+        </div>
+
+        <div class="board" id="b-long">
+          <div class="pill">03 · 16:9</div>
+          <div class="ln"><span>Długi YouTube</span></div>
+          <div class="rule"></div>
+          <div class="sub">gadana głowa + wstawki z alfą</div>
+          <div class="counter plate" id="c-script"><div class="label">SKRYPT ZAKŁADAŁ</div><div class="num">11:45</div></div>
+          <div class="counter plate" id="c-rec"><div class="label">NAGRANIE MA</div><div class="num" id="c-rec-num">11:45</div></div>
+          <div id="c-note">Dlatego kotwice na <span class="amber">cytatach</span>, nie na minutach</div>
+          <div class="fx"><b>06</b>LICZNIK</div>
+        </div>
+
+        <div class="board" id="b-insp">
+          <div class="pill">SKĄD POMYSŁY</div>
+          <div class="ln"><span>Inspiracje</span></div>
+          <div class="rule"></div>
+          <div class="sub">bierzemy konstrukcję, nie wygląd</div>
+          <div class="card plate" id="k1" style="left: 132px"><span class="no">01</span><b data-layout-allow-occlusion data-layout-allow-overlap>Biblioteka reklam Meta</b><i data-layout-allow-occlusion data-layout-allow-overlap>aktywne reklamy z PL, przegląd Playwrightem</i></div>
+          <div class="card plate" id="k2" style="left: 556px"><span class="no">02</span><b data-layout-allow-occlusion data-layout-allow-overlap>Filmiki z Facebooka</b><i data-layout-allow-occlusion data-layout-allow-overlap>format „POV” skopiowany 1:1 do skryptu</i></div>
+          <div class="card plate" id="k3" style="left: 980px"><span class="no">03</span><b data-layout-allow-occlusion data-layout-allow-overlap>64 miniatury</b><i data-layout-allow-occlusion data-layout-allow-overlap>z 4 kanałów YouTube</i></div>
+          <div class="card plate" id="k4" style="left: 1404px"><span class="no">04</span><b data-layout-allow-occlusion data-layout-allow-overlap>Playbooki z GitHuba</b><i data-layout-allow-occlusion data-layout-allow-overlap>open source, materiał dla Claude Code</i></div>
+          <div class="fx"><b>04</b>ROZJAZD ZLEPKA</div>
+        </div>
+
+        <div class="board" id="b-make">
+          <div class="pill">JAK POWSTAJE PLANSZA</div>
+          <div class="ln"><span>Od specu do montażu</span></div>
+          <div class="rule"></div>
+          <div class="born plate" id="n1" style="left: 132px"><span class="no">01</span><b>SPEC.html</b><i>paleta, pismo, 12 ruchów</i></div>
+          <div class="born plate" id="n2" style="left: 471px"><span class="no">02</span><b>HTML + GSAP</b><i>jedna scena = plik</i></div>
+          <div class="born plate" id="n3" style="left: 810px"><span class="no">03</span><b>Render z alfą</b><i>.mov qtrle</i></div>
+          <div class="born plate" id="n4" style="left: 1149px"><span class="no">04</span><b>Test na klatce</b><i>z prawdziwego nagrania</i></div>
+          <div class="born plate" id="n5" style="left: 1488px"><span class="no">05</span><b>Odbiór</b><i>uwaga → reguła</i></div>
+          <div class="fx"><b>02</b>NARODZINY NA ŚRODKU</div>
+        </div>
+
+        <div class="board" id="b-test">
+          <div class="pill">TEST PRZED MONTAŻEM</div>
+          <div class="ln"><span>PNG kłamie</span></div>
+          <div class="rule"></div>
+          <div id="wipe">
+            <div class="half" id="h-left"><div class="label">PODGLĄD PNG</div><div class="sample">Mały bursztynowy napis</div><div class="verdict">ostro</div></div>
+            <div id="h-right-wrap"><div class="half" id="h-right"><div class="label">PO KOMPRESJI H.264</div><div class="sample">Mały bursztynowy napis</div><div class="verdict" style="color: var(--red)">poszarpany</div></div><div id="wipe-edge"></div></div>
+          </div>
+          <div id="wipe-note">Dlatego mały bursztyn zawsze na <span class="amber">ciemnej pigułce</span></div>
+          <div class="fx"><b>05</b>WYCIERACZKA</div>
+        </div>
+
+        <div class="board" id="b-loop">
+          <div class="pill">ODBIÓR</div>
+          <div class="ln"><span>Pętla poprawek</span></div>
+          <div class="rule"></div>
+          <div id="dial">
+            <svg viewBox="0 0 100 100"><circle class="dial-bg" cx="50" cy="50" r="44" /><circle id="dial-arc" class="dial-arc" cx="50" cy="50" r="44" pathLength="100" /></svg>
+            <div id="needle"></div>
+            <div id="dial-core" class="plate">v1</div>
+          </div>
+          <div class="stop plate" id="st1" style="left: 405px; top: 360px">wersja</div>
+          <div class="stop plate" id="st2" style="left: 762px; top: 636px">odbiór</div>
+          <div class="stop plate" id="st3" style="left: 422px; top: 914px">uwaga</div>
+          <div class="stop plate" id="st4" style="left: 70px; top: 636px">reguła</div>
+          <div id="loop-text">
+            <div class="q">Każda uwaga zostaje <span class="amber">regułą</span>, żeby nie wracała</div>
+            <div class="q quote">„obrys na bursztynie wygląda jak naklejka” → wycofany</div>
+          </div>
+          <div class="fx"><b>10</b>UKŁAD RADIALNY</div>
+        </div>
+
+        <div class="board" id="b-stack">
+          <div class="pill">CZYM</div>
+          <div class="ln"><span>Stack</span></div>
+          <div class="rule"></div>
+          <div class="chips">
+            <span class="chip plate">ffmpeg</span><span class="chip plate">Pillow<em>ImageMagick</em></span><span class="chip plate">HyperFrames<em>HTML → wideo</em></span><span class="chip plate">Whisper<em>mlx</em></span>
+            <span class="chip plate">Higgsfield<em>Kling · Seedance · Veo · GPT Image</em></span><span class="chip plate">Veo 3.1<em>Gemini API</em></span><span class="chip plate">ElevenLabs</span><span class="chip plate">Claude Code</span>
+          </div>
+          <div class="fx"><b>12</b>SPRĘŻYNA</div>
+        </div>
+
+        <div class="board" id="b-rules">
+          <div class="pill">CZEGO SIĘ NAUCZYLIŚMY</div>
+          <div class="kin" id="r1"><div class="ln"><span><span class="w">Kredyty</span><span class="w">tylko</span><span class="w">na</span><span class="w amber">generowanie</span></span></div></div>
+          <div class="kin" id="r2"><div class="ln"><span><span class="w">Lektor</span><span class="w amber">jednym</span><span class="w amber">plikiem</span></span></div></div>
+          <div class="kin" id="r3"><div class="ln"><span><span class="w">Skład</span><span class="w">sprawdza</span><span class="w amber">transkrypcja</span></span></div></div>
+          <div class="kin" id="r4"><div class="ln"><span><span class="w">Polski</span><span class="w">z</span><span class="w">AI?</span><span class="w amber">Nagraj</span><span class="w amber">EN</span></span></div></div>
+          <div class="fx"><b>09</b>TYPOGRAFIA KINETYCZNA</div>
+        </div>
+
+        <div class="board" id="b-grow">
+          <div class="pill">JEDEN PIPELINE</div>
+          <div class="ln"><span>Od spotu do odcinka</span></div>
+          <div class="rule"></div>
+          <div id="grow" class="plate">
+            <div class="gl" id="g1"><span class="no">SPOT</span><b>10–13 s</b></div>
+            <div class="gl" id="g2"><span class="no">SHORT Z TELEFONU</span><b>pion, własny głos</b></div>
+            <div class="gl" id="g3"><span class="no">ODCINEK YOUTUBE</span><b>16 min gadanej głowy + wstawki</b></div>
+          </div>
+          <div id="grow-note">Te same skrypty, <span class="amber">rośnie tylko materiał</span></div>
+          <div class="fx"><b>11</b>ROZLEWANIE</div>
+        </div>
+      </section>
+      <img class="corner-logo" id="corner-logo" src="assets/logo-flowbiz-white.svg" alt="flowbiz" />
+    </div>
+
+    <script>
+      // ── Budowa treści generowanej ──
+      const STATIONS = [
+        ["Scenariusz", "copy + hook"],
+        ["Lektor", "ElevenLabs, jeden plik"],
+        ["Ujęcia", "Higgsfield · GPT Image"],
+        ["Montaż skryptem", "cięcia pod frazy lektora"],
+        ["Formaty", "16:9 i 1:1 z pionu"],
+      ];
+      document.getElementById("pan-track").innerHTML =
+        '<svg viewBox="0 0 2880 220" preserveAspectRatio="none"><path class="pan-line-bg" d="M240 110 H2640"/><path id="pan-line" class="pan-line" d="M240 110 H2640" pathLength="100"/></svg>' +
+        STATIONS.map(([t, d], i) => `<div class="station plate" id="ps${i}" style="left:${i * 600}px"><span class="no">0${i + 1}</span><b>${t}</b><i>${d}</i></div>`).join("");
+
+      const SEGMENTS = [
+        ["nagrałem to telefonem ", false],
+        ["[pauza 1,8 s]", true],
+        [" w jednym podejściu ", false],
+        ["[pauza 0,9 s]", true],
+        [" i gotowe", false],
+      ];
+      const twChars = [];
+      document.getElementById("tw-text").innerHTML = SEGMENTS.map(([t, cut], i) => `<span class="seg${cut ? " cut" : ""}" id="seg${i}">${[...t].map((c) => `<span class="ch">${c}</span>`).join("")}${cut ? '<span class="strike"></span>' : ""}</span>`).join("");
+      document.querySelectorAll("#tw-text .ch").forEach((el) => { el.style.opacity = 0; twChars.push(el); });
+
+      const tl = gsap.timeline({ paused: true });
+
+      // Wspólne wejście/wyjście planszy: pigułka, tytuł spod maski, belka, podpis efektu
+      function boardIn(id, at) {
+        const board = document.getElementById(id);
+        tl.to(board, { opacity: 1, duration: 0.01 }, at);
+        tl.fromTo(board.querySelector(":scope > .pill"), { opacity: 0, y: -14 }, { opacity: 1, y: 0, duration: 0.34, ease: "power2.out" }, at + 0.1);
+        tl.fromTo(board.querySelectorAll(":scope > .ln > span"), { yPercent: 118 }, { yPercent: 0, duration: 0.55, ease: "power4.out", stagger: 0.16 }, at + 0.26);
+        const rule = board.querySelector(":scope > .rule");
+        if (rule) tl.fromTo(rule, { scaleX: 0 }, { scaleX: 1, duration: 0.46, ease: "power3.out" }, at + 0.8);
+        const sub = board.querySelector(":scope > .sub");
+        if (sub) tl.fromTo(sub, { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.38, ease: "power2.out" }, at + 1.0);
+        tl.fromTo(board.querySelector(":scope > .fx"), { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, at + 0.6);
+      }
+      function boardOut(id, at) {
+        const board = document.getElementById(id);
+        tl.to(board.querySelectorAll(":scope > .ln > span"), { yPercent: -118, duration: 0.36, ease: "power3.in" }, at);
+        tl.to(board, { opacity: 0, duration: 0.3, ease: "power2.in" }, at + 0.1);
+      }
+      function mmss(v) {
+        const s = Math.round(v);
+        return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
+      }
+
+      tl.to("#corner-logo", { opacity: 0.75, duration: 0.6, ease: "power2.out" }, 0.6);
+
+      // 0. Karta tytułowa (0–4.4)
+      boardIn("b-title", 0);
+      tl.fromTo("#b-title .badge", { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.44, ease: "back.out(1.7)" }, 1.4);
+      boardOut("b-title", 4.0);
+
+      // 1. Ścieżka panoramiczna: kamera staje, dopiero potem stacja się zapala; na koniec odjazd kamery (4.4–12.2)
+      {
+        const T = 4.4;
+        boardIn("b-spot", T);
+        tl.fromTo("#pan-cam", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, T + 0.9);
+        tl.set("#pan-line", { strokeDashoffset: 100 }, 0);
+        tl.to("#ps0", { opacity: 1, borderColor: "#f5a623", duration: 0.3, ease: "power2.out" }, T + 1.2);
+        for (let i = 1; i < 5; i++) {
+          const at = T + 1.2 + i * 1.0;
+          tl.to("#pan-track", { x: -i * 600, duration: 0.9, ease: "power2.inOut" }, at - 0.9);
+          tl.to("#pan-line", { strokeDashoffset: 100 - i * 25, duration: 0.9, ease: "power2.inOut" }, at - 0.9);
+          tl.to(`#ps${i}`, { opacity: 1, borderColor: "#f5a623", duration: 0.3, ease: "power2.out" }, at);
+        }
+        tl.to("#pan-track", { x: -1200, duration: 1.1, ease: "power3.inOut" }, T + 5.6);
+        tl.to("#pan-cam", { scale: 0.56, duration: 1.1, ease: "power3.inOut" }, T + 5.6);
+        boardOut("b-spot", T + 7.4);
+      }
+
+      // 2. Maszyna do pisania (tempo z licznika znaków) + skreślenie pauz (12.2–17.6)
+      {
+        const T = 12.2;
+        boardIn("b-short", T);
+        tl.fromTo("#tw", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, T + 0.9);
+        const typed = { n: 0 };
+        tl.to(typed, {
+          n: twChars.length, duration: twChars.length * 0.032, ease: "none",
+          onUpdate: () => twChars.forEach((el, i) => { el.style.opacity = i < typed.n ? 1 : 0; }),
+        }, T + 1.3);
+        const typedEnd = T + 1.3 + twChars.length * 0.032;
+        tl.to("#seg1 .strike, #seg3 .strike", { scaleX: 1, duration: 0.3, ease: "power3.out", stagger: 0.25 }, typedEnd + 0.25);
+        tl.to("#seg1, #seg3", { opacity: 0.35, duration: 0.3, ease: "power2.out", stagger: 0.25 }, typedEnd + 0.6);
+        tl.fromTo("#tw-note", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.4, ease: "power2.out" }, typedEnd + 0.9);
+        boardOut("b-short", T + 5.0);
+      }
+
+      // 3. Licznik: przewija się do wartości i zmienia kolor zamiast podskoczyć (17.6–22.6)
+      {
+        const T = 17.6;
+        boardIn("b-long", T);
+        tl.fromTo("#c-script, #c-rec", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out", stagger: 0.15 }, T + 0.9);
+        const rec = { v: 705 };
+        const recEl = document.getElementById("c-rec-num");
+        tl.to(rec, { v: 969, duration: 1.4, ease: "power2.out", onUpdate: () => { recEl.textContent = mmss(rec.v); } }, T + 1.6);
+        tl.to("#c-rec-num", { color: "#f5a623", duration: 0.3, ease: "power2.out" }, T + 3.0);
+        tl.fromTo("#c-note", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.4, ease: "power2.out" }, T + 3.3);
+        boardOut("b-long", T + 4.6);
+      }
+
+      // 4. Rozjazd zlepka: stos widoczny jako stos od pierwszej klatki (22.6–27.8)
+      {
+        const T = 22.6;
+        boardIn("b-insp", T);
+        const cards = ["#k1", "#k2", "#k3", "#k4"];
+        cards.forEach((c, i) => {
+          const slotX = 132 + i * 424;
+          const stackX = 768 + i * 18;
+          tl.fromTo(c, { x: stackX - slotX, y: i * 18, rotation: (i - 1.5) * 1.2, opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, T + 0.9);
+          tl.to(c, { x: 0, y: 0, rotation: 0, duration: 0.85, ease: "power3.inOut" }, T + 1.8);
+        });
+        boardOut("b-insp", T + 4.8);
+      }
+
+      // 5. Narodziny na środku, potem odjazd na miejsce — strefa hero nad rzędem (27.8–35.0)
+      {
+        const T = 27.8;
+        boardIn("b-make", T);
+        for (let i = 0; i < 5; i++) {
+          const id = `#n${i + 1}`;
+          const slotX = 132 + i * 339;
+          const at = T + 1.1 + i * 1.05;
+          tl.fromTo(id, { x: 810 - slotX, y: -330, scale: 0, opacity: 1 }, { scale: 1.3, duration: 0.44, ease: "back.out(1.6)" }, at);
+          tl.to(id, { x: 0, y: 0, scale: 1, duration: 0.88, ease: "power3.inOut" }, at + 0.5);
+        }
+        boardOut("b-make", T + 6.8);
+      }
+
+      // 6. Wycieraczka: druga strona ma być zaskoczeniem (35.0–40.2)
+      {
+        const T = 35.0;
+        boardIn("b-test", T);
+        tl.fromTo("#wipe", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, T + 0.9);
+        tl.set("#h-right-wrap", { x: 828 }, 0);
+        tl.set("#h-right", { x: -828 }, 0);
+        tl.to("#h-right-wrap", { x: 0, duration: 1.05, ease: "power3.inOut" }, T + 2.0);
+        tl.to("#h-right", { x: 0, duration: 1.05, ease: "power3.inOut" }, T + 2.0);
+        tl.fromTo("#wipe-note", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.4, ease: "power2.out" }, T + 3.3);
+        boardOut("b-test", T + 4.8);
+      }
+
+      // 7. Układ radialny: wskazówka skacze po stacjach cyklu, w środku numer wersji (40.2–46.4)
+      {
+        const T = 40.2;
+        boardIn("b-loop", T);
+        tl.fromTo("#dial, .stop", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, T + 0.9);
+        tl.set(".stop", { opacity: 0.4 }, T + 1.3);
+        tl.set("#dial-arc", { strokeDashoffset: 100 }, 0);
+        tl.to("#st1", { opacity: 1, borderColor: "#f5a623", duration: 0.25 }, T + 1.3);
+        const ver = { v: 1 };
+        const core = document.getElementById("dial-core");
+        tl.to(ver, { v: 6, duration: 2.9, ease: "none", onUpdate: () => { core.textContent = `v${Math.floor(ver.v)}`; } }, T + 1.4);
+        for (let i = 1; i <= 4; i++) {
+          const at = T + 1.4 + (i - 1) * 0.75;
+          tl.to("#needle", { rotation: i * 90, duration: 0.62, ease: "power2.inOut" }, at);
+          tl.to("#dial-arc", { strokeDashoffset: 100 - i * 25, duration: 0.62, ease: "power2.inOut" }, at);
+          if (i < 4) tl.to(`#st${i + 1}`, { opacity: 1, borderColor: "#f5a623", duration: 0.25 }, at + 0.5);
+        }
+        tl.fromTo("#loop-text .q", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out", stagger: 0.6 }, T + 2.4);
+        boardOut("b-loop", T + 5.8);
+      }
+
+      // 8. Sprężyna (46.4–50.6)
+      {
+        const T = 46.4;
+        boardIn("b-stack", T);
+        tl.fromTo("#b-stack .chip", { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.42, ease: "back.out(1.7)", stagger: 0.13 }, T + 1.0);
+        boardOut("b-stack", T + 3.8);
+      }
+
+      // 9. Typografia kinetyczna: jedna zasada na raz, słowo po słowie (50.6–57.4)
+      {
+        const T = 50.6;
+        boardIn("b-rules", T);
+        ["#r1", "#r2", "#r3", "#r4"].forEach((r, i) => {
+          const at = T + 0.8 + i * 1.45;
+          tl.set(r, { opacity: 1 }, at - 0.01);
+          tl.fromTo(`${r} .w`, { yPercent: 118 }, { yPercent: 0, duration: 0.42, ease: "power4.out", stagger: 0.08 }, at);
+          if (i < 3) {
+            tl.to(`${r} .w`, { yPercent: -118, duration: 0.3, ease: "power3.in", stagger: 0.03 }, at + 1.15);
+            tl.set(r, { opacity: 0 }, at + 1.44);
+          }
+        });
+        boardOut("b-rules", T + 6.6);
+      }
+
+      // 10. Rozlewanie: treścią jest zmiana rozmiaru (57.4–64)
+      {
+        const T = 57.4;
+        boardIn("b-grow", T);
+        tl.fromTo("#grow", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, T + 0.9);
+        tl.to("#g1", { opacity: 1, duration: 0.3 }, T + 1.1);
+        tl.to("#grow", { width: 900, height: 210, duration: 0.85, ease: "power2.inOut" }, T + 2.0);
+        tl.to("#g1", { opacity: 0, duration: 0.2 }, T + 2.0);
+        tl.to("#g2", { opacity: 1, duration: 0.3 }, T + 2.6);
+        tl.to("#grow", { width: 1656, height: 300, duration: 0.85, ease: "power2.inOut" }, T + 3.3);
+        tl.to("#g2", { opacity: 0, duration: 0.2 }, T + 3.3);
+        tl.to("#g3", { opacity: 1, duration: 0.3 }, T + 3.9);
+        tl.fromTo("#grow-note", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.4, ease: "power2.out" }, T + 4.3);
+        tl.to({}, { duration: 0.01 }, 63.99);
+      }
+
+      window.__timelines["__ID__"] = tl;
+    </script>
+  </body>
+</html>
