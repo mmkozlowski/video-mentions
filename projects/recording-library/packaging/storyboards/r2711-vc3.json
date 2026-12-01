@@ -1,0 +1,71 @@
+{
+ "clip": "r2711-vc3",
+ "brand": "flowbiz",
+ "formats": [
+  "reels"
+ ],
+ "hook": {
+  "text": "Prototyp to jeszcze nie system.",
+  "poster": "Prototyp to jeszcze [nie system]",
+  "poster_sub": "Różnicę zobaczysz po pierwszym wycieku.",
+  "until": "Żeby"
+ },
+ "cover": {
+  "kicker": "Vibe coding · system w firmie"
+ },
+ "topic": {
+  "kicker": "Vibe coding",
+  "text": "Prototyp to *szkic",
+  "sub": "system stawiasz na fundamencie"
+ },
+ "events": [
+  {
+   "type": "list",
+   "at": "Po pierwsze",
+   "until": "Co wtedy",
+   "kicker": "4 sygnały: czas na system",
+   "items": [
+    {
+     "text": "Dane i pieniądze",
+     "at": "Po pierwsze"
+    },
+    {
+     "text": "Więcej niż 1 osoba",
+     "at": "Po drugie"
+    },
+    {
+     "text": "Firma od tego zależy",
+     "at": "Po trzecie"
+    },
+    {
+     "text": "Nikt nie zna środka",
+     "at": "czwarte"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "at": "Co wtedy",
+   "until": "Ja też",
+   "kicker": "Co wtedy?",
+   "text": "Prototyp to wzór. *System na fundamencie.",
+   "sub": "logi · uprawnienia · szyfrowanie"
+  },
+  {
+   "type": "beat",
+   "style": "slam",
+   "at": "vibecoding to",
+   "until": 57.3,
+   "label": "Nie mieszaj tych pojęć",
+   "lines": [
+    "VIBE CODING",
+    "to szkic, nie",
+    "SYSTEM"
+   ]
+  }
+ ],
+ "cta": {
+  "youtube": "Więcej na kanale YouTube"
+ },
+ "captions_over_topic": true
+}

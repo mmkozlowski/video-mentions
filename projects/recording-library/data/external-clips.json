@@ -1,0 +1,270 @@
+[
+ {
+  "id": "r2711-a2",
+  "kind": "chapter",
+  "source": "r2711",
+  "code": "A2",
+  "title": "Mój asystent to 3 klocki",
+  "brand": "flowbiz",
+  "ranges": [
+   [
+    773.14,
+    778.73
+   ],
+   [
+    785.34,
+    791.69
+   ],
+   [
+    792.62,
+    821.75
+   ]
+  ],
+  "duration": 41.07,
+  "splices": 2,
+  "uses": [
+   "reels-organic"
+  ],
+  "origin": "Youtube Projects/27-11 (render_pion.py CUTS)"
+ },
+ {
+  "id": "r2711-a8",
+  "kind": "chapter",
+  "source": "r2711",
+  "code": "A8",
+  "title": "Master prompt: mapa firmy",
+  "brand": "flowbiz",
+  "ranges": [
+   [
+    143.63,
+    147.49
+   ],
+   [
+    148.96,
+    199.71
+   ]
+  ],
+  "duration": 54.61,
+  "splices": 1,
+  "uses": [
+   "reels-organic"
+  ],
+  "origin": "Youtube Projects/27-11 (render_pion.py CUTS)"
+ },
+ {
+  "id": "r2711-j3",
+  "kind": "chapter",
+  "source": "r2711",
+  "code": "J3",
+  "title": "3 priorytety i jeden STOP",
+  "brand": "flowbiz",
+  "ranges": [
+   [
+    1209.8,
+    1213.31
+   ],
+   [
+    1224.82,
+    1262.59
+   ]
+  ],
+  "duration": 41.28,
+  "splices": 1,
+  "uses": [
+   "reels-organic"
+  ],
+  "origin": "Youtube Projects/27-11 (render_pion.py CUTS)"
+ },
+ {
+  "id": "r2711-k1",
+  "kind": "chapter",
+  "source": "r2711",
+  "code": "K1",
+  "title": "Którą wersję Excela ma przeczytać AI?",
+  "brand": "flowbiz",
+  "ranges": [
+   [
+    397.26,
+    402.73
+   ],
+   [
+    414.9,
+    424.29
+   ],
+   [
+    436.32,
+    469.05
+   ]
+  ],
+  "duration": 47.59,
+  "splices": 2,
+  "uses": [
+   "reels-organic"
+  ],
+  "origin": "Youtube Projects/27-11 (render_pion.py CUTS)"
+ },
+ {
+  "id": "r2711-p1",
+  "kind": "chapter",
+  "source": "r2711",
+  "code": "P1",
+  "title": "Czy Open Mercato jest naprawdę darmowe?",
+  "brand": "flowbiz",
+  "ranges": [
+   [
+    495.0,
+    498.53
+   ],
+   [
+    513.6,
+    524.89
+   ],
+   [
+    535.56,
+    549.05
+   ],
+   [
+    560.64,
+    567.73
+   ],
+   [
+    569.82,
+    576.57
+   ]
+  ],
+  "duration": 42.15,
+  "splices": 4,
+  "uses": [
+   "reels-organic"
+  ],
+  "origin": "Youtube Projects/27-11 (render_pion.py CUTS)"
+ },
+ {
+  "id": "r2711-s4",
+  "kind": "chapter",
+  "source": "r2711",
+  "code": "S4",
+  "title": "Prompt, kontekst, skill, agent",
+  "brand": "flowbiz",
+  "ranges": [
+   [
+    545.09,
+    550.17
+   ],
+   [
+    557.72,
+    598.85
+   ]
+  ],
+  "duration": 46.21,
+  "splices": 1,
+  "uses": [
+   "reels-organic"
+  ],
+  "origin": "Youtube Projects/27-11 (render_pion.py CUTS)"
+ },
+ {
+  "id": "r2711-v1",
+  "kind": "chapter",
+  "source": "r2711",
+  "code": "V1",
+  "title": "Przestałem pisać do AI. Mówię",
+  "brand": "flowbiz",
+  "ranges": [
+   [
+    219.8,
+    225.01
+   ],
+   [
+    242.7,
+    295.99
+   ]
+  ],
+  "duration": 58.5,
+  "splices": 1,
+  "uses": [
+   "reels-organic"
+  ],
+  "origin": "Youtube Projects/27-11 (render_pion.py CUTS)"
+ },
+ {
+  "id": "r2711-vc3",
+  "kind": "chapter",
+  "source": "r2711",
+  "code": "VC3",
+  "title": "Gdzie kończy się vibe coding",
+  "brand": "flowbiz",
+  "ranges": [
+   [
+    829.92,
+    834.37
+   ],
+   [
+    836.24,
+    878.97
+   ],
+   [
+    889.9,
+    897.68
+   ],
+   [
+    901.98,
+    904.35
+   ]
+  ],
+  "duration": 57.33,
+  "splices": 3,
+  "uses": [
+   "reels-organic"
+  ],
+  "origin": "Youtube Projects/27-11 (render_pion.py CUTS)"
+ },
+ {
+  "id": "r2711-z1",
+  "kind": "chapter",
+  "source": "r2711",
+  "code": "Z1",
+  "title": "Nowe pole w ofercie po minucie",
+  "brand": "flowbiz",
+  "ranges": [
+   [
+    933.5,
+    939.77
+   ],
+   [
+    942.24,
+    985.37
+   ]
+  ],
+  "duration": 49.4,
+  "splices": 1,
+  "uses": [
+   "reels-organic"
+  ],
+  "origin": "Youtube Projects/27-11 (render_pion.py CUTS)"
+ },
+ {
+  "id": "r2711-z8",
+  "kind": "chapter",
+  "source": "r2711",
+  "code": "Z8",
+  "title": "Tkanina nie wchodzi do BOM-u",
+  "brand": "flowbiz",
+  "ranges": [
+   [
+    445.51,
+    461.45
+   ],
+   [
+    480.16,
+    493.93
+   ]
+  ],
+  "duration": 29.71,
+  "splices": 1,
+  "uses": [
+   "reels-organic"
+  ],
+  "origin": "Youtube Projects/27-11 (render_pion.py CUTS)"
+ }
+]

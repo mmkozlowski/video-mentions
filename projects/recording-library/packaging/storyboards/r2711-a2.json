@@ -1,0 +1,81 @@
+{
+ "clip": "r2711-a2",
+ "brand": "flowbiz",
+ "formats": [
+  "reels"
+ ],
+ "hook": {
+  "text": "Mój asystent to 3 klocki.",
+  "poster": "Mój asystent to [3 klocki]",
+  "poster_sub": "Mówię do telefonu, zadanie jest w systemie.",
+  "until": "Ludzie"
+ },
+ "cover": {
+  "kicker": "AI na co dzień · asystent"
+ },
+ "topic": {
+  "kicker": "Asystent firmy",
+  "text": "Trzy klocki, *jedna robota",
+  "sub": "Telegram · Hermes · Obsidian"
+ },
+ "events": [
+  {
+   "type": "list",
+   "at": "Pierwszy",
+   "until": "A jak",
+   "kicker": "3 klocki asystenta",
+   "items": [
+    {
+     "text": "Telegram: uszy i usta",
+     "at": "Telegram",
+     "logo": "telegram"
+    },
+    {
+     "text": "Hermes: mózg i ręce",
+     "at": "Hermes",
+     "logo": "hermes"
+    },
+    {
+     "text": "Obsidian: pamięć",
+     "at": "Obsidian",
+     "logo": "obsidian"
+    }
+   ]
+  },
+  {
+   "type": "chat",
+   "at": "A jak",
+   "until": "Asystent jest",
+   "app": "telegram",
+   "bot": "Asystent",
+   "messages": [
+    {
+     "side": "me",
+     "text": "Oddzwonić jutro do klienta",
+     "at": "A jak"
+    },
+    {
+     "side": "bot",
+     "text": "Do którego? Oznaczam „do sprawdzenia”.",
+     "at": "Oznacza"
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "style": "slam",
+   "at": "Asystent jest",
+   "until": 41.1,
+   "label": "Asystent AI",
+   "lines": [
+    "ASYSTENT",
+    "jest tak dobry jak",
+    "PAMIĘĆ"
+   ]
+  }
+ ],
+ "cta": {
+  "youtube": "Więcej na kanale YouTube"
+ },
+ "captions_over_topic": true
+}

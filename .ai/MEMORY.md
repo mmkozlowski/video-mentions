@@ -79,3 +79,4 @@ jednego klienta/produktu leżą w `projects/<nazwa>/ai/`, nie tutaj.
 - [Grafiki GPT: bez tekstu, dopełnij górę](memory/grafiki-gpt-bez-tekstu-dopelnij-gore.md) — tekst w HTML; 2:3 → 9:16 przez pad, nie crop; to treść AI → znak + przełącznik
 - [Baza kwestii dogrywek](memory/baza-kwestii-dogrywek.md) — nowe nagranie na końcu ORDER, dołek energii przy mowie bez pauzy, /kwestie w Studiu
 - [Ekrany systemu w wyglądzie Open Mercato](memory/ekrany-systemu-wyglad-open-mercato.md) — panel/import/etykiety/katalog przez `om_screens.py`, nie karty; „nie mogą wyglądać jak zabawka”
+- [Lista 4 punktów i karta tematu w pionie](memory/lista-4-punkty-i-karta-tematu-w-pionie.md) — panel 500 px ucinał 4. punkt (`dense`); karta tematu chowała napisy (`captions_over_topic`)

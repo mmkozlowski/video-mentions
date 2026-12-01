@@ -322,6 +322,7 @@ class Composition:
         self.card_w = 888 if self.vertical else 700
         self.broll_html = []
         self.cards = []
+        self.topic_cards = set()
         self.slates = []
         self.ai_until = 0.0
 
@@ -667,7 +668,7 @@ class Composition:
         rows = "".join(f'<div class="li" data-i="{i}"><span class="n">{i + 1}</span>'
                        f'{logo(it["logo"], 40) if it.get("logo") else ""}<span class="t" style="font-size:{size}px">{esc(it["text"])}</span></div>'
                        for i, it in enumerate(ev["items"]))
-        cid = self.host(start, end, f'<div class="kicker">{esc(ev.get("kicker", ""))}</div><div class="list">{rows}</div>',
+        cid = self.host(start, end, f'<div class="kicker">{esc(ev.get("kicker", ""))}</div><div class="list{" dense" if len(ev["items"]) >= 4 else ""}">{rows}</div>',
                         ev.get("zone", self.default_zone()))
         for i, it in enumerate(ev["items"]):
             t = self.clock.at(it["at"]) if it.get("at") else start + 0.3 + i * 0.5
@@ -937,6 +938,10 @@ class Composition:
         blocked = [(0.0, self.hook_end)] if self.hook_end else []
         blocked += self.slates
         for a, b, text in self.cards:
+            # karta tematu wisi kilkanaście sekund i zawsze dzieli z mową jakieś słowo — z flagą
+            # "captions_over_topic" nie chowa napisów (ona nie powtarza wypowiedzi, tylko nazywa temat)
+            if self.board.get("captions_over_topic") and (a, b) in self.topic_cards:
+                continue
             said = {norm(w["word"]) for line in lines for w in line if a <= w["start"] < b}
             shown = {norm(w) for w in text.split()}
             if {w for w in said & shown if len(w) >= 4}:
@@ -998,6 +1003,8 @@ class Composition:
             lines = cta.get("reels", {})
             if not lines or "komentarz" in (lines.get("title", "") + lines.get("kicker", "")).lower():
                 lines = REELS_CTA[board_brand(self.board, self.clip)]
+                # wiersz o YouTube z storyboardu — rolka nagrana osobno nie ma „całego case study” na kanale
+                lines = dict(lines, youtube=cta.get("youtube", lines.get("youtube")))
                 body = (f'<div class="end-kicker">{esc(lines["kicker"])}</div>' + self.end_title(lines["title"])
                         + ('<div class="end-checks">' + "".join(f'<span><b>✓</b>{esc(c)}</span>' for c in lines.get("checks", [])) + '</div>'
                            if lines.get("checks") else "")
@@ -1109,6 +1116,7 @@ class Composition:
             cursor = max(cursor, b)
         for a, b in gaps:
             self.card_title(dict(topic, zone="panel"), a + (0.05 if a else 0.0), b)
+            self.topic_cards.add(self.cards[-1][:2])
 
     def panel_from(self):
         return self.hook_end + 0.5 if self.vertical and self.hook_end else 0.0
@@ -1307,6 +1315,7 @@ html,body{{width:100%;height:100%;overflow:hidden;background:{bg};color:{text};f
 .fmt-v .list{{gap:10px}}
 .fmt-v .li{{padding:13px 22px;gap:18px}}
 .fmt-v .li .n{{width:54px;height:54px;font-size:28px}}
+.fmt-v .list.dense{{gap:7px}} .fmt-v .list.dense .li{{padding:6px 22px}} .fmt-v .list.dense .li .n{{width:46px;height:46px;font-size:24px}}
 .fmt-v .phone-head{{padding:14px 24px;font-size:30px}}
 .fmt-v .chat{{padding:16px 20px;gap:12px}}
 .fmt-v .msg{{font-size:33px;padding:14px 20px;max-width:92%}}

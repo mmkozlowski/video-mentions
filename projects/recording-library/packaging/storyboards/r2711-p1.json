@@ -1,0 +1,71 @@
+{
+ "clip": "r2711-p1",
+ "brand": "flowbiz",
+ "formats": [
+  "reels"
+ ],
+ "hook": {
+  "text": "Licencja 0 zł. Gdzie haczyk?",
+  "poster": "Licencja [0 zł]. Gdzie haczyk?",
+  "poster_sub": "WordPress też jest darmowy. A ile kosztowała Twoja strona?",
+  "until": "Z Open"
+ },
+ "cover": {
+  "kicker": "Open Mercato · koszty"
+ },
+ "topic": {
+  "kicker": "Open Mercato: za co płacisz",
+  "text": "Licencja 0 zł. *Reszta to praca",
+  "sub": "Wersja Enterprise (2FA, SSO) jest płatna"
+ },
+ "events": [
+  {
+   "type": "beat",
+   "style": "burst",
+   "at": "Licencja",
+   "until": "+2.6",
+   "label": "Licencja Open Mercato",
+   "num": "0 zł",
+   "bottom": "Enterprise (2FA, SSO) jest płatna"
+  },
+  {
+   "type": "title",
+   "at": "Nie płacisz",
+   "until": "Serwer",
+   "kicker": "Nie płacisz",
+   "text": "Za program *ani za użytkowników",
+   "sub": "Wersja Enterprise (2FA, SSO) jest płatna"
+  },
+  {
+   "type": "list",
+   "at": "Serwer",
+   "until": "Darmowy",
+   "kicker": "Płacisz za",
+   "items": [
+    {
+     "text": "Serwer",
+     "at": "Serwer"
+    },
+    {
+     "text": "Wdrożenie",
+     "at": "Wdrożenie"
+    },
+    {
+     "text": "Rozwój i opieka",
+     "at": "Rozwój"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "at": "Darmowy",
+   "until": 42.1,
+   "kicker": "Enterprise (2FA, SSO) płatna",
+   "text": "Przepis za darmo. *Gotowanie już nie."
+  }
+ ],
+ "cta": {
+  "youtube": "Więcej na kanale YouTube"
+ },
+ "captions_over_topic": true
+}

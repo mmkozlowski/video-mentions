@@ -1,0 +1,80 @@
+{
+ "clip": "r2711-z1",
+ "brand": "flowbiz",
+ "formats": [
+  "reels"
+ ],
+ "hook": {
+  "text": "Płacisz dostawcy za każde nowe pole?",
+  "poster": "Płacisz dostawcy za [każde] nowe pole?",
+  "poster_sub": "To nie Ty masz system, tylko system ma Ciebie.",
+  "until": "Potrzebujesz"
+ },
+ "cover": {
+  "kicker": "Open Mercato · własny system"
+ },
+ "topic": {
+  "kicker": "Nowe pole w systemie",
+  "text": "Dokładasz, *kiedy potrzebujesz",
+  "sub": "bez zgłoszenia do dostawcy"
+ },
+ "events": [
+  {
+   "type": "beat",
+   "style": "strike",
+   "at": "a często",
+   "until": "+2.6",
+   "label": "Nowe pole u dostawcy",
+   "main": "miesiące",
+   "sub": [
+    "zgłosić,",
+    "wycenić,",
+    "rozpatrzyć"
+   ]
+  },
+  {
+   "type": "list",
+   "at": "Po pierwsze",
+   "until": "I uczciwie",
+   "kicker": "Open Mercato · 3 kroki",
+   "items": [
+    {
+     "text": "Ustawienia → pole",
+     "at": "wchodzę",
+     "logo": "openmercato"
+    },
+    {
+     "text": "Nazwa i typ: data",
+     "at": "Po drugie"
+    },
+    {
+     "text": "Pole jest w ofercie",
+     "at": "Po trzecie"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "at": "I uczciwie",
+   "until": "Nie płacisz",
+   "kicker": "Uczciwie",
+   "text": "Pole doda każdy. *Proces to robota techniczna."
+  },
+  {
+   "type": "beat",
+   "style": "slam",
+   "at": "Nie płacisz",
+   "until": 49.4,
+   "label": "Własny system",
+   "lines": [
+    "NIE PŁACISZ",
+    "za każde pole —",
+    "DOKŁADASZ"
+   ]
+  }
+ ],
+ "cta": {
+  "youtube": "Więcej na kanale YouTube"
+ },
+ "captions_over_topic": true
+}

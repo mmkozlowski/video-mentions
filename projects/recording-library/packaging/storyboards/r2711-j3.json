@@ -1,0 +1,67 @@
+{
+ "clip": "r2711-j3",
+ "brand": "flowbiz",
+ "formats": [
+  "reels"
+ ],
+ "hook": {
+  "text": "3 priorytety i jeden STOP.",
+  "poster": "[3 priorytety] i jeden STOP",
+  "poster_sub": "Plan dnia, który mówi, czego nie ruszać.",
+  "until": "lista"
+ },
+ "cover": {
+  "kicker": "AI na co dzień · plan dnia"
+ },
+ "topic": {
+  "kicker": "Plan dnia od asystenta",
+  "text": "Trzy rzeczy *zamiast listy",
+  "sub": "priorytety · STOP · blokady"
+ },
+ "events": [
+  {
+   "type": "list",
+   "at": "Po pierwsze",
+   "until": "Najważniejsze",
+   "kicker": "Plan dnia",
+   "items": [
+    {
+     "text": "3 priorytety",
+     "at": "Po pierwsze"
+    },
+    {
+     "text": "STOP: co odpuszczam",
+     "at": "Po drugie"
+    },
+    {
+     "text": "Blokady: na co czekam",
+     "at": "trzecie"
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "style": "strike",
+   "at": "bo lista",
+   "until": "+3.6",
+   "label": "Lista na kilkadziesiąt punktów",
+   "main": "PLAN",
+   "sub": [
+    "tylko",
+    "wyrzut",
+    "sumienia"
+   ]
+  },
+  {
+   "type": "title",
+   "at": "Plan dnia nie",
+   "until": 41.3,
+   "kicker": "Plan dnia",
+   "text": "Nie co zrobić. *Czego nie ruszać."
+  }
+ ],
+ "cta": {
+  "youtube": "Więcej na kanale YouTube"
+ },
+ "captions_over_topic": true
+}

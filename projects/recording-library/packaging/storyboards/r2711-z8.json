@@ -1,0 +1,52 @@
+{
+ "clip": "r2711-z8",
+ "brand": "flowbiz",
+ "formats": [
+  "reels"
+ ],
+ "hook": {
+  "text": "Tkanina nie wchodzi do BOM-u.",
+  "poster": "Tkanina [nie wchodzi] do BOM-u",
+  "poster_sub": "Wyrób wie tylko, ile metrów zużywa.",
+  "until": 7.6
+ },
+ "cover": {
+  "kicker": "Case study · producent mebli"
+ },
+ "topic": {
+  "kicker": "BOM w meblach tapicerowanych",
+  "text": "Tkanina *przy zamówieniu",
+  "sub": "nie w kartotece wyrobu"
+ },
+ "events": [
+  {
+   "type": "list",
+   "at": "Bo katalog",
+   "until": "Jak to",
+   "kicker": "Kto odpowiada na co",
+   "items": [
+    {
+     "text": "Katalog: jaki wyrób",
+     "at": "katalog"
+    },
+    {
+     "text": "Zamówienie: w czym",
+     "at": "zamówienie"
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "style": "burst",
+   "at": "100",
+   "until": 29.7,
+   "label": "Po miesiącu",
+   "num": "100",
+   "bottom": "kopii tej samej poduszki"
+  }
+ ],
+ "cta": {
+  "youtube": "Więcej na kanale YouTube"
+ },
+ "captions_over_topic": true
+}

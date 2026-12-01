@@ -1,0 +1,70 @@
+{
+ "clip": "r2711-s4",
+ "brand": "flowbiz",
+ "formats": [
+  "reels"
+ ],
+ "hook": {
+  "text": "Prompt, kontekst, skill, agent.",
+  "poster": "Prompt, kontekst, skill, [agent]",
+  "poster_sub": "Czym się różnią? 4 schodki.",
+  "until": "Te"
+ },
+ "cover": {
+  "kicker": "AI w firmie · słownik"
+ },
+ "topic": {
+  "kicker": "Cztery słowa o AI",
+  "text": "Prompt, kontekst, skill, *agent",
+  "sub": "cztery schodki"
+ },
+ "events": [
+  {
+   "type": "list",
+   "at": "Pierwszy schodek",
+   "until": "I pytanie",
+   "kicker": "4 schodki AI",
+   "items": [
+    {
+     "text": "Prompt — polecenie",
+     "at": "prompt"
+    },
+    {
+     "text": "Kontekst — wiedza",
+     "at": "kontekst"
+    },
+    {
+     "text": "Skill — metoda",
+     "at": "skill"
+    },
+    {
+     "text": "Agent — sam robi kroki",
+     "at": "agent"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "at": "Jak ktoś",
+   "until": "Wiele",
+   "kicker": "Pytanie kontrolne",
+   "text": "Co robi *sam, a co zatwierdzam ja?"
+  },
+  {
+   "type": "beat",
+   "style": "slam",
+   "at": "Wiele",
+   "until": 46.2,
+   "label": "Wiele firm",
+   "lines": [
+    "SCHODEK 1",
+    "a myślą, że są na",
+    "SCHODKU 4"
+   ]
+  }
+ ],
+ "cta": {
+  "youtube": "Więcej na kanale YouTube"
+ },
+ "captions_over_topic": true
+}

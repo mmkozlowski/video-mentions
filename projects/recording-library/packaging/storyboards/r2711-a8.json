@@ -1,0 +1,78 @@
+{
+ "clip": "r2711-a8",
+ "brand": "flowbiz",
+ "formats": [
+  "reels"
+ ],
+ "hook": {
+  "text": "Nie pisz AI o firmie. Daj się przepytać.",
+  "poster": "Nie pisz AI o firmie. [Daj się przepytać]",
+  "poster_sub": "Jeden prompt, cztery rzeczy o Twojej firmie.",
+  "until": "Większość"
+ },
+ "cover": {
+  "kicker": "AI w firmie · prompt"
+ },
+ "topic": {
+  "kicker": "Prompt w opisie",
+  "text": "AI pyta, *Ty odpowiadasz",
+  "sub": "mapa firmy w jednej rozmowie"
+ },
+ "events": [
+  {
+   "type": "compare",
+   "at": "Większość",
+   "until": "Co taki",
+   "kicker": "Jak opisać firmę AI",
+   "after_at": "odwrotnie",
+   "before": {
+    "value": "Wypracowanie",
+    "label": "piszesz o firmie"
+   },
+   "after": {
+    "value": "Pytania",
+    "label": "AI Cię przepytuje"
+   }
+  },
+  {
+   "type": "list",
+   "at": "Po pierwsze",
+   "until": "Jedna zasada",
+   "kicker": "Co zbuduje prompt",
+   "items": [
+    {
+     "text": "Działy",
+     "at": "działy"
+    },
+    {
+     "text": "Role i decyzje",
+     "at": "role"
+    },
+    {
+     "text": "Procesy",
+     "at": "procesy"
+    },
+    {
+     "text": "Dziury w wiedzy",
+     "at": "dziury"
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "style": "strike",
+   "at": "Jedna zasada",
+   "until": "AI nie zna",
+   "label": "Do darmowego czatu",
+   "main": "Dane klientów",
+   "sub": [
+    "ani",
+    "pracowników"
+   ]
+  }
+ ],
+ "cta": {
+  "youtube": "Więcej na kanale YouTube"
+ },
+ "captions_over_topic": true
+}
