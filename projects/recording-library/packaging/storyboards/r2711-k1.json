@@ -8,7 +8,11 @@
   "text": "3 wersje Excela. Którą ma czytać AI?",
   "poster": "[3 wersje] Excela. Którą ma czytać AI?",
   "poster_sub": "Cztery rzeczy, których AI potrzebuje.",
-  "until": "AI potrzebuje"
+  "until": "AI potrzebuje",
+  "poster_logos": [
+   "excel",
+   "claude"
+  ]
  },
  "cover": {
   "kicker": "AI w firmie · dane"
@@ -22,54 +26,78 @@
   {
    "type": "mockup",
    "name": "copies",
-   "at": "ale",
+   "at": "bałaganie",
    "until": "Więc"
   },
   {
-   "type": "list",
+   "type": "mockup",
+   "name": "kinetic",
+   "at": "Więc podam",
+   "until": "Jedno źródło",
+   "lines": [
+    "4 rzeczy,",
+    "których AI *potrzebuje"
+   ]
+  },
+  {
+   "type": "mockup",
+   "name": "timeline",
    "at": "Jedno źródło",
-   "until": "AI nie jest",
-   "kicker": "4 rzeczy dla AI",
-   "items": [
+   "until": "Słownik",
+   "kicker": "1 · jedno źródło prawdy",
+   "stops": [
     {
-     "text": "Jedno źródło prawdy",
-     "at": "Jedno źródło"
+     "label": "Jedna cena",
+     "desc": "nie trzy w trzech plikach",
+     "at": "jedna cena",
+     "chips": [
+      "cennik.xlsx",
+      "cennik_v2.xlsx",
+      "*cennik_FINAL.xlsx"
+     ]
     },
     {
-     "text": "Słownik firmy",
-     "at": "Słownik"
+     "label": "Jeden klient",
+     "desc": "jedna karta",
+     "at": "jeden klient",
+     "chips": [
+      "CRM",
+      "mail",
+      "*jedna karta klienta"
+     ]
     },
     {
-     "text": "Historia decyzji",
-     "at": "Historia"
-    },
-    {
-     "text": "Granice dostępu",
-     "at": "granice"
+     "label": "Jeden stan",
+     "desc": "magazyn bez zgadywania",
+     "at": "jeden stan",
+     "chips": [
+      "*stan: 14 szt."
+     ]
     }
    ]
   },
   {
    "type": "mockup",
-   "name": "kinetic",
-   "at": "Co u",
-   "until": "Historia",
-   "lines": [
-    "Co u Was znaczy",
-    "*pilne?"
-   ],
-   "kicker": "Słownik firmy"
+   "name": "glossary",
+   "at": "Słownik",
+   "until": "Historia"
+  },
+  {
+   "type": "mockup",
+   "name": "history",
+   "at": "Historia",
+   "until": "A kolejną"
   },
   {
    "type": "mockup",
    "name": "kinetic",
-   "at": "Co może",
-   "until": "+2.4",
+   "at": "granice",
+   "until": "+2.6",
    "lines": [
     "Co AI może zobaczyć,",
     "*a czego nie."
    ],
-   "kicker": "Granice"
+   "kicker": "4 · granice"
   },
   {
    "type": "mockup",

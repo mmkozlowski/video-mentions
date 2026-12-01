@@ -8,7 +8,12 @@
   "text": "Mój asystent to 3 klocki.",
   "poster": "Mój asystent to [3 klocki]",
   "poster_sub": "Mówię do telefonu, zadanie jest w systemie.",
-  "until": "Ludzie"
+  "until": "zadanie",
+  "poster_logos": [
+   "telegram",
+   "hermes",
+   "obsidian"
+  ]
  },
  "cover": {
   "kicker": "AI na co dzień · asystent"
@@ -22,69 +27,126 @@
   {
    "type": "mockup",
    "name": "telegram",
-   "at": "Ludzie",
-   "until": "Pierwszy",
-   "chat": "Asystent firmy",
+   "at": "zadanie",
+   "until": "Ludzie",
+   "chat": "Hermes · asystent",
+   "avatar_logo": "hermes",
    "messages": [
     {
      "who": "me",
-     "text": "🎤 Notatka głosowa · 0:20",
-     "at": "Ludzie"
+     "text": "🎤 Notatka głosowa · 0:20<br><i>„Dzwonił klient od mebli tapicerowanych, chce wycenę modułu reklamacji do piątku. Przypomnij mi w czwartek rano.”</i>",
+     "at": "zadanie"
     },
     {
      "who": "bot",
-     "text": "✅ <b>Zadanie dodane</b><br>Wysłać próbki · klient: Firma ABC · termin: piątek",
-     "at": "co"
+     "text": "✅ <b>Zadanie dodane</b><br>Wycena modułu reklamacji<br>👤 klient: meble tapicerowane<br>📅 termin: pt 05.12<br>⏰ przypomnienie: czw 8:00",
+     "at": "systemie"
+    },
+    {
+     "who": "bot",
+     "text": "📎 Dopisane do karty klienta i notatki z rozmowy.",
+     "at": "Przypisane"
     }
    ]
   },
   {
-   "type": "list",
-   "at": "Pierwszy",
-   "until": "trzeci",
-   "kicker": "3 klocki asystenta",
+   "type": "logos",
+   "at": "jakąś",
+   "until": "To trzy",
+   "kicker": "Aplikacja? Nie.",
    "items": [
     {
-     "text": "Telegram: uszy i usta",
-     "at": "Telegram",
-     "logo": "telegram"
+     "logo": "telegram",
+     "name": "Telegram"
     },
     {
-     "text": "Hermes: mózg i ręce",
-     "at": "Hermes",
-     "logo": "hermes"
+     "logo": "hermes",
+     "name": "Hermes"
+    },
+    {
+     "logo": "obsidian",
+     "name": "Obsidian"
     }
    ]
   },
   {
    "type": "mockup",
-   "name": "obsidian_graph",
-   "at": "trzeci",
-   "until": "+3.4"
+   "name": "timeline",
+   "at": "Pierwszy",
+   "until": "A jak",
+   "kicker": "3 klocki asystenta",
+   "stops": [
+    {
+     "label": "Telegram",
+     "desc": "uszy i usta",
+     "logo": "telegram",
+     "at": "Pierwszy",
+     "chips": [
+      "głosówka z auta",
+      "*tam, gdzie jestem cały dzień"
+     ]
+    },
+    {
+     "label": "Hermes",
+     "desc": "mózg i ręce",
+     "logo": "hermes",
+     "at": "Drugie",
+     "chips": [
+      "agent na serwerze",
+      "*działa całą dobę"
+     ]
+    },
+    {
+     "label": "Obsidian",
+     "desc": "pamięć firmy",
+     "logo": "obsidian",
+     "at": "trzeci",
+     "chips": [
+      "notatki · zadania",
+      "klienci · spotkania"
+     ],
+     "chips_at": [
+      "Notatki",
+      "klienci"
+     ]
+    }
+   ]
   },
   {
    "type": "mockup",
    "name": "telegram",
    "at": "A jak",
-   "until": "+5.6",
-   "chat": "Asystent firmy",
+   "until": "Asystent jest",
+   "chat": "Hermes · asystent",
+   "avatar_logo": "hermes",
    "messages": [
     {
      "who": "me",
-     "text": "🎤 Oddzwonić jutro do klienta w sprawie oferty",
+     "text": "🎤 Notatka głosowa · 0:12<br><i>„Oddzwonić do Marcina w sprawie oferty na CRM.”</i>",
      "at": "A jak"
     },
     {
      "who": "bot",
-     "text": "⚠️ Nie wiem, o którego klienta chodzi.<br>Oznaczam <b>do sprawdzenia</b>.",
-     "at": "Oznacza"
+     "text": "⚠️ <b>Mam dwóch Marcinów wśród klientów</b><br>· hurtownia pamiątek<br>· produkcja mebli<br>Nie zgaduję — zadanie czeka jako <b>do sprawdzenia</b>.",
+     "at": "nie zgaduje"
     },
     {
      "who": "buttons",
      "buttons": [
-      "Firma ABC",
-      "Firma XYZ"
+      "Hurtownia",
+      "Meble",
+      "Nowy klient"
      ]
+    },
+    {
+     "who": "me",
+     "text": "Meble",
+     "at": "czeka"
+    },
+    {
+     "who": "bot",
+     "text": "✅ Przypisane: <b>produkcja mebli</b> · termin jutro 10:00",
+     "at": "odpowiedź"
     }
    ]
   },

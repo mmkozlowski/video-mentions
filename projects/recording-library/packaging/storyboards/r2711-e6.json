@@ -1,0 +1,129 @@
+{
+ "clip": "r2711-e6",
+ "brand": "flowbiz",
+ "formats": [
+  "reels"
+ ],
+ "hook": {
+  "text": "Twój Excel ma kilka tysięcy wierszy i zacina się przy każdym filtrze.",
+  "poster": "[5 sygnałów], że firma wyrosła z Excela",
+  "poster_sub": "Przy trzecim się złapiesz.",
+  "until": "hashtag",
+  "poster_logos": [
+   "excel",
+   "openmercato"
+  ]
+ },
+ "cover": {
+  "kicker": "Excel w firmie · sygnały"
+ },
+ "topic": {
+  "kicker": "Wyrastasz z Excela",
+  "text": "5 sygnałów, *że czas na system",
+  "sub": "3 na 5 = czas na system"
+ },
+ "cta": {
+  "youtube": "Więcej na kanale YouTube"
+ },
+ "captions_over_topic": true,
+ "events": [
+  {
+   "type": "beat",
+   "style": "burst",
+   "at": "hashtag",
+   "until": "Więc pięć",
+   "label": "Błąd, który zawsze denerwuje",
+   "num": "#ARG!",
+   "bottom": "nigdy już tego nie naprawisz"
+  },
+  {
+   "type": "mockup",
+   "name": "timeline",
+   "at": "Ten sam",
+   "until": "Ale żeby",
+   "kicker": "5 sygnałów",
+   "stops": [
+    {
+     "label": "Wersje",
+     "desc": "kilka plików naraz",
+     "at": "Ten sam",
+     "chips": [
+      "zamowienia_FINAL_v7.xlsx",
+      "*która jest aktualna?"
+     ]
+    },
+    {
+     "label": "Kopie",
+     "desc": "bez cen dla części osób",
+     "at": "Robisz",
+     "chips": [
+      "*osobny plik, bo ktoś ma nie widzieć cen"
+     ]
+    },
+    {
+     "label": "Nadpisywanie",
+     "desc": "kilka osób wpisuje naraz",
+     "at": "Kilka",
+     "chips": [
+      "*dane znikają"
+     ]
+    },
+    {
+     "label": "Kto zmienił?",
+     "desc": "pytasz",
+     "at": "Pytasz",
+     "chips": [
+      "*nikt nie wie"
+     ]
+    },
+    {
+     "label": "Telefon",
+     "desc": "najważniejsze",
+     "at": "najważniejsze",
+     "chips": [
+      "*na telefonie nie da się pracować"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "mockup",
+   "name": "kinetic",
+   "at": "Ale żeby",
+   "until": "Masz",
+   "lines": [
+    "Excel nie jest zły.",
+    "Zły jest Excel *jako system."
+   ],
+   "kicker": "Żeby nie było"
+  },
+  {
+   "type": "beat",
+   "style": "burst",
+   "at": "Masz",
+   "until": "Niewielki",
+   "label": "Policz u siebie",
+   "num": "3/5",
+   "bottom": "to czas na system"
+  },
+  {
+   "type": "title",
+   "at": "Niewielki",
+   "until": "Jeżeli",
+   "kicker": "Niewielki ERP",
+   "text": "Szyty pod *Twoją firmę",
+   "sub": "tak, żeby realnie działało"
+  },
+  {
+   "type": "mockup",
+   "name": "kinetic",
+   "at": "napisz",
+   "until": 60.8,
+   "lines": [
+    "Napisz w komentarzu",
+    "*EXCEL"
+   ],
+   "kicker": "Podeślę moduły dla Twojej firmy"
+  }
+ ]
+}

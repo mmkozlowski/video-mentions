@@ -1,0 +1,135 @@
+{
+ "clip": "r2711-j2",
+ "brand": "flowbiz",
+ "formats": [
+  "reels"
+ ],
+ "hook": {
+  "text": "Po każdym spotkaniu mam analizę od pięciu ekspertów. Żaden nie jest człowiekiem.",
+  "poster": "Analiza od [5 ekspertów] po każdej rozmowie",
+  "poster_sub": "Żaden z nich nie jest człowiekiem.",
+  "until": "Każdy",
+  "poster_logos": [
+   "claude",
+   "obsidian"
+  ]
+ },
+ "cover": {
+  "kicker": "AI w sprzedaży · po rozmowie"
+ },
+ "topic": {
+  "kicker": "Analiza rozmowy sprzedażowej",
+  "text": "5 ekspertów AI *po każdej rozmowie",
+  "sub": "kwalifikacja · discovery · pozycja · next step · ryzyko"
+ },
+ "cta": {
+  "youtube": "Więcej na kanale YouTube"
+ },
+ "captions_over_topic": true,
+ "events": [
+  {
+   "type": "mockup",
+   "name": "kinetic",
+   "at": "Po godzinie",
+   "until": "U mnie",
+   "lines": [
+    "Początek pamiętasz.",
+    "Koniec pamiętasz.",
+    "*Środek się rozmywa."
+   ],
+   "kicker": "Po godzinie rozmowy"
+  },
+  {
+   "type": "mockup",
+   "name": "steps",
+   "at": "U mnie",
+   "until": "Pierwszy",
+   "steps": [
+    {
+     "label": "Nagranie",
+     "desc": "trafia do systemu samo",
+     "at": "nagrywanie"
+    },
+    {
+     "label": "Komenda",
+     "desc": "jedna",
+     "at": "jedną"
+    },
+    {
+     "label": "5 ekspertów",
+     "desc": "każdy to AI",
+     "at": "pięciu"
+    }
+   ]
+  },
+  {
+   "type": "mockup",
+   "name": "timeline",
+   "at": "Pierwszy",
+   "until": "Na końcu",
+   "kicker": "5 ekspertów AI",
+   "stops": [
+    {
+     "label": "Kwalifikator",
+     "desc": "czy to klient dla mnie?",
+     "at": "Pierwszy",
+     "chips": [
+      "budżet · potrzeba · decydent"
+     ]
+    },
+    {
+     "label": "Discovery",
+     "desc": "czego jeszcze nie wiem",
+     "at": "Drugi",
+     "chips": [
+      "*3 pytania na następną rozmowę"
+     ]
+    },
+    {
+     "label": "Pozycjonowanie",
+     "desc": "czym różnię się od konkurencji",
+     "at": "trzeci",
+     "chips": [
+      "*co mnie wyróżnia"
+     ]
+    },
+    {
+     "label": "Zamykający",
+     "desc": "jaki jest następny krok",
+     "at": "Czwarty",
+     "chips": [
+      "*termin i kto co robi"
+     ]
+    },
+    {
+     "label": "Ryzyko",
+     "desc": "co może pójść nie tak",
+     "at": "piąty",
+     "chips": [
+      "*czerwone flagi"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "mockup",
+   "name": "ai_chat",
+   "at": "Na końcu",
+   "until": 50.2,
+   "app": "Szkic maila po spotkaniu",
+   "input": "Wyślij",
+   "messages": [
+    {
+     "who": "ai",
+     "text": "<b>Temat:</b> Podsumowanie rozmowy i następny krok<br><br>Dzień dobry, dziękuję za dzisiejszą rozmowę. Zgodnie z ustaleniami: 1) przygotuję zakres pilotażu dla działu zamówień, 2) w czwartek pokażę prototyp. Czy pasuje Panu termin 10:00?",
+     "at": "szkic"
+    },
+    {
+     "who": "me",
+     "text": "Wysłane ✓",
+     "at": "wysyłam"
+    }
+   ]
+  }
+ ]
+}

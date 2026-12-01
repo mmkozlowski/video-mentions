@@ -8,7 +8,10 @@
   "text": "Płacisz dostawcy za każde nowe pole?",
   "poster": "Płacisz dostawcy za [każde] nowe pole?",
   "poster_sub": "To nie Ty masz system, tylko system ma Ciebie.",
-  "until": "Potrzebujesz"
+  "until": "Potrzebujesz",
+  "poster_logos": [
+   "openmercato"
+  ]
  },
  "cover": {
   "kicker": "Open Mercato · własny system"

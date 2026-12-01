@@ -1,0 +1,117 @@
+{
+ "clip": "r2711-vc2",
+ "brand": "flowbiz",
+ "formats": [
+  "reels"
+ ],
+ "hook": {
+  "text": "Kiedyś na prototyp czekałeś miesiąc. Dziś klient klika swój system dwa dni po rozmowie.",
+  "poster": "Prototyp [w 2 dni], nie w miesiąc",
+  "poster_sub": "Klient klika swój system dwa dni po rozmowie.",
+  "until": "Wiem",
+  "poster_logos": [
+   "claude",
+   "github"
+  ]
+ },
+ "cover": {
+  "kicker": "Vibe coding · w firmie"
+ },
+ "topic": {
+  "kicker": "Vibe coding dla firm",
+  "text": "Prototyp *zamiast wymagań",
+  "sub": "szybciej zbudować, niż spisać"
+ },
+ "cta": {
+  "youtube": "Więcej na kanale YouTube"
+ },
+ "captions_over_topic": true,
+ "events": [
+  {
+   "type": "mockup",
+   "name": "kinetic",
+   "at": "Wiem",
+   "until": "Ale dla",
+   "lines": [
+    "Programiści lubią",
+    "na vibe coding *narzekać."
+   ],
+   "kicker": "I w czym mają rację?"
+  },
+  {
+   "type": "mockup",
+   "name": "kinetic",
+   "at": "Zamiast",
+   "until": "I mam",
+   "lines": [
+    "Zamiast długich wymagań —",
+    "*klikalny prototyp."
+   ]
+  },
+  {
+   "type": "mockup",
+   "name": "timeline",
+   "at": "Po pierwsze",
+   "until": "Przykład",
+   "kicker": "3 powody",
+   "stops": [
+    {
+     "label": "Prototyp",
+     "desc": "zamiast wymagań",
+     "at": "Po pierwsze",
+     "chips": [
+      "20 stron do czytania",
+      "*klient pokazuje palcem"
+     ],
+     "chips_at": [
+      "czytać",
+      "pokazuje"
+     ]
+    },
+    {
+     "label": "Tanie pomyłki",
+     "desc": "zła wersja to nie problem",
+     "at": "Po drugie",
+     "chips": [
+      "*godzina, nie miesiąc"
+     ],
+     "chips_at": [
+      "godzinę"
+     ]
+    },
+    {
+     "label": "Szef sprawdza",
+     "desc": "sam",
+     "at": "po trzecie",
+     "chips": [
+      "*zanim wyda pieniądze"
+     ],
+     "chips_at": [
+      "zanim"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "style": "burst",
+   "at": "Przykład",
+   "until": "szybciej",
+   "label": "Przed spotkaniem z prezesem",
+   "num": "4",
+   "bottom": "wersje prototypu w 2 dni"
+  },
+  {
+   "type": "beat",
+   "style": "slam",
+   "at": "szybciej",
+   "until": "a gdzie",
+   "label": "Vibe coding w firmie",
+   "lines": [
+    "SZYBCIEJ",
+    "zbudować prototyp, niż",
+    "SPISAĆ WYMAGANIA"
+   ]
+  }
+ ]
+}

@@ -8,7 +8,11 @@
   "text": "Prompt, kontekst, skill, agent.",
   "poster": "Prompt, kontekst, skill, [agent]",
   "poster_sub": "Czym się różnią? 4 schodki.",
-  "until": "Te"
+  "until": "Te",
+  "poster_logos": [
+   "openai",
+   "claude"
+  ]
  },
  "cover": {
   "kicker": "AI w firmie · słownik"

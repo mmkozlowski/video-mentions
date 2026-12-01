@@ -1,5 +1,61 @@
 [
  {
+  "id": "r2711-1",
+  "kind": "chapter",
+  "source": "r2711",
+  "code": "1",
+  "title": "Kto zmienił cenę?",
+  "brand": "flowbiz",
+  "ranges": [
+   [
+    92.206,
+    95.63
+   ],
+   [
+    102.1,
+    104.41
+   ],
+   [
+    116.045,
+    127.331
+   ],
+   [
+    127.839,
+    130.83
+   ],
+   [
+    142.76,
+    144.73
+   ],
+   [
+    160.55,
+    167.49
+   ],
+   [
+    178.14,
+    178.482
+   ],
+   [
+    178.78,
+    183.35
+   ],
+   [
+    193.5,
+    209.77
+   ],
+   [
+    211.28,
+    214.75
+   ]
+  ],
+  "duration": 53.573,
+  "splices": 9,
+  "uses": [
+   "reels-organic"
+  ],
+  "origin": "Youtube Projects/27-11 (render_pion.py CUTS)"
+ },
+ {
   "id": "r2711-a2",
   "kind": "chapter",
   "source": "r2711",
@@ -36,6 +92,54 @@
   "origin": "Youtube Projects/27-11 (render_pion.py CUTS)"
  },
  {
+  "id": "r2711-a7",
+  "kind": "chapter",
+  "source": "r2711",
+  "code": "A7",
+  "title": "Nagrywaj decyzje",
+  "brand": "flowbiz",
+  "ranges": [
+   [
+    43.42,
+    47.018
+   ],
+   [
+    47.197,
+    49.15
+   ],
+   [
+    54.86,
+    57.502
+   ],
+   [
+    57.755,
+    62.27
+   ],
+   [
+    62.513,
+    72.305
+   ],
+   [
+    72.71,
+    78.59
+   ],
+   [
+    85.12,
+    110.002
+   ],
+   [
+    110.596,
+    111.97
+   ]
+  ],
+  "duration": 54.636,
+  "splices": 7,
+  "uses": [
+   "reels-organic"
+  ],
+  "origin": "Youtube Projects/27-11 (render_pion.py CUTS)"
+ },
+ {
   "id": "r2711-a8",
   "kind": "chapter",
   "source": "r2711",
@@ -62,6 +166,118 @@
   ],
   "duration": 53.312,
   "splices": 3,
+  "uses": [
+   "reels-organic"
+  ],
+  "origin": "Youtube Projects/27-11 (render_pion.py CUTS)"
+ },
+ {
+  "id": "r2711-e6",
+  "kind": "chapter",
+  "source": "r2711",
+  "code": "E6",
+  "title": "5 sygnałów, że firma wyrosła z Excela",
+  "brand": "flowbiz",
+  "ranges": [
+   [
+    911.22,
+    916.79
+   ],
+   [
+    943.805,
+    948.5
+   ],
+   [
+    948.688,
+    949.67
+   ],
+   [
+    965.32,
+    972.11
+   ],
+   [
+    989.18,
+    989.375
+   ],
+   [
+    989.805,
+    990.047
+   ],
+   [
+    990.253,
+    1001.207
+   ],
+   [
+    1001.374,
+    1010.79
+   ],
+   [
+    1014.3,
+    1018.97
+   ],
+   [
+    1031.38,
+    1031.544
+   ],
+   [
+    1032.06,
+    1041.45
+   ],
+   [
+    1050.72,
+    1054.646
+   ],
+   [
+    1054.88,
+    1062.11
+   ]
+  ],
+  "duration": 64.224,
+  "splices": 12,
+  "uses": [
+   "reels-organic"
+  ],
+  "origin": "Youtube Projects/27-11 (render_pion.py CUTS)"
+ },
+ {
+  "id": "r2711-j2",
+  "kind": "chapter",
+  "source": "r2711",
+  "code": "J2",
+  "title": "Analiza po każdej rozmowie",
+  "brand": "flowbiz",
+  "ranges": [
+   [
+    1118.64,
+    1123.61
+   ],
+   [
+    1136.4,
+    1141.139
+   ],
+   [
+    1141.455,
+    1164.978
+   ],
+   [
+    1165.205,
+    1166.036
+   ],
+   [
+    1166.199,
+    1180.265
+   ],
+   [
+    1180.416,
+    1184.417
+   ],
+   [
+    1184.621,
+    1185.39
+   ]
+  ],
+  "duration": 52.897,
+  "splices": 6,
   "uses": [
    "reels-organic"
   ],
@@ -133,6 +349,10 @@
    ],
    [
     417.43,
+    418.756
+   ],
+   [
+    419.906,
     424.29
    ],
    [
@@ -141,15 +361,15 @@
    ],
    [
     460.967,
-    467.855
+    467.1
    ],
    [
-    468.073,
+    468.12,
     469.05
    ]
   ],
-  "duration": 46.673,
-  "splices": 6,
+  "duration": 44.721,
+  "splices": 7,
   "uses": [
    "reels-organic"
   ],
@@ -169,6 +389,10 @@
    ],
    [
     513.6,
+    516.85
+   ],
+   [
+    519.1,
     524.89
    ],
    [
@@ -184,7 +408,75 @@
     576.57
    ]
   ],
-  "duration": 41.684,
+  "duration": 39.434,
+  "splices": 5,
+  "uses": [
+   "reels-organic"
+  ],
+  "origin": "Youtube Projects/27-11 (render_pion.py CUTS)"
+ },
+ {
+  "id": "r2711-p2",
+  "kind": "chapter",
+  "source": "r2711",
+  "code": "P2",
+  "title": "Co to znaczy open source? Laikom",
+  "brand": "flowbiz",
+  "ranges": [
+   [
+    430.0,
+    434.51
+   ],
+   [
+    436.56,
+    446.635
+   ],
+   [
+    446.913,
+    488.637
+   ],
+   [
+    488.841,
+    489.97
+   ]
+  ],
+  "duration": 57.438,
+  "splices": 3,
+  "uses": [
+   "reels-organic"
+  ],
+  "origin": "Youtube Projects/27-11 (render_pion.py CUTS)"
+ },
+ {
+  "id": "r2711-r1",
+  "kind": "chapter",
+  "source": "r2711",
+  "code": "R1",
+  "title": "Nienawidzę paneli Google'a",
+  "brand": "flowbiz",
+  "ranges": [
+   [
+    1073.747,
+    1074.017
+   ],
+   [
+    1074.254,
+    1077.81
+   ],
+   [
+    1080.263,
+    1092.33
+   ],
+   [
+    1101.44,
+    1119.67
+   ],
+   [
+    1132.207,
+    1139.89
+   ]
+  ],
+  "duration": 41.805,
   "splices": 4,
   "uses": [
    "reels-organic"
@@ -245,6 +537,10 @@
    ],
    [
     242.7,
+    245.62
+   ],
+   [
+    246.22,
     256.974
    ],
    [
@@ -257,6 +553,10 @@
    ],
    [
     271.437,
+    278.712
+   ],
+   [
+    280.152,
     289.177
    ],
    [
@@ -264,8 +564,48 @@
     295.99
    ]
   ],
-  "duration": 56.975,
-  "splices": 6,
+  "duration": 54.935,
+  "splices": 8,
+  "uses": [
+   "reels-organic"
+  ],
+  "origin": "Youtube Projects/27-11 (render_pion.py CUTS)"
+ },
+ {
+  "id": "r2711-vc2",
+  "kind": "chapter",
+  "source": "r2711",
+  "code": "VC2",
+  "title": "Czemu vibe coding to najlepsze dla firm",
+  "brand": "flowbiz",
+  "ranges": [
+   [
+    724.415,
+    730.45
+   ],
+   [
+    740.54,
+    743.225
+   ],
+   [
+    743.73,
+    777.116
+   ],
+   [
+    777.402,
+    781.418
+   ],
+   [
+    781.617,
+    790.984
+   ],
+   [
+    792.311,
+    796.76
+   ]
+  ],
+  "duration": 59.937,
+  "splices": 5,
   "uses": [
    "reels-organic"
   ],

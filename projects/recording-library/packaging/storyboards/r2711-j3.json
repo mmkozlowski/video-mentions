@@ -8,7 +8,12 @@
   "text": "3 priorytety i jeden STOP.",
   "poster": "[3 priorytety] i jeden STOP",
   "poster_sub": "Plan dnia, który mówi, czego nie ruszać.",
-  "until": "lista"
+  "until": "lista",
+  "poster_logos": [
+   "telegram",
+   "hermes",
+   "obsidian"
+  ]
  },
  "cover": {
   "kicker": "AI na co dzień · plan dnia"
@@ -61,33 +66,39 @@
    "name": "telegram",
    "at": "Dlatego",
    "until": "Najważniejsze",
-   "chat": "Asystent firmy",
+   "chat": "Hermes · asystent",
+   "avatar_logo": "hermes",
    "messages": [
     {
-     "who": "bot",
-     "text": "<b>Plan dnia · 7:00</b>",
+     "who": "me",
+     "text": "/dzis",
      "at": "Dlatego"
     },
     {
      "who": "bot",
-     "text": "🎯 <b>3 priorytety</b><br>1. Oferta do wysłania<br>2. Telefon do dostawcy<br>3. Przegląd zamówień",
+     "text": "🌅 <b>Plan dnia · wtorek 02.12</b><br>Przejrzałem 47 zadań, 6 po terminie.",
+     "at": "układa"
+    },
+    {
+     "who": "bot",
+     "text": "🎯 <b>3 priorytety</b><br>1. Oferta opieki IT — wysłać do 12:00<br>2. Scenariusz prezentacji na środę<br>3. Faktury za listopad dla księgowej",
      "at": "Po pierwsze"
     },
     {
      "who": "bot",
-     "text": "⛔ <b>STOP — dziś odpuszczam</b><br>porządki w plikach, nowe narzędzie",
+     "text": "⛔ <b>STOP — dziś nie ruszasz</b><br>nowej automatyzacji · porządków w plikach · rolek ponad plan",
      "at": "Po drugie"
     },
     {
      "who": "bot",
-     "text": "⏳ <b>Blokady</b><br>czekam na wycenę od dostawcy",
+     "text": "⏳ <b>Blokady</b><br>dane od klienta — czekasz 3 dni<br>akceptacja wyceny serwera",
      "at": "trzecie"
     },
     {
      "who": "buttons",
      "buttons": [
-      "Ruszam",
-      "Zmień plan"
+      "✅ Ruszam",
+      "✏️ Zmień plan"
      ]
     }
    ]

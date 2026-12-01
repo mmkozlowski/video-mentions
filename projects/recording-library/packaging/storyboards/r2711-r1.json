@@ -1,0 +1,100 @@
+{
+ "clip": "r2711-r1",
+ "brand": "flowbiz",
+ "formats": [
+  "reels"
+ ],
+ "hook": {
+  "text": "Nienawidzę paneli Meta albo googlowskich.",
+  "poster": "Nienawidzę [paneli] Google’a i Mety",
+  "poster_sub": "Nie szukam przycisku. Szuka go za mnie AI.",
+  "until": "moje",
+  "poster_logos": [
+   "claude"
+  ]
+ },
+ "cover": {
+  "kicker": "AI na co dzień · agent w przeglądarce"
+ },
+ "topic": {
+  "kicker": "AI klika za mnie",
+  "text": "3 zasady, *żeby było bezpiecznie",
+  "sub": "konto · uprawnienia · scenariusz"
+ },
+ "cta": {
+  "youtube": "Więcej na kanale YouTube"
+ },
+ "captions_over_topic": true,
+ "events": [
+  {
+   "type": "mockup",
+   "name": "kinetic",
+   "at": "moje",
+   "until": "Ale żeby",
+   "lines": [
+    "Moje AI ma konto",
+    "z mniejszymi uprawnieniami",
+    "niż *stażysta."
+   ]
+  },
+  {
+   "type": "mockup",
+   "name": "timeline",
+   "at": "Osobne",
+   "until": "Pamiętaj",
+   "kicker": "3 zasady bezpieczeństwa",
+   "stops": [
+    {
+     "label": "Osobne konto",
+     "desc": "dla AI, na Twoim komputerze",
+     "at": "Osobne",
+     "chips": [
+      "*nie Twoje konto"
+     ],
+     "chips_at": [
+      "Twoje"
+     ]
+    },
+    {
+     "label": "Uprawnienia",
+     "desc": "ograniczone",
+     "at": "Ograniczone",
+     "chips": [
+      "czyta i ustawia",
+      "*nie płaci, nie usuwa"
+     ],
+     "chips_at": [
+      "czytać",
+      "płacić"
+     ]
+    },
+    {
+     "label": "Scenariusz",
+     "desc": "na piśmie",
+     "at": "Scenariusz",
+     "flow": true,
+     "chips": [
+      "wejdź",
+      "sprawdź",
+      "zrzut",
+      "zgłoś"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "style": "strike",
+   "at": "Nie ogarnij",
+   "until": 39.6,
+   "label": "Polecenie dla AI",
+   "main": "„Ogarnij reklamy”",
+   "sub": [
+    "nie",
+    "wie,",
+    "co",
+    "zrobić"
+   ]
+  }
+ ]
+}

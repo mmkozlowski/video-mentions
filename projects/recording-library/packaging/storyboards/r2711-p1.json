@@ -8,7 +8,11 @@
   "text": "Licencja 0 zł. Gdzie haczyk?",
   "poster": "Licencja [0 zł]. Gdzie haczyk?",
   "poster_sub": "WordPress też jest darmowy. A ile kosztowała Twoja strona?",
-  "until": "Z Open"
+  "until": "Z Open",
+  "poster_logos": [
+   "wordpress",
+   "openmercato"
+  ]
  },
  "cover": {
   "kicker": "Open Mercato · koszty"
@@ -22,7 +26,7 @@
   {
    "type": "logos",
    "at": "Z Open",
-   "until": "+3.4",
+   "until": "+3.0",
    "kicker": "Darmowe jak WordPress",
    "items": [
     {
@@ -39,7 +43,7 @@
    "type": "beat",
    "style": "burst",
    "at": "Licencja",
-   "until": "+2.6",
+   "until": "+2.4",
    "label": "Licencja Open Mercato",
    "num": "0 zł",
    "bottom": "Enterprise (2FA, SSO) jest płatna"
@@ -50,38 +54,35 @@
    "until": "Serwer",
    "kicker": "Nie płacisz",
    "text": "Za program *ani za użytkowników",
-   "sub": "Wersja Enterprise (2FA, SSO) jest płatna"
-  },
-  {
-   "type": "list",
-   "at": "Serwer",
-   "until": "Darmowy",
-   "kicker": "Płacisz za",
-   "items": [
-    {
-     "text": "Serwer",
-     "at": "Serwer"
-    },
-    {
-     "text": "Wdrożenie",
-     "at": "Wdrożenie"
-    },
-    {
-     "text": "Rozwój i opieka",
-     "at": "Rozwój"
-    }
-   ]
+   "sub": "nawet przy 50–100 osobach"
   },
   {
    "type": "mockup",
-   "name": "kinetic",
-   "at": "Ktoś musi",
-   "until": "Rozwój",
-   "lines": [
-    "Ktoś musi to dopasować",
-    "do *Twojej firmy."
-   ],
-   "kicker": "Wdrożenie"
+   "name": "steps",
+   "at": "Serwer",
+   "until": "Darmowy",
+   "steps": [
+    {
+     "label": "Licencja",
+     "desc": "0 zł",
+     "at": "Serwer"
+    },
+    {
+     "label": "Serwer",
+     "desc": "chmura albo u Ciebie",
+     "at": "System"
+    },
+    {
+     "label": "Wdrożenie",
+     "desc": "dopasowanie do firmy",
+     "at": "Wdrożenie"
+    },
+    {
+     "label": "Rozwój",
+     "desc": "sam albo z partnerem",
+     "at": "Rozwój"
+    }
+   ]
   },
   {
    "type": "mockup",

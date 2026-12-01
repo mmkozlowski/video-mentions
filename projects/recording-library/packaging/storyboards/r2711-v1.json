@@ -8,7 +8,14 @@
   "text": "Przestałem pisać do AI. Mówię.",
   "poster": "Przestałem pisać do AI. [Mówię]",
   "poster_sub": "ChatGPT i Claude odpowiadają mi lepiej.",
-  "until": "Długo"
+  "until": "Długo",
+  "poster_logos": [
+   "openai",
+   "claude",
+   {
+    "img": "site-screens/wispr/wispr-mark.svg"
+   }
+  ]
  },
  "cover": {
   "kicker": "AI na co dzień · dyktowanie"
@@ -34,7 +41,7 @@
   {
    "type": "list",
    "at": "Po pierwsze",
-   "until": "Używam",
+   "until": "trzy razy",
    "kicker": "Dlaczego mówię",
    "items": [
     {
@@ -81,21 +88,34 @@
    ]
   },
   {
-   "type": "title",
+   "type": "mockup",
+   "name": "site_scroll",
    "at": "Używam",
    "until": "I uczciwie",
-   "kicker": "Narzędzie",
-   "text": "Wispr Flow: *dyktowanie do każdego okna"
+   "kicker": "Wispr Flow · dyktowanie do każdego okna",
+   "img": "site-screens/wispr/home.png",
+   "icon": "site-screens/wispr/wispr-mark.svg",
+   "url": "wisprflow.ai",
+   "zoom": 1.7,
+   "highlight": [
+    520,
+    290,
+    410,
+    230
+   ],
+   "highlight_at": "Wispr",
+   "scroll_to": 1250
   },
   {
    "type": "mockup",
    "name": "kinetic",
    "at": "jedni",
-   "until": "+3.6",
+   "until": "+3.4",
    "lines": [
     "Jedni wolą pisać,",
     "drudzy *mówić."
-   ]
+   ],
+   "kicker": "I uczciwie"
   },
   {
    "type": "beat",

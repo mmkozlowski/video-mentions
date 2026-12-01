@@ -243,6 +243,18 @@ def logo(name, size=None, color=None):
     return f'<i class="logo logo-{name}" style="{";".join(style)}"></i>'
 
 
+# Wejścia plansz na cały ekran: (from, to, czas). Kolejność cyklu = różne kierunki obok siebie.
+ENTER_FX = {
+    "wipe": ('{clipPath:"inset(0% 100% 0% 0%)"}', '{clipPath:"inset(0% 0% 0% 0%)"}', 0.5),
+    "iris": ('{clipPath:"circle(0% at 50% 50%)"}', '{clipPath:"circle(75% at 50% 50%)"}', 0.55),
+    "push": ('{xPercent:100}', '{xPercent:0}', 0.5),
+    "rise": ('{yPercent:100}', '{yPercent:0}', 0.5),
+    "zoom": ('{scale:1.35,opacity:0}', '{scale:1,opacity:1}', 0.45),
+    "blinds": ('{clipPath:"inset(50% 0% 50% 0%)"}', '{clipPath:"inset(0% 0% 0% 0%)"}', 0.45),
+}
+ENTER_CYCLE = ["wipe", "push", "iris", "rise", "zoom", "blinds"]
+
+
 DIGIT_GROUP = re.compile(r"^\*?\+?\d[\d\u00a0]*%?$")
 
 
@@ -316,6 +328,7 @@ class Composition:
         self.html, self.js, self.media = [], [], {}
         self.n = 0
         self.ai_shown = False
+        self.next_enter, self.enter_n = None, 0
         self.panel_busy = []
         self.side_windows = []
         self.hook_end = 0.0
@@ -546,11 +559,27 @@ class Composition:
             self.js.append(f'tl.set("#video-wrap",{{zIndex:1}},{end});')
         self.html.append(f'<div class="slate clip{" pip" if pip else ""}{" " + cls if cls else ""}" id="{sid}" style="opacity:0" data-start="{start}" data-duration="{round(end - start, 4)}" '
                          f'data-track-index="8"><div class="end-grid"></div><div class="slate-body">{self.series_tag()}{inner}</div></div>')
-        self.js.append(f'tl.set("#{sid}",{{opacity:1}},{start});' if instant else
-                       f'tl.fromTo("#{sid}",{{opacity:0}},{{opacity:1,duration:0.22}},{start});')
+        enter = None if instant else self.take_enter()
+        if instant:
+            self.js.append(f'tl.set("#{sid}",{{opacity:1}},{start});')
+        elif enter in ENTER_FX:
+            self.js.append(f'tl.set("#{sid}",{{opacity:1}},{start});')
+            frm, to, dur = ENTER_FX[enter]
+            self.js.append(f'tl.fromTo("#{sid}",{frm},{{...{to},duration:{dur},ease:"power3.inOut"}},{start});')
+        else:
+            self.js.append(f'tl.fromTo("#{sid}",{{opacity:0}},{{opacity:1,duration:0.22}},{start});')
         self.js.append(f'tl.fromTo("#{sid} .slate-body",{{scale:0.94}},{{scale:1,duration:0.5,ease:"power3.out"}},{start});')
         self.js.append(f'tl.to("#{sid}",{{opacity:0,duration:0.22}},{round(end - 0.22, 4)});')
         return sid
+
+    def take_enter(self):
+        """Przejście planszy: z pola `enter` zdarzenia albo kolejne z cyklu (MK 01.12: „masz sporo fajnych
+        przejść… a wykorzystujesz cały czas to samo”). Okładka i plansza końcowa zostają przy przenikaniu."""
+        enter, self.next_enter = getattr(self, "next_enter", None), None
+        if enter == "auto":
+            enter = ENTER_CYCLE[self.enter_n % len(ENTER_CYCLE)]
+            self.enter_n += 1
+        return enter
 
     def card_mockup(self, ev, start, end):
         """Makieta systemu na pełnym ekranie (tools/mockups.py), głos leci pod spodem."""
@@ -833,14 +862,31 @@ class Composition:
         self.html.append(
             f'<div class="poster-scrim clip" id="{cid}-s" data-start="0" data-duration="{self.q(end)}" data-track-index="4"></div>'
             f'<div class="poster clip" id="{cid}" data-start="0" data-duration="{self.q(end)}" data-track-index="5">'
-            f'{self.series_tag()}'
+            f'{self.poster_logos(hook)}{self.series_tag()}'
             + (f'<div class="pkicker" style="font-size:{kicker_size}px">{esc(kicker)}</div>' if kicker else "")
             + f'<div class="phead" style="font-size:{size}px">{self.poster_headline(head)}</div>'
             # dwa ostatnie słowa razem — bez wdowy („je / sam.”)
             + (f'<div class="psub">{"&nbsp;".join(esc(sub.replace("*", "")).rsplit(" ", 1))}</div>' if sub else "")
             + '</div>')
         self.js.append(f'tl.fromTo("#{cid} .pbox",{{scale:1}},{{scale:1.06,duration:0.18,yoyo:true,repeat:1,ease:"power2.out"}},0.35);')
+        # ikony widoczne od klatki 0 (okładka = klatka 0), potem jedna fala podskoku
+        self.js.append(f'tl.fromTo("#{cid} .plogo",{{scale:1}},{{scale:1.12,duration:0.16,yoyo:true,repeat:1,ease:"power2.out",stagger:0.1}},0.15);')
         self.js.append(f'tl.to(["#{cid}","#{cid}-s"],{{opacity:0,duration:0.25}},{self.q(end - 0.25)});')
+
+    def poster_logos(self, hook):
+        """Ikony narzędzi nad etykietą serii (MK 01.12: „ikona asystenta AI, narzędzi, które wykorzystuję” —
+        rolka ma być chętniej klikana). `hook.poster_logos`: nazwy z packaging/brand/logos albo {"img": plik}."""
+        items = hook.get("poster_logos") or []
+        if not items:
+            return ""
+        tiles = []
+        for it in items:
+            if isinstance(it, dict) and it.get("img"):
+                self.media[Path(it["img"]).name] = BRAND / it["img"]
+                tiles.append(f'<span class="plogo"><img src="media/{Path(it["img"]).name}" alt=""></span>')
+            else:
+                tiles.append(f'<span class="plogo">{logo_in_tile(it, 74, 96)}</span>')
+        return f'<div class="plogos">{"".join(tiles)}</div>'
 
     def hook_visual(self, visual):
         """Grafika nad zdaniem hooka: ikona, A vs B, przepływ, logo narzędzi albo licznik."""
@@ -1176,7 +1222,9 @@ class Composition:
                 ev = dict(ev, zone=self.pick_zone())
             self.card_w = 1000 if ev.get("zone") == "lower" else (888 if self.vertical else 700)
             self.sfx_cues.append((round(start, 3), ev["type"], ev.get("style") or ev.get("name") or ""))
+            self.next_enter = ev.get("enter", "auto") if self.vertical else ev.get("enter")
             getattr(self, "broll" if ev["type"] == "broll" else f"card_{ev['type']}")(ev, start, end)
+            self.next_enter = None
         self.fill_panel_gaps()
         self.emit_side_windows()
         self.intro()
@@ -1337,6 +1385,9 @@ html,body{{width:100%;height:100%;overflow:hidden;background:{bg};color:{text};f
 .fmt-ad .poster{{bottom:700px}} .fmt-ad .poster-scrim{{height:80%}} .fmt-ad .hook{{bottom:700px}}
 .fmt-ad .brand-mark{{top:290px}} .fmt-ad .zone-panel{{padding-top:26px}} .fmt-ad .zone-full{{top:200px;bottom:520px}} .fmt-ad .lower-third{{bottom:700px}}
 .fmt-ad .endcard{{align-items:flex-start;padding-top:300px}} .fmt-ad .end-phone{{display:none}}
+.plogos{{display:flex;gap:16px;margin:0 0 22px}}
+.plogo{{width:124px;height:124px;border-radius:32px;background:{raised};display:flex;align-items:center;justify-content:center;box-shadow:0 12px 30px rgba(0,0,0,.35);border:2px solid rgba(255,255,255,.08)}}
+.plogo img{{width:84px;height:84px;object-fit:contain}}
 .pkicker{{font-family:'{mono}',sans-serif;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:{kicker_color};opacity:.95;white-space:nowrap;margin:2px 0 18px;line-height:1.2}}
 .phead{{font-weight:800;line-height:1.08;letter-spacing:-.02em}}
 .phead .w{{display:inline-block}} .nb{{display:inline-block;white-space:nowrap}}

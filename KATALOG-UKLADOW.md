@@ -100,6 +100,13 @@ każdej rolki (pierwsze użycie: rolki `r2711-*`).
 | `steps` | schodki zapalane na słowach | `steps[{label, desc, at}]` |
 | `om_field` | Open Mercato: nowe pole własne → pole w ofercie, filtr, eksport | `field`, `kind`, `value`, `name_at`… `chips_at` |
 | `pile_grid` | siatka kopii tego samego rekordu z licznikiem | `label`, `count`, `foot` |
+| `master_prompt` (✅ 01.12 wiecz.) | okno ChatGPT z wklejonym długim promptem: przewija się, sekcje podświetlają się na słowach, po wysłaniu dymek + pierwsze pytanie AI | `prompt`, `heads[{text, at}]`, `keys`, `send_at`, `reply` |
+| `timeline` (✅ 01.12 wiecz.) | linia z przystankami, kamera jedzie do kolejnego punktu, gdy go mówię; chipy pod punktem, `flow` = strzałki; węzeł z logo | `kicker`, `stops[{label, desc, at, logo, chips, chips_at, flow}]` |
+| `site_scroll` (✅ 01.12 wiecz.) | strona narzędzia w przeglądarce (zrzut z `packaging/brand/site-screens/`), ramka na haśle, przewijanie | `img`, `icon`, `url`, `zoom`, `highlight`, `highlight_at`, `scroll_to` |
+
+**Okładka z ikonami** (`hook.poster_logos`: nazwy z `brand/logos` albo `{"img": ścieżka}`), **przejścia plansz** w cyklu
+(kurtyna, wjazd z boku, koło, wjazd z dołu, najazd, żaluzja; `enter` w zdarzeniu wymusza), **awatar bota w Telegramie**
+(`avatar_logo`), **dyktowanie w stylu ChatGPT** (`dictation` z `app: "ChatGPT"`).
 
 ## 6. Zakończenie
 

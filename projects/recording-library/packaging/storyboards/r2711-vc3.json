@@ -8,7 +8,11 @@
   "text": "Prototyp to jeszcze nie system.",
   "poster": "Prototyp to jeszcze [nie system]",
   "poster_sub": "Różnicę zobaczysz po pierwszym wycieku.",
-  "until": "Żeby"
+  "until": "Żeby",
+  "poster_logos": [
+   "claude",
+   "github"
+  ]
  },
  "cover": {
   "kicker": "Vibe coding · system w firmie"
@@ -30,60 +34,78 @@
    ]
   },
   {
-   "type": "list",
+   "type": "mockup",
+   "name": "timeline",
    "at": "Po pierwsze",
    "until": "Co wtedy",
    "kicker": "4 sygnały: czas na system",
-   "items": [
+   "stops": [
     {
-     "text": "Dane i pieniądze",
-     "at": "Po pierwsze"
+     "label": "Dane",
+     "desc": "osobowe albo pieniądze",
+     "at": "Po pierwsze",
+     "chips": [
+      "*prawdziwe dane klientów"
+     ]
     },
     {
-     "text": "Więcej niż 1 osoba",
-     "at": "Po drugie"
+     "label": "Ludzie",
+     "desc": "więcej niż jedna osoba",
+     "at": "Po drugie",
+     "chips": [
+      "uprawnienia",
+      "historia zmian"
+     ],
+     "chips_at": [
+      "uprawnień",
+      "historii"
+     ]
     },
     {
-     "text": "Firma od tego zależy",
-     "at": "Po trzecie"
+     "label": "Zależność",
+     "desc": "firma od tego zależy",
+     "at": "Po trzecie",
+     "chips": [
+      "*awaria = przestój"
+     ],
+     "chips_at": [
+      "Awaria"
+     ]
     },
     {
-     "text": "Nikt nie zna środka",
-     "at": "czwarte"
+     "label": "Czarna skrzynka",
+     "desc": "nikt nie wie, jak działa",
+     "at": "czwarte",
+     "chips": [
+      "*łącznie z Tobą"
+     ],
+     "chips_at": [
+      "łącznie"
+     ]
     }
    ]
   },
   {
    "type": "mockup",
-   "name": "kinetic",
-   "at": "Wtedy potrzebujesz",
-   "until": "+2.0",
-   "lines": [
-    "Wtedy potrzebujesz",
-    "*uprawnień i historii."
-   ]
-  },
-  {
-   "type": "mockup",
-   "name": "kinetic",
-   "at": "Awaria",
-   "until": "+2.8",
-   "lines": [
-    "Awaria",
-    "to już *przestój."
-   ]
-  },
-  {
-   "type": "mockup",
-   "name": "kinetic",
+   "name": "layers",
    "at": "Co wtedy",
-   "until": "Ja też",
-   "lines": [
-    "Prototyp: *wzór.",
-    "System: logi, uprawnienia,",
-    "szyfrowanie."
-   ],
-   "kicker": "Co wtedy?"
+   "until": "Ja też"
+  },
+  {
+   "type": "logos",
+   "at": "Ja też",
+   "until": "+3.0",
+   "kicker": "Vibe coding u mnie",
+   "items": [
+    {
+     "logo": "claude",
+     "name": "Claude"
+    },
+    {
+     "logo": "github",
+     "name": "GitHub"
+    }
+   ]
   },
   {
    "type": "beat",

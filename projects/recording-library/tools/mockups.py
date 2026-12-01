@@ -1490,6 +1490,15 @@ TG_CSS = """
 TG_TIMES = ["7:00", "7:00", "7:01", "7:01", "7:02", "7:02"]
 
 
+def tg_avatar(ev):
+    """Awatar bota: logo narzędzia (np. `avatar_logo: "hermes"`) zamiast inicjałów — widać, kto odpowiada."""
+    from package import logo
+    name = ev.get("avatar_logo")
+    if name:
+        return f'<span class="tgx-av" style="background:#0E1F1A;font-size:22px">{logo(name, 24)}</span>'
+    return '<span class="tgx-av">AF</span>'
+
+
 def telegram_phone(comp, ev, start, end):
     # własna rozmowa ze storyboardu (rolki 01.12): [{"who": "me"|"bot"|"buttons", "text": … | "buttons": […], "at": kotwica?}]
     custom = ev.get("messages")
@@ -1507,7 +1516,7 @@ def telegram_phone(comp, ev, start, end):
         steps.append((i, side, body))
     inner = ('<div class="tgx-wrap"><div class="tgx-phone"><div class="tgx-screen">'
              '<div class="tgx-status"><span>9:41</span><i class="tgx-island"></i><span>●●● 100%</span></div>'
-             f'<div class="tgx-head"><span class="tgx-back">‹ Czaty</span><div class="tgx-title"><b>{esc(ev.get("chat", "Asystent firmy"))}</b><small>bot</small></div><span class="tgx-av">AF</span></div>'
+             f'<div class="tgx-head"><span class="tgx-back">‹ Czaty</span><div class="tgx-title"><b>{esc(ev.get("chat", "Asystent firmy"))}</b><small>bot</small></div>{tg_avatar(ev)}</div>'
              f'<div class="tgx-body">{"".join(rows)}<div class="tgx-typing"><div class="tgx-b"><i></i><i></i><i></i></div></div></div>'
              '<div class="tgx-input"><span class="tgx-menu">☰ Menu</span><span class="tgx-field">Wiadomość</span></div>'
              '</div></div></div>')

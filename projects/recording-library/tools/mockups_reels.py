@@ -10,6 +10,12 @@ pasuje do dowolnej rolki. Rejestrowane w MOCKUPS z mockups.py:
   dictation   najpierw krótki wpis z klawiatury, potem dyktowanie z falą mikrofonu i długim tekstem
   om_field    Open Mercato: nowe pole własne w formularzu → pole w ofercie
   pile_grid   siatka kopii tego samego rekordu z licznikiem (np. 100 kopii poduszki)
+  master_prompt  okno czatu z wklejonym DŁUGIM promptem: przewija się, sekcje się podświetlają,
+                 wysłanie → pierwsze pytanie AI (MK 01.12: „bardziej ten master prompt niż jedno pytanie”)
+  site_scroll  strona narzędzia w oknie przeglądarki (zrzut z packaging/brand/site-screens), przewija się,
+               logo w pasku — gdy mówię nazwę narzędzia (MK 01.12: „Wispr Flow — ekran z ich strony, logo”)
+  timeline    linia z przystankami, kamera przesuwa się po niej do kolejnego punktu, gdy go mówię
+              (MK 01.12: „role, procesy… ekran, że się przesuwa po ekranie, a'la linia”)
 
 Telegram z własną rozmową: `mockup` `telegram` z polem `messages` (patrz mockups.telegram_phone).
 """
@@ -176,6 +182,16 @@ DC_CSS = """
 .dcx-wave{display:flex;align-items:center;gap:6px;height:60px} .dcx-wave i{width:7px;border-radius:4px;background:#2FD3A0;height:20px}
 .dcx-tag{position:absolute;right:34px;top:100px;padding:10px 20px;border-radius:16px;background:#FDE7E5;color:#B42318;font-size:26px;font-weight:800;opacity:0}
 .dcx-tag.ok{background:#DDF5EA;color:#0F7D60}
+/* wariant ChatGPT (MK 01.12: „interfejs bliższy GPT”): ciemne okno, logo, pole „Zapytaj o cokolwiek” na dole */
+.dcx-win.gpt{background:#212121;color:#ECECEC}
+.dcx-win.gpt .dcx-bar{background:#212121;border-bottom:1px solid #333;color:#ECECEC;font-weight:700;font-size:30px;height:96px}
+.dcx-win.gpt .dcx-bar i{display:none} .dcx-win.gpt .dcx-bar .logo{font-size:42px}
+.dcx-win.gpt .dcx-hello{position:absolute;left:0;right:0;top:300px;text-align:center;font-size:52px;font-weight:600;color:#ECECEC}
+.dcx-win.gpt .dcx-box{position:absolute;left:30px;right:30px;bottom:200px;margin:0;min-height:0;max-height:640px;overflow:hidden;background:#303030;border:none;border-radius:36px;color:#ECECEC;font-size:36px}
+.dcx-win.gpt .dcx-short .c{background:#ECECEC}
+.dcx-win.gpt .dcx-enter{border-color:#555;color:#aaa}
+.dcx-win.gpt .dcx-mic{bottom:70px;background:#ECECEC;color:#212121}
+.dcx-win.gpt .dcx-tag{top:120px}
 """ % FONT
 
 
@@ -184,7 +200,11 @@ def dictation(comp, ev, start, end):
     words = ev["long"].split()
     long_html = " ".join(f'<span class="w">{esc(w)}</span>' for w in words)
     bars = "".join("<i></i>" for _ in range(14))
-    inner = (f'<div class="dcx-win"><div class="dcx-bar"><i></i><i></i><i></i><span>{esc(ev.get("app", "Czat AI"))}</span></div>'
+    from package import logo
+    gpt = ev.get("app") == "ChatGPT"
+    bar = (f'<div class="dcx-bar">{logo("openai", 42)}<span>ChatGPT</span></div><div class="dcx-hello">W czym mogę pomóc?</div>' if gpt
+           else f'<div class="dcx-bar"><i></i><i></i><i></i><span>{esc(ev.get("app", "Czat AI"))}</span></div>')
+    inner = (f'<div class="dcx-win{" gpt" if gpt else ""}">{bar}'
              f'<span class="dcx-tag">{esc(ev.get("short_tag", "4 słowa"))}</span><span class="dcx-tag ok">{esc(ev.get("long_tag", f"{len(words)} słów"))}</span>'
              f'<div class="dcx-box"><div class="dcx-short"><span class="t"></span><span class="c"></span><span class="dcx-enter">Enter ↵</span></div>'
              f'<div class="dcx-long">{long_html}</div></div>'
@@ -300,5 +320,198 @@ def pile_grid(comp, ev, start, end):
     comp.js.append(f'tl.fromTo("{S} .pgx-foot",{{opacity:0,y:20}},{{opacity:1,y:0,duration:0.35}},{q(start + 0.3 + run)});')
 
 
+# ── master prompt ───────────────────────────────────────────────────────────
+MP_CSS = """
+.slate.mpx .slate-body{align-items:center}
+.mpx-win{position:relative;width:900px;height:1300px;border-radius:36px;background:#212121;overflow:hidden;text-align:left;font-family:%s;color:#ECECEC;
+  box-shadow:0 40px 100px rgba(0,0,0,.6)}
+.mpx-top{position:absolute;left:0;right:0;top:0;height:96px;display:flex;align-items:center;gap:16px;padding:0 34px;border-bottom:1px solid #333;font-size:32px;font-weight:700;background:#212121;z-index:3}
+.mpx-top .logo{font-size:44px}
+.mpx-tag{margin-left:auto;padding:8px 18px;border-radius:14px;background:#0F3D2F;color:#2FD3A0;font-size:24px;font-weight:800;opacity:0}
+.mpx-view{position:absolute;left:0;right:0;top:96px;bottom:150px;overflow:hidden}
+.mpx-doc{position:absolute;left:34px;right:34px;top:24px;transform-origin:100%% 0;background:#303030;border-radius:28px;padding:30px 32px;font-size:27px;line-height:1.42;white-space:pre-wrap}
+.mpx-doc .h{display:inline;font-weight:800;color:#fff;border-radius:8px;padding:0 6px;margin:0 -6px}
+.mpx-doc .k{font-weight:800;color:#2FD3A0}
+.mpx-fade{position:absolute;left:0;right:0;bottom:150px;height:160px;background:linear-gradient(rgba(33,33,33,0),#212121);z-index:2}
+.mpx-ai{position:absolute;left:34px;right:34px;top:560px;font-size:40px;line-height:1.4;opacity:0;z-index:2}
+.mpx-ai b{color:#2FD3A0}
+.mpx-in{position:absolute;left:30px;right:30px;bottom:30px;height:90px;border-radius:45px;background:#303030;color:#8E8E8E;font-size:30px;display:flex;align-items:center;padding:0 34px;z-index:3}
+.mpx-send{margin-left:auto;width:58px;height:58px;border-radius:50%%;background:#ECECEC;color:#212121;font-size:32px;font-weight:900;display:flex;align-items:center;justify-content:center}
+""" % FONT
+
+
+def master_prompt(comp, ev, start, end):
+    """Wklejony długi prompt: pojawia się cały naraz (wklejenie), przewija się do końca, kolejne nagłówki
+    sekcji podświetlają się na swoich kotwicach; `send_at` zwija go w dymek i AI zadaje pierwsze pytanie."""
+    from package import logo
+    lines = ev["prompt"].split("\n")
+    heads = ev.get("heads", [])          # [{"text": "Zasady rozmowy:", "at": "..."}]
+    body = []
+    for ln in lines:
+        e = esc(ln)
+        for k, h in enumerate(heads):
+            if ln.strip().startswith(h["text"]):
+                e = e.replace(esc(h["text"]), f'<span class="h" data-h="{k}">{esc(h["text"])}</span>', 1)
+        for word in ev.get("keys", []):
+            e = e.replace(esc(word), f'<span class="k">{esc(word)}</span>')
+        body.append(e)
+    words = len(ev["prompt"].split())
+    inner = (f'<div class="mpx-win"><div class="mpx-top">{logo(ev.get("logo", "openai"), 44)}{esc(ev.get("app", "ChatGPT"))}'
+             f'<span class="mpx-tag">Wklejono · {words} słów</span></div>'
+             f'<div class="mpx-view"><div class="mpx-doc">{chr(10).join(body)}</div></div><div class="mpx-fade"></div>'
+             f'<div class="mpx-ai">{ev.get("reply", "")}</div>'
+             f'<div class="mpx-in"><span>{esc(ev.get("input", "Zapytaj o cokolwiek"))}</span><span class="mpx-send">↑</span></div></div>')
+    sid = own_slate(comp, start, end, "mpx", MP_CSS, inner, pip=False)
+    q, S = comp.q, f"#{sid}"
+    paste = start + 0.35
+    send = anchor(comp, ev.get("send_at"), start, end - 2.2)
+    comp.js.append(f'tl.fromTo("{S} .mpx-doc",{{clipPath:"inset(0 0 100% 0)"}},{{clipPath:"inset(0 0 0% 0)",duration:0.35,ease:"power2.out"}},{q(paste)});')
+    comp.js.append(f'tl.fromTo("{S} .mpx-tag",{{opacity:0,y:-10}},{{opacity:1,y:0,duration:0.25}},{q(paste + 0.3)});')
+    # przewijanie do końca promptu w czasie do wysłania (wysokość liczona w przeglądarce, seek-safe)
+    comp.js.append(f'(function(){{var d=document.querySelector("{S} .mpx-doc"),v=document.querySelector("{S} .mpx-view");'
+                   f'var dy=d&&v?Math.max(0,d.offsetHeight+48-v.offsetHeight):0;'
+                   f'tl.fromTo(d,{{y:0}},{{y:-dy,duration:{q(max(1.0, send - paste - 0.9))},ease:"none"}},{q(paste + 0.6)});}})();')
+    for k, h in enumerate(heads):
+        t = anchor(comp, h.get("at"), start, paste + 0.8 + k * 1.2)
+        comp.js.append(f'tl.fromTo("{S} .h[data-h=\'{k}\']",{{backgroundColor:"rgba(47,211,160,0)",color:"#ffffff"}},'
+                       f'{{backgroundColor:"rgba(47,211,160,0.9)",color:"#0E1F1A",duration:0.25}},{q(t)});')
+    comp.js.append(f'tl.fromTo("{S} .mpx-send",{{scale:1}},{{scale:0.8,duration:0.12,yoyo:true,repeat:1}},{q(send - 0.2)});')
+    # po wysłaniu: prompt wraca na górę i maleje do dymka „ja” po prawej (jak w ChatGPT), odpowiedź pod nim
+    comp.js.append(f'tl.to("{S} .mpx-doc",{{y:0,scale:0.5,opacity:0.9,height:900,overflow:"hidden",duration:0.5,ease:"power3.inOut"}},{q(send)});')
+    comp.js.append(f'tl.to("{S} .mpx-fade",{{opacity:0,duration:0.3}},{q(send)});')
+    comp.js.append(f'tl.set("{S} .mpx-tag",{{opacity:0}},{q(send)});')
+    comp.js.append(f'tl.fromTo("{S} .mpx-ai",{{opacity:0,y:30}},{{opacity:1,y:0,duration:0.35,ease:"power2.out"}},{q(send + 0.55)});')
+
+
+# ── linia z przystankami ────────────────────────────────────────────────────
+TL_GAP = 900
+TL_CSS = """
+.slate.tlx .slate-body{width:1080px;max-width:none;align-items:center;padding:0}
+.tlx .series-tag{align-self:center}
+.tlx-kick{font-family:%s;font-size:42px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#2FD3A0;text-align:center;margin:0 0 50px}
+.tlx-view{position:relative;width:1080px;height:1250px;overflow:hidden}
+.tlx-track{position:absolute;left:0;top:0;height:100%%}
+.tlx-line{position:absolute;top:130px;height:10px;border-radius:4px;background:rgba(250,248,240,.16)}
+.tlx-fill{position:absolute;top:130px;left:540px;height:10px;border-radius:4px;background:#2FD3A0;width:0;box-shadow:0 0 24px rgba(47,211,160,.6)}
+.tlx-st{position:absolute;top:0;width:860px;margin-left:-430px;text-align:center;opacity:.28}
+.tlx-node{margin:65px auto 0;width:140px;height:140px;border-radius:50%%;background:#1A2420;border:7px solid rgba(250,248,240,.25);color:#FAF8F0;font-size:66px;font-weight:900;
+  display:flex;align-items:center;justify-content:center;position:relative;z-index:2}
+.tlx-node.tlx-lg{width:180px;height:180px;margin-top:45px;border-radius:48px}
+.tlx-lab{margin-top:54px;font-size:132px;font-weight:900;line-height:1.02;letter-spacing:-.02em;color:#FAF8F0}
+.tlx-desc{margin-top:24px;font-size:54px;font-weight:500;line-height:1.3;color:rgba(250,248,240,.78)}
+.tlx-chips{margin-top:60px;display:flex;flex-direction:column;align-items:center;gap:24px}
+.tlx-chip{padding:24px 42px;border-radius:26px;background:#1A2420;border:3px solid rgba(47,211,160,.45);font-size:54px;font-weight:700;color:#FAF8F0;opacity:0}
+.tlx-chip.acc{background:#2FD3A0;color:#0E1F1A;border-color:#2FD3A0}
+.tlx-chips.row{flex-direction:row;flex-wrap:wrap;justify-content:center;gap:14px}
+.tlx-chips.row{flex-direction:column;gap:10px} .tlx-chips.row .tlx-chip{padding:20px 40px;font-size:50px}
+.tlx-arrow{color:#2FD3A0;font-size:46px;line-height:1;transform:rotate(90deg);font-weight:900;opacity:0;align-self:center}
+""" % FONT
+
+
+def timeline(comp, ev, start, end):
+    """Kamera jedzie po linii: przystanek k wjeżdża na środek na swoją kotwicę, linia za nim się zapala,
+    potem po kolei wchodzą jego chipy. Następny przystanek wystaje przyciemniony z prawej — widać, że jest dalej."""
+    from package import logo
+    stops = ev["stops"]   # [{"label","desc","at","logo","chips":[...], "chips_at":[...], "flow":bool}]
+    n = len(stops)
+    html_stops = []
+    for k, st in enumerate(stops):
+        chips = st.get("chips", [])
+        if st.get("flow"):
+            parts = []
+            for i, c in enumerate(chips):
+                if i:
+                    parts.append('<span class="tlx-arrow">→</span>')
+                parts.append(f'<span class="tlx-chip{" acc" if i == len(chips) - 1 else ""}" data-c="{i}">{esc(c)}</span>')
+            chip_html = f'<div class="tlx-chips row">{"".join(parts)}</div>'
+        else:
+            chip_html = '<div class="tlx-chips">' + "".join(
+                f'<span class="tlx-chip{" acc" if c.startswith("*") else ""}" data-c="{i}">{esc(c.lstrip("*"))}</span>' for i, c in enumerate(chips)) + '</div>'
+        node = (f'<div class="tlx-node tlx-lg">{logo(st["logo"], 96)}</div>' if st.get("logo") else f'<div class="tlx-node">{k + 1}</div>')
+        html_stops.append(f'<div class="tlx-st" data-k="{k}" style="left:{540 + k * TL_GAP}px">{node}'
+                          f'<div class="tlx-lab">{esc(st["label"])}</div><div class="tlx-desc">{esc(st.get("desc", ""))}</div>{chip_html}</div>')
+    width = 1080 + (n - 1) * TL_GAP
+    inner = (f'<div class="tlx-kick">{esc(ev.get("kicker", ""))}</div><div class="tlx-view"><div class="tlx-track" style="width:{width}px">'
+             f'<div class="tlx-line" style="left:540px;width:{(n - 1) * TL_GAP + 700}px"></div><div class="tlx-fill"></div>{"".join(html_stops)}</div></div>')
+    sid = own_slate(comp, start, end, "tlx", TL_CSS, inner, pip=False)
+    q, S = comp.q, f"#{sid}"
+    span = end - start
+    times = [anchor(comp, st.get("at"), start, start + 0.3 + k * span / n) for k, st in enumerate(stops)]
+    times[0] = max(start + 0.25, times[0])
+    for k, t in enumerate(times):
+        move = max(start, t - 0.35)
+        if k:
+            comp.js.append(f'tl.to("{S} .tlx-track",{{x:{-k * TL_GAP},duration:0.7,ease:"power3.inOut"}},{q(move)});')
+            comp.js.append(f'tl.to("{S} .tlx-fill",{{width:{k * TL_GAP},duration:0.7,ease:"power3.inOut"}},{q(move)});')
+            comp.js.append(f'tl.to("{S} .tlx-st[data-k=\'{k - 1}\']",{{opacity:0.28,duration:0.4}},{q(move)});')
+        comp.js.append(f'tl.to("{S} .tlx-st[data-k=\'{k}\']",{{opacity:1,duration:0.4}},{q(move + 0.2)});')
+        lit = '{{borderColor:"#2FD3A0",boxShadow:"0 0 40px rgba(47,211,160,0.55)",duration:0.25}}' if stops[k].get("logo") else \
+              '{{backgroundColor:"#2FD3A0",borderColor:"#2FD3A0",color:"#0E1F1A",duration:0.25}}'
+        comp.js.append(f'tl.fromTo("{S} .tlx-st[data-k=\'{k}\'] .tlx-node",{{backgroundColor:"#1A2420",borderColor:"rgba(250,248,240,0.25)",color:"#FAF8F0"}},'
+                       + lit.replace("{{", "{").replace("}}", "}") + f',{q(t)});')
+        comp.js.append(f'tl.fromTo("{S} .tlx-st[data-k=\'{k}\'] .tlx-node",{{scale:0.6}},{{scale:1,duration:0.45,ease:"back.out(2)"}},{q(t)});')
+        nxt = times[k + 1] - 0.4 if k + 1 < n else end - 0.3
+        chips = stops[k].get("chips", [])
+        anchors = stops[k].get("chips_at", [])
+        for i in range(len(chips)):
+            ct = anchor(comp, anchors[i], start, None) if i < len(anchors) else None
+            if ct is None:
+                ct = t + 0.5 + i * max(0.25, min(0.7, (nxt - t - 0.8) / max(1, len(chips))))
+            comp.js.append(f'tl.fromTo("{S} .tlx-st[data-k=\'{k}\'] .tlx-chip[data-c=\'{i}\']",{{opacity:0,y:24,scale:0.9}},'
+                           f'{{opacity:1,y:0,scale:1,duration:0.35,ease:"back.out(1.6)"}},{q(min(ct, nxt))});')
+        if stops[k].get("flow"):
+            comp.js.append(f'tl.fromTo("{S} .tlx-st[data-k=\'{k}\'] .tlx-arrow",{{opacity:0}},{{opacity:1,duration:0.2,stagger:0.3}},{q(t + 0.7)});')
+
+
+# ── strona narzędzia ────────────────────────────────────────────────────────
+SS_CSS = """
+.slate.ssx .slate-body{align-items:center}
+.ssx-kick{font-family:%s;font-size:34px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#2FD3A0;margin:0 0 30px;text-align:center}
+.ssx-win{position:relative;width:960px;border-radius:30px;overflow:hidden;background:#fff;box-shadow:0 40px 100px rgba(0,0,0,.6);text-align:left}
+.ssx-bar{height:78px;background:#EEF1EF;display:flex;align-items:center;gap:12px;padding:0 26px;border-bottom:1px solid #D8DEDA}
+.ssx-bar i{width:16px;height:16px;border-radius:50%%;background:#D0D6D2}
+.ssx-url{margin-left:18px;flex:1;height:48px;border-radius:24px;background:#fff;border:1px solid #D8DEDA;display:flex;align-items:center;gap:12px;padding:0 20px;font:500 26px/1 %s;color:#33413C}
+.ssx-url img{width:28px;height:28px}
+.ssx-view{position:relative;height:1180px;overflow:hidden}
+.ssx-view > img{position:absolute;left:0;top:0;display:block;max-width:none}
+.ssx-hl{position:absolute;border:5px solid #2FD3A0;border-radius:22px;box-shadow:0 0 0 9999px rgba(0,0,0,.35);opacity:0}
+""" % (FONT, FONT)
+
+
+def site_scroll(comp, ev, start, end):
+    """`img` (względem packaging/brand), `url`, `icon` (favicon), `src_w` szerokość zrzutu, `scroll_to` px zrzutu,
+    `highlight` [x, y, w, h] w px zrzutu + `highlight_at` — ramka na fragmencie (np. hasło strony)."""
+    from package import BRAND
+    from pathlib import Path
+    img = Path(ev["img"]); name = img.name.replace("/", "-")
+    comp.media[f"site-{name}"] = BRAND / img
+    icon = ""
+    if ev.get("icon"):
+        comp.media[f"site-{Path(ev['icon']).name}"] = BRAND / ev["icon"]
+        icon = f'<img src="media/site-{Path(ev["icon"]).name}" alt="">'
+    zoom = ev.get("zoom", 1.0)          # >1: przybliżenie środka strony (hasło czytelne w pionie)
+    k = 960 * zoom / ev.get("src_w", 1440)
+    shift = -(960 * zoom - 960) / 2
+    hl = ""
+    if ev.get("highlight"):
+        x, y, w, h = [v * k for v in ev["highlight"]]
+        hl = f'<div class="ssx-hl" style="left:{x - 12 + shift:.0f}px;top:{y - 12:.0f}px;width:{w + 24:.0f}px;height:{h + 24:.0f}px"></div>'
+    inner = ((f'<div class="ssx-kick">{esc(ev["kicker"])}</div>' if ev.get("kicker") else "")
+             + f'<div class="ssx-win"><div class="ssx-bar"><i></i><i></i><i></i><div class="ssx-url">{icon}{esc(ev.get("url", ""))}</div></div>'
+             f'<div class="ssx-view"><img class="ssx-page" src="media/site-{name}" alt="" style="width:{960 * zoom:.0f}px;left:{shift:.0f}px">{hl}</div></div>')
+    sid = own_slate(comp, start, end, "ssx", SS_CSS, inner, pip=False)
+    q, S = comp.q, f"#{sid}"
+    hl_at = anchor(comp, ev.get("highlight_at"), start, start + 0.8) if ev.get("highlight") else None
+    page_h = ev.get("src_h", 2400) * k
+    dy = min(ev.get("scroll_to", 0) * k, max(0, page_h - 1180))   # nie przewijać poza zrzut (biała pustka)
+    if dy:
+        t0 = (hl_at + 1.4) if hl_at else start + 0.9
+        comp.js.append(f'tl.fromTo("{S} .ssx-page, {S} .ssx-hl",{{y:0}},{{y:{-dy:.0f},duration:{q(max(0.8, end - t0 - 0.5))},ease:"power2.inOut"}},{q(t0)});')
+    if hl_at:
+        comp.js.append(f'tl.fromTo("{S} .ssx-hl",{{opacity:0,scale:1.08}},{{opacity:1,scale:1,duration:0.35,ease:"power2.out"}},{q(hl_at)});')
+        comp.js.append(f'tl.to("{S} .ssx-hl",{{opacity:0,duration:0.3}},{q(hl_at + 1.3)});')
+
+
 MOCKUPS.update({"task_pile": task_pile, "steps": steps, "ai_chat": ai_chat, "dictation": dictation,
-                "om_field": om_field, "pile_grid": pile_grid})
+                "om_field": om_field, "pile_grid": pile_grid,
+                "master_prompt": master_prompt, "timeline": timeline, "site_scroll": site_scroll})
