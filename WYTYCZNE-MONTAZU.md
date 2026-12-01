@@ -154,6 +154,11 @@ Wszystkie układy z klatkami i podpowiedzią, kiedy którego użyć: [`KATALOG-U
     przypomnieniem, przyciskami; nie dwusłowne dymki. Awatar bota = logo Hermesa. Nazw prawdziwych klientów nie
     pokazujemy — branża zamiast nazwy („klient od mebli tapicerowanych”).
   - **Pokazujemy prawdziwy materiał, gdy istnieje** — np. pełny master prompt z karty rolki, nie jedno wymyślone pytanie.
+  - **Bez zapowiedzi kolejnych rolek i bez próśb o słowo w komentarzu** (jak w TOP 10): „w następnej rolce…”,
+    „już niedługo Wam opowiem”, „napisz w komentarzu EXCEL” wycinamy — kolejność publikacji i tak się zmienia,
+    a social edukuje, nie zbiera leadów. Wyjątek tylko na wyraźną decyzję MK.
+  - **Treść ilustracyjna nie zmyśla faktów o firmie Mateusza** — decyzje, cele, klienci na ekranach to przykłady
+    z jego słów albo neutralne branże; żadnych wymyślonych liczb ani planów Flowbiz.
 - **Kadr (✅ 01.12):** nad głową zapas jak w J3/Z1 — gdy w danym fragmencie nagrania siedzę wyżej, kadr przesuwamy
   (`CROP_FIX`). Nagranie w innym świetle (żółte) dostaje własną korektę koloru (`GRADE_FIX`), nie podbicie nasycenia.
 - **Tekst nie może być za duży** — na poziomym filmie hasło ma się zmieścić w jednej
