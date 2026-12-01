@@ -8,7 +8,7 @@
   "text": "Twój Excel ma kilka tysięcy wierszy i zacina się przy każdym filtrze.",
   "poster": "[5 sygnałów], że firma wyrosła z Excela",
   "poster_sub": "Przy trzecim się złapiesz.",
-  "until": "hashtag",
+  "until": "ARG",
   "poster_logos": [
    "excel",
    "openmercato"
@@ -30,7 +30,7 @@
   {
    "type": "beat",
    "style": "burst",
-   "at": "hashtag",
+   "at": "ARG",
    "until": "Więc pięć",
    "label": "Błąd, który zawsze denerwuje",
    "num": "#ARG!",
@@ -109,21 +109,10 @@
   {
    "type": "title",
    "at": "Niewielki",
-   "until": "Jeżeli",
+   "until": "+4.5",
    "kicker": "Niewielki ERP",
    "text": "Szyty pod *Twoją firmę",
    "sub": "tak, żeby realnie działało"
-  },
-  {
-   "type": "mockup",
-   "name": "kinetic",
-   "at": "napisz",
-   "until": 60.8,
-   "lines": [
-    "Napisz w komentarzu",
-    "*EXCEL"
-   ],
-   "kicker": "Podeślę moduły dla Twojej firmy"
   }
  ]
 }

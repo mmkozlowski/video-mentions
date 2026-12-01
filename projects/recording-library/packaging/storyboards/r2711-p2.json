@@ -77,14 +77,15 @@
      "label": "Licencja",
      "desc": "nie wygasa",
      "at": "po trzecie",
-     "logo": "openmercato",
      "chips": [
       "Open Mercato: MIT",
-      "*używasz i zmieniasz bez końca"
+      "*używasz i zmieniasz bez końca",
+      "Enterprise (2FA, SSO) jest płatna"
      ],
      "chips_at": [
       "MIT",
-      "zmieniasz"
+      "zmieniasz",
+      "końca"
      ]
     }
    ]

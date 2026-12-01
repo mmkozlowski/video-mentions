@@ -408,6 +408,14 @@ TL_CSS = """
 """ % FONT
 
 
+def tl_label_px(label):
+    """Etykieta przystanku mieści się w 860 px: długie pojedyncze słowo („Pozycjonowanie”) maleje,
+    kilka słów może zejść do dwóch linii (01.12 — „Pozycjonowanie” wychodziło poza ekran)."""
+    longest = max(len(w) for w in label.split())
+    one_line = len(label) if len(label) <= 13 else longest
+    return int(min(132 if len(label) <= 13 else 100, 860 / (0.6 * max(one_line, 1))))
+
+
 def timeline(comp, ev, start, end):
     """Kamera jedzie po linii: przystanek k wjeżdża na środek na swoją kotwicę, linia za nim się zapala,
     potem po kolei wchodzą jego chipy. Następny przystanek wystaje przyciemniony z prawej — widać, że jest dalej."""
@@ -429,7 +437,7 @@ def timeline(comp, ev, start, end):
                 f'<span class="tlx-chip{" acc" if c.startswith("*") else ""}" data-c="{i}">{esc(c.lstrip("*"))}</span>' for i, c in enumerate(chips)) + '</div>'
         node = (f'<div class="tlx-node tlx-lg">{logo(st["logo"], 96)}</div>' if st.get("logo") else f'<div class="tlx-node">{k + 1}</div>')
         html_stops.append(f'<div class="tlx-st" data-k="{k}" style="left:{540 + k * TL_GAP}px">{node}'
-                          f'<div class="tlx-lab">{esc(st["label"])}</div><div class="tlx-desc">{esc(st.get("desc", ""))}</div>{chip_html}</div>')
+                          f'<div class="tlx-lab" style="font-size:{tl_label_px(st["label"])}px">{esc(st["label"])}</div><div class="tlx-desc">{esc(st.get("desc", ""))}</div>{chip_html}</div>')
     width = 1080 + (n - 1) * TL_GAP
     inner = (f'<div class="tlx-kick">{esc(ev.get("kicker", ""))}</div><div class="tlx-view"><div class="tlx-track" style="width:{width}px">'
              f'<div class="tlx-line" style="left:540px;width:{(n - 1) * TL_GAP + 700}px"></div><div class="tlx-fill"></div>{"".join(html_stops)}</div></div>')

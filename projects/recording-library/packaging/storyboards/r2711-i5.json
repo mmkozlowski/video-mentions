@@ -1,0 +1,118 @@
+{
+ "clip": "r2711-i5",
+ "brand": "flowbiz",
+ "formats": [
+  "reels"
+ ],
+ "hook": {
+  "text": "Mój asystent AI odwodzi mnie od głupich pomysłów.",
+  "poster": "AI, które odwodzi mnie od [głupich pomysłów]",
+  "poster_sub": "Bo pamięta, co postanowiłem rok temu.",
+  "until": "jeżeli rok",
+  "poster_logos": [
+   "telegram",
+   "hermes",
+   "obsidian"
+  ]
+ },
+ "cover": {
+  "kicker": "AI na co dzień · decyzje"
+ },
+ "topic": {
+  "kicker": "Asystent z pamięcią decyzji",
+  "text": "AI pracuje za Ciebie, *nie decyduje",
+  "sub": "pamięć decyzji · granice · pytanie „dlaczego?”"
+ },
+ "cta": {
+  "youtube": "Więcej na kanale YouTube"
+ },
+ "captions_over_topic": true,
+ "events": [
+  {
+   "type": "mockup",
+   "name": "telegram",
+   "at": "jeżeli rok",
+   "until": "ale jeżeli",
+   "chat": "Hermes · asystent",
+   "avatar_logo": "hermes",
+   "messages": [
+    {
+     "who": "me",
+     "text": "🎤 Notatka głosowa · 0:18<br><i>„A może jednak od stycznia zmieniamy model biznesowy?”</i>",
+     "at": "wpadnę"
+    },
+    {
+     "who": "bot",
+     "text": "🤔 <b>Zanim to zapiszę</b><br>Rok temu zapisałeś decyzję: <b>model biznesowy bez zmian przez 5 lat</b>.<br>Co się zmieniło? Podaj powód, a dopiszę to jako nową decyzję.",
+     "at": "konkretnych"
+    },
+    {
+     "who": "buttons",
+     "buttons": [
+      "Mam powód",
+      "Zostaję przy planie"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "mockup",
+   "name": "timeline",
+   "at": "ale jeżeli",
+   "until": "to są te",
+   "kicker": "Dobrze zaprojektowany asystent",
+   "stops": [
+    {
+     "label": "Pamięta",
+     "desc": "decyzje i cele",
+     "at": "ale jeżeli",
+     "chips": [
+      "*co postanowiłeś rok temu"
+     ]
+    },
+    {
+     "label": "Pyta",
+     "desc": "„a dlaczego?”",
+     "at": "pytał",
+     "chips": [
+      "*zgodne z Twoimi celami?"
+     ],
+     "chips_at": [
+      "celami"
+     ]
+    },
+    {
+     "label": "Odwodzi",
+     "desc": "gdy brak powodów",
+     "at": "zgodne z tym",
+     "chips": [
+      "*nie przytakuje"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "mockup",
+   "name": "kinetic",
+   "at": "granice",
+   "until": "Pamiętaj",
+   "lines": [
+    "Nie potwierdza",
+    "*głupich pomysłów."
+   ],
+   "kicker": "Granice dla AI"
+  },
+  {
+   "type": "beat",
+   "style": "slam",
+   "at": "Pamiętaj",
+   "until": 57.6,
+   "label": "AI w firmie",
+   "lines": [
+    "PRACUJE",
+    "za Ciebie, nie",
+    "DECYDUJE"
+   ]
+  }
+ ]
+}

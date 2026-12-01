@@ -884,6 +884,9 @@ class Composition:
             if isinstance(it, dict) and it.get("img"):
                 self.media[Path(it["img"]).name] = BRAND / it["img"]
                 tiles.append(f'<span class="plogo"><img src="media/{Path(it["img"]).name}" alt=""></span>')
+            elif logo_ratio(it) > 2.5:
+                # znak słowny (Open Mercato) w kwadracie wychodził jako kreska — szeroki kafelek
+                tiles.append(f'<span class="plogo wide">{logo(it, 46)}</span>')
             else:
                 tiles.append(f'<span class="plogo">{logo_in_tile(it, 74, 96)}</span>')
         return f'<div class="plogos">{"".join(tiles)}</div>'
@@ -1388,6 +1391,7 @@ html,body{{width:100%;height:100%;overflow:hidden;background:{bg};color:{text};f
 .plogos{{display:flex;gap:16px;margin:0 0 22px}}
 .plogo{{width:124px;height:124px;border-radius:32px;background:{raised};display:flex;align-items:center;justify-content:center;box-shadow:0 12px 30px rgba(0,0,0,.35);border:2px solid rgba(255,255,255,.08)}}
 .plogo img{{width:84px;height:84px;object-fit:contain}}
+.plogo.wide{{width:auto;padding:0 30px}}
 .pkicker{{font-family:'{mono}',sans-serif;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:{kicker_color};opacity:.95;white-space:nowrap;margin:2px 0 18px;line-height:1.2}}
 .phead{{font-weight:800;line-height:1.08;letter-spacing:-.02em}}
 .phead .w{{display:inline-block}} .nb{{display:inline-block;white-space:nowrap}}
