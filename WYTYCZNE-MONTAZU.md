@@ -32,6 +32,7 @@ traci to, co ma najcenniejsze.
 |---|---|
 | „Yyy”, „eee” | wycinamy zawsze |
 | Cisza dłuższa niż ~0,7 s | skracamy, ale **zostaje oddech** (~0,2 s z każdej strony) — „zbyt mocno te pauzy wyciąłeś” |
+| **Pauza w środku zdania** (✅ 01.12) | dłuższa niż ~0,4 s → zostaje ~0,25 s (0,12 s z każdej strony) — „w trakcie zdania wygląda, jakbym się zaciął”. Na końcu zdania pauza zostaje naturalna (do ~0,5 s). Granice z sygnału, nie z czasów Whispera — ten rozciąga słowo na całą ciszę. Na sklejce liczy się cisza z obu stron razem |
 | Dubel (to samo zdanie 2–3 razy) | zostaje **ostatnie, najlepsze podejście**, w całości — nie sklejamy pół zdania z jednego dubla i pół z drugiego |
 | Falstart („przez którą w ogóle… przez którą…”) | wycinamy porzucony początek; sprawdzamy na słuch, że nie zostało ani jedno słowo z niego |
 | Gest, wycieranie twarzy, poprawianie się | wycinamy |
