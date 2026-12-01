@@ -27,6 +27,11 @@ i surówki z `sources.py`.
 - **`cta.youtube`** nadpisuje dolny wiersz planszy rolki („Całe case study na kanale YouTube” → „Więcej na kanale
   YouTube” dla rolek bez pełnego case study).
 
+- **Wersja 3 (01.12, MK: „więcej ekranów na całą stronę… pokaż Telegram… nie tylko moja twarz”):** nowe makiety
+  z treścią ze storyboardu w `tools/mockups_reels.py` (`task_pile`, `ai_chat`, `dictation`, `steps`, `om_field`, `pile_grid`),
+  `telegram` przyjmuje własne `messages` i `chat`, a w pionie rysuje telefon na prawie cały ekran (`tgx-big`). Rolki r2711
+  mają 40–72% czasu na ekranach pełnych. Zmiany wyglądu w makietach przez `tl.set`, nie `tl.call` (render przewija oś czasu).
+
 ## Pułapki
 
 - `build/` jest poza gitem, więc master odtwarzasz eksportem: `python3 export_library_clips.py <recording-library> [KOD…]`.

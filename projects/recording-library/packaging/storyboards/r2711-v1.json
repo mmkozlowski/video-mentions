@@ -20,6 +20,18 @@
  },
  "events": [
   {
+   "type": "mockup",
+   "name": "dictation",
+   "at": "Długo",
+   "until": "Po pierwsze",
+   "app": "ChatGPT",
+   "short": "napisz maila do klienta",
+   "switch_at": "Dziś",
+   "short_tag": "4 słowa",
+   "long": "Napisz maila do klienta, który pytał o termin. Przeproś za opóźnienie, podaj nowy termin na piątek i zaproponuj rabat na kolejne zamówienie. Ton uprzejmy, ale konkretny.",
+   "mic": "mówię"
+  },
+  {
    "type": "list",
    "at": "Po pierwsze",
    "until": "Używam",
@@ -49,11 +61,41 @@
    "bottom": "więcej słów niż napiszę"
   },
   {
+   "type": "mockup",
+   "name": "kinetic",
+   "at": "Jak mówisz",
+   "until": "I po trzecie",
+   "lines": [
+    "Mówisz: *przykłady.",
+    "Piszesz: trzy słowa."
+   ]
+  },
+  {
+   "type": "mockup",
+   "name": "kinetic",
+   "at": "naturalniej",
+   "until": "+3.2",
+   "lines": [
+    "Mówię jak",
+    "do *pracownika."
+   ]
+  },
+  {
    "type": "title",
    "at": "Używam",
    "until": "I uczciwie",
    "kicker": "Narzędzie",
    "text": "Wispr Flow: *dyktowanie do każdego okna"
+  },
+  {
+   "type": "mockup",
+   "name": "kinetic",
+   "at": "jedni",
+   "until": "+3.6",
+   "lines": [
+    "Jedni wolą pisać,",
+    "drudzy *mówić."
+   ]
   },
   {
    "type": "beat",

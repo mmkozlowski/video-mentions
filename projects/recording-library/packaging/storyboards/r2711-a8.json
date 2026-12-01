@@ -20,19 +20,33 @@
  },
  "events": [
   {
-   "type": "compare",
+   "type": "mockup",
+   "name": "kinetic",
    "at": "Większość",
+   "until": "+8.0",
+   "lines": [
+    "Wypracowanie o firmie?",
+    "*Połowa i tak pomija."
+   ]
+  },
+  {
+   "type": "mockup",
+   "name": "ai_chat",
+   "at": "Wklejam",
    "until": "Co taki",
-   "kicker": "Jak opisać firmę AI",
-   "after_at": "odwrotnie",
-   "before": {
-    "value": "Wypracowanie",
-    "label": "piszesz o firmie"
-   },
-   "after": {
-    "value": "Pytania",
-    "label": "AI Cię przepytuje"
-   }
+   "app": "ChatGPT",
+   "messages": [
+    {
+     "who": "me",
+     "text": "Przepytaj mnie o moją firmę. Jedno pytanie naraz.",
+     "at": "prompt"
+    },
+    {
+     "who": "ai",
+     "text": "Jasne. <b>Pytanie 1:</b> jakie działy masz w firmie i kto nimi kieruje?",
+     "at": "konsultanta"
+    }
+   ]
   },
   {
    "type": "list",
@@ -59,15 +73,46 @@
    ]
   },
   {
+   "type": "mockup",
+   "name": "kinetic",
+   "at": "Kto decyduje",
+   "until": "+2.8",
+   "lines": [
+    "Kto decyduje,",
+    "kto robi,",
+    "*kto tylko wie?"
+   ]
+  },
+  {
+   "type": "mockup",
+   "name": "kinetic",
+   "at": "Gdzie wiedza",
+   "until": "+3.4",
+   "lines": [
+    "Gdzie wiedza siedzi",
+    "*w jednej głowie?"
+   ]
+  },
+  {
    "type": "beat",
    "style": "strike",
    "at": "Jedna zasada",
-   "until": "AI nie zna",
+   "until": "+3.2",
    "label": "Do darmowego czatu",
    "main": "Dane klientów",
    "sub": [
     "ani",
     "pracowników"
+   ]
+  },
+  {
+   "type": "mockup",
+   "name": "kinetic",
+   "at": "AI nie zna",
+   "until": 54.6,
+   "lines": [
+    "AI nie zna Twojej firmy,",
+    "ale umie o nią *pytać."
    ]
   }
  ],

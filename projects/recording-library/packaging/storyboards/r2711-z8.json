@@ -20,6 +20,17 @@
  },
  "events": [
   {
+   "type": "mockup",
+   "name": "kinetic",
+   "at": "Wyrób",
+   "until": "Dlaczego",
+   "lines": [
+    "Wyrób wie tylko,",
+    "*ile metrów zużywa."
+   ],
+   "kicker": "Kartoteka wyrobu"
+  },
+  {
    "type": "list",
    "at": "Bo katalog",
    "until": "Jak to",
@@ -36,13 +47,13 @@
    ]
   },
   {
-   "type": "beat",
-   "style": "burst",
-   "at": "100",
+   "type": "mockup",
+   "name": "pile_grid",
+   "at": "Jak to",
    "until": 29.7,
-   "label": "Po miesiącu",
-   "num": "100",
-   "bottom": "kopii tej samej poduszki"
+   "label": "Poduszka 45×45",
+   "count": 100,
+   "foot": "ta sama poduszka, różni się tylko kolorem"
   }
  ],
  "cta": {

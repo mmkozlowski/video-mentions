@@ -51,8 +51,30 @@
   },
   {
    "type": "mockup",
+   "name": "kinetic",
+   "at": "Co u",
+   "until": "Historia",
+   "lines": [
+    "Co u Was znaczy",
+    "*pilne?"
+   ],
+   "kicker": "Słownik firmy"
+  },
+  {
+   "type": "mockup",
+   "name": "kinetic",
+   "at": "Co może",
+   "until": "+2.4",
+   "lines": [
+    "Co AI może zobaczyć,",
+    "*a czego nie."
+   ],
+   "kicker": "Granice"
+  },
+  {
+   "type": "mockup",
    "name": "sources",
-   "at": "Problemem",
+   "at": "że Twoja",
    "until": 47.6
   }
  ],

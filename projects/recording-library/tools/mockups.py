@@ -1459,6 +1459,7 @@ def site_booking(comp, ev, start, end):
 TG_CSS = """
 .slate.tgx .slate-body{align-items:center}
 .tgx-wrap{width:507px;height:944px;position:relative}
+.tgx-big .tgx-wrap{width:730px;height:1358px} .tgx-big .tgx-phone{transform:scale(1.7)}
 .tgx-phone{position:absolute;left:0;top:0;width:430px;height:800px;transform:scale(1.18);transform-origin:0 0;border-radius:58px;background:#111;padding:11px;
   box-shadow:0 0 0 2px #2b2b2b,0 40px 80px -20px rgba(0,0,0,.6);text-align:left}
 .tgx-screen{position:relative;width:100%;height:100%;border-radius:48px;overflow:hidden;display:flex;flex-direction:column;background:#fff;
@@ -1490,7 +1491,10 @@ TG_TIMES = ["7:00", "7:00", "7:01", "7:01", "7:02", "7:02"]
 
 
 def telegram_phone(comp, ev, start, end):
-    lines = TELEGRAM[ev.get("mode", "brief")]
+    # własna rozmowa ze storyboardu (rolki 01.12): [{"who": "me"|"bot"|"buttons", "text": … | "buttons": […], "at": kotwica?}]
+    custom = ev.get("messages")
+    lines = ([(m["who"], m["buttons"] if m["who"] == "buttons" else m["text"]) for m in custom] if custom
+             else TELEGRAM[ev.get("mode", "brief")])
     rows, steps = [], []
     for i, (who, body) in enumerate(lines):
         if who == "buttons":
@@ -1503,15 +1507,18 @@ def telegram_phone(comp, ev, start, end):
         steps.append((i, side, body))
     inner = ('<div class="tgx-wrap"><div class="tgx-phone"><div class="tgx-screen">'
              '<div class="tgx-status"><span>9:41</span><i class="tgx-island"></i><span>●●● 100%</span></div>'
-             '<div class="tgx-head"><span class="tgx-back">‹ Czaty</span><div class="tgx-title"><b>Asystent firmy</b><small>bot</small></div><span class="tgx-av">AF</span></div>'
+             f'<div class="tgx-head"><span class="tgx-back">‹ Czaty</span><div class="tgx-title"><b>{esc(ev.get("chat", "Asystent firmy"))}</b><small>bot</small></div><span class="tgx-av">AF</span></div>'
              f'<div class="tgx-body">{"".join(rows)}<div class="tgx-typing"><div class="tgx-b"><i></i><i></i><i></i></div></div></div>'
              '<div class="tgx-input"><span class="tgx-menu">☰ Menu</span><span class="tgx-field">Wiadomość</span></div>'
              '</div></div></div>')
-    sid = own_slate(comp, start, end, "tgx", TG_CSS, inner, pip=ev.get("pip", True))
+    # pion: telefon na prawie cały ekran (rolki 01.12 — „ekrany na całą stronę”)
+    sid = own_slate(comp, start, end, "tgx tgx-big" if comp.vertical and ev.get("big", bool(custom)) else "tgx", TG_CSS, inner, pip=ev.get("pip", True))
     q, S = comp.q, f"#{sid}"
     step = min(1.4, max(0.55, (end - start - 1.4) / max(1, len(steps))))
     for n, (i, side, body) in enumerate(steps):
         t = start + 0.45 + n * step
+        if custom and custom[i].get("at") is not None:
+            t = max(start + 0.3, when(comp, custom[i], "at", start, t))
         if side == "in":
             # „pisze…” przed odpowiedzią bota — kropki stoją (bez pętli), tylko pojawiają się i znikają
             comp.js.append(f'tl.set("{S} .tgx-typing",{{display:"block"}},{q(max(start + 0.3, t - 0.4))});')
@@ -1864,3 +1871,5 @@ MOCKUP_STYLE += """
 # 23.11: ekrany systemów w wyglądzie Open Mercato zamiast kart (tools/om_screens.py)
 from om_screens import SCREENS as _OM_SCREENS  # noqa: E402
 MOCKUPS.update(_OM_SCREENS)
+
+import mockups_reels  # noqa: E402,F401 — ekrany rolek rejestrują się w MOCKUPS

@@ -20,38 +20,30 @@
  },
  "events": [
   {
-   "type": "beat",
-   "style": "strike",
-   "at": "a często",
-   "until": "+2.6",
-   "label": "Nowe pole u dostawcy",
-   "main": "miesiące",
-   "sub": [
-    "zgłosić,",
-    "wycenić,",
-    "rozpatrzyć"
-   ]
+   "type": "mockup",
+   "name": "kinetic",
+   "at": "a dostawca",
+   "until": "U mnie",
+   "lines": [
+    "Zgłosić.",
+    "Wycenić.",
+    "*Miesiące."
+   ],
+   "kicker": "Nowe pole u dostawcy"
   },
   {
-   "type": "list",
+   "type": "mockup",
+   "name": "om_field",
    "at": "Po pierwsze",
    "until": "I uczciwie",
-   "kicker": "Open Mercato · 3 kroki",
-   "items": [
-    {
-     "text": "Ustawienia → pole",
-     "at": "wchodzę",
-     "logo": "openmercato"
-    },
-    {
-     "text": "Nazwa i typ: data",
-     "at": "Po drugie"
-    },
-    {
-     "text": "Pole jest w ofercie",
-     "at": "Po trzecie"
-    }
-   ]
+   "field": "Termin próbki",
+   "kind": "Data",
+   "value": "12.12.2026",
+   "name_at": "Po drugie",
+   "kind_at": "datą",
+   "save_at": "gotowe",
+   "offer_at": "Po trzecie",
+   "chips_at": "filtrować"
   },
   {
    "type": "title",

@@ -20,22 +20,75 @@
  },
  "events": [
   {
-   "type": "list",
-   "at": "Po pierwsze",
+   "type": "mockup",
+   "name": "task_pile",
+   "at": "lista",
+   "until": "Kto",
+   "title": "Zadania na dziś",
+   "total": 47,
+   "overdue": [
+    2,
+    5,
+    9,
+    13,
+    16
+   ],
+   "tasks": [
+    "Oferta dla klienta",
+    "Faktury do wystawienia",
+    "Telefon do dostawcy",
+    "Przegląd zamówień",
+    "Mail do księgowej",
+    "Reklamacja #214",
+    "Grafik na przyszły tydzień",
+    "Aktualizacja cennika",
+    "Spotkanie z handlowcem",
+    "Umowa do podpisu",
+    "Zamówić materiały",
+    "Odpisać na zapytania",
+    "Raport sprzedaży",
+    "Przegląd magazynu",
+    "Strona — poprawki",
+    "Rozliczyć delegację",
+    "Szkolenie nowej osoby",
+    "Porządek w plikach"
+   ],
+   "punch": "Za co się <b>złapać?</b>",
+   "punch_at": "za co"
+  },
+  {
+   "type": "mockup",
+   "name": "telegram",
+   "at": "Dlatego",
    "until": "Najważniejsze",
-   "kicker": "Plan dnia",
-   "items": [
+   "chat": "Asystent firmy",
+   "messages": [
     {
-     "text": "3 priorytety",
+     "who": "bot",
+     "text": "<b>Plan dnia · 7:00</b>",
+     "at": "Dlatego"
+    },
+    {
+     "who": "bot",
+     "text": "🎯 <b>3 priorytety</b><br>1. Oferta do wysłania<br>2. Telefon do dostawcy<br>3. Przegląd zamówień",
      "at": "Po pierwsze"
     },
     {
-     "text": "STOP: co odpuszczam",
+     "who": "bot",
+     "text": "⛔ <b>STOP — dziś odpuszczam</b><br>porządki w plikach, nowe narzędzie",
      "at": "Po drugie"
     },
     {
-     "text": "Blokady: na co czekam",
+     "who": "bot",
+     "text": "⏳ <b>Blokady</b><br>czekam na wycenę od dostawcy",
      "at": "trzecie"
+    },
+    {
+     "who": "buttons",
+     "buttons": [
+      "Ruszam",
+      "Zmień plan"
+     ]
     }
    ]
   },
@@ -53,11 +106,15 @@
    ]
   },
   {
-   "type": "title",
+   "type": "mockup",
+   "name": "kinetic",
    "at": "Plan dnia nie",
    "until": 41.3,
-   "kicker": "Plan dnia",
-   "text": "Nie co zrobić. *Czego nie ruszać."
+   "lines": [
+    "Nie co zrobić,",
+    "*czego nie ruszać."
+   ],
+   "kicker": "Plan dnia"
   }
  ],
  "cta": {

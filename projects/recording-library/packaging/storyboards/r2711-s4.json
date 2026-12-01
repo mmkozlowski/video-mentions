@@ -20,25 +20,40 @@
  },
  "events": [
   {
-   "type": "list",
-   "at": "Pierwszy schodek",
+   "type": "mockup",
+   "name": "kinetic",
+   "at": "Te",
+   "until": "Najłatwiej",
+   "lines": [
+    "Cztery słowa,",
+    "mało kto mówi,",
+    "*czym się różnią."
+   ]
+  },
+  {
+   "type": "mockup",
+   "name": "steps",
+   "at": "Pierwszy",
    "until": "I pytanie",
-   "kicker": "4 schodki AI",
-   "items": [
+   "steps": [
     {
-     "text": "Prompt — polecenie",
+     "label": "Prompt",
+     "desc": "jedno polecenie",
      "at": "prompt"
     },
     {
-     "text": "Kontekst — wiedza",
+     "label": "Kontekst",
+     "desc": "wiedza o firmie",
      "at": "kontekst"
     },
     {
-     "text": "Skill — metoda",
+     "label": "Skill",
+     "desc": "zapisana metoda",
      "at": "skill"
     },
     {
-     "text": "Agent — sam robi kroki",
+     "label": "Agent",
+     "desc": "sam robi kroki",
      "at": "agent"
     }
    ]

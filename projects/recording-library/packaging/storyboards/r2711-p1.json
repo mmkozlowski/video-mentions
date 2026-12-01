@@ -20,6 +20,22 @@
  },
  "events": [
   {
+   "type": "logos",
+   "at": "Z Open",
+   "until": "+3.4",
+   "kicker": "Darmowe jak WordPress",
+   "items": [
+    {
+     "logo": "wordpress",
+     "name": "WordPress"
+    },
+    {
+     "logo": "openmercato",
+     "name": "Open Mercato"
+    }
+   ]
+  },
+  {
    "type": "beat",
    "style": "burst",
    "at": "Licencja",
@@ -57,11 +73,26 @@
    ]
   },
   {
-   "type": "title",
+   "type": "mockup",
+   "name": "kinetic",
+   "at": "Ktoś musi",
+   "until": "Rozwój",
+   "lines": [
+    "Ktoś musi to dopasować",
+    "do *Twojej firmy."
+   ],
+   "kicker": "Wdrożenie"
+  },
+  {
+   "type": "mockup",
+   "name": "kinetic",
    "at": "Darmowy",
    "until": 42.1,
-   "kicker": "Enterprise (2FA, SSO) płatna",
-   "text": "Przepis za darmo. *Gotowanie już nie."
+   "lines": [
+    "Darmowy jak *przepis.",
+    "Gotowanie już nie."
+   ],
+   "kicker": "Enterprise (2FA, SSO) jest płatna"
   }
  ],
  "cta": {

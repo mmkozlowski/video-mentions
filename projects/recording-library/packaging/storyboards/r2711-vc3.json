@@ -20,6 +20,16 @@
  },
  "events": [
   {
+   "type": "mockup",
+   "name": "kinetic",
+   "at": "ale jest",
+   "until": "Ten moment",
+   "lines": [
+    "Prototyp zaczyna",
+    "trzymać *pieniądze firmy."
+   ]
+  },
+  {
    "type": "list",
    "at": "Po pierwsze",
    "until": "Co wtedy",
@@ -44,12 +54,36 @@
    ]
   },
   {
-   "type": "title",
+   "type": "mockup",
+   "name": "kinetic",
+   "at": "Wtedy potrzebujesz",
+   "until": "+2.0",
+   "lines": [
+    "Wtedy potrzebujesz",
+    "*uprawnień i historii."
+   ]
+  },
+  {
+   "type": "mockup",
+   "name": "kinetic",
+   "at": "Awaria",
+   "until": "+2.8",
+   "lines": [
+    "Awaria",
+    "to już *przestój."
+   ]
+  },
+  {
+   "type": "mockup",
+   "name": "kinetic",
    "at": "Co wtedy",
    "until": "Ja też",
-   "kicker": "Co wtedy?",
-   "text": "Prototyp to wzór. *System na fundamencie.",
-   "sub": "logi · uprawnienia · szyfrowanie"
+   "lines": [
+    "Prototyp: *wzór.",
+    "System: logi, uprawnienia,",
+    "szyfrowanie."
+   ],
+   "kicker": "Co wtedy?"
   },
   {
    "type": "beat",

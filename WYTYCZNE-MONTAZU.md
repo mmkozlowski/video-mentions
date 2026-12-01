@@ -131,6 +131,11 @@ Wszystkie układy z klatkami i podpowiedzią, kiedy którego użyć: [`KATALOG-U
   pasek dolny, przebitka, twarz w okienku przy planszy. Wzorzec, który Mateusz pochwalił:
   odcinek „Oferty w 5 minut” (`ep-open-mercato-offers`).
 - **Wstawka pokazuje to, o czym jest mowa** — schemat, liczbę, listę — a nie ozdobnik.
+- **Rolka: ekrany na cały pion zamiast samej twarzy (✅ 01.12, „wrzucaj więcej ekranów na całą stronę… żeby to było
+  dynamiczne i chętnie oglądane, a nie tylko moja twarz”).** W rolce co kilka sekund pełnoekranowy ekran: to, o czym
+  mowa, pokazane jak na telefonie albo w systemie — lista zadań, która przytłacza, rozmowa na Telegramie z asystentem,
+  okno czatu AI, formularz w systemie, kinetyczne hasło. Cel: ok. połowa czasu rolki na ekranach, twarz wraca między
+  nimi choćby na 1–2 s. Gdy mowa o narzędziu (Telegram, czat AI, system) — pokaż jego ekran, nie kartę z nazwą.
 - **Tekst nie może być za duży** — na poziomym filmie hasło ma się zmieścić w jednej
   linii z zapasem („tekst za wysoki”).
 - **Przekreślenie leży na tekście**, nie obok niego.

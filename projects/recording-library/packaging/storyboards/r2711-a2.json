@@ -20,9 +20,28 @@
  },
  "events": [
   {
+   "type": "mockup",
+   "name": "telegram",
+   "at": "Ludzie",
+   "until": "Pierwszy",
+   "chat": "Asystent firmy",
+   "messages": [
+    {
+     "who": "me",
+     "text": "🎤 Notatka głosowa · 0:20",
+     "at": "Ludzie"
+    },
+    {
+     "who": "bot",
+     "text": "✅ <b>Zadanie dodane</b><br>Wysłać próbki · klient: Firma ABC · termin: piątek",
+     "at": "co"
+    }
+   ]
+  },
+  {
    "type": "list",
    "at": "Pierwszy",
-   "until": "A jak",
+   "until": "trzeci",
    "kicker": "3 klocki asystenta",
    "items": [
     {
@@ -34,30 +53,38 @@
      "text": "Hermes: mózg i ręce",
      "at": "Hermes",
      "logo": "hermes"
-    },
-    {
-     "text": "Obsidian: pamięć",
-     "at": "Obsidian",
-     "logo": "obsidian"
     }
    ]
   },
   {
-   "type": "chat",
+   "type": "mockup",
+   "name": "obsidian_graph",
+   "at": "trzeci",
+   "until": "+3.4"
+  },
+  {
+   "type": "mockup",
+   "name": "telegram",
    "at": "A jak",
-   "until": "Asystent jest",
-   "app": "telegram",
-   "bot": "Asystent",
+   "until": "+5.6",
+   "chat": "Asystent firmy",
    "messages": [
     {
-     "side": "me",
-     "text": "Oddzwonić jutro do klienta",
+     "who": "me",
+     "text": "🎤 Oddzwonić jutro do klienta w sprawie oferty",
      "at": "A jak"
     },
     {
-     "side": "bot",
-     "text": "Do którego? Oznaczam „do sprawdzenia”.",
+     "who": "bot",
+     "text": "⚠️ Nie wiem, o którego klienta chodzi.<br>Oznaczam <b>do sprawdzenia</b>.",
      "at": "Oznacza"
+    },
+    {
+     "who": "buttons",
+     "buttons": [
+      "Firma ABC",
+      "Firma XYZ"
+     ]
     }
    ]
   },
