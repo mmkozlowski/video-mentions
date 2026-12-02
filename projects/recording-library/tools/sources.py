@@ -33,6 +33,8 @@ SOURCES = {
     # rolki z nagrań 27.11 (vault: marketing/content/youtube/_obrobka-2026-11-29-top10.md) — cięte poza biblioteką
     # skryptem ~/Youtube Projects/27-11/_robocze/export_library_clips.py, master już wykadrowany na twarz
     "r2711": YT_DIR / "27-11",
+    # rolki z odcinka 14 (BOM, nagrania bom3/bom4) — ten sam eksport, skrypt _robocze/odcinek14_rolki.py
+    "o14": YT_DIR / "27-11",
 }
 
 # Kadr źródła: 1280×720, kamera statyczna, twarz w okolicy x≈700–720.
@@ -62,6 +64,7 @@ FACE_CENTER_X = {
     "inserts": 680,
     "dubs": 640,
     "r2711": 640,   # master z eksportu ma twarz na środku kadru
+    "o14": 640,
 }
 
 

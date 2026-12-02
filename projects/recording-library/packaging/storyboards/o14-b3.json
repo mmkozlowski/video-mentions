@@ -1,0 +1,123 @@
+{
+ "clip": "o14-b3",
+ "brand": "flowbiz",
+ "formats": [
+  "reels"
+ ],
+ "hook": {
+  "text": "Ile pól na start?",
+  "poster": "Ile pól [na start]?",
+  "poster_sub": "Wszystko zależy od tego, czego potrzebujesz.",
+  "until": "Ty",
+  "poster_logos": [
+   "openmercato"
+  ]
+ },
+ "cover": {
+  "kicker": "Case study · producent mebli"
+ },
+ "topic": {
+  "kicker": "Specyfikacja systemu",
+  "text": "Pola *w specyfikacji",
+  "sub": "nie w systemie, który działa rok"
+ },
+ "events": [
+  {
+   "type": "broll",
+   "at": "Ty",
+   "until": "To",
+   "src": "build/screens/o14-b3-formularz.mp4",
+   "src_v": "build/screens/o14-b3-formularz.mp4",
+   "full": true,
+   "ai": false,
+   "from": 0
+  },
+  {
+   "type": "mockup",
+   "name": "kinetic",
+   "at": "To",
+   "until": "najlepiej",
+   "lines": [
+    "Na początku trzy?",
+    "*Rozbudujesz do sześciu."
+   ]
+  },
+  {
+   "type": "mockup",
+   "name": "timeline",
+   "at": "najlepiej",
+   "until": "Jest",
+   "kicker": "Kiedy ustalić pola",
+   "stops": [
+    {
+     "label": "Specyfikacja",
+     "desc": "budowanie samych specyfikacji",
+     "at": "przewidzieć",
+     "chips": [
+      "Open Mercato",
+      "*o wiele szybciej"
+     ]
+    },
+    {
+     "label": "Po roku",
+     "desc": "baza i działający system",
+     "at": "dopiero",
+     "chips": [
+      "*trudniej"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "at": "Jest",
+   "until": "więc",
+   "kicker": "Pole dodane po roku to",
+   "items": [
+    {
+     "text": "Migracja",
+     "at": "migrację"
+    },
+    {
+     "text": "Przeniesienie danych",
+     "at": "dane"
+    },
+    {
+     "text": "Nowa architektura",
+     "at": "zmienić"
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "style": "slam",
+   "at": "kluczowe",
+   "until": "+3.6",
+   "label": "Kluczowe",
+   "lines": [
+    "Wyciągnij",
+    "jak najwięcej informacji",
+    "PRZED"
+   ]
+  },
+  {
+   "type": "beat",
+   "style": "strike",
+   "at": "znaleźć",
+   "until": "+5.5",
+   "label": "Ale znajdź granicę",
+   "main": "Ponad normę",
+   "sub": [
+    "danej",
+    "wartości",
+    "nigdy",
+    "nie",
+    "użyjemy"
+   ]
+  }
+ ],
+ "cta": {
+  "youtube": "Cały odcinek na kanale YouTube"
+ },
+ "captions_over_topic": true
+}
