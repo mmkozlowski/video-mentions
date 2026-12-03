@@ -1,0 +1,71 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Jakarta;src:url(../shared/fonts/PlusJakartaSans.ttf);font-weight:200 800}
+@font-face{font-family:JBMono;src:url(../shared/fonts/JetBrainsMono.ttf);font-weight:100 800}
+*{box-sizing:border-box;margin:0}
+body{width:1920px;height:1080px;background:#0B0B0D;color:#F5F5F7;font-family:Jakarta;padding:96px 80px;position:relative;overflow:hidden}
+body:before{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:48px 48px}
+body:after{content:"";position:absolute;width:900px;height:900px;right:-300px;top:-400px;background:radial-gradient(#FF6A1A33,transparent 65%)}
+.wrap{position:relative;z-index:1}
+header{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:60px}
+h1{font-size:58px;font-weight:800;letter-spacing:-1.5px}
+h1 span{color:#FF6A1A}
+.sub{font-size:22px;color:#A1A1AA;margin-top:10px}
+header img{height:44px;opacity:.9}
+.lane{display:grid;grid-template-columns:260px 1fr;gap:24px;align-items:center;margin-bottom:36px}
+.tag{font-family:JBMono;font-size:15px;color:#FF8A3D;letter-spacing:2px;text-transform:uppercase}
+.name{font-size:28px;font-weight:700;margin-top:6px}
+.meta{font-size:16px;color:#A1A1AA;margin-top:4px}
+.steps{display:flex;align-items:stretch;gap:0}
+.step{flex:1;background:#16161A;border:1px solid #2a2a31;border-radius:14px;padding:16px 18px;min-height:108px}
+.step b{display:block;font-size:20px;font-weight:700;margin-bottom:6px}
+.step i{font-style:normal;font-family:JBMono;font-size:14px;color:#A1A1AA;line-height:1.4}
+.step.hot{border-color:#FF6A1A;box-shadow:0 0 0 1px #FF6A1A55,0 0 28px #FF6A1A33;background:#1D1D22}
+.arr{width:34px;display:flex;align-items:center;justify-content:center;color:#FF6A1A;font-size:22px;font-weight:800}
+.bottom{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:60px}
+.box{background:#16161A;border:1px solid #2a2a31;border-radius:16px;padding:24px 28px}
+.box h3{font-family:JBMono;font-size:15px;color:#FF8A3D;letter-spacing:2px;text-transform:uppercase;margin-bottom:16px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{background:#1D1D22;border:1px solid #3a3a43;border-radius:999px;padding:8px 16px;font-size:17px}
+.chip em{font-style:normal;color:#A1A1AA;font-size:15px}
+ul{list-style:none;padding:0}
+li{font-size:18px;margin-bottom:10px;padding-left:22px;position:relative;color:#d4d4d8}
+li:before{content:"";position:absolute;left:0;top:9px;width:8px;height:8px;border-radius:2px;background:#FF6A1A}
+</style></head><body><div class="wrap">
+<header><div><h1>Jak montujemy <span>video</span></h1><div class="sub">Ciężką robotę robią skrypty (Python + ffmpeg) z Claude Code, a wszystko trzymamy w jednym repo</div></div><img src="../shared/logo-flowbiz-white.svg"></header>
+
+<div class="lane"><div><div class="tag">01 · 9:16</div><div class="name">Spot AI</div><div class="meta">reklamy z generatora</div></div>
+<div class="steps">
+<div class="step"><b>Scenariusz</b><i>copy + hook</i></div><div class="arr">→</div>
+<div class="step"><b>Lektor</b><i>ElevenLabs<br>jeden plik na całość</i></div><div class="arr">→</div>
+<div class="step"><b>Ujęcia</b><i>Higgsfield · GPT Image<br>plansze z HyperFrames</i></div><div class="arr">→</div>
+<div class="step hot"><b>Montaż skryptem</b><i>cięcia pod frazy lektora<br>napisy · muzyka · ducking</i></div><div class="arr">→</div>
+<div class="step"><b>Formaty</b><i>9:16 → 16:9 / 1:1<br>z pionu</i></div>
+</div></div>
+
+<div class="lane"><div><div class="tag">02 · 9:16</div><div class="name">Short z telefonu</div><div class="meta">gadana głowa + przebitki</div></div>
+<div class="steps">
+<div class="step"><b>Nagranie</b><i>iPhone</i></div><div class="arr">→</div>
+<div class="step"><b>Whisper</b><i>znaczniki co słowo</i></div><div class="arr">→</div>
+<div class="step hot"><b>Lista cięć</b><i>co zostaje · kolejność<br>zgrubny skład do akceptacji</i></div><div class="arr">→</div>
+<div class="step"><b>Napisy i przebitki</b><i>tylko obraz,<br>oś dźwięku bez zmian</i></div><div class="arr">→</div>
+<div class="step"><b>Muzyka</b><i>na samym końcu</i></div>
+</div></div>
+
+<div class="lane"><div><div class="tag">03 · 16:9</div><div class="name">Długi YouTube</div><div class="meta">~16 min gadanej głowy</div></div>
+<div class="steps">
+<div class="step"><b>Arkusz montażowy</b><i>wstawka → zdanie<br>kotwice na cytatach</i></div><div class="arr">→</div>
+<div class="step"><b>Kotwice</b><i>Whisper + rozmyte<br>dopasowanie fraz</i></div><div class="arr">→</div>
+<div class="step"><b>Wstawki</b><i>HyperFrames<br>.mov z kanałem alfa</i></div><div class="arr">→</div>
+<div class="step hot"><b>Zgrubny skład</b><i>skrypt składa z planu<br>nakładki + przebitki</i></div><div class="arr">→</div>
+<div class="step"><b>Finał</b><i>szlif i eksport</i></div>
+</div></div>
+
+<div class="bottom">
+<div class="box"><h3>Stack</h3><div class="chips">
+<span class="chip">ffmpeg</span><span class="chip">Pillow / ImageMagick</span><span class="chip">HyperFrames <em>HTML → wideo</em></span><span class="chip">Whisper <em>mlx</em></span><span class="chip">Higgsfield <em>wideo: Kling · Seedance · Veo · obrazy: GPT Image</em></span><span class="chip">Veo 3.1 <em>Gemini API</em></span><span class="chip">ElevenLabs</span><span class="chip">Claude Code</span></div></div>
+<div class="box"><h3>Zasady</h3><ul>
+<li>Kredyty idą tylko na generowanie, montaż liczy się lokalnie</li>
+<li>Lektor jako jeden plik, inaczej głos dryfuje</li>
+<li>Skład sprawdzamy transkrypcją, nie na słuch</li>
+<li>Polska mowa w klipie AI to bełkot: nagrywamy EN i dubbingujemy</li></ul></div>
+</div></div></body></html>

@@ -78,3 +78,9 @@ w rolce — w pionie stoper wchodzi jako plansza na pełny ekran (`.ai/memory/st
 Jedyna prawdziwa liczba: **40 min → 5–10 min** (przygotowanie jednej oferty, szwalnia).
 Reszta danych fikcyjna i spójna z makietami na flowbiz.pl (Pracownia Bałtyk, Nordtex).
 Klocki to grafika z HTML, nie treść AI — nie wymagają oznaczenia z art. 50 ust. 4 AI Act.
+
+## Film „Jak montujemy video” (27.10.2026)
+
+Osobny folder: [`how-we-edit-video/`](how-we-edit-video/README.md) — film 64 s dla
+zamkniętej społeczności, 11 plansz w stylu wstawek YouTube, każda z innym z 12 wzorców
+ruchu ze SPEC; ekrany PNG, klipy efektów, teksty na Discord i konspekt pilota rolki IG.

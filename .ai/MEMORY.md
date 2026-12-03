@@ -64,6 +64,7 @@ jednego klienta/produktu leżą w `projects/<nazwa>/ai/`, nie tutaj.
 - [Shorty studyjne vs reelsy IG](memory/shorty-studyjne-vs-reelsy-ig.md) — dwa reżimy pionowych shortów: telefon = autentyczność (Poppins, potknięcia zostają), studio = polish i brand odcinka (DM Sans, punch-iny, pionowe przebudowy plansz); nie przenosić reguł między nimi
 - [Studio czyta z worktree, nie z ~/Repo](memory/render-studio-czyta-z-worktree.md) — STUDIO_SOURCE_VIDEO_MENTIONS; symlinki build/final + ignorowane assety; nieudany render udawał nowy
 - [Pętla muzyki kładzie planszę na wyciszeniu](memory/muzyka-petla-plansza-na-wyciszeniu.md) — po zmianie długości odcinka mierz planszę; `musicOffset` w storyboardzie
+- [HyperFrames check: zasłanianie](memory/hyperframes-check-zaslanianie.md) — `data-layout-allow-occlusion` tylko na zasłanianym tekście, bez dziedziczenia; `content_overlap` (stos kart, zdania pod maską) wymaga osobnego `allow-overlap`; scrim ≥ 0,6 krycia to zasłonięcie
 
 ## Decyzje (ADR)
 
