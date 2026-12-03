@@ -1550,7 +1550,8 @@ def probe_duration(path, stream):
 # Utwory wybrane przez niego w ~/Repo/video-mentions/music („dobre”), kopie w assets/music/ (Pixabay).
 # Poziomy względem mowy na −14 LUFS: wejście ~14 dB pod głosem, tło ~24 dB pod głosem i dodatkowo
 # ściszane pod słowami (sidechain), plansza końcowa znów głośniej. Storyboard może nadpisać:
-# "music": "plik.mp3" albo false.
+# "music": "plik.mp3" albo false; "musicOffset": 10 — start utworu (patrz music_plan); "musicGainDb": -3 — ściszenie całej ścieżki muzyki tylko w tym filmie
+# (Mateusz 02.11: „muzyka 3–4% ciszej” → kierunek, nie mnożnik: ok. −3 dB, patrz pamięć prosby-o-glosnosc).
 MUSIC_DIR = PROJECT / "assets" / "music"
 # 10.11: The Mountain (Pixabay) ma roszczenie Content ID — We Are Era Music AB, YouTube blokuje odcinki.
 # Zamiana na utwór z Biblioteki audio YouTube (bez Content ID; plik z tagiem kodera „Google”).
@@ -1579,9 +1580,12 @@ def music_plan(board, clip_len):
     track = board.get("music", MUSIC_DEFAULT)
     if not track:
         return None
+    # "musicOffset": sekunda utworu na starcie — gdy film jest dłuższy niż utwór, pętla potrafi położyć planszę
+    # końcową na jego naturalnym wyciszeniu (02.11: ep-8-wdrozen po wydłużeniu, plansza −45 LUFS zamiast −23)
     # przerywnik wklejany w środek odcinka: bez wejścia muzyki (od razu ciche tło, jak w odcinku)
     # i z korekcją głosu z innego mikrofonu/pomieszczenia (storyboard "voice_filter")
-    return {"file": MUSIC_DIR / track, "offset": MUSIC_OFFSET.get(track, 0.0), "clip_len": clip_len,
+    return {"file": MUSIC_DIR / track, "offset": float(board.get("musicOffset", MUSIC_OFFSET.get(track, 0.0))), "clip_len": clip_len,
+            "lufs": MUSIC_LUFS + float(board.get("musicGainDb", 0.0)),   # 02.11: ściszenie per film (ad-19-ra1, ad-25-e5 −3 dB)
             "intro": board.get("music_intro", True), "voice_filter": board.get("voice_filter"),
             "gain_db": board.get("music_db", 0.0), "bed": board.get("music_bed", True),
             "jingle": MUSIC_DIR / board["jingle"] if board.get("jingle") else None,
@@ -1603,7 +1607,7 @@ def mix_music(raw, music, out_wav):
     outro_at = max(intro_end + ramp, music["clip_len"] - 0.3)
     gain = (f"if(lt(t,{intro_end}),{intro:.3f},if(lt(t,{intro_end + ramp}),{intro:.3f}-({intro:.3f}-{bed:.3f})*(t-{intro_end})/{ramp},"
             f"if(lt(t,{outro_at:.3f}),{bed:.3f},min({outro:.3f},{bed:.3f}+({outro:.3f}-{bed:.3f})*(t-{outro_at:.3f})/0.6))))")
-    graph = (f"[1:a]atrim=0:{total:.3f},asetpts=PTS-STARTPTS,aresample=48000,loudnorm=I={MUSIC_LUFS}:TP=-3:LRA=7,"
+    graph = (f"[1:a]atrim=0:{total:.3f},asetpts=PTS-STARTPTS,aresample=48000,loudnorm=I={music.get('lufs', MUSIC_LUFS)}:TP=-3:LRA=7,"
              f"volume=eval=frame:volume='{gain}',afade=t=in:d={MUSIC_FADE_IN if music.get('intro', True) else 0.05},afade=t=out:st={max(0, total - 1.0):.3f}:d=1.0[m];"
              f"[0:a]aresample=48000,{music['voice_filter'] + ',' if music.get('voice_filter') else ''}asplit[v][key];"
              f"[m][key]sidechaincompress=threshold=0.03:ratio=4:attack=20:release=500[md];"
@@ -1749,6 +1753,9 @@ def main():
                 print((r.stdout + r.stderr)[-600:])
             if a.render:
                 raw = folder / "render.mp4"
+                # 02.11: nieudany render zostawiał stary render.mp4, a finalize() kładł na nim nową muzykę —
+                # w final/ lądował stary obraz z nowym czasem. Stary plik nie może udawać nowego.
+                raw.unlink(missing_ok=True)
                 r = hf(["render", ".", "-o", str(raw), "--fps", str(FPS), "--quality", "high"], folder)
                 if not raw.exists():
                     print((r.stdout + r.stderr)[-800:])

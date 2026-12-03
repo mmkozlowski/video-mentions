@@ -59,6 +59,8 @@ jednego klienta/produktu leżą w `projects/<nazwa>/ai/`, nie tutaj.
 - [virality_predictor w procesie shortów](memory/virality-predictor-w-procesie-shortow.md) — darmowy na planie plus (0 kredytów), max 16 s, 2 równolegle; grafiki/przebitki podbijają korę wzrokową, mikro-ruch w intro nie rejestruje się (próbkowanie ~1 fps); porównuj wersje, nie czytaj pojedynczej liczby
 - [ffmpeg: atempo w jednym grafie z setpts nie działa](memory/ffmpeg-atempo-w-jednym-grafie.md) — ffmpeg 8.1 po cichu gubi atempo, gdy w tym samym filter_complex jest setpts na wideo; tempo zmieniaj dwoma przebiegami + mux
 - [Shorty studyjne vs reelsy IG](memory/shorty-studyjne-vs-reelsy-ig.md) — dwa reżimy pionowych shortów: telefon = autentyczność (Poppins, potknięcia zostają), studio = polish i brand odcinka (DM Sans, punch-iny, pionowe przebudowy plansz); nie przenosić reguł między nimi
+- [Studio czyta z worktree, nie z ~/Repo](memory/render-studio-czyta-z-worktree.md) — STUDIO_SOURCE_VIDEO_MENTIONS; symlinki build/final + ignorowane assety; nieudany render udawał nowy
+- [Pętla muzyki kładzie planszę na wyciszeniu](memory/muzyka-petla-plansza-na-wyciszeniu.md) — po zmianie długości odcinka mierz planszę; `musicOffset` w storyboardzie
 
 ## Decyzje (ADR)
 
@@ -70,6 +72,7 @@ jednego klienta/produktu leżą w `projects/<nazwa>/ai/`, nie tutaj.
 - [Ustalenia z 12.10: postprodukcja, panel, miniatury](decisions/2026-10-12-ustalenia-dnia-postprodukcja-panel-miniatury.md) — 2026-10-12
 - [Podział wiedzy: montaż tutaj, marka w FlowBiz, panel w studiu](decisions/2026-10-12-podzial-wiedzy-montaz-marka-panel.md) — 2026-10-12
 - [Starsze odcinki kanału w bibliotece (ADR projektowy)](../projects/recording-library/ai/decisions/2026-10-11-starsze-odcinki-kanalu.md) — 2026-10-11
+- [Poprawki ze Studia 02.11: kontekst w składance, muzyka, lista 4 punktów (ADR projektowy)](../projects/recording-library/ai/decisions/2026-11-02-poprawki-studia-02-11.md) — 2026-11-02
 - [Marka wideo w repo marki](memory/marka-wideo-w-repo-marki.md) — kolory i elementy z flowbiz-automation-unlocked/docs/brand, nie z wytycznych
 - [Ujęcia AI: zwykłe, nie kinowe](memory/ujecia-ai-zwykle-nie-kinowe.md) — styl „zdjęcie z telefonu”, polskie realia, bez konkretnych miast (AI je zmyśla), sceny z problemów z vaulta
 - [Miniatura: napis składamy sami](memory/miniatura-napis-skladamy-sami.md) — generator rysuje własny krój; napis w Plus Jakarta 800 w HTML
