@@ -39,6 +39,12 @@ import brand  # noqa: E402  (paleta, fonty, komponenty plansz)
 
 W, H = 1080, 1920
 MAX_SLOW = 1.15   # powyżej tego spowolnienie widać jako slow motion i gasi hook
+# Lustrzany limit dla drugiej strony. Przez długi czas go NIE BYŁO i to jest
+# pułapka: `MAX_SLOW` pilnował tylko spowolnienia, więc ujęcie dłuższe od swojej
+# frazy było przyspieszane bez żadnej granicy. Przy staccato („Wycena." — 0,93 s)
+# celującym w 14-sekundowy ekran produktu wychodziło x15 i obraz migał.
+# Powyżej tego progu NIE przyspieszamy, tylko TNIEMY — tak jak zrobiłby montażysta.
+MAX_FAST = 1.60
 ZOOM = 1.30       # zbliżenie w drugiej części ujęcia (zamiast spowalniania)
 TAIL = 3.20       # endcard po ostatniej frazie
 AI_MARK_IN  = 0.35  # oznaczenie treści AI — wchodzi od razu…
@@ -51,6 +57,16 @@ MUS_RATIO = 4     # stopień ścisznięcia (8 brzmiało jak wyciszenie)
 # więc nie wolno ich rozciągać ani przyspieszać (rozjechałby się lip-sync).
 # Zamiast tego wycinamy z oryginału fragment odpowiadający czasowi w timeline.
 SYNC_SHOTS = {"agentka"}
+
+# Ujęcia, których treść NARASTA od pierwszej klatki. Gdy trzeba je skrócić,
+# bierzemy POCZĄTEK, nie koniec.
+#
+# Domyślnie cięcie idzie od końca, bo tam siedzi wynik: dojechana transformacja
+# przed/po, gotowy ekran produktu, domknięty gest aktora. Ale rozmowa na
+# telefonie tak nie działa — wycinek z końca startuje w środku wymiany zdań
+# i widz widzi odpowiedź na pytanie, którego nie było. Dokładnie to zepsuło
+# spot 19: czat zaczynał się od 0,84 s i „Odpowiadasz…" wisiało bez pytania.
+HEAD_SHOTS = {"ekran-wa", "ekran-wa-notif", "ekran-wa-blur", "ekran-of"}
 
 
 def music_offset(path, need):
@@ -100,6 +116,12 @@ def _silence_bounds(path, db, d):
             bounds.append((prev, s))
             prev = e
     bounds.append((prev, total))
+    # Gdy nagranie KOŃCZY SIĘ ciszą, ostatnia domknięta granica ma zerową
+    # długość i `detect_phrases` melduje o jedną frazę za dużo — scenariusz
+    # zgodny z tekstem wygląda wtedy na rozjechany. Odrzucamy taki ogon,
+    # bo nie ma w nim ani słowa; 0,05 s to próg poniżej jednej klatki przy 30 fps.
+    if len(bounds) > 1 and bounds[-1][1] - bounds[-1][0] < 0.05:
+        bounds.pop()
     return bounds
 
 
@@ -178,6 +200,111 @@ VO_TEXT = {
     "oferta": "Oferta w Wordzie, zdjęcia osobno. Opis pisany od zera. Godzina roboty "
               "na jedno mieszkanie. Cztery kroki. Adres, dane, zdjęcia, opis. Gotowe "
               "ogłoszenie do wysłania. Wejdź na Adres Flow. Piętnaście kredytów za darmo.",
+    # ── Kampania „całe Studio AI", nie sam rzut 3D (2026-09-01) ───────────
+    # Wspólny mianownik: dowodem jest TRANSFORMACJA ZDJĘCIA, a nie opis funkcji.
+    # Zdania są krótkie i kropkowane, bo lektor pauzuje na kropce pewniej niż
+    # na przecinku — przecinek potrafi się nie rozdzielić i rozjeżdża napisy.
+    # Copy przepisane pod materiał v2 (2026-09-05). Stara wersja mówiła
+    # „zmieniło się TYLKO światło i porządek" — na starych zdjęciach to była
+    # prawda co do przecinka, na nowych już nie: gdzieniegdzie znika komoda
+    # albo zmienia się kolor tapicerki. „Zniknął bałagan i przyszło światło"
+    # opisuje to, co widać, i nie obiecuje więcej.
+    "meble":  "Nie dodaliśmy ani jednego mebla. Ta sama kanapa. Ten sam stół. "
+              "Ta sama kuchnia. Zniknął bałagan i przyszło światło. Nie chodzi "
+              "o to, żeby stworzyć inne mieszkanie. Tylko o to, żeby pokazać je "
+              "z najlepszej strony. Wgrywasz zdjęcia. Dostajesz je gotowe do "
+              "ogłoszenia. Nie okłamujesz. Pokazujesz lepiej. Wejdź na Adres Flow. "
+              "Piętnaście kredytów za darmo.",
+    "skrzynka": "Słuchaj, agencie nieruchomości. Nie przewijaj. Pokażę ci coś, czego nie zrobi twój "
+                "ce er em. Zwykłe zdjęcie mieszkania. Kartka z odręcznym rzutem. "
+                "Pusty pokój bez mebli. Działka, na której klient widzi samą trawę. "
+                "To nie jest kolejny system do ofert. To skrzynka z narzędziami dla "
+                "agenta. Wejdź na Adres Flow. Piętnaście kredytów za darmo.",
+    "zakladki": "Słuchaj, agencie nieruchomości. Ile masz teraz otwartych zakładek? Wycena. Mapa. "
+                "Księga wieczysta. Zdjęcia. Grafika. A gdyby to wszystko było "
+                "w jednym miejscu? Home staging ze zwykłego zdjęcia. Rzut trzy de "
+                "z kartki. Zabudowa działki. Po co ci dziesięć narzędzi, skoro "
+                "możesz mieć jedno? Wejdź na Adres Flow. Piętnaście kredytów za darmo.",
+    # Hook messengerowy: spot otwiera się CUDZĄ rozmową, nie produktem.
+    # Ruch w klatce zerowej robią kropki „pisze…", treść — termin, który boli.
+    "czekanie": "Klient pyta o ogłoszenie. Odpowiadasz: potrzebuję dwóch albo "
+                "trzech dni. A on woli popytać gdzie indziej. Każdy agent to "
+                "przeżywa. Czekanie na zdjęcia. Na opis. Na grafikę. Wgraj zdjęcia "
+                "do Adres Flow. Home staging w minutę. Rzut trzy de z kartki. "
+                "Gotowe zanim odpiszesz na wiadomość. Wejdź na Adres Flow. "
+                "Piętnaście kredytów za darmo.",
+    # ── Warianty B: ten sam korpus, inny HOOK (2026-09-03) ───────────────
+    # Do testu A/B. Zmienia się wyłącznie pierwsze zdanie albo dwa — korpus,
+    # ujęcia, plansza końcowa i CTA są identyczne z wariantem A, więc różnica
+    # w wynikach da się przypisać hookowi, a nie czemuś innemu.
+    #
+    # Kierunek wzięty ze zmierzonych otwarć (`.ai/memory/copy-i-hook.md`):
+    # ból odbiorcy bije opis produktu, a pytanie bije stwierdzenie. Warianty A
+    # otwierały się zapowiedzią („Nie dodaliśmy ani jednego mebla."), B otwierają
+    # się stratą, którą agent już poniósł.
+    "meble-b": "Dlaczego po tym ogłoszeniu nikt nie dzwoni? Nie dodaliśmy ani "
+               "jednego mebla. Ta sama sofa. Ten sam stół. Ta sama szafka. "
+               "Zmieniło się tylko światło i porządek. Nie chodzi o to, żeby "
+               "stworzyć inne mieszkanie. Tylko o to, żeby pokazać je z najlepszej "
+               "strony. Wgrywasz zdjęcia. Dostajesz je gotowe do ogłoszenia. "
+               "Nie okłamujesz. Pokazujesz lepiej. Wejdź na Adres Flow. "
+               "Piętnaście kredytów za darmo.",
+    "skrzynka-b": "Ile ofert straciłeś przez czekanie na grafika? Nie przewijaj. "
+                  "Pokażę ci coś, czego nie zrobi twój ce er em. Zwykłe zdjęcie "
+                  "mieszkania. Kartka z odręcznym rzutem. Pusty pokój bez mebli. "
+                  "Działka, na której klient widzi samą trawę. To nie jest kolejny "
+                  "system do ofert. To skrzynka z narzędziami dla agenta. Wejdź na "
+                  "Adres Flow. Piętnaście kredytów za darmo.",
+    "zakladki-b": "Ile czasu zeszło ci dziś na przeklikiwaniu? Wycena. Mapa. "
+                  "Księga wieczysta. Zdjęcia. Grafika. A gdyby to wszystko było "
+                  "w jednym miejscu? Home staging ze zwykłego zdjęcia. Rzut trzy de "
+                  "z kartki. Zabudowa działki. Po co ci dziesięć narzędzi, skoro "
+                  "możesz mieć jedno? Wejdź na Adres Flow. Piętnaście kredytów za darmo.",
+    "potencjal-b": "Klient obejrzał działkę i nie oddzwonił. Bo widział samą trawę. "
+                   "Pokaż mu granice. A potem pokaż, co może na niej powstać. Dom. "
+                   "Podjazd. Ogród. To wciąż ta sama działka. Tylko widać na niej "
+                   "przyszłość. Nie sprzedawaj metrów kwadratowych. Sprzedawaj "
+                   "możliwości. Wejdź na Adres Flow. Piętnaście kredytów za darmo.",
+    "czekanie-b": "Twój klient właśnie pisze do konkurencji. Bo czeka na twoje "
+                  "zdjęcia. A ty potrzebujesz dwóch albo trzech dni. Każdy agent "
+                  "to przeżywa. Czekanie na zdjęcia. Na opis. Na grafikę. Wgraj "
+                  "zdjęcia do Adres Flow. Home staging w minutę. Rzut trzy de "
+                  "z kartki. Gotowe zanim odpiszesz na wiadomość. Wejdź na Adres "
+                  "Flow. Piętnaście kredytów za darmo.",
+    # Nowy kąt: nie „mamy funkcje", ale „odłóż programy graficznę".
+    # Bohaterem jest Zaznacz działkę — narzędzie ZA DARMO, którego efekt każdy
+    # agent robił kiedyś ręcznie w edytorze grafiki.
+    "powiadomienie": "Słuchaj, agencie nieruchomości. Zobacz tę wiadomość. "
+                     "Klient pyta o ogłoszenie. Odpowiadasz: potrzebuję dwóch albo "
+                     "trzech dni. A on woli popytać gdzie indziej. Każdy agent to "
+                     "przeżywa. Czekanie na zdjęcia. Na opis. Na grafikę. Wgraj "
+                     "zdjęcia do Adres Flow. Home staging w minutę. Rzut trzy de "
+                     "z kartki. Gotowe zanim odpiszesz na wiadomość. Wejdź na "
+                     "Adres Flow. Piętnaście kredytów za darmo.",
+    # Dwa filmy zbudowane na materiale v2 (2026-09-05).
+    # „znikanie" gra tym, że pusty pokój i home staging to TEN SAM kadr —
+    # trzy stany jednego zdjęcia, więc przejście jest prawdziwe, a nie
+    # zestawione z dwóch różnych mieszkań.
+    "znikanie": "Patrz, co dzieje się z tym pokojem. Meble znikają jedne po "
+                "drugich. Zostają same ściany. A teraz uwaga. Wracają. Tylko "
+                "zupełnie inne. To samo zdjęcie i dwa narzędzia. Pusty pokój "
+                "pokazuje metraż. Home staging pokazuje potencjał. Wejdź na "
+                "Adres Flow. Piętnaście kredytów za darmo.",
+    "rozdzka": "Dotknij zdjęcia. I to wszystko. Bałagan znika. Światło się "
+               "poprawia. Mieszkanie wygląda tak, jak powinno. Bez fotografa. "
+               "Bez grafika. Bez czekania trzech dni. Wejdź na Adres Flow. "
+               "Piętnaście kredytów za darmo.",
+    "canva": "Obrys działki na zdjęciu. Tabliczka z adresem i ceną. Kiedyś "
+             "robiłeś to w programie graficznym. Kilka godzin, żeby wyglądało "
+             "znośnie. I trzeba było być grafikiem. Teraz trzy kliknięcia. "
+             "To samo z home stagingiem. Z rzutem trzy de. Z zabudową działki. "
+             "Jedno miejsce zamiast pięciu programów. Wejdź na Adres Flow. "
+             "Piętnaście kredytów za darmo.",
+    "potencjal": "Widzisz tylko działkę? Twój klient też. Pokaż mu granice. "
+                 "A potem pokaż, co może na niej powstać. Dom. Podjazd. Ogród. "
+                 "To wciąż ta sama działka. Tylko widać na niej przyszłość. "
+                 "Nie sprzedawaj metrów kwadratowych. Sprzedawaj możliwości. "
+                 "Wejdź na Adres Flow. Piętnaście kredytów za darmo.",
 }
 
 SHOTS = {
@@ -204,6 +331,66 @@ SHOTS = {
     "ekran-kw":   "screen-kw.mp4",
     "ekran-wyc":  "screen-wycena.mp4",
     "ekran-of":   "screen-oferta.mp4",
+    "ekran-wa":      "screen-wa-oferta-chat.mp4",  # hook: rozmowa bez planszy
+    "ekran-wa-blur": "screen-wa-oferta-blur.mp4",  # ta sama rozmowa rozmyta
+    # Powiadomienie na wygaszonym ekranie, po nim otwiera się ta sama rozmowa.
+    "ekran-wa-notif": "screen-wa-notif-chat.mp4",
+
+    # ── Transformacje przed/po ────────────────────────────────────────────
+    # Morfy wygenerowane z PRAWDZIWEJ pary zdjęć AdresFlow (start_image =
+    # zdjęcie przed, end_image = zdjęcie po), więc pierwsza i ostatnia klatka
+    # to realny materiał, a model dorabia tylko przejście między nimi.
+    #
+    # Wszystkie są POZIOME i przechodzą przez `frame916.py`, bo `build_video()`
+    # przycina do 9:16 po środku — na zdjęciu wnętrza zostawiłoby to 31 %
+    # szerokości i wycięło pół pokoju. Stąd `frame-*.mp4` w build/screens/.
+    "hs-salon":     "frame-hs1-v2.mp4",
+    "hs-kuchnia":   "frame-hs2-v2.mp4",
+    "hs-cegla":     "frame-hs3-v2.mp4",
+    "hs-czwarty":   "frame-hs4-v2.mp4",
+    "remont-pokoj": "frame-remont1-v2.mp4",
+    "dzialka-dom":  "frame-dzialka.mp4",
+    "dzialka-dron": "frame-dron.mp4",
+    "rzut-3d":      "frame-rzut3d-1.mp4",
+    # Plansze porównawcze — dwa nieruchome kadry jeden nad drugim.
+    # To na nich widz sprawdza meble sztuka po sztuce, a nie na morfie.
+    "hs-salon-cmp":   "frame-hs1-v2-split.mp4",
+    "hs-kuchnia-cmp": "frame-hs2-v2-split.mp4",
+    "remont-cmp":     "frame-remont-split.mp4",
+    "dzialka-cmp":    "frame-dzialka-split.mp4",
+    # Siatki zdjęć: wejście i wynik.
+    "gal-przed": "frame-galeria-przed-v2.mp4",
+    "gal-po":    "frame-galeria-po-v2.mp4",
+    # ── Materiał v2 (2026-09-05) ──────────────────────────────────────────
+    # Nowe pary od właściciela: 4000x2252 zamiast 1600x900 i mocniejsza
+    # transformacja. Stare klucze zostają, bo zbudowano na nich spoty 15–21.
+    "hs1-v2": "frame-hs1-v2.mp4",
+    "hs2-v2": "frame-hs2-v2.mp4",
+    "hs3-v2": "frame-hs3-v2.mp4",
+    "hs4-v2": "frame-hs4-v2.mp4",
+    "hs1-v2-cmp": "frame-hs1-v2-split.mp4",
+    "hs2-v2-cmp": "frame-hs2-v2-split.mp4",
+    "remont1-v2": "frame-remont1-v2.mp4",
+    "remont2-v2": "frame-remont2-v2.mp4",
+    # Łańcuch trzech stanów JEDNEGO kadru: zagracone → puste → urządzone.
+    "znika1":  "frame-znika1.mp4",
+    "stawia1": "frame-stawia1.mp4",
+    "znika2":  "frame-znika2.mp4",
+    "stawia2": "frame-stawia2.mp4",
+    "pusty-cmp": "frame-pusty1-split.mp4",
+    # Rendery 3D rzutów — prawdziwy wynik produktu, orbita kamery.
+    "rzut3d-1": "frame-rzut3d-1.mp4",
+    "rzut3d-2": "frame-rzut3d-2.mp4",
+    "rzut3d-3": "frame-rzut3d-3.mp4",
+    # Odsłonięcia różdżką — liczone lokalnie z pary zdjęć, 0 kredytów.
+    "wand-hs1":    "frame-wand-hs1.mp4",
+    "wand-hs2":    "frame-wand-hs2.mp4",
+    "wand-remont": "frame-wand-remont.mp4",
+    "wand-pusty":  "frame-wand-pusty.mp4",
+
+    # Nowe ujęcia aktorskie.
+    "laptop": "raw-laptop-zamyka.mp4",   # agent zamyka laptopa i patrzy w kamerę
+    "noc":    "raw-agent-noc.mp4",       # agent nocą przy monitorze, stos wydruków
 }
 
 # Scenariusze kampanii. Każdy: własny plik lektora `vo-<klucz>.mp3` w assets/voice/
@@ -308,8 +495,12 @@ STORIES = {
         {"lines": ["Klient pyta,", "ile warte jest mieszkanie."], "accent": 1, "shot": "niewiem"},
         {"lines": ["Zgadujesz albo", "dzwonisz po kolegach."],    "accent": 0, "shot": "niewiem"},
         {"lines": ["Wpisujesz adres."],                          "accent": 0, "shot": "ekran-wyc"},
-        {"lines": ["Ceny z aktów", "notarialnych."],             "accent": 1, "shot": "ekran-wyc"},
-        {"lines": ["Nie z ogłoszeń."],                           "accent": 1, "shot": "ekran-wyc"},
+        # Cały kontrast na JEDNEJ planszy, wchodzącej na pointę.
+        # Rozbity na dwie kolejne plansze („Ceny z aktów notarialnych." znika,
+        # zostaje samo „Nie z ogłoszeń.") czytał się jak urwane zdanie — pierwsza
+        # połowa myśli gaśnie dokładnie wtedy, gdy pada druga.
+        {"lines": ["Ceny z aktów notarialnych.", "Nie z ogłoszeń."], "accent": 1, "shot": "ekran-wyc"},
+        {"lines": ["Ceny z aktów notarialnych.", "Nie z ogłoszeń."], "accent": 1, "shot": "ekran-wyc"},
         {"lines": ["Mediana, rozkład,", "transakcje z okolicy."], "accent": 0, "shot": "ekran-wyc"},
         {"lines": ["Za zero kredytów."],                         "accent": 1, "shot": "ekran-wyc"},
         {"lines": ["Odbierz 15 kredytów", "na start."],          "accent": 0, "shot": "tablet"},
@@ -322,11 +513,338 @@ STORIES = {
         {"lines": ["Opis pisany", "od zera."],               "accent": 0, "shot": "wydruki"},
         {"lines": ["Godzina roboty", "na jedno mieszkanie."], "accent": 1, "shot": "wydruki"},
         {"lines": ["Cztery kroki."],                         "accent": 1, "shot": "ekran-of"},
-        {"lines": ["Adres, dane,", "zdjęcia…"],              "accent": 0, "shot": "ekran-of"},
-        {"lines": ["…opis."],                                "accent": 0, "shot": "ekran-of"},
+        # To samo co przy wycenie: wyliczanka rozbita na dwie plansze
+        # („Adres, dane, zdjęcia…" / „…opis.") czyta się jak dwa urwane kawałki.
+        # Wielokropek tego nie ratuje — cała lista wchodzi na ostatnie słowo.
+        {"lines": ["Adres, dane,", "zdjęcia, opis."],        "accent": 1, "shot": "ekran-of"},
+        {"lines": ["Adres, dane,", "zdjęcia, opis."],        "accent": 1, "shot": "ekran-of"},
         {"lines": ["Gotowe ogłoszenie", "do wysłania."],     "accent": 1, "shot": "ekran-of"},
         {"lines": ["Wejdź na AdresFlow."],                   "accent": 0, "shot": "tablet"},
         {"lines": ["15 kredytów", "za darmo."],              "accent": 0, "shot": "tablet"},
+    ]},
+
+    # ── Kampania „całe Studio AI" (2026-09-01) ───────────────────────────
+    # Różnica wobec spotów wyżej: bohaterem nie jest ujęcie aktorskie, tylko
+    # PRAWDZIWA para zdjęć klienta. Dlatego prawie każda fraza siedzi na
+    # transformacji albo na planszy porównawczej, a ujęcia z ludźmi są
+    # wyłącznie klamrą.
+
+    # Home staging — najmocniejszy zarzut wobec branży („to oszustwo")
+    # rozbrojony wprost: pokazujemy, że meble są te same.
+    "meble": {
+     "eyebrow": "HOME STAGING AI",
+     "end": ("AdresFlow", "Home staging z Twojego zdjęcia", "Odbierz 15 kredytów"),
+     "script": [
+        {"lines": ["Nie dodaliśmy", "ani jednego mebla."],   "accent": 1, "shot": "hs-salon"},
+        {"lines": ["Ta sama kanapa."],                       "accent": 0, "shot": "hs-salon-cmp"},
+        {"lines": ["Ten sam stół."],                         "accent": 0, "shot": "hs-salon-cmp"},
+        {"lines": ["Ta sama kuchnia."],                      "accent": 0, "shot": "hs-salon-cmp"},
+        {"lines": ["Zniknął bałagan,", "przyszło światło."], "accent": 1, "shot": "hs-kuchnia"},
+        {"lines": ["Nie chodzi o to,", "żeby zrobić inne."], "accent": 0, "shot": "hs-cegla"},
+        {"lines": ["Tylko żeby pokazać", "to z najlepszej strony."], "accent": 1, "shot": "hs-cegla"},
+        {"lines": ["Wgrywasz zdjęcia."],                     "accent": 0, "shot": "gal-przed"},
+        {"lines": ["Dostajesz gotowe."],                     "accent": 1, "shot": "gal-po"},
+        {"lines": ["Nie okłamujesz."],                       "accent": 0, "shot": "hs-czwarty"},
+        {"lines": ["Pokazujesz lepiej."],                    "accent": 1, "shot": "hs-czwarty"},
+        # Lektor robi pauzę WEWNĄTRZ „Adres Flow" (nazwa jest zapisana jako dwa
+        # słowa, żeby nie przeczytał jej po angielsku), więc CTA rozpada się na
+        # dwie frazy. Napisy idą za tym wielokropkiem zamiast walczyć z głosem.
+        {"lines": ["Wejdź na…"],                             "accent": 0, "shot": "hs-kuchnia"},
+        {"lines": ["…AdresFlow."],                           "accent": 1, "shot": "hs-kuchnia"},
+        {"lines": ["15 kredytów", "za darmo."],              "accent": 1, "shot": "hs-kuchnia"},
+    ]},
+
+    # Przekrojowy pod zimny ruch — otwarcie zakazem („nie przewijaj"),
+    # potem cztery transformacje po jednej frazie każda.
+    "skrzynka": {
+     "eyebrow": "STUDIO AI",
+     "end": ("AdresFlow", "Skrzynka z narzędziami dla agenta", "Odbierz 15 kredytów"),
+     "script": [
+        # Lektor pauzuje po „Słuchaj," — dwie frazy, ale JEDNA plansza:
+        # `caption_runs()` scala sąsiednie napisy o tej samej treści, więc karta
+        # wisi przez całe zawołanie. Samo „Słuchaj…" na osobnej planszy przez
+        # pół sekundy czytałoby się jak usterka.
+        # („Słuchaj," jest w tekście nie dla rytmu, a dlatego, że bez niego
+        # synteza czyta „agencie" jako angielskie „Agency" — zmierzone.)
+        {"lines": ["Agencie", "nieruchomości."],             "accent": 1, "shot": "noc"},
+        {"lines": ["Agencie", "nieruchomości."],             "accent": 1, "shot": "noc"},
+        {"lines": ["Nie przewijaj."],                        "accent": 1, "shot": "noc"},
+        {"lines": ["Pokażę Ci coś,", "czego nie zrobi CRM."], "accent": 1, "shot": "noc"},
+        {"lines": ["Zwykłe zdjęcie."],                       "accent": 0, "shot": "hs-salon"},
+        {"lines": ["Kartka z rzutem."],                      "accent": 0, "shot": "rzut-3d"},
+        {"lines": ["Pusty pokój."],                          "accent": 0, "shot": "remont-pokoj"},
+        {"lines": ["Działka z trawą."],                      "accent": 0, "shot": "dzialka-dom"},
+        {"lines": ["To nie jest", "kolejny system."],        "accent": 1, "shot": "laptop"},
+        {"lines": ["To skrzynka narzędzi", "dla agenta."],   "accent": 1, "shot": "laptop"},
+        {"lines": ["Wejdź na AdresFlow."],                   "accent": 0, "shot": "laptop"},
+        {"lines": ["15 kredytów", "za darmo."],              "accent": 1, "shot": "laptop"},
+    ]},
+
+    # Ból „dziesięć otwartych zakładek" — staccato nazw narzędzi na jednym
+    # ujęciu, potem to samo w jednym miejscu.
+    "zakladki": {
+     "eyebrow": "STUDIO AI",
+     "end": ("AdresFlow", "Wszystko w jednym miejscu", "Odbierz 15 kredytów"),
+     "script": [
+        {"lines": ["Agencie", "nieruchomości."],             "accent": 1, "shot": "noc"},
+        {"lines": ["Ile masz teraz", "otwartych zakładek?"], "accent": 1, "shot": "noc"},
+        {"lines": ["Wycena."],                               "accent": 0, "shot": "ekran-wyc"},
+        {"lines": ["Mapa."],                                 "accent": 0, "shot": "dzialka-cmp"},
+        {"lines": ["Księga wieczysta."],                     "accent": 0, "shot": "ekran-kw"},
+        {"lines": ["Zdjęcia."],                              "accent": 0, "shot": "gal-przed"},
+        {"lines": ["Grafika."],                              "accent": 0, "shot": "wydruki"},
+        {"lines": ["A gdyby to było", "w jednym miejscu?"],  "accent": 1, "shot": "laptop"},
+        {"lines": ["Home staging", "ze zwykłego zdjęcia."],  "accent": 1, "shot": "hs-salon"},
+        {"lines": ["Rzut 3D", "z kartki."],                  "accent": 1, "shot": "rzut-3d"},
+        {"lines": ["Zabudowa działki."],                     "accent": 1, "shot": "dzialka-dom"},
+        {"lines": ["Po co Ci 10 narzędzi,", "skoro możesz mieć jedno?"], "accent": 1, "shot": "laptop"},
+        {"lines": ["Wejdź na AdresFlow."],                   "accent": 0, "shot": "laptop"},
+        {"lines": ["15 kredytów", "za darmo."],              "accent": 0, "shot": "laptop"},
+    ]},
+
+    # Otwarcie rozmową na telefonie — ekran z `screens/messenger/`, nie ujeciem.
+    # Klip hooka jest dłuższy (7,2 s) niż przypisane mu frazy, więc `build_video()`
+    # go ściśnie; to jest zamierzone — przyspieszona rozmowa czyta się lepiej niż
+    # zwolniona (patrz MAX_SLOW).
+    "czekanie": {
+     "eyebrow": "STUDIO AI",
+     "end": ("AdresFlow", "Ogłoszenie gotowe w minuty", "Odbierz 15 kredytów"),
+     "script": [
+        # Nad rozmową NIE MA napisów. Plansza lektora siedzi na y=1330, czyli
+        # dokładnie na ostatnich chmurkach — a rozmowa jest jedynym ujęciem,
+        # które widz czyta. Tekst na tekście wygrywa tylko jeden i przegrywa
+        # oba. Narrację niesie tu głos, a nie plansza.
+        {"lines": [],                                        "accent": 0, "shot": "ekran-wa"},
+        {"lines": [],                                        "accent": 0, "shot": "ekran-wa"},
+        {"lines": [],                                        "accent": 0, "shot": "ekran-wa"},
+        # Rozmycie zdejmuje z kadru tekst i robi miejsce dla planszy — a przy
+        # okazji mówi „nieważne, kto to napisał, ważne że każdemu".
+        {"lines": ["Każdy agent", "to przeżywa."],           "accent": 1, "shot": "ekran-wa-blur"},
+        {"lines": ["Czekanie", "na zdjęcia."],               "accent": 1, "shot": "gal-przed"},
+        {"lines": ["Na opis."],                              "accent": 0, "shot": "wydruki"},
+        {"lines": ["Na grafikę."],                           "accent": 0, "shot": "noc"},
+        {"lines": ["Wgraj zdjęcia."],                        "accent": 0, "shot": "hs-salon"},
+        {"lines": ["Home staging", "w minutę."],             "accent": 1, "shot": "hs-kuchnia"},
+        {"lines": ["Rzut 3D", "z kartki."],                  "accent": 1, "shot": "rzut-3d"},
+        {"lines": ["Gotowe, zanim", "odpiszesz."],           "accent": 1, "shot": "laptop"},
+        {"lines": ["Wejdź na AdresFlow."],                   "accent": 0, "shot": "laptop"},
+        {"lines": ["15 kredytów", "za darmo."],              "accent": 0, "shot": "laptop"},
+    ]},
+
+    # ── Warianty B — patrz komentarz przy VO_TEXT ────────────────────────
+    # Plansze końcowe i CTA celowo IDENTYCZNE z wariantami A: w teście A/B
+    # zmienną ma być hook, a nie wszystko naraz.
+    "meble-b": {
+     "eyebrow": "HOME STAGING AI",
+     "end": ("AdresFlow", "Home staging z Twojego zdjęcia", "Odbierz 15 kredytów"),
+     "script": [
+        {"lines": ["Dlaczego po tym ogłoszeniu", "nikt nie dzwoni?"], "accent": 1, "shot": "hs-salon"},
+        {"lines": ["Nie dodaliśmy", "ani jednego mebla."],   "accent": 1, "shot": "hs-salon"},
+        {"lines": ["Ta sama kanapa."],                       "accent": 0, "shot": "hs-salon-cmp"},
+        {"lines": ["Ten sam stół."],                         "accent": 0, "shot": "hs-salon-cmp"},
+        {"lines": ["Ta sama kuchnia."],                      "accent": 0, "shot": "hs-salon-cmp"},
+        {"lines": ["Zniknął bałagan,", "przyszło światło."], "accent": 1, "shot": "hs-kuchnia"},
+        {"lines": ["Nie chodzi o to,", "żeby zrobić inne."], "accent": 0, "shot": "hs-cegla"},
+        {"lines": ["Tylko żeby pokazać", "to z najlepszej strony."], "accent": 1, "shot": "hs-cegla"},
+        {"lines": ["Wgrywasz zdjęcia."],                     "accent": 0, "shot": "gal-przed"},
+        {"lines": ["Dostajesz gotowe."],                     "accent": 1, "shot": "gal-po"},
+        {"lines": ["Nie okłamujesz."],                       "accent": 0, "shot": "hs-czwarty"},
+        {"lines": ["Pokazujesz lepiej."],                    "accent": 1, "shot": "hs-czwarty"},
+        {"lines": ["Wejdź na AdresFlow."],                   "accent": 0, "shot": "hs-kuchnia"},
+        {"lines": ["15 kredytów", "za darmo."],              "accent": 1, "shot": "hs-kuchnia"},
+    ]},
+    "skrzynka-b": {
+     "eyebrow": "STUDIO AI",
+     "end": ("AdresFlow", "Skrzynka z narzędziami dla agenta", "Odbierz 15 kredytów"),
+     "script": [
+        {"lines": ["Ile ofert straciłeś", "przez czekanie na grafika?"], "accent": 1, "shot": "noc"},
+        {"lines": ["Nie przewijaj."],                        "accent": 1, "shot": "noc"},
+        {"lines": ["Pokażę Ci coś,", "czego nie zrobi CRM."], "accent": 1, "shot": "noc"},
+        {"lines": ["Zwykłe zdjęcie."],                       "accent": 0, "shot": "hs-salon"},
+        {"lines": ["Kartka z rzutem."],                      "accent": 0, "shot": "rzut-3d"},
+        {"lines": ["Pusty pokój."],                          "accent": 0, "shot": "remont-pokoj"},
+        {"lines": ["Działka z trawą."],                      "accent": 0, "shot": "dzialka-dom"},
+        {"lines": ["To nie jest", "kolejny system."],        "accent": 1, "shot": "laptop"},
+        {"lines": ["To skrzynka narzędzi", "dla agenta."],   "accent": 1, "shot": "laptop"},
+        {"lines": ["Wejdź na AdresFlow."],                   "accent": 0, "shot": "laptop"},
+        {"lines": ["15 kredytów", "za darmo."],              "accent": 1, "shot": "laptop"},
+    ]},
+    "zakladki-b": {
+     "eyebrow": "STUDIO AI",
+     "end": ("AdresFlow", "Wszystko w jednym miejscu", "Odbierz 15 kredytów"),
+     "script": [
+        {"lines": ["Ile czasu dziś zeszło", "na przeklikiwaniu?"], "accent": 1, "shot": "noc"},
+        {"lines": ["Wycena."],                               "accent": 0, "shot": "ekran-wyc"},
+        {"lines": ["Mapa."],                                 "accent": 0, "shot": "dzialka-cmp"},
+        {"lines": ["Księga wieczysta."],                     "accent": 0, "shot": "ekran-kw"},
+        {"lines": ["Zdjęcia."],                              "accent": 0, "shot": "gal-przed"},
+        {"lines": ["Grafika."],                              "accent": 0, "shot": "wydruki"},
+        {"lines": ["A gdyby to było", "w jednym miejscu?"],  "accent": 1, "shot": "laptop"},
+        {"lines": ["Home staging", "ze zwykłego zdjęcia."],  "accent": 1, "shot": "hs-salon"},
+        {"lines": ["Rzut 3D", "z kartki."],                  "accent": 1, "shot": "rzut-3d"},
+        {"lines": ["Zabudowa działki."],                     "accent": 1, "shot": "dzialka-dom"},
+        {"lines": ["Po co Ci 10 narzędzi,", "skoro możesz mieć jedno?"], "accent": 1, "shot": "laptop"},
+        {"lines": ["Wejdź na AdresFlow."],                   "accent": 0, "shot": "laptop"},
+        {"lines": ["15 kredytów", "za darmo."],              "accent": 0, "shot": "laptop"},
+    ]},
+    "potencjal-b": {
+     "eyebrow": "DZIAŁKI AI",
+     "end": ("AdresFlow", "Pokaż potencjał działki", "Odbierz 15 kredytów"),
+     "script": [
+        {"lines": ["Klient obejrzał działkę", "i nie oddzwonił."], "accent": 1, "shot": "dzialka-dron"},
+        {"lines": ["Bo widział", "samą trawę."],             "accent": 1, "shot": "dzialka-dron"},
+        {"lines": ["Pokaż mu granice."],                     "accent": 1, "shot": "dzialka-cmp"},
+        # Lektor pauzuje na przecinku — napisy idą za nim wielokropkiem.
+        {"lines": ["A potem pokaż…"],                        "accent": 0, "shot": "dzialka-dom"},
+        {"lines": ["…co może powstać."],                     "accent": 1, "shot": "dzialka-dom"},
+        {"lines": ["Dom."],                                  "accent": 0, "shot": "dzialka-dom"},
+        {"lines": ["Podjazd."],                              "accent": 0, "shot": "dzialka-dom"},
+        {"lines": ["Ogród."],                                "accent": 0, "shot": "dzialka-dom"},
+        {"lines": ["To wciąż", "ta sama działka."],          "accent": 1, "shot": "spacer"},
+        {"lines": ["Tylko widać", "na niej przyszłość."],    "accent": 1, "shot": "spacer"},
+        {"lines": ["Nie sprzedawaj", "metrów kwadratowych."], "accent": 1, "shot": "budowa"},
+        {"lines": ["Sprzedawaj możliwości."],                "accent": 1, "shot": "budowa"},
+        {"lines": ["Wejdź na AdresFlow."],                   "accent": 0, "shot": "spacer"},
+        {"lines": ["15 kredytów", "za darmo."],              "accent": 0, "shot": "spacer"},
+    ]},
+    "czekanie-b": {
+     "eyebrow": "STUDIO AI",
+     "end": ("AdresFlow", "Ogłoszenie gotowe w minuty", "Odbierz 15 kredytów"),
+     "script": [
+        # Nad rozmową bez napisów — patrz komentarz w wariancie A.
+        {"lines": [],                                        "accent": 0, "shot": "ekran-wa"},
+        {"lines": [],                                        "accent": 0, "shot": "ekran-wa"},
+        {"lines": [],                                        "accent": 0, "shot": "ekran-wa"},
+        {"lines": [],                                        "accent": 0, "shot": "ekran-wa"},
+        {"lines": ["Każdy agent", "to przeżywa."],           "accent": 1, "shot": "ekran-wa-blur"},
+        {"lines": ["Czekanie", "na zdjęcia."],               "accent": 1, "shot": "gal-przed"},
+        {"lines": ["Na opis."],                              "accent": 0, "shot": "wydruki"},
+        {"lines": ["Na grafikę."],                           "accent": 0, "shot": "noc"},
+        {"lines": ["Wgraj zdjęcia."],                        "accent": 0, "shot": "hs-salon"},
+        {"lines": ["Home staging", "w minutę."],             "accent": 1, "shot": "hs-kuchnia"},
+        {"lines": ["Rzut 3D", "z kartki."],                  "accent": 1, "shot": "rzut-3d"},
+        {"lines": ["Gotowe, zanim", "odpiszesz."],           "accent": 1, "shot": "laptop"},
+        {"lines": ["Wejdź na AdresFlow."],                   "accent": 0, "shot": "laptop"},
+        {"lines": ["15 kredytów", "za darmo."],              "accent": 0, "shot": "laptop"},
+    ]},
+
+    # Otwarcie POWIADOMIENIEM: baner na wygaszonym ekranie, dopiero potem
+    # otwiera się rozmowa. Widz rozpoznaje ten kadr, zanim zdąży pomyśleć, że
+    # ogląda reklamę — a powiadomienie ma tę przewagę nad samą rozmową, że jest
+    # jednym zdaniem, więc czyta się je w całości w ułamku sekundy.
+    #
+    # Pierwsze sześć fraz idzie na JEDNYM ujęciu (powiadomienie + rozmowa to
+    # jeden klip), bez napisów — patrz komentarz w „czekanie".
+    "powiadomienie": {
+     "eyebrow": "STUDIO AI",
+     "end": ("AdresFlow", "Ogłoszenie gotowe w minuty", "Odbierz 15 kredytów"),
+     "script": [
+        {"lines": [],                                        "accent": 0, "shot": "ekran-wa-notif"},
+        {"lines": [],                                        "accent": 0, "shot": "ekran-wa-notif"},
+        {"lines": [],                                        "accent": 0, "shot": "ekran-wa-notif"},
+        {"lines": [],                                        "accent": 0, "shot": "ekran-wa-notif"},
+        {"lines": [],                                        "accent": 0, "shot": "ekran-wa-notif"},
+        {"lines": [],                                        "accent": 0, "shot": "ekran-wa-notif"},
+        {"lines": ["Każdy agent", "to przeżywa."],           "accent": 1, "shot": "ekran-wa-blur"},
+        {"lines": ["Czekanie", "na zdjęcia."],               "accent": 1, "shot": "gal-przed"},
+        {"lines": ["Na opis."],                              "accent": 0, "shot": "wydruki"},
+        {"lines": ["Na grafikę."],                           "accent": 0, "shot": "noc"},
+        {"lines": ["Wgraj zdjęcia."],                        "accent": 0, "shot": "hs-salon"},
+        {"lines": ["Home staging", "w minutę."],             "accent": 1, "shot": "hs-kuchnia"},
+        {"lines": ["Rzut 3D", "z kartki."],                  "accent": 1, "shot": "rzut-3d"},
+        {"lines": ["Gotowe, zanim", "odpiszesz."],           "accent": 1, "shot": "laptop"},
+        {"lines": ["Wejdź na AdresFlow."],                   "accent": 0, "shot": "laptop"},
+        {"lines": ["15 kredytów", "za darmo."],              "accent": 0, "shot": "laptop"},
+    ]},
+
+    # ── Materiał v2: meble znikają i wracają ─────────────────────────────
+    # Cała siła tego spotu polega na tym, że to JEDEN kadr w trzech stanach.
+    # Pusty pokój i home staging przyszły z produkcji jako to samo ujęcie,
+    # więc widz nie ogląda dwóch różnych mieszkań podanych obok siebie.
+    "znikanie": {
+     "eyebrow": "PUSTY POKÓJ + HOME STAGING",
+     "end": ("AdresFlow", "Jedno zdjęcie, dwa narzędzia", "Odbierz 15 kredytów"),
+     "script": [
+        {"lines": ["Patrz, co dzieje się", "z tym pokojem."],  "accent": 1, "shot": "znika1"},
+        {"lines": ["Meble znikają", "jedne po drugich."],      "accent": 1, "shot": "znika1"},
+        {"lines": ["Zostają same ściany."],                    "accent": 1, "shot": "pusty-cmp"},
+        {"lines": ["A teraz uwaga."],                          "accent": 0, "shot": "stawia1"},
+        {"lines": ["Wracają."],                                "accent": 1, "shot": "stawia1"},
+        {"lines": ["Tylko zupełnie inne."],                    "accent": 1, "shot": "stawia1"},
+        {"lines": ["To samo zdjęcie.", "Dwa narzędzia."],      "accent": 1, "shot": "hs1-v2-cmp"},
+        {"lines": ["Pusty pokój", "pokazuje metraż."],         "accent": 1, "shot": "znika2"},
+        {"lines": ["Home staging", "pokazuje potencjał."],     "accent": 1, "shot": "stawia2"},
+        {"lines": ["Wejdź na AdresFlow."],                     "accent": 0, "shot": "hs2-v2"},
+        {"lines": ["15 kredytów", "za darmo."],                "accent": 0, "shot": "hs2-v2"},
+    ]},
+
+    # ── Materiał v2: różdżka ─────────────────────────────────────────────
+    # Odsłonięcie liczone lokalnie (`tools/wand.py`), nie modelem. Przekaz
+    # jest inny niż w „znikaniu": tam widać PROCES, tu SPRAWCZOŚĆ — jedno
+    # dotknięcie i zmiana rozchodzi się falą.
+    "rozdzka": {
+     "eyebrow": "HOME STAGING AI",
+     "end": ("AdresFlow", "Jedno dotknięcie zdjęcia", "Odbierz 15 kredytów"),
+     "script": [
+        {"lines": ["Dotknij zdjęcia."],                        "accent": 1, "shot": "wand-hs1"},
+        {"lines": ["I to wszystko."],                          "accent": 1, "shot": "wand-hs1"},
+        {"lines": ["Bałagan znika."],                          "accent": 1, "shot": "wand-hs2"},
+        {"lines": ["Światło się poprawia."],                   "accent": 1, "shot": "wand-hs2"},
+        {"lines": ["Mieszkanie wygląda tak,", "jak powinno."], "accent": 1, "shot": "wand-remont"},
+        {"lines": ["Bez fotografa."],                          "accent": 0, "shot": "noc"},
+        {"lines": ["Bez grafika."],                            "accent": 0, "shot": "wydruki"},
+        {"lines": ["Bez czekania", "trzech dni."],             "accent": 1, "shot": "laptop"},
+        {"lines": ["Wejdź na AdresFlow."],                     "accent": 0, "shot": "laptop"},
+        {"lines": ["15 kredytów", "za darmo."],                "accent": 0, "shot": "laptop"},
+    ]},
+
+    # Nowy kąt: „odłóż edytory grafiki, rób to z jednego miejsca".
+    # Bohaterem jest Zaznacz działkę — narzędzie ZA DARMO, którego efekt agent
+    # robił kiedyś ręcznie: obrys, tabliczka, eksport, poprawki.
+    #
+    # UWAGA copy: świadomie NIE wymieniamy Canvy ani żadnej marki z nazwy.
+    # Nazwanie konkurenta czyni z tego reklamę porównawczą — w UE legalną, ale
+    # tylko gdy jest obiektywna i nie dyskredytuje, a regulaminy Meta i TikToka
+    # dokładają swoje ograniczenia. „Program graficzny" nosi ten sam sens bez
+    # tej ekspozycji. Podmiana na markę to decyzja właściciela, nie montażu.
+    "canva": {
+     "eyebrow": "ZAZNACZ DZIAŁKĘ",
+     "end": ("AdresFlow", "Dziesięć narzędzi w jednym miejscu", "Odbierz 15 kredytów"),
+     "script": [
+        {"lines": ["Obrys działki", "na zdjęciu."],          "accent": 1, "shot": "dzialka-cmp"},
+        {"lines": ["Tabliczka z adresem", "i ceną."],        "accent": 1, "shot": "dzialka-cmp"},
+        {"lines": ["Kiedyś robiłeś to", "w programie graficznym."], "accent": 1, "shot": "noc"},
+        {"lines": ["Kilka godzin,", "żeby wyglądało znośnie."], "accent": 1, "shot": "wydruki"},
+        {"lines": ["I trzeba było", "być grafikiem."],       "accent": 1, "shot": "wydruki"},
+        {"lines": ["Teraz trzy kliknięcia."],                "accent": 1, "shot": "dzialka-cmp"},
+        {"lines": ["To samo", "z home stagingiem."],         "accent": 1, "shot": "hs-salon"},
+        {"lines": ["Z rzutem 3D."],                          "accent": 0, "shot": "rzut-3d"},
+        {"lines": ["Z zabudową działki."],                   "accent": 0, "shot": "dzialka-dom"},
+        {"lines": ["Jedno miejsce", "zamiast pięciu programów."], "accent": 1, "shot": "laptop"},
+        {"lines": ["Wejdź na AdresFlow."],                   "accent": 0, "shot": "laptop"},
+        {"lines": ["15 kredytów", "za darmo."],              "accent": 0, "shot": "laptop"},
+    ]},
+
+    # Działka — dwa narzędzia w jednym łuku: zaznaczenie granic (za darmo)
+    # i wizualizacja zabudowy. Plansza porównawcza niesie oznaczenie
+    # „WIZUALIZACJA", bo pokazujemy stan, którego jeszcze nie ma.
+    "potencjal": {
+     "eyebrow": "DZIAŁKI AI",
+     "end": ("AdresFlow", "Pokaż potencjał działki", "Odbierz 15 kredytów"),
+     "script": [
+        {"lines": ["Widzisz tylko", "działkę?"],             "accent": 1, "shot": "dzialka-dron"},
+        {"lines": ["Twój klient też."],                      "accent": 0, "shot": "dzialka-dron"},
+        {"lines": ["Pokaż mu granice."],                     "accent": 1, "shot": "dzialka-cmp"},
+        {"lines": ["A potem pokaż,", "co może powstać."],    "accent": 1, "shot": "dzialka-dom"},
+        {"lines": ["Dom."],                                  "accent": 0, "shot": "dzialka-dom"},
+        {"lines": ["Podjazd."],                              "accent": 0, "shot": "dzialka-dom"},
+        {"lines": ["Ogród."],                                "accent": 0, "shot": "dzialka-dom"},
+        {"lines": ["To wciąż", "ta sama działka."],          "accent": 1, "shot": "spacer"},
+        {"lines": ["Tylko widać", "na niej przyszłość."],    "accent": 1, "shot": "spacer"},
+        {"lines": ["Nie sprzedawaj", "metrów kwadratowych."], "accent": 1, "shot": "budowa"},
+        {"lines": ["Sprzedawaj możliwości."],                "accent": 1, "shot": "budowa"},
+        {"lines": ["Wejdź na AdresFlow."],                   "accent": 0, "shot": "spacer"},
+        {"lines": ["15 kredytów", "za darmo."],              "accent": 0, "shot": "spacer"},
     ]},
 }
 
@@ -367,16 +885,40 @@ def make_brand(key, cfg):
     brand.ai_mark().save(f"{OV}/ai-mark.png")   # wspólna dla wszystkich spotów
 
 
+def caption_runs(tl):
+    """Frazy scalone w PRZEBIEGI napisu — sąsiednie frazy o tym samym napisie
+    dostają jedno, ciągłe okno.
+
+    Po co: jedna myśl bywa wypowiadana jako dwie frazy („Ceny z aktów
+    notarialnych." + „Nie z ogłoszeń."). Rozbita na dwie kolejne plansze czyta
+    się jak dwa urwane kawałki — pierwsza połowa gaśnie dokładnie wtedy, gdy
+    pada druga. Przypisanie tego samego napisu obu frazom bez scalania dawało
+    mrugnięcie: wygaszenie na `en - 0,10` i ponowne wejście 0,3 s później.
+
+    Ujęć to NIE dotyczy — te nadal idą fraza po frazie, bo obraz ma się zmieniać
+    częściej niż tekst.
+    """
+    runs = []
+    for seg in tl:
+        if runs and runs[-1]["lines"] == seg["lines"] \
+                and runs[-1]["accent"] == seg["accent"]:
+            runs[-1]["end"] = seg["end"]
+        else:
+            runs.append({"lines": seg["lines"], "accent": seg["accent"],
+                         "start": seg["start"], "end": seg["end"]})
+    return runs
+
+
 def make_line_overlays(tl, key):
     """Napisy jako osobne warstwy — rozmiar dobrany do najdłuższej linii."""
     meta = {}
-    for i, seg in enumerate(tl):
-        if not seg["lines"]:
+    for i, run in enumerate(caption_runs(tl)):
+        if not run["lines"]:
             continue
-        size = brand.fit_size(seg["lines"])
+        size = brand.fit_size(run["lines"])
         line_h = int(size * 1.30) + 18 + 16
-        for j, txt in enumerate(seg["lines"]):
-            img, m = brand.line_layer(txt, size, accent=(j == seg["accent"]),
+        for j, txt in enumerate(run["lines"]):
+            img, m = brand.line_layer(txt, size, accent=(j == run["accent"]),
                                       y_center=1330 + j * line_h)
             img.save(f"{TMP}/{key}-seg{i}-{j}.png")
             meta[f"{i}-{j}"] = m
@@ -424,7 +966,26 @@ def build_video(tl, total, key):
             pts = want / have
             base_v = (f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},"
                       f"fps=30,setsar=1,eq=saturation=1.06:contrast=1.04")
-            if pts <= MAX_SLOW:
+            if have / want > MAX_FAST:
+                # Za DUŻO materiału na slot. Przyspieszenie ponad MAX_FAST czyta
+                # się jak przewijanie, a nie jak montaż, więc bierzemy wycinek
+                # o długości `want * MAX_FAST` i puszczamy go w tempie MAX_FAST.
+                #
+                # Domyślnie wycinek z KOŃCA ujęcia, bo tam siedzi wynik:
+                # dojechana transformacja przed/po, gotowy ekran produktu,
+                # domknięty gest aktora. W slocie krótszym niż dwie sekundy widz
+                # i tak nie przeczyta procesu — ma zobaczyć rezultat.
+                # Wyjątek: HEAD_SHOTS, gdzie treść narasta od pierwszej klatki.
+                take = want * MAX_FAST
+                ss = 0.0 if g["shot"] in HEAD_SHOTS else max(0.0, have - take)
+                subprocess.run(["ffmpeg", "-y", "-v", "error",
+                    "-ss", f"{ss:.3f}", "-t", f"{take:.3f}", "-i", src,
+                    "-filter_complex",
+                    f"[0:v]{base_v},setpts={1 / MAX_FAST:.5f}*(PTS-STARTPTS),"
+                    f"trim=0:{want:.3f}[v]",
+                    "-map", "[v]", "-c:v", "libx264", "-crf", "18",
+                    "-preset", "medium", "-pix_fmt", "yuv420p", out], check=True)
+            elif pts <= MAX_SLOW:
                 # mieści się w dopuszczalnym spowolnieniu — jedno ujęcie
                 subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", src,
                     "-filter_complex",
@@ -459,10 +1020,18 @@ def build_video(tl, total, key):
 
 
 def build_audio(vo_path, total, key):
-    """Lektor jest JEDNYM plikiem — dokładamy tylko ciszę pod endcard."""
+    """Lektor jest JEDNYM plikiem — dokładamy tylko ciszę pod endcard.
+
+    `loudnorm` PODNOSI SAMPLE RATE — filtr pracuje wewnętrznie w wyższej
+    częstotliwości i taką oddaje na wyjściu (u nas 96 kHz z materiału 44,1 kHz).
+    Dokumentacja ffmpeg każe dawać po nim `aresample`; bez tego kontener dostaje
+    AAC 96 kHz, a część dekoderów odtwarza go w złym tempie: ścieżka kończy się
+    o kilka sekund za wcześnie i dźwięk rozjeżdża się z obrazem. Metadane pliku
+    wyglądają przy tym POPRAWNIE, więc `ffprobe` niczego nie zgłasza.
+    """
     out = f"{TMP}/{key}-voice.m4a"
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", vo_path,
-                    "-af", f"loudnorm=I=-16:TP=-1.5:LRA=11,apad,atrim=0:{total:.3f}",
+                    "-af", f"loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000,apad,atrim=0:{total:.3f}",
                     "-c:a", "aac", "-b:a", "192k", out], check=True)
     return out
 
@@ -476,11 +1045,11 @@ def compose(tl, meta, base, audio, total, key, music=None):
     inputs += ["-loop", "1", "-t", f"{total + 0.6}", "-i", f"{OV}/ai-mark.png"]
 
     layers, idx = [], 3
-    for i, seg in enumerate(tl):
-        for j, _ in enumerate(seg["lines"]):
+    for i, run in enumerate(caption_runs(tl)):
+        for j, _ in enumerate(run["lines"]):
             inputs += ["-loop", "1", "-t", f"{total + 0.6}",
                        "-i", f"{TMP}/{key}-seg{i}-{j}.png"]
-            layers.append((idx, meta[f"{i}-{j}"], seg["start"] + j * 0.10, seg["end"]))
+            layers.append((idx, meta[f"{i}-{j}"], run["start"] + j * 0.10, run["end"]))
             idx += 1
 
     f = [f"[0:v]fps=30,setsar=1[base];"]
@@ -512,35 +1081,81 @@ def compose(tl, meta, base, audio, total, key, music=None):
     fc = "".join(f).rstrip(";")
     final = os.path.join(BUILD, f"adresflow-{key}.mp4")
 
-    cmd = ["ffmpeg", "-y", "-v", "error", *inputs, "-i", audio]
-    a_idx = idx
-    if music and os.path.exists(music):
-        cmd += ["-i", music]
-        m_idx = a_idx + 1
-        # ducking: podkład ścisza się pod lektorem (sidechaincompress)
-        off = music_offset(music, total + 0.6)
-        fc += (f";[{m_idx}:a]atrim={off:.2f},asetpts=PTS-STARTPTS,"
-               f"aloop=loop=-1:size=2e9,atrim=0:{total + 0.6:.3f},"
-               f"volume={MUS_VOL},afade=t=in:st=0:d=0.35,"
-               f"afade=t=out:st={total - 0.6:.3f}:d=1.0[mus];"
-               f"[{a_idx}:a]asplit[vo1][vosc];"
-               f"[mus][vosc]sidechaincompress=threshold={MUS_THRESH}:ratio={MUS_RATIO}:"
-               f"attack=8:release=260[duck];"
-               f"[vo1][duck]amix=inputs=2:duration=first:normalize=0,"
-               f"loudnorm=I=-14:TP=-1.5:LRA=11[aout]")
-        cmd += ["-filter_complex", fc, "-map", f"[{chain}]", "-map", "[aout]"]
-    else:
-        cmd += ["-filter_complex", fc, "-map", f"[{chain}]", "-map", f"{a_idx}:a"]
-
+    # ── OBRAZ ─────────────────────────────────────────────────────────────
+    # Ścieżka dźwiękowa powstaje ODDZIELNIE (niżej), a nie w tym samym
+    # wywołaniu. Powód jest zmierzony, nie estetyczny: przy 24 wejściach
+    # `-loop 1` obok dwóch wejść audio ffmpeg oddawał ścieżkę KRÓTSZĄ od
+    # zadanej — plik raportował 27,44 s, a dekodował się do 21,3 s, czyli
+    # lektor kończył się o sześć sekund przed obrazem. Ten sam łańcuch filtrów
+    # uruchomiony na samych dwóch wejściach audio daje poprawne 27,4 s.
+    # Metadane pliku wyglądały przy tym prawidłowo, więc ani `ffprobe`, ani
+    # bramka niczego nie zgłaszały — wychodziło dopiero przy odsłuchu.
+    #
     # CFR wymuszony jawnie. Bez tego wyjście wychodzi VFR: przy kilkunastu
     # wejściach `-loop 1` (chrome + linie napisów) ffmpeg dobiera klatkaż tak,
     # że obraz robi się dłuższy od lektora — napisy, wypalone na sztywnych
     # czasach, rozjeżdżają się ze słowami, a endcard puchnie z 3,2 s do kilku.
-    cmd += ["-r", "30", "-fps_mode", "cfr", "-t", f"{total:.3f}",
-            "-c:v", "libx264", "-crf", "18", "-preset", "medium", "-pix_fmt", "yuv420p",
-            "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", final]
-    subprocess.run(cmd, check=True)
+    silent = os.path.join(TMP, f"{key}-silent.mp4")
+    subprocess.run(["ffmpeg", "-y", "-v", "error", *inputs,
+                    "-filter_complex", fc, "-map", f"[{chain}]", "-an",
+                    "-r", "30", "-fps_mode", "cfr", "-t", f"{total:.3f}",
+                    "-c:v", "libx264", "-crf", "18", "-preset", "medium",
+                    "-pix_fmt", "yuv420p", silent], check=True)
+
+    # ── DŹWIĘK ────────────────────────────────────────────────────────────
+    mixed = os.path.join(TMP, f"{key}-mix.m4a")
+    if music and os.path.exists(music):
+        off = music_offset(music, total + 0.6)
+        afc = (f"[1:a]atrim={off:.2f},asetpts=PTS-STARTPTS,"
+               f"aloop=loop=-1:size=2e9,atrim=0:{total + 0.6:.3f},"
+               f"volume={MUS_VOL},afade=t=in:st=0:d=0.35,"
+               f"afade=t=out:st={total - 0.6:.3f}:d=1.0[mus];"
+               f"[0:a]asplit[vo1][vosc];"
+               f"[mus][vosc]sidechaincompress=threshold={MUS_THRESH}:ratio={MUS_RATIO}:"
+               f"attack=8:release=260[duck];"
+               f"[vo1][duck]amix=inputs=2:duration=first:normalize=0,"
+               f"loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[aout]")
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", audio, "-i", music,
+                        "-filter_complex", afc, "-map", "[aout]",
+                        "-t", f"{total:.3f}", "-c:a", "aac", "-b:a", "192k",
+                        "-ar", "48000", mixed], check=True)
+    else:
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", audio,
+                        "-af", "aresample=48000", "-t", f"{total:.3f}",
+                        "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
+                        mixed], check=True)
+
+    # ── ZŁOŻENIE ──────────────────────────────────────────────────────────
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", silent, "-i", mixed,
+                    "-map", "0:v", "-map", "1:a", "-c", "copy",
+                    "-movflags", "+faststart", final], check=True)
+
+    # Kontrola po fakcie: metadane potrafią kłamać, więc porównujemy DŁUGOŚĆ
+    # ZDEKODOWANEJ ścieżki z długością obrazu. To jedyny sposób, w jaki ten
+    # błąd dawał się zauważyć bez odsłuchu.
+    got = _decoded_audio_len(final)
+    if abs(got - total) > 0.5:
+        raise SystemExit(
+            f"{key}: ścieżka dźwiękowa ma {got:.2f} s zamiast {total:.2f} s "
+            f"— obraz i dźwięk się rozjadą. Nie kopiuję do final/.")
     return final
+
+
+def _decoded_audio_len(path):
+    """Ile REALNIE trwa dźwięk po zdekodowaniu.
+
+    `ffprobe` czyta długość z metadanych kontenera, a te potrafią być
+    poprawne przy uszkodzonej ścieżce. Jedyna wiarygodna miara to
+    przepuszczenie audio przez dekoder i policzenie tego, co wyszło.
+    """
+    out = subprocess.run(
+        ["ffmpeg", "-v", "error", "-i", path, "-vn", "-f", "null", "-",
+         "-stats_period", "1000"], capture_output=True, text=True)
+    del out
+    wav = os.path.join(TMP, "declen.wav")
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", path, "-vn",
+                    "-ar", "16000", "-ac", "1", wav], check=True)
+    return dur(wav)
 
 
 def brand_pop(st, base, d=0.30):

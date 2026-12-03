@@ -54,11 +54,47 @@ def gradient_text(text, fnt, size_wh, c1=ACCENT, c2=MAGENTA):
 def pill(draw, box, radius, fill):
     draw.rounded_rectangle(box, radius=radius, fill=fill)
 
-def eyebrow(img, text, y=54, margin=54):
-    """Mały nagłówek w kapitalikach — lewy górny róg, para dla znaku po prawej."""
+def tag_layer(text, w, h, margin=22):
+    """Etykieta w rogu PASMA ze zdjęciem — „PRZED" / „PO" na planszy porównawczej.
+
+    Warstwa ma rozmiar pasma, nie całego kadru. Dzięki temu `frame916.py`
+    nakłada ją tym samym przesunięciem co zdjęcie i etykieta trzyma się swojego
+    kadru, gdy zmieni się układ planszy — inaczej przy każdej korekcie wysokości
+    pasma trzeba by przeliczać drugą, niezależną pozycję.
+
+    Pigułka jest nieprzezroczysta, bo zdjęcia wnętrz bywają prawie białe —
+    sam biały tekst na takim tle znika (ta sama przyczyna, co przy planszach
+    w `headline()`).
+    """
+    img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
-    fnt = font("Poppins-SemiBold.ttf", 32)
-    tracking = 5
+    fnt = font("Poppins-Bold.ttf", 30)
+    tr = 3
+    tw, _, b = measure(d, text, fnt, tr)
+    pad_x, ph = 26, 62
+    box = (margin, margin, margin + tw + pad_x * 2, margin + ph)
+    pill(d, box, ph // 2, BG + (235,))
+    draw_tracked(d, (margin + pad_x, margin + (ph - (b[3] - b[1])) // 2 - b[1]),
+                 text, fnt, TEXT, tr)
+    return img
+
+def eyebrow(img, text, y=54, margin=54, max_w=560):
+    """Mały nagłówek w kapitalikach — lewy górny róg, para dla znaku po prawej.
+
+    Pigułka rośnie z tekstem, więc długi eyebrow nie ucina się sam — wjeżdża
+    pod znak marki po prawej i to ON go przykrywa. Dlatego stopień pisma
+    i rozstrzelenie DOBIERAMY do `max_w`: znak zaczyna się ok. 674 px, więc
+    560 px zostawia między nimi wyraźny odstęp.
+    """
+    d = ImageDraw.Draw(img)
+    size, tracking = 32, 5
+    while size > 20:
+        fnt = font("Poppins-SemiBold.ttf", size)
+        if measure(d, text, fnt, tracking)[0] <= max_w:
+            break
+        size -= 1
+        tracking = max(2, tracking - 0.15)
+    fnt = font("Poppins-SemiBold.ttf", size)
     tw, th, _ = measure(d, text, fnt, tracking)
     pad_x = 34
     bw, bh = tw + pad_x * 2, 126  # bh zrównane z watermarkiem

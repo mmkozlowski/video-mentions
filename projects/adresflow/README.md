@@ -3,26 +3,31 @@
 Spoty pod Reels / TikTok / Shorts dla [AdresFlow](https://adresflow.com) — Studio AI
 dla agentów nieruchomości. Kod aplikacji: `~/Repo/adresflow-v2`.
 
-**Gotowe spoty: [`final/`](final/) — 14 sztuk z opisem, gdzie którego użyć.**
+**Gotowe spoty: [`final/`](final/) — 19 sztuk z opisem, gdzie którego użyć.**
 
 ## Katalogi
 
 | | Co tam jest | W gicie |
 |---|---|---|
-| `final/` | 14 gotowych spotów 1080×1920 + `README.md` z indeksem | tak |
-| `final/1x1/`, `final/16x9/` | te same spoty w kwadracie i poziomie | **nie** — `reframe.py` |
+| `final/` | 19 gotowych spotów 1080×1920 + `README.md` z indeksem | tak |
+| `final/1x1/`, `final/4x5/`, `final/16x9/` | te same spoty w kwadracie, feedzie Meta i poziomie | **nie** — `reframe.py` |
 | `assets/shots/` | ujęcia z Higgsfielda (`raw-*.mp4`) — kupione za kredyty | tak |
 | `assets/voice/` | lektorzy (`vo-*.mp3`) + testy głosów | tak |
 | `assets/music/` | `music.mp3` (wybrany podkład) + `library/` (YouTube Audio Library) | tak |
 | `assets/photos/` | zdjęcia produktowe: home staging przed/po, działki, rzuty | tak |
 | `assets/reference/` | inspiracje i materiały poglądowe | tak |
-| `screens/` | ekrany produktu jako kompozycje HTML → wideo | tak |
+| `final/static/` | statyczne kreacje: 9:16 (Stories/Reels), 4:5 i 1:1 + rejestr AI | tak |
+| `screens/` | ekrany produktu jako kompozycje HTML → wideo; `messenger/` to hook rozmowy, generowany przez `tools/messenger.py` | tak |
 | `tools/` | pipeline montażu (Python + ffmpeg + Pillow) | tak |
 | `build/` | wszystko odtwarzalne: złożone spoty, warstwy, cache, ekrany | **nie** |
 
 ## Kadry
 
-Każdy spot wychodzi w trzech kadrach, do `final/9x16/`, `final/1x1/`, `final/16x9/`.
+Każdy spot wychodzi w czterech kadrach: master `final/` (9:16) plus wyprowadzone
+`final/1x1/`, `final/4x5/` i `final/16x9/`.
+
+**4:5 (1080×1350) to najwyższy kadr dopuszczalny w feedzie Meta** — zajmuje
+więcej ekranu niż kwadrat i, w odróżnieniu od 9:16, nie jest tam przycinany.
 
 **Cały materiał źródłowy jest pionowy** (720×1280 albo 1440×2560) — nie mamy ani
 jednego ujęcia poziomego. To determinuje sposób przekładania:
@@ -87,17 +92,45 @@ Szczegóły: [`tools/README.md`](tools/README.md) · ekrany produktu:
 ## Odtworzenie od zera
 
 ```bash
+python3 tools/check.py                 # BRAMKA — puść ją przed każdą wysyłką
 ./screens/render.sh                    # ekrany HTML → build/screens/  (0 kredytów)
+python3 tools/messenger.py --all       # hooki messengerowe → build/screens/ (0 kredytów)
+python3 tools/frame916.py              # ujęcia poziome → piony → build/screens/
 python3 tools/brand.py                 # plansze i napisy → build/overlays/
 python3 tools/story.py                 # spoty narracyjne → build/
 python3 tools/render.py                # krótkie warianty → build/
 python3 tools/pov.py                   # spoty POV: grade + muzyka → build/
 python3 tools/finalize.py              # weryfikacja + kopia do final/
-python3 tools/reframe.py               # kadry 1:1 i 16:9 z gotowych pionów
+python3 tools/reframe.py               # kadry 1:1, 4:5 i 16:9 z gotowych pionów
+python3 tools/posters.py               # statyczne kreacje → final/static/ (0 kredytów)
 ```
+
+**`python3` musi mieć Pillow.** Na tej maszynie ma go tylko
+`/opt/homebrew/bin/python3.13` — `python3` z PATH-a wywala się na
+`ModuleNotFoundError: No module named 'PIL'`. HyperFrames z kolei wymaga
+Node ≥ 22 (`nvm use 22`), a domyślny jest 20.
+
+Kolejność ma znaczenie: `story.py` bierze ujęcia z `build/screens/`, więc
+`messenger.py` i `frame916.py` muszą pójść przed nim.
 
 Nowy spot zwykle **nie wymaga nowych generacji** — sprawdź najpierw
 `assets/shots/` i `assets/photos/`.
+
+## Dźwięk: dwie pułapki, które nie dają się zauważyć
+
+**Nie renderuj obrazu i dźwięku jednym wywołaniem ffmpeg.** Przy 26 wejściach
+(bazowe wideo, chrome, znak AI, ~21 warstw napisów, lektor, podkład) ffmpeg
+oddawał ścieżkę **21,3 s zamiast 27,44 s** — lektor kończył się sześć sekund
+przed obrazem. `compose()` robi to teraz w trzech krokach: obraz bez audio →
+dźwięk osobno → `-c copy` mux.
+
+**Po każdym `loudnorm` dawaj `aresample`.** Filtr podnosi sample rate (u nas
+44,1 → 96 kHz), a AAC 96 kHz część dekoderów odtwarza w złym tempie. Dotyczyło
+to wszystkich 27 spotów.
+
+**Metadane kłamią.** `ffprobe` czyta długość z kontenera i pokazywał poprawne
+27,44 s przy ścieżce, która dekodowała się do 21,3 s. `compose()` mierzy teraz
+zdekodowaną długość i przerywa build przy różnicy ponad 0,5 s.
 
 ## Zasady, które kosztowały kredyty
 
@@ -126,16 +159,65 @@ realia branży: [`ai/realia-agenta-nieruchomosci.md`](ai/realia-agenta-nieruchom
   nie współdzielą `assets/`, bo ścieżka `../assets/` 404-uje w Studio. Uruchom go
   po każdej zmianie w `screens/assets/*.css`.
 
+## Bramka jakości — `tools/check.py`
+
+**Puszczaj ją przed każdą wysyłką.** Sprawdza to, czego nie widać na
+stopklatce, a co i tak wychodzi przy odbiorze:
+
+| Co liczy | Co złapało |
+|---|---|
+| napis kontra lektor (Whisper + rdzenie słów) | synteza czytająca „agencie" jako „Agency" |
+| tempo każdego ujęcia | ekran wyceny lecący ×15 |
+| geometria napisu | kwadratowe pasmo rzutu 3D wchodzące pod napis na 7 spotach |
+| napis nad ujęciem, które samo jest tekstem | plansza na czacie |
+| pas interfejsu Reels (dolne 15 %) | napis pod przyciskami aplikacji |
+| plik, rozdzielczość, klatkaż, audio, wpis w `AI_MAP` | uszkodzony render, brak wpisu w rejestrze AI |
+
+Czego **nie** robi: porównanie napisu z lektorem jest heurystyką na rdzeniach
+słów, więc łapie gruby rozjazd, a nie literówkę czy złą odmianę. „✓" znaczy
+„nic nie odpadło od sensu", nie „copy jest poprawne".
+
+```bash
+python3 tools/check.py            # całość (z Whisperem, wolne)
+python3 tools/check.py --quick    # bez Whispera, sekundy
+python3 tools/check.py meble      # jeden spot
+```
+
+## Materiał do dosłania z produkcji
+
+Spoty 15–19 pokazują **prawdziwe pary zdjęć AdresFlow** — pierwsza i ostatnia
+klatka każdej transformacji to realny wynik narzędzia, model dorabia tylko
+przejście. Dlatego brakujących par **nie generujemy sami**: podstawiona
+generacja byłaby fałszywym dowodem jakości narzędzia. Czego brakuje:
+
+| Czego brakuje | Do czego |
+|---|---|
+| 10 par przed/po z **jednej** nieruchomości | siatka „wgrywasz zdjęcia → dostajesz gotowe" mówi dziś „zdjęcia", a nie „całe mieszkanie", bo cztery pary, które mamy, są z co najmniej dwóch lokali |
+| para dla **Pustego pokoju** (umeblowany → pusty) | `puste.jpeg` i `pusty_pokoj_po.png` to dwa różne pokoje, nie para |
+| para dla **Zdjęcia biznesowego** (zwykłe → portret) | narzędzie nie ma ani jednego spotu |
+| **Wirtualny remont** — co narzędzie robi naprawdę | `data.ts` mówi „urządza pusty pokój", `navigation.ts` „zmienia podłogę i ściany"; spot nie powstanie, póki to nie jest ustalone |
+
 ## Otwarte
 
-- **Spot 01 został na 30 kredytach.** Agentka MÓWI „trzydzieści darmowych
-  kredytów" w samym ujęciu, więc napis 15 kłóciłby się z tym, co słychać.
-  Do decyzji: ponowny dubbing `raw-ugc-agentka.mp4` z nową kwotą albo wycofanie
-  spotu z kampanii. Pozostałe 13 spotów mówi 15.
+- ~~**Spot 01 został na 30 kredytach.**~~ **NIEAKTUALNE (2026-09-03).**
+  Transkrypcja `vo-ugc.mp3` (20,45 s, Whisper `small`, pełne pokrycie) pokazuje,
+  że agentka **w ogóle nie mówi o kredytach** — dub kończy się na „Pusta działka,
+  już widzisz dom." Plansza końcowa mówi 15 i nic jej nie przeczy. Wpis pochodził
+  najpewniej z wcześniejszej wersji dubbingu, wymienionej później; blokował spot
+  bez powodu.
+
+- **Spot 01 mówi „ponad tysiąc złotych", spoty 02 i 08 mówią „899 zł"** — dwie
+  różne kwoty za to samo u konkurencji, w jednej bibliotece. Do ujednolicenia
+  przed płatną kampanią, razem ze źródłem (niżej).
 
 - **Brak eksportu PDF w produkcie** — spot 12 mówi „gotowe ogłoszenie do wysłania",
   bo krok 4 kreatora daje tylko *Kopiuj / .txt / podgląd / stronę HTML*.
 - **„899 zł u grafika"** (spoty 02, 08) wymaga źródła przed płatną kampanią.
+
+- **„10 narzędzi"** (spot 17, w lektorze i w napisie) — policzone jako osiem
+  pozycji `TOOLS` w `data.ts` plus kreator oferty plus księga wieczysta.
+  Do potwierdzenia z właścicielem: `navigation.ts` wymienia tylko pięć i jest
+  nieaktualny, a liczba w reklamie musi się bronić.
 - **Spoty 01–09 zbudowane przed fixem klatkażu** w `story.py` — mają ok. 0,6 s
   naddatku obrazu nad lektorem. Warte przebudowy przy najbliższej zmianie.
 

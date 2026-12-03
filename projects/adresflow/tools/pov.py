@@ -74,7 +74,7 @@ def build(key):
               f"aloop=loop=-1:size=2e9,atrim=0:{total:.3f},"
               f"volume={MUS_VOL},afade=t=in:st=0:d=0.4,"
               f"afade=t=out:st={max(0.1, total - 1.6):.3f}:d=1.5,"
-              f"loudnorm=I=-14:TP=-1.5:LRA=11[a]")
+              f"loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]")
         cmd += ["-filter_complex", fc, "-map", "[v]", "-map", "[a]",
                 "-c:a", "aac", "-b:a", "192k"]
     else:

@@ -9,7 +9,14 @@ projects/*/build/
 # 179 MB oszczędności; odtworzenie: python3 tools/reframe.py
 projects/*/final/1x1/
 projects/*/final/16x9/
+projects/*/final/4x5/
 projects/*/tools/overlays/
+# Kompozycja hooka messengerowego jest GENEROWANA z `CHATS` w tools/messenger.py
+# — źródłem prawdy jest słownik, nie ten HTML. W gicie zostają assety i konfig
+# projektu, sam plik nie: leżałby tu zawsze w wersji ostatnio zbudowanego
+# wariantu i mylił co do tego, który hook jest „ten właściwy".
+# Odtworzenie: python3 tools/messenger.py <wariant>
+projects/*/screens/messenger/index.html
 projects/*/tools/.spot/
 
 # Podglądy i cache narzędzi

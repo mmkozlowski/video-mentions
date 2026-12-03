@@ -42,6 +42,28 @@ AI_MAP = {
     # w zdjęciach wynikowych produktu pokazanych na ekranie.
     "13-pov-rzut-3d.mp4":                ["zdjecia"],
     "14-pov-home-staging.mp4":           ["zdjecia"],
+    # Kampania „całe Studio AI" (2026-09-01). Wszystkie pięć mają ten sam skład:
+    # pierwsza i ostatnia klatka transformacji to PRAWDZIWA para zdjęć AdresFlow
+    # („zdjecia"), przejście między nimi dorabia model wideo („ujecia"), narrację
+    # czyta synteza („lektor"). Ekran rozmowy w spocie 19 jest HTML-em — nie AI.
+    "15-nie-dodalismy-mebla.mp4":        ["ujecia", "lektor", "zdjecia"],
+    "16-skrzynka-narzedzi.mp4":          ["ujecia", "lektor", "zdjecia"],
+    "17-ile-masz-zakladek.mp4":          ["ujecia", "lektor", "zdjecia"],
+    "18-potencjal-dzialki.mp4":          ["ujecia", "lektor", "zdjecia"],
+    "19-rozmowa-klient-czeka.mp4":       ["ujecia", "lektor", "zdjecia"],
+    # Warianty B — ten sam materiał, inny hook. Skład AI identyczny z parą A.
+    "15b-nie-dodalismy-mebla.mp4":       ["ujecia", "lektor", "zdjecia"],
+    "16b-skrzynka-narzedzi.mp4":         ["ujecia", "lektor", "zdjecia"],
+    "17b-ile-masz-zakladek.mp4":         ["ujecia", "lektor", "zdjecia"],
+    "18b-potencjal-dzialki.mp4":         ["ujecia", "lektor", "zdjecia"],
+    "19b-rozmowa-klient-czeka.mp4":      ["ujecia", "lektor", "zdjecia"],
+    "20-zamiast-programu-graficznego.mp4": ["ujecia", "lektor", "zdjecia"],
+    "21-powiadomienie.mp4":              ["ujecia", "lektor", "zdjecia"],
+    # Materiał v2. „23-rozdzka" ma odsłonięcie liczone LOKALNIE z pary zdjęć,
+    # więc nie ma tam generowanego ujęcia — AI siedzi wyłącznie w samych
+    # zdjęciach wynikowych AdresFlow i w lektorze.
+    "22-meble-znikaja.mp4":              ["ujecia", "lektor", "zdjecia"],
+    "23-rozdzka.mp4":                    ["lektor", "zdjecia", "ujecia"],
 }
 
 DISCLOSURE = ("Materiał zawiera treści wygenerowane przez sztuczną inteligencję "
@@ -100,6 +122,67 @@ SPOTS = [
      "POV: zagracony pokój → wariant światła → licznik → gotowe zdjęcie. Bez lektora "
      "(hook 40, sustain 97 — najlepszy hook wśród długich spotów)",
      "Organiczne Reels/TikTok; najmocniejsza transformacja przed/po"),
+    # ── Kampania „całe Studio AI" (2026-09-01) ───────────────────────────
+    # Bohaterem jest transformacja PRAWDZIWEGO zdjęcia klienta w tym samym
+    # kadrze, a nie ujęcie aktorskie — stąd inny dobór ujęć niż w 01–12.
+    ("adresflow-meble.mp4", "15-nie-dodalismy-mebla.mp4", "Home Staging",
+     "„Nie dodaliśmy ani jednego mebla” → plansza PRZED/PO na tych samych "
+     "meblach → siatka zdjęć wejściowych i wynikowych",
+     "Kampania na home staging; rozbraja zarzut „to oszustwo”"),
+    ("adresflow-skrzynka.mp4", "16-skrzynka-narzedzi.mp4", "całe Studio AI",
+     "„Agencie, nie przewijaj” → cztery transformacje po jednej frazie "
+     "(zdjęcie, rzut, pusty pokój, działka) → agent zamyka laptopa",
+     "Zimny ruch; przekrój całego produktu, nie jednego narzędzia"),
+    ("adresflow-zakladki.mp4", "17-ile-masz-zakladek.mp4", "całe Studio AI",
+     "„Ile masz otwartych zakładek?” → staccato narzędzi → to samo w jednym "
+     "miejscu",
+     "Meta/TikTok — najagresywniejszy wariant przekrojowy"),
+    ("adresflow-potencjal.mp4", "18-potencjal-dzialki.mp4", "Działki",
+     "Zaznaczenie granic i wizualizacja zabudowy na tym samym zdjęciu z drona; "
+     "plansza oznaczona „WIZUALIZACJA”",
+     "Kampania na działki — dwa narzędzia w jednym łuku"),
+    ("adresflow-czekanie.mp4", "19-rozmowa-klient-czeka.mp4", "całe Studio AI",
+     "Otwarcie rozmową na telefonie („kiedy będzie ogłoszenie?” / „2–3 dni”) → "
+     "koszt czekania → transformacje",
+     "Zimny ruch; hook czyta się jak cudza wiadomość, nie jak reklama"),
+    # ── Warianty B: ten sam korpus, mocniejszy hook (2026-09-03) ─────────
+    # Numeracja „15b" obok „15" celowo — para stoi obok siebie w katalogu,
+    # więc widać, co z czym testujemy. Plansza końcowa i CTA identyczne;
+    # jedyna zmienna to pierwsze zdanie.
+    ("adresflow-meble-b.mp4", "15b-nie-dodalismy-mebla.mp4", "Home Staging",
+     "Hook B: „Dlaczego po tym ogłoszeniu nikt nie dzwoni?” — dalej jak 15",
+     "Test A/B z 15; otwarcie stratą zamiast zapowiedzią"),
+    ("adresflow-skrzynka-b.mp4", "16b-skrzynka-narzedzi.mp4", "całe Studio AI",
+     "Hook B: „Ile ofert straciłeś przez czekanie na grafika?” — dalej jak 16",
+     "Test A/B z 16; pytanie o poniesiony koszt zamiast zakazu"),
+    ("adresflow-zakladki-b.mp4", "17b-ile-masz-zakladek.mp4", "całe Studio AI",
+     "Hook B: „Ile czasu zeszło Ci dziś na przeklikiwaniu?” — dalej jak 17",
+     "Test A/B z 17; ból czasu zamiast liczby zakładek"),
+    ("adresflow-potencjal-b.mp4", "18b-potencjal-dzialki.mp4", "Działki",
+     "Hook B: „Klient obejrzał działkę i nie oddzwonił.” — dalej jak 18",
+     "Test A/B z 18; strata, która już się wydarzyła"),
+    ("adresflow-czekanie-b.mp4", "19b-rozmowa-klient-czeka.mp4", "całe Studio AI",
+     "Hook B: „Twój klient właśnie pisze do konkurencji.” — dalej jak 19",
+     "Test A/B z 19; zagrożenie zamiast opisu sytuacji"),
+    # Kąt „jedno miejsce zamiast edytorów grafiki" (2026-09-03).
+    ("adresflow-canva.mp4", "20-zamiast-programu-graficznego.mp4", "Zaznacz działkę",
+     "Obrys i tabliczka działki → „kiedyś robiłeś to w programie graficznym, "
+     "kilka godzin i trzeba było być grafikiem” → trzy kliknięcia i reszta narzędzi",
+     "Kampania „odłóż edytory grafiki”; bohaterem narzędzie ZA DARMO. "
+     "Copy nie wymienia żadnej marki — patrz komentarz w STORIES"),
+    ("adresflow-powiadomienie.mp4", "21-powiadomienie.mp4", "całe Studio AI",
+     "Otwarcie banerem powiadomienia na wygaszonym ekranie → rozmowa się "
+     "otwiera → koszt czekania → transformacje",
+     "Zimny ruch; najbardziej „własny ekran” hook w bibliotece"),
+    # ── Materiał v2 (2026-09-05) ─────────────────────────────────────────
+    ("adresflow-znikanie.mp4", "22-meble-znikaja.mp4", "Pusty pokój + Home Staging",
+     "Meble znikają jedne po drugich → zostają same ściany → wracają "
+     "urządzone. Trzy stany JEDNEGO kadru, nie trzy różne mieszkania",
+     "Najmocniejszy efekt w bibliotece; pokazuje dwa narzędzia w jednym łuku"),
+    ("adresflow-rozdzka.mp4", "23-rozdzka.mp4", "Home Staging",
+     "Dotknięcie zdjęcia → zmiana rozchodzi się falą ze świecącym czołem "
+     "→ mieszkanie gotowe. Efekt liczony lokalnie, bez generacji",
+     "Krótki, dynamiczny; pokazuje SPRAWCZOŚĆ zamiast procesu"),
 ]
 
 
@@ -123,15 +206,35 @@ def check(p):
 
 
 def main():
+    """Kopiuje zdrowe spoty do final/ i przepisuje oba dokumenty katalogu.
+
+    Dokumenty opisują WSZYSTKO, co leży w final/, a nie tylko to, co przeszło
+    przez tę konkretną kopię. Wcześniej brały się wyłącznie ze spotów zbudowanych
+    w danym przebiegu, więc uruchomienie z pustym `build/` (a `build/` jest poza
+    gitem, czyli po świeżym klonie jest puste) przepisywało indeks i rejestr AI
+    na kilka pozycji, a kilkanaście gotowych plików znikało z obu — przy czym
+    same pliki zostawały na dysku. W rejestrze oznaczeń AI to nie jest kosmetyka:
+    dokument ma odpowiadać temu, co realnie publikujemy.
+    """
     os.makedirs(FINAL, exist_ok=True)
     rows, skipped = [], []
     for src, dst, tool, desc, use in SPOTS:
         sp = os.path.join(BUILD, src)
+        fp = os.path.join(FINAL, dst)
         if not os.path.exists(sp):
-            skipped.append((src, "brak pliku"))
+            if os.path.exists(fp):
+                # Nie ma z czego kopiować, ale gotowy spot leży w final/ —
+                # do dokumentów wchodzi, mierzony po pliku docelowym.
+                _, has_audio = check(fp)
+                rows.append((dst, tool, dur(fp), desc, use, has_audio))
+            else:
+                skipped.append((src, "brak pliku"))
             continue
         errs, has_audio = check(sp)
         if errs:
+            if os.path.exists(fp):
+                _, ha = check(fp)
+                rows.append((dst, tool, dur(fp), desc, use, ha))
             skipped.append((src, f"{errs} błędów dekodera — NIE kopiuję"))
             continue
         # Remux zamiast kopii: przy okazji wpisujemy oznaczenie AI do metadanych.
@@ -156,7 +259,10 @@ def main():
              "konstrukcja ból → koszt starej metody → rozwiązanie → CTA.",
              "- **13–14 — POV „jak to robię”**: bez lektora, ekran laptopa "
              "filmowany telefonem, jedna przyklejona plansza. Wygląda jak film "
-             "użytkownika — mocniejsze organicznie, słabsze jako klasyczna reklama.\n",
+             "użytkownika — mocniejsze organicznie, słabsze jako klasyczna reklama.",
+             "- **15–19 — transformacja przed/po**: bohaterem jest PRAWDZIWA para "
+             "zdjęć klienta w tym samym kadrze, a nie ujęcie aktorskie. Spot 19 "
+             "otwiera się rozmową na telefonie zamiast planszą.\n",
              "| Plik | Narzędzie | Czas | Co pokazuje | Gdzie użyć |",
              "|---|---|---|---|---|"]
     for dst, tool, d, desc, use, _ in rows:
