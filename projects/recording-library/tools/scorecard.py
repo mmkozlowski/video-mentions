@@ -51,7 +51,8 @@ SERIES = [("ch-vibe", "Claude vs Open Mercato"), ("ep-vibecoding", "Claude vs Op
           ("ch-marpasz", "Marpasz — pasza"), ("ep-marpasz", "Marpasz — pasza"), ("ch-rezon", "Rezon — pamiątki"), ("ep-rezon", "Rezon — pamiątki"),
           ("ch-vacu", "Vacuactiv — agent AI"), ("ep-vacuactiv", "Vacuactiv — agent AI"),
           ("ch-offers", "Oferty w 5 minut"), ("ep-open-mercato-offers", "Oferty w 5 minut"),
-          ("ep-8-wdrozen", "8 wdrożeń Open Mercato"), ("zaj-8-wdrozen", "8 wdrożeń Open Mercato")]
+          ("ep-8-wdrozen", "8 wdrożeń Open Mercato"), ("zaj-8-wdrozen", "8 wdrożeń Open Mercato"),
+          ("o14-", "Produkcja mebli — BOM (odc. 14)")]
 
 
 def series_name(video, brand):
