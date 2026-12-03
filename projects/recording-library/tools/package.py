@@ -1226,8 +1226,9 @@ class Composition:
             end = min(end, self.clip_len)
             if end - start < 0.5:
                 raise SystemExit(f"zdarzenie {ev['type']} @ {ev['at']}: {start:.2f}–{end:.2f} — za krótkie")
-            if self.poster_mode() and start < self.hook_end:
-                # plakat pierwszego ekranu nie ustępuje nikomu — to on ma zatrzymać przewijanie
+            if self.poster_mode() and start < self.hook_end and not ev.get("under_poster"):
+                # plakat pierwszego ekranu nie ustępuje nikomu — to on ma zatrzymać przewijanie;
+                # wyjątek `under_poster`: przebitka W RAMCE twarzy pod plakatem (MK 03.12: magnesy w koszu od 1. klatki)
                 start = self.hook_end
                 if end - start < 0.8:
                     print(f"  ⚠ {ev['type']} @ {ev['at']} pominięte — mieściło się pod plakatem")

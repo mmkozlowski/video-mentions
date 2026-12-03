@@ -38,6 +38,14 @@
  "events": [
   {
    "type": "broll",
+   "at": 0,
+   "until": "jakieś",
+   "src": "assets/broll/hf/stills/rezon-kontener-magnesy.png",
+   "ken": "in",
+   "under_poster": true
+  },
+  {
+   "type": "broll",
    "at": "karteczkach",
    "until": "często",
    "src": "assets/broll/hf/video/h18-karteczki-zamowienia.mp4",
