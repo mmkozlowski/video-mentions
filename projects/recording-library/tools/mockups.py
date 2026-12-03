@@ -274,12 +274,12 @@ def coast(comp, ev, start, end):
                     for i, (n, x, y, dx) in enumerate((n, *coast_xy(lon, lat), dx) for n, lon, lat, dx in COAST_TOWNS))
     marks = "".join(f'<text class="co-mark" x="{x + dx}" y="{y + dy}">{esc(n)}</text>'
                     for n, x, y, dx, dy in ((n, *coast_xy(lon, lat), dx, dy) for n, lon, lat, dx, dy in COAST_LANDMARKS))
-    inner = (f'<div class="co"><div class="co-kicker">Sezon w trasie · wybrzeże</div><svg viewBox="0 0 {COAST_W} {COAST_H}" class="co-map">'
+    inner = (f'<div class="co"><div class="co-kicker">{esc(ev.get("kicker", "Sezon w trasie · wybrzeże"))}</div><svg viewBox="0 0 {COAST_W} {COAST_H}" class="co-map">'
              f'<path class="co-sea" d="{sea}"/><path class="co-land" d="{land}"/><path class="co-shore" d="{line}"/>'
              f'<text class="co-sea-label" x="560" y="70">Morze Bałtyckie</text>{marks}'
              f'<path class="co-route" d="{route}" pathLength="1"/>{towns}'
              f'<g class="co-van"><rect x="-26" y="-16" width="52" height="30" rx="6"/></g></svg>'
-             f'<div class="co-note">Towar wyprodukowany „na zapas” — <b>dowiadujesz się o nadwyżce na końcu sezonu</b></div></div>')
+             f'<div class="co-note">{ev.get("note_html", "Towar wyprodukowany „na zapas” — <b>dowiadujesz się o nadwyżce na końcu sezonu</b>")}</div></div>')
     sid = mock_slate(comp, start, end, inner, pip=ev.get("pip", True))
     q, run = comp.q, max(2.0, (end - start) - 2.0)
     frames = ",".join(f"{{x:{x},y:{y}}}" for x, y in leg[1:])
