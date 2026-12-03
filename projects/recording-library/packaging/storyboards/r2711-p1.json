@@ -1,0 +1,103 @@
+{
+ "clip": "r2711-p1",
+ "brand": "flowbiz",
+ "formats": [
+  "reels"
+ ],
+ "hook": {
+  "text": "Licencja 0 zł. Gdzie haczyk?",
+  "poster": "Licencja [0 zł]. Gdzie haczyk?",
+  "poster_sub": "WordPress też jest darmowy. A ile kosztowała Twoja strona?",
+  "until": "Z Open",
+  "poster_logos": [
+   "wordpress",
+   "openmercato"
+  ]
+ },
+ "cover": {
+  "kicker": "Open Mercato · koszty"
+ },
+ "topic": {
+  "kicker": "Open Mercato: za co płacisz",
+  "text": "Licencja 0 zł. *Reszta to praca",
+  "sub": "Wersja Enterprise (2FA, SSO) jest płatna"
+ },
+ "events": [
+  {
+   "type": "logos",
+   "at": "Z Open",
+   "until": "+3.0",
+   "kicker": "Darmowe jak WordPress",
+   "items": [
+    {
+     "logo": "wordpress",
+     "name": "WordPress"
+    },
+    {
+     "logo": "openmercato",
+     "name": "Open Mercato"
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "style": "burst",
+   "at": "Licencja",
+   "until": "+2.4",
+   "label": "Licencja Open Mercato",
+   "num": "0 zł",
+   "bottom": "Enterprise (2FA, SSO) jest płatna"
+  },
+  {
+   "type": "title",
+   "at": "Nie płacisz",
+   "until": "Serwer",
+   "kicker": "Nie płacisz",
+   "text": "Za program *ani za użytkowników",
+   "sub": "nawet przy 50–100 osobach"
+  },
+  {
+   "type": "mockup",
+   "name": "steps",
+   "at": "Serwer",
+   "until": "Darmowy",
+   "steps": [
+    {
+     "label": "Licencja",
+     "desc": "0 zł",
+     "at": "Serwer"
+    },
+    {
+     "label": "Serwer",
+     "desc": "chmura albo u Ciebie",
+     "at": "System"
+    },
+    {
+     "label": "Wdrożenie",
+     "desc": "dopasowanie do firmy",
+     "at": "Wdrożenie"
+    },
+    {
+     "label": "Rozwój",
+     "desc": "sam albo z partnerem",
+     "at": "Rozwój"
+    }
+   ]
+  },
+  {
+   "type": "mockup",
+   "name": "kinetic",
+   "at": "Darmowy",
+   "until": 42.1,
+   "lines": [
+    "Darmowy jak *przepis.",
+    "Gotowanie już nie."
+   ],
+   "kicker": "Enterprise (2FA, SSO) jest płatna"
+  }
+ ],
+ "cta": {
+  "youtube": "Więcej na kanale YouTube"
+ },
+ "captions_over_topic": true
+}

@@ -1,0 +1,91 @@
+{
+ "clip": "o14-b2",
+ "brand": "flowbiz",
+ "formats": [
+  "reels"
+ ],
+ "hook": {
+  "text": "Klient przysyła Excela z zamówieniem po niemiecku.",
+  "poster": "Excel po niemiecku: [16 na 16]",
+  "poster_sub": "Każda pozycja nazwana po swojemu. System dopasowuje do katalogu.",
+  "until": "Ile",
+  "poster_logos": [
+   "excel",
+   "openmercato"
+  ]
+ },
+ "cover": {
+  "kicker": "Case study · producent mebli"
+ },
+ "topic": {
+  "kicker": "Import zamówień",
+  "text": "Excel klienta *→ katalog",
+  "sub": "dopasowanie pozycji w Open Mercato"
+ },
+ "events": [
+  {
+   "type": "mockup",
+   "name": "kinetic",
+   "at": "Ile",
+   "until": "Wybieramy",
+   "lines": [
+    "Ile metrów tkaniny",
+    "*na to zamówienie?"
+   ]
+  },
+  {
+   "type": "broll",
+   "at": "Wybieramy",
+   "until": "Klikamy",
+   "src": "build/screens/o14-b2-import.mp4",
+   "src_v": "build/screens/o14-b2-import.mp4",
+   "full": true,
+   "ai": false,
+   "from": 0
+  },
+  {
+   "type": "broll",
+   "at": "Klikamy",
+   "until": "oczywiście",
+   "src": "build/screens/o14-b2-dopasuj.mp4",
+   "src_v": "build/screens/o14-b2-dopasuj.mp4",
+   "full": true,
+   "ai": false,
+   "from": 0
+  },
+  {
+   "type": "broll",
+   "at": "Możemy",
+   "until": "Tu",
+   "src": "build/screens/o14-b2-sand.mp4",
+   "src_v": "build/screens/o14-b2-sand.mp4",
+   "full": true,
+   "ai": false,
+   "from": 0
+  },
+  {
+   "type": "broll",
+   "at": "Tu",
+   "until": "System",
+   "src": "build/screens/o14-b2-brak.mp4",
+   "src_v": "build/screens/o14-b2-brak.mp4",
+   "full": true,
+   "ai": false,
+   "from": 0
+  },
+  {
+   "type": "mockup",
+   "name": "kinetic",
+   "at": "System",
+   "until": "+6.0",
+   "lines": [
+    "System nie zgaduje *na siłę.",
+    "Decyzja *zostaje u człowieka."
+   ]
+  }
+ ],
+ "cta": {
+  "youtube": "Cały odcinek na kanale YouTube"
+ },
+ "captions_over_topic": true
+}

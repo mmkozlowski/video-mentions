@@ -1,0 +1,117 @@
+{
+ "clip": "r2711-p2",
+ "brand": "flowbiz",
+ "formats": [
+  "reels"
+ ],
+ "hook": {
+  "text": "Kupujesz dom, ale nie dostajesz kluczy do piwnicy. Tak działa większość systemów.",
+  "poster": "Dom bez [kluczy] do piwnicy",
+  "poster_sub": "Tak działa większość systemów.",
+  "until": "Open",
+  "poster_logos": [
+   "openmercato",
+   "github"
+  ]
+ },
+ "cover": {
+  "kicker": "Open source · laikom"
+ },
+ "topic": {
+  "kicker": "Open source dla szefa",
+  "text": "Czy jesteś *właścicielem systemu?",
+  "sub": "otwarty kod · wybór · licencja bez końca"
+ },
+ "cta": {
+  "youtube": "Więcej na kanale YouTube"
+ },
+ "captions_over_topic": true,
+ "events": [
+  {
+   "type": "mockup",
+   "name": "kinetic",
+   "at": "brzmi",
+   "until": "Open source to",
+   "lines": [
+    "Nie pytanie o kod.",
+    "Czy jesteś *właścicielem?"
+   ]
+  },
+  {
+   "type": "title",
+   "at": "Open source to",
+   "until": "Co dodaje",
+   "kicker": "Open source",
+   "text": "Otwarty kod = *przepis, który każdy przeczyta",
+   "sub": "jak otwarta kuchnia w restauracji"
+  },
+  {
+   "type": "mockup",
+   "name": "timeline",
+   "at": "Po pierwsze",
+   "until": "Uczciwie",
+   "kicker": "Co to daje Tobie",
+   "stops": [
+    {
+     "label": "Widzisz środek",
+     "desc": "nikt nie ukryje",
+     "at": "Po pierwsze",
+     "chips": [
+      "*co system robi z Twoimi danymi"
+     ]
+    },
+    {
+     "label": "Nie jesteś przywiązany",
+     "desc": "do jednej firmy",
+     "at": "Po drugie",
+     "chips": [
+      "jednej firmy",
+      "*jednego programisty"
+     ],
+     "chips_at": [
+      "firmy",
+      "programisty"
+     ]
+    },
+    {
+     "label": "Licencja",
+     "desc": "nie wygasa",
+     "at": "po trzecie",
+     "chips": [
+      "Open Mercato: MIT",
+      "*używasz i zmieniasz bez końca",
+      "Enterprise (2FA, SSO) jest płatna"
+     ],
+     "chips_at": [
+      "MIT",
+      "zmieniasz",
+      "końca"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "mockup",
+   "name": "kinetic",
+   "at": "Uczciwie",
+   "until": "Zamknięty",
+   "lines": [
+    "Otwarty nie znaczy:",
+    "postawisz sam *w weekend."
+   ],
+   "kicker": "Uczciwie"
+  },
+  {
+   "type": "beat",
+   "style": "slam",
+   "at": "Zamknięty",
+   "until": "+4.2",
+   "label": "Otwarty czy zamknięty",
+   "lines": [
+    "ZAMKNIĘTY",
+    "wynajmujesz —",
+    "OTWARTY MASZ"
+   ]
+  }
+ ]
+}

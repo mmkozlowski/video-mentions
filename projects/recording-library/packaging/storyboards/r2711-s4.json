@@ -1,0 +1,89 @@
+{
+ "clip": "r2711-s4",
+ "brand": "flowbiz",
+ "formats": [
+  "reels"
+ ],
+ "hook": {
+  "text": "Prompt, kontekst, skill, agent.",
+  "poster": "Prompt, kontekst, skill, [agent]",
+  "poster_sub": "Czym się różnią? 4 schodki.",
+  "until": "Te",
+  "poster_logos": [
+   "openai",
+   "claude"
+  ]
+ },
+ "cover": {
+  "kicker": "AI w firmie · słownik"
+ },
+ "topic": {
+  "kicker": "Cztery słowa o AI",
+  "text": "Prompt, kontekst, skill, *agent",
+  "sub": "cztery schodki"
+ },
+ "events": [
+  {
+   "type": "mockup",
+   "name": "kinetic",
+   "at": "Te",
+   "until": "Najłatwiej",
+   "lines": [
+    "Cztery słowa,",
+    "mało kto mówi,",
+    "*czym się różnią."
+   ]
+  },
+  {
+   "type": "mockup",
+   "name": "steps",
+   "at": "Pierwszy",
+   "until": "I pytanie",
+   "steps": [
+    {
+     "label": "Prompt",
+     "desc": "jedno polecenie",
+     "at": "prompt"
+    },
+    {
+     "label": "Kontekst",
+     "desc": "wiedza o firmie",
+     "at": "kontekst"
+    },
+    {
+     "label": "Skill",
+     "desc": "zapisana metoda",
+     "at": "skill"
+    },
+    {
+     "label": "Agent",
+     "desc": "sam robi kroki",
+     "at": "agent"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "at": "Jak ktoś",
+   "until": "Wiele",
+   "kicker": "Pytanie kontrolne",
+   "text": "Co robi *sam, a co zatwierdzam ja?"
+  },
+  {
+   "type": "beat",
+   "style": "slam",
+   "at": "Wiele",
+   "until": 46.2,
+   "label": "Wiele firm",
+   "lines": [
+    "SCHODEK 1",
+    "a myślą, że są na",
+    "SCHODKU 4"
+   ]
+  }
+ ],
+ "cta": {
+  "youtube": "Więcej na kanale YouTube"
+ },
+ "captions_over_topic": true
+}

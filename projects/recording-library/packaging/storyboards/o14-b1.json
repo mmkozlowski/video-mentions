@@ -1,0 +1,87 @@
+{
+ "clip": "o14-b1",
+ "brand": "flowbiz",
+ "formats": [
+  "reels"
+ ],
+ "hook": {
+  "text": "Tkanina nie wchodzi do BOM-u.",
+  "poster": "Tkanina [nie wchodzi] do BOM-u",
+  "poster_sub": "200 poduszek: niecałe 8 czy 5 tys. zł? Decyduje tkanina.",
+  "until": "którą",
+  "poster_logos": [
+   "openmercato"
+  ]
+ },
+ "cover": {
+  "kicker": "Case study · producent mebli"
+ },
+ "topic": {
+  "kicker": "BOM w meblach tapicerowanych",
+  "text": "Tkanina *przy zamówieniu",
+  "sub": "nie w kartotece wyrobu"
+ },
+ "events": [
+  {
+   "type": "broll",
+   "at": "Popatrz",
+   "until": "Dlaczego",
+   "src": "build/screens/o14-b1-poduszka.mp4",
+   "src_v": "build/screens/o14-b1-poduszka.mp4",
+   "full": true,
+   "ai": false,
+   "from": 0
+  },
+  {
+   "type": "list",
+   "at": "Bo",
+   "until": "Jak",
+   "kicker": "Kto odpowiada na co",
+   "items": [
+    {
+     "text": "Katalog: jaki wyrób",
+     "at": "katalog"
+    },
+    {
+     "text": "Zamówienie: w czym",
+     "at": "zamówienie"
+    }
+   ]
+  },
+  {
+   "type": "mockup",
+   "name": "pile_grid",
+   "at": "Jak",
+   "until": "Jeżeli",
+   "label": "Poduszka 45×45",
+   "count": 100,
+   "foot": "ta sama poduszka, różni się tylko kolorem"
+  },
+  {
+   "type": "broll",
+   "at": "Jeżeli",
+   "until": "bo",
+   "src": "build/screens/o14-b1-kalkulator.mp4",
+   "src_v": "build/screens/o14-b1-kalkulator.mp4",
+   "full": true,
+   "ai": false,
+   "from": 0
+  },
+  {
+   "type": "beat",
+   "style": "slam",
+   "at": "bo",
+   "until": "+3.4",
+   "label": "200 poduszek",
+   "lines": [
+    "7 946 zł",
+    "inna tkanina",
+    "4 961 zł"
+   ]
+  }
+ ],
+ "cta": {
+  "youtube": "Cały odcinek na kanale YouTube"
+ },
+ "captions_over_topic": true
+}

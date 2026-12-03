@@ -1,0 +1,1094 @@
+[
+ {
+  "id": "o14-b1",
+  "kind": "chapter",
+  "source": "o14",
+  "code": "B1",
+  "title": "Tkanina nie wchodzi do BOM-u: 200 poduszek za niecałe 8 czy 5 tys.",
+  "brand": "flowbiz",
+  "ranges": [
+   [
+    447.748,
+    450.62
+   ],
+   [
+    451.72,
+    452.9
+   ],
+   [
+    454.1,
+    456.879
+   ],
+   [
+    457.082,
+    457.322
+   ],
+   [
+    457.58,
+    461.62
+   ],
+   [
+    470.3,
+    472.52
+   ],
+   [
+    475.56,
+    480.36
+   ],
+   [
+    480.4,
+    484.133
+   ],
+   [
+    484.365,
+    492.228
+   ],
+   [
+    492.475,
+    494.02
+   ],
+   [
+    1447.42,
+    1449.086
+   ],
+   [
+    1449.259,
+    1451.774
+   ],
+   [
+    1451.987,
+    1454.62
+   ],
+   [
+    1457.24,
+    1458.24
+   ],
+   [
+    1458.78,
+    1460.22
+   ],
+   [
+    1460.22,
+    1461.56
+   ],
+   [
+    1465.6,
+    1467.969
+   ],
+   [
+    1468.254,
+    1471.4
+   ]
+  ],
+  "duration": 47.379,
+  "splices": 17,
+  "uses": [
+   "reels-organic"
+  ],
+  "origin": "Youtube Projects/27-11 (odcinek14_rolki.py, odcinek 14 BOM)"
+ },
+ {
+  "id": "o14-b2",
+  "kind": "chapter",
+  "source": "o14",
+  "code": "B2",
+  "title": "Excel po niemiecku: 16 na 16 pozycji dopasowanych",
+  "brand": "flowbiz",
+  "ranges": [
+   [
+    28.714,
+    31.6
+   ],
+   [
+    42.42,
+    43.991
+   ],
+   [
+    44.159,
+    45.72
+   ],
+   [
+    58.95,
+    59.317
+   ],
+   [
+    59.496,
+    61.27
+   ],
+   [
+    61.78,
+    62.95
+   ],
+   [
+    690.027,
+    693.341
+   ],
+   [
+    693.597,
+    696.22
+   ],
+   [
+    726.55,
+    729.3
+   ],
+   [
+    735.8,
+    736.005
+   ],
+   [
+    736.148,
+    739.25
+   ],
+   [
+    741.8,
+    751.5
+   ],
+   [
+    762.05,
+    764.937
+   ],
+   [
+    765.171,
+    769.4
+   ],
+   [
+    773.42,
+    776.3
+   ],
+   [
+    1752.56,
+    1764.2
+   ]
+  ],
+  "duration": 52.659,
+  "splices": 15,
+  "uses": [
+   "reels-organic"
+  ],
+  "origin": "Youtube Projects/27-11 (odcinek14_rolki.py, odcinek 14 BOM)"
+ },
+ {
+  "id": "o14-b3",
+  "kind": "chapter",
+  "source": "o14",
+  "code": "B3",
+  "title": "Ile pól na start? Specyfikacja zamiast migracji po roku",
+  "brand": "flowbiz",
+  "ranges": [
+   [
+    1240.1,
+    1246.753
+   ],
+   [
+    1246.894,
+    1248.67
+   ],
+   [
+    1249.16,
+    1253.284
+   ],
+   [
+    1253.486,
+    1255.62
+   ],
+   [
+    1256.62,
+    1256.898
+   ],
+   [
+    1257.069,
+    1262.096
+   ],
+   [
+    1262.34,
+    1268.5
+   ],
+   [
+    1268.8,
+    1271.88
+   ],
+   [
+    1273.22,
+    1276.6
+   ],
+   [
+    1277.0,
+    1279.14
+   ],
+   [
+    1279.331,
+    1280.1
+   ],
+   [
+    1280.6,
+    1281.26
+   ],
+   [
+    1281.28,
+    1285.44
+   ],
+   [
+    1291.0,
+    1295.086
+   ],
+   [
+    1295.377,
+    1308.75
+   ]
+  ],
+  "duration": 57.799,
+  "splices": 14,
+  "uses": [
+   "reels-organic"
+  ],
+  "origin": "Youtube Projects/27-11 (odcinek14_rolki.py, odcinek 14 BOM)"
+ },
+ {
+  "id": "r2711-1",
+  "kind": "chapter",
+  "source": "r2711",
+  "code": "1",
+  "title": "Kto zmienił cenę?",
+  "brand": "flowbiz",
+  "ranges": [
+   [
+    92.206,
+    95.63
+   ],
+   [
+    102.1,
+    104.41
+   ],
+   [
+    116.045,
+    127.331
+   ],
+   [
+    127.839,
+    130.83
+   ],
+   [
+    142.76,
+    144.73
+   ],
+   [
+    160.55,
+    167.49
+   ],
+   [
+    178.14,
+    178.482
+   ],
+   [
+    178.78,
+    183.35
+   ],
+   [
+    193.5,
+    209.77
+   ]
+  ],
+  "duration": 50.103,
+  "splices": 8,
+  "uses": [
+   "reels-organic"
+  ],
+  "origin": "Youtube Projects/27-11 (render_pion.py CUTS)"
+ },
+ {
+  "id": "r2711-a2",
+  "kind": "chapter",
+  "source": "r2711",
+  "code": "A2",
+  "title": "Mój asystent to 3 klocki",
+  "brand": "flowbiz",
+  "ranges": [
+   [
+    773.14,
+    778.73
+   ],
+   [
+    785.34,
+    791.69
+   ],
+   [
+    792.62,
+    797.473
+   ],
+   [
+    797.687,
+    813.258
+   ],
+   [
+    813.44,
+    821.75
+   ]
+  ],
+  "duration": 40.675,
+  "splices": 4,
+  "uses": [
+   "reels-organic"
+  ],
+  "origin": "Youtube Projects/27-11 (render_pion.py CUTS)"
+ },
+ {
+  "id": "r2711-a7",
+  "kind": "chapter",
+  "source": "r2711",
+  "code": "A7",
+  "title": "Nagrywaj decyzje",
+  "brand": "flowbiz",
+  "ranges": [
+   [
+    43.42,
+    47.018
+   ],
+   [
+    47.197,
+    49.15
+   ],
+   [
+    54.86,
+    57.502
+   ],
+   [
+    57.755,
+    62.27
+   ],
+   [
+    62.513,
+    72.305
+   ],
+   [
+    72.71,
+    78.59
+   ],
+   [
+    85.12,
+    106.35
+   ]
+  ],
+  "duration": 49.61,
+  "splices": 6,
+  "uses": [
+   "reels-organic"
+  ],
+  "origin": "Youtube Projects/27-11 (render_pion.py CUTS)"
+ },
+ {
+  "id": "r2711-a8",
+  "kind": "chapter",
+  "source": "r2711",
+  "code": "A8",
+  "title": "Master prompt: mapa firmy",
+  "brand": "flowbiz",
+  "ranges": [
+   [
+    143.63,
+    146.179
+   ],
+   [
+    146.57,
+    147.49
+   ],
+   [
+    149.372,
+    151.617
+   ],
+   [
+    152.112,
+    199.71
+   ]
+  ],
+  "duration": 53.312,
+  "splices": 3,
+  "uses": [
+   "reels-organic"
+  ],
+  "origin": "Youtube Projects/27-11 (render_pion.py CUTS)"
+ },
+ {
+  "id": "r2711-e6",
+  "kind": "chapter",
+  "source": "r2711",
+  "code": "E6",
+  "title": "5 sygnałów, że firma wyrosła z Excela",
+  "brand": "flowbiz",
+  "ranges": [
+   [
+    911.22,
+    916.79
+   ],
+   [
+    943.805,
+    948.5
+   ],
+   [
+    948.688,
+    949.67
+   ],
+   [
+    965.32,
+    972.11
+   ],
+   [
+    989.18,
+    989.375
+   ],
+   [
+    989.805,
+    990.047
+   ],
+   [
+    990.253,
+    1001.207
+   ],
+   [
+    1001.374,
+    1010.79
+   ],
+   [
+    1014.3,
+    1018.97
+   ],
+   [
+    1031.38,
+    1031.544
+   ],
+   [
+    1032.06,
+    1041.45
+   ]
+  ],
+  "duration": 53.068,
+  "splices": 10,
+  "uses": [
+   "reels-organic"
+  ],
+  "origin": "Youtube Projects/27-11 (render_pion.py CUTS)"
+ },
+ {
+  "id": "r2711-i1",
+  "kind": "chapter",
+  "source": "r2711",
+  "code": "I1",
+  "title": "Prototyp to salon samochodowy (skrót nocny 01.12)",
+  "brand": "flowbiz",
+  "ranges": [
+   [
+    723.95,
+    724.973
+   ],
+   [
+    725.225,
+    728.364
+   ],
+   [
+    728.54,
+    730.97
+   ],
+   [
+    730.88,
+    737.774
+   ],
+   [
+    738.343,
+    742.43
+   ],
+   [
+    755.21,
+    760.642
+   ],
+   [
+    761.025,
+    768.79
+   ],
+   [
+    769.08,
+    770.42
+   ],
+   [
+    772.62,
+    782.25
+   ],
+   [
+    785.94,
+    790.77
+   ]
+  ],
+  "duration": 46.569,
+  "splices": 9,
+  "uses": [
+   "reels-organic"
+  ],
+  "origin": "Youtube Projects/27-11 (render_pion.py CUTS)"
+ },
+ {
+  "id": "r2711-i5",
+  "kind": "chapter",
+  "source": "r2711",
+  "code": "I5",
+  "title": "AI odwodzi mnie od głupich pomysłów (skrót nocny 01.12)",
+  "brand": "flowbiz",
+  "ranges": [
+   [
+    157.73,
+    159.929
+   ],
+   [
+    160.084,
+    164.61
+   ],
+   [
+    164.85,
+    169.89
+   ],
+   [
+    174.17,
+    179.25
+   ],
+   [
+    179.31,
+    187.69
+   ],
+   [
+    192.54,
+    200.97
+   ],
+   [
+    201.25,
+    208.09
+   ],
+   [
+    208.53,
+    216.42
+   ],
+   [
+    216.771,
+    223.49
+   ],
+   [
+    223.58,
+    229.15
+   ]
+  ],
+  "duration": 60.674,
+  "splices": 9,
+  "uses": [
+   "reels-organic"
+  ],
+  "origin": "Youtube Projects/27-11 (render_pion.py CUTS)"
+ },
+ {
+  "id": "r2711-j2",
+  "kind": "chapter",
+  "source": "r2711",
+  "code": "J2",
+  "title": "Analiza po każdej rozmowie",
+  "brand": "flowbiz",
+  "ranges": [
+   [
+    1118.64,
+    1123.61
+   ],
+   [
+    1136.4,
+    1141.139
+   ],
+   [
+    1141.455,
+    1164.978
+   ],
+   [
+    1165.205,
+    1166.036
+   ],
+   [
+    1166.199,
+    1180.265
+   ],
+   [
+    1180.416,
+    1184.417
+   ],
+   [
+    1184.621,
+    1185.39
+   ]
+  ],
+  "duration": 52.897,
+  "splices": 6,
+  "uses": [
+   "reels-organic"
+  ],
+  "origin": "Youtube Projects/27-11 (render_pion.py CUTS)"
+ },
+ {
+  "id": "r2711-j3",
+  "kind": "chapter",
+  "source": "r2711",
+  "code": "J3",
+  "title": "3 priorytety i jeden STOP",
+  "brand": "flowbiz",
+  "ranges": [
+   [
+    1209.8,
+    1210.252
+   ],
+   [
+    1210.432,
+    1213.31
+   ],
+   [
+    1224.82,
+    1225.004
+   ],
+   [
+    1225.305,
+    1227.989
+   ],
+   [
+    1228.197,
+    1257.63
+   ],
+   [
+    1257.858,
+    1259.472
+   ],
+   [
+    1259.843,
+    1262.59
+   ]
+  ],
+  "duration": 39.992,
+  "splices": 6,
+  "uses": [
+   "reels-organic"
+  ],
+  "origin": "Youtube Projects/27-11 (render_pion.py CUTS)"
+ },
+ {
+  "id": "r2711-k1",
+  "kind": "chapter",
+  "source": "r2711",
+  "code": "K1",
+  "title": "Którą wersję Excela ma przeczytać AI?",
+  "brand": "flowbiz",
+  "ranges": [
+   [
+    397.26,
+    401.599
+   ],
+   [
+    401.874,
+    402.73
+   ],
+   [
+    414.9,
+    417.259
+   ],
+   [
+    417.43,
+    418.756
+   ],
+   [
+    419.906,
+    424.29
+   ],
+   [
+    436.32,
+    460.713
+   ],
+   [
+    460.967,
+    467.1
+   ],
+   [
+    468.12,
+    469.05
+   ]
+  ],
+  "duration": 44.721,
+  "splices": 7,
+  "uses": [
+   "reels-organic"
+  ],
+  "origin": "Youtube Projects/27-11 (render_pion.py CUTS)"
+ },
+ {
+  "id": "r2711-p1",
+  "kind": "chapter",
+  "source": "r2711",
+  "code": "P1",
+  "title": "Czy Open Mercato jest naprawdę darmowe?",
+  "brand": "flowbiz",
+  "ranges": [
+   [
+    495.0,
+    498.53
+   ],
+   [
+    513.6,
+    516.85
+   ],
+   [
+    519.1,
+    524.89
+   ],
+   [
+    536.026,
+    549.05
+   ],
+   [
+    560.64,
+    567.73
+   ],
+   [
+    569.82,
+    576.57
+   ]
+  ],
+  "duration": 39.434,
+  "splices": 5,
+  "uses": [
+   "reels-organic"
+  ],
+  "origin": "Youtube Projects/27-11 (render_pion.py CUTS)"
+ },
+ {
+  "id": "r2711-p2",
+  "kind": "chapter",
+  "source": "r2711",
+  "code": "P2",
+  "title": "Co to znaczy open source? Laikom",
+  "brand": "flowbiz",
+  "ranges": [
+   [
+    430.0,
+    434.51
+   ],
+   [
+    436.56,
+    446.635
+   ],
+   [
+    446.913,
+    488.637
+   ],
+   [
+    488.841,
+    489.97
+   ]
+  ],
+  "duration": 57.438,
+  "splices": 3,
+  "uses": [
+   "reels-organic"
+  ],
+  "origin": "Youtube Projects/27-11 (render_pion.py CUTS)"
+ },
+ {
+  "id": "r2711-r1",
+  "kind": "chapter",
+  "source": "r2711",
+  "code": "R1",
+  "title": "Nienawidzę paneli Google'a",
+  "brand": "flowbiz",
+  "ranges": [
+   [
+    1073.747,
+    1074.017
+   ],
+   [
+    1074.254,
+    1077.81
+   ],
+   [
+    1080.263,
+    1092.33
+   ],
+   [
+    1101.44,
+    1119.67
+   ],
+   [
+    1132.207,
+    1139.89
+   ]
+  ],
+  "duration": 41.805,
+  "splices": 4,
+  "uses": [
+   "reels-organic"
+  ],
+  "origin": "Youtube Projects/27-11 (render_pion.py CUTS)"
+ },
+ {
+  "id": "r2711-s4",
+  "kind": "chapter",
+  "source": "r2711",
+  "code": "S4",
+  "title": "Prompt, kontekst, skill, agent",
+  "brand": "flowbiz",
+  "ranges": [
+   [
+    545.09,
+    545.747
+   ],
+   [
+    545.913,
+    550.17
+   ],
+   [
+    558.412,
+    566.479
+   ],
+   [
+    566.66,
+    592.132
+   ],
+   [
+    592.272,
+    598.85
+   ]
+  ],
+  "duration": 45.032,
+  "splices": 4,
+  "uses": [
+   "reels-organic"
+  ],
+  "origin": "Youtube Projects/27-11 (render_pion.py CUTS)"
+ },
+ {
+  "id": "r2711-v1",
+  "kind": "chapter",
+  "source": "r2711",
+  "code": "V1",
+  "title": "Przestałem pisać do AI. Mówię",
+  "brand": "flowbiz",
+  "ranges": [
+   [
+    219.8,
+    220.109
+   ],
+   [
+    220.744,
+    225.01
+   ],
+   [
+    242.7,
+    245.62
+   ],
+   [
+    246.22,
+    256.974
+   ],
+   [
+    257.32,
+    262.789
+   ],
+   [
+    262.976,
+    271.243
+   ],
+   [
+    271.437,
+    278.712
+   ],
+   [
+    280.152,
+    289.177
+   ],
+   [
+    289.34,
+    295.99
+   ]
+  ],
+  "duration": 54.935,
+  "splices": 8,
+  "uses": [
+   "reels-organic"
+  ],
+  "origin": "Youtube Projects/27-11 (render_pion.py CUTS)"
+ },
+ {
+  "id": "r2711-vc2",
+  "kind": "chapter",
+  "source": "r2711",
+  "code": "VC2",
+  "title": "Czemu vibe coding to najlepsze dla firm",
+  "brand": "flowbiz",
+  "ranges": [
+   [
+    724.415,
+    730.45
+   ],
+   [
+    740.54,
+    743.225
+   ],
+   [
+    743.73,
+    745.85
+   ],
+   [
+    749.51,
+    777.116
+   ],
+   [
+    777.402,
+    781.418
+   ],
+   [
+    781.617,
+    790.69
+   ]
+  ],
+  "duration": 51.534,
+  "splices": 5,
+  "uses": [
+   "reels-organic"
+  ],
+  "origin": "Youtube Projects/27-11 (render_pion.py CUTS)"
+ },
+ {
+  "id": "r2711-vc3",
+  "kind": "chapter",
+  "source": "r2711",
+  "code": "VC3",
+  "title": "Gdzie kończy się vibe coding",
+  "brand": "flowbiz",
+  "ranges": [
+   [
+    829.92,
+    830.17
+   ],
+   [
+    830.432,
+    834.37
+   ],
+   [
+    836.24,
+    836.775
+   ],
+   [
+    837.01,
+    840.955
+   ],
+   [
+    841.373,
+    845.441
+   ],
+   [
+    846.234,
+    850.574
+   ],
+   [
+    850.972,
+    858.122
+   ],
+   [
+    858.401,
+    872.14
+   ],
+   [
+    872.606,
+    878.97
+   ],
+   [
+    889.9,
+    897.68
+   ],
+   [
+    901.98,
+    904.35
+   ]
+  ],
+  "duration": 54.481,
+  "splices": 10,
+  "uses": [
+   "reels-organic"
+  ],
+  "origin": "Youtube Projects/27-11 (render_pion.py CUTS)"
+ },
+ {
+  "id": "r2711-z1",
+  "kind": "chapter",
+  "source": "r2711",
+  "code": "Z1",
+  "title": "Nowe pole w ofercie po minucie",
+  "brand": "flowbiz",
+  "ranges": [
+   [
+    934.017,
+    936.704
+   ],
+   [
+    937.018,
+    938.32
+   ],
+   [
+    938.562,
+    939.77
+   ],
+   [
+    942.24,
+    960.343
+   ],
+   [
+    960.818,
+    967.133
+   ],
+   [
+    967.404,
+    972.899
+   ],
+   [
+    973.273,
+    981.489
+   ],
+   [
+    981.778,
+    985.37
+   ]
+  ],
+  "duration": 46.918,
+  "splices": 7,
+  "uses": [
+   "reels-organic"
+  ],
+  "origin": "Youtube Projects/27-11 (render_pion.py CUTS)"
+ },
+ {
+  "id": "r2711-z8",
+  "kind": "chapter",
+  "source": "r2711",
+  "code": "Z8",
+  "title": "Tkanina nie wchodzi do BOM-u",
+  "brand": "flowbiz",
+  "ranges": [
+   [
+    445.51,
+    453.027
+   ],
+   [
+    453.684,
+    457.324
+   ],
+   [
+    457.58,
+    461.45
+   ],
+   [
+    480.16,
+    493.93
+   ]
+  ],
+  "duration": 28.797,
+  "splices": 3,
+  "uses": [
+   "reels-organic"
+  ],
+  "origin": "Youtube Projects/27-11 (render_pion.py CUTS)"
+ }
+]

@@ -1,0 +1,113 @@
+{
+ "clip": "r2711-k1",
+ "brand": "flowbiz",
+ "formats": [
+  "reels"
+ ],
+ "hook": {
+  "text": "3 wersje Excela. Którą ma czytać AI?",
+  "poster": "[3 wersje] Excela. Którą ma czytać AI?",
+  "poster_sub": "Cztery rzeczy, których AI potrzebuje.",
+  "until": "AI potrzebuje",
+  "poster_logos": [
+   "excel",
+   "claude"
+  ]
+ },
+ "cover": {
+  "kicker": "AI w firmie · dane"
+ },
+ "topic": {
+  "kicker": "Kontekst dla AI",
+  "text": "Najpierw porządek, *potem AI",
+  "sub": "źródło · słownik · historia · granice"
+ },
+ "events": [
+  {
+   "type": "mockup",
+   "name": "copies",
+   "at": "bałaganie",
+   "until": "Więc"
+  },
+  {
+   "type": "mockup",
+   "name": "kinetic",
+   "at": "Więc podam",
+   "until": "Jedno źródło",
+   "lines": [
+    "4 rzeczy,",
+    "których AI *potrzebuje"
+   ]
+  },
+  {
+   "type": "mockup",
+   "name": "timeline",
+   "at": "Jedno źródło",
+   "until": "Słownik",
+   "kicker": "1 · jedno źródło prawdy",
+   "stops": [
+    {
+     "label": "Jedna cena",
+     "desc": "nie trzy w trzech plikach",
+     "at": "jedna cena",
+     "chips": [
+      "cennik.xlsx",
+      "cennik_v2.xlsx",
+      "*cennik_FINAL.xlsx"
+     ]
+    },
+    {
+     "label": "Jeden klient",
+     "desc": "jedna karta",
+     "at": "jeden klient",
+     "chips": [
+      "CRM",
+      "mail",
+      "*jedna karta klienta"
+     ]
+    },
+    {
+     "label": "Jeden stan",
+     "desc": "magazyn bez zgadywania",
+     "at": "jeden stan",
+     "chips": [
+      "*stan: 14 szt."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "mockup",
+   "name": "glossary",
+   "at": "Słownik",
+   "until": "Historia"
+  },
+  {
+   "type": "mockup",
+   "name": "history",
+   "at": "Historia",
+   "until": "A kolejną"
+  },
+  {
+   "type": "mockup",
+   "name": "kinetic",
+   "at": "granice",
+   "until": "+2.6",
+   "lines": [
+    "Co AI może zobaczyć,",
+    "*a czego nie."
+   ],
+   "kicker": "4 · granice"
+  },
+  {
+   "type": "mockup",
+   "name": "sources",
+   "at": "że Twoja",
+   "until": 47.6
+  }
+ ],
+ "cta": {
+  "youtube": "Więcej na kanale YouTube"
+ },
+ "captions_over_topic": true
+}

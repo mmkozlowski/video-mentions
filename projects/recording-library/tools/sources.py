@@ -30,6 +30,11 @@ SOURCES = {
     # dogrywki audio 16.11 (sam głos, lista 43 kwestii: vault marketing/content/youtube/2026-11-15-do-dogrania.md)
     # m4a z telefonu → .mov z czarnym obrazem (tools/dubs_ingest.py), bo cut.py tnie obraz i dźwięk razem
     "dubs": PROJECT / "raw" / "2026-11-16-dogrywki-audio" / "dogrywki.mov",
+    # rolki z nagrań 27.11 (vault: marketing/content/youtube/_obrobka-2026-11-29-top10.md) — cięte poza biblioteką
+    # skryptem ~/Youtube Projects/27-11/_robocze/export_library_clips.py, master już wykadrowany na twarz
+    "r2711": YT_DIR / "27-11",
+    # rolki z odcinka 14 (BOM, nagrania bom3/bom4) — ten sam eksport, skrypt _robocze/odcinek14_rolki.py
+    "o14": YT_DIR / "27-11",
 }
 
 # Kadr źródła: 1280×720, kamera statyczna, twarz w okolicy x≈700–720.
@@ -58,6 +63,8 @@ FACE_CENTER_X = {
     "om-retake": 660,
     "inserts": 680,
     "dubs": 640,
+    "r2711": 640,   # master z eksportu ma twarz na środku kadru
+    "o14": 640,
 }
 
 
@@ -71,5 +78,7 @@ def load_clips():
     """Baza klipów + składanki (compile_episode.py) — składanki żyją osobno, bo build_clips.py
     nadpisuje clips.json przy każdym przebiegu."""
     clips = json.load(open(DATA / "clips.json"))
-    extra = DATA / "compilations.json"
-    return clips + (json.load(open(extra)) if extra.exists() else [])
+    for name in ("compilations.json", "external-clips.json"):   # external: klipy cięte poza edl.py (rolki 27.11)
+        extra = DATA / name
+        clips += json.load(open(extra)) if extra.exists() else []
+    return clips

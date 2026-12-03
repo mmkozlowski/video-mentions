@@ -1,0 +1,135 @@
+{
+ "clip": "r2711-a7",
+ "brand": "flowbiz",
+ "formats": [
+  "reels"
+ ],
+ "hook": {
+  "text": "Dlaczego pół roku temu podjęliście tę decyzję? Nikt nie pamięta.",
+  "poster": "Dlaczego podjęliście tę decyzję? [Nikt] nie pamięta",
+  "poster_sub": "U mnie pamięta asystent AI.",
+  "until": "Siedzicie",
+  "poster_logos": [
+   "telegram",
+   "hermes",
+   "obsidian"
+  ]
+ },
+ "cover": {
+  "kicker": "AI na co dzień · pamięć firmy"
+ },
+ "topic": {
+  "kicker": "Pamięć decyzji",
+  "text": "Nagrywaj decyzje, *nie tylko spotkania",
+  "sub": "nagranie · jedno zdanie · asystent porządkuje"
+ },
+ "cta": {
+  "youtube": "Więcej na kanale YouTube"
+ },
+ "captions_over_topic": true,
+ "events": [
+  {
+   "type": "mockup",
+   "name": "kinetic",
+   "at": "ktoś pyta",
+   "until": "Dlatego",
+   "lines": [
+    "„Czemu my to",
+    "w ogóle tak robimy?”",
+    "*Nikt nie pamięta."
+   ],
+   "kicker": "Na spotkaniu"
+  },
+  {
+   "type": "beat",
+   "style": "strike",
+   "at": "nie dla",
+   "until": "+3.0",
+   "label": "Nagrywam spotkanie",
+   "main": "dla klienta",
+   "sub": [
+    "dla",
+    "siebie",
+    "za pół roku"
+   ]
+  },
+  {
+   "type": "mockup",
+   "name": "timeline",
+   "at": "Po pierwsze",
+   "until": "Przypina",
+   "kicker": "3 nawyki",
+   "stops": [
+    {
+     "label": "Nagrywam",
+     "desc": "każde spotkanie",
+     "at": "Po pierwsze",
+     "chips": [
+      "transkrypcja",
+      "*sama trafia do pamięci firmy"
+     ],
+     "chips_at": [
+      "Transkrypcja",
+      "trafia"
+     ]
+    },
+    {
+     "label": "Mówię decyzję",
+     "desc": "asystentowi",
+     "at": "Po drugie",
+     "chips": [
+      "*jedno zdanie: co i dlaczego"
+     ],
+     "chips_at": [
+      "zdanie"
+     ]
+    },
+    {
+     "label": "Porządkuje",
+     "desc": "asystent",
+     "at": "po trzecie",
+     "chips": [
+      "*do klienta albo projektu"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "mockup",
+   "name": "telegram",
+   "at": "Przypina",
+   "until": "Pamięć firmy",
+   "chat": "Hermes · asystent",
+   "avatar_logo": "hermes",
+   "messages": [
+    {
+     "who": "me",
+     "text": "🎤 Notatka głosowa · 0:14<br><i>„Decyzja: wstrzymujemy kampanię Google do stycznia, bo koszt leada wzrósł dwa razy, a nie mamy mocy na obsługę.”</i>",
+     "at": "Przypina"
+    },
+    {
+     "who": "bot",
+     "text": "📌 <b>Decyzja zapisana</b><br>projekt: marketing · 01.12<br>co: kampania Google wstrzymana do stycznia<br>dlaczego: koszt leada ×2, brak mocy<br>⏰ wrócę do tego 05.01",
+     "at": "projektu"
+    },
+    {
+     "who": "bot",
+     "text": "🗂 Transkrypcje spotkań: 3 nowe przeanalizowane · 2 decyzje dopięte do klientów",
+     "at": "agenci"
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "style": "slam",
+   "at": "Pamięć firmy",
+   "until": "+4.2",
+   "label": "Pamięć firmy",
+   "lines": [
+    "PAMIĘĆ FIRMY",
+    "to nie głowa szefa —",
+    "TO MIEJSCE"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "clip": "r2711-i1",
+ "brand": "flowbiz",
+ "formats": [
+  "reels"
+ ],
+ "hook": {
+  "text": "Kiedyś system kupowaliśmy na dokumentacji 40-stronicowej.",
+  "poster": "System kupowany z [40 stron] dokumentacji",
+  "poster_sub": "Dziś możesz do niego wsiąść jak do auta w salonie.",
+  "until": "Teraz",
+  "poster_logos": [
+   "claude",
+   "openmercato"
+  ]
+ },
+ "cover": {
+  "kicker": "Prototyp · zanim kupisz system"
+ },
+ "topic": {
+  "kicker": "Prototyp zamiast specyfikacji",
+  "text": "Wsiądź do systemu, *zanim go kupisz",
+  "sub": "salon samochodowy zamiast kartki"
+ },
+ "cta": {
+  "youtube": "Więcej na kanale YouTube"
+ },
+ "captions_over_topic": true,
+ "events": [
+  {
+   "type": "beat",
+   "style": "strike",
+   "at": "Teraz",
+   "until": "prototypu",
+   "label": "Kiedyś",
+   "main": "40 stron",
+   "sub": [
+    "zamiast",
+    "dokumentacji —",
+    "prototyp"
+   ]
+  },
+  {
+   "type": "mockup",
+   "name": "kinetic",
+   "at": "prototypu",
+   "until": "To ja",
+   "lines": [
+    "Prototyp:",
+    "system, który *zobaczysz."
+   ],
+   "kicker": "Dziś, dzięki AI"
+  },
+  {
+   "type": "mockup",
+   "name": "kinetic",
+   "at": "samochód",
+   "until": "A stworzenie",
+   "lines": [
+    "Kupujesz auto",
+    "z samej *kartki ze specyfikacją."
+   ],
+   "kicker": "Salon samochodowy"
+  },
+  {
+   "type": "mockup",
+   "name": "timeline",
+   "at": "A stworzenie",
+   "until": "Możemy",
+   "kicker": "Prototyp = wejście do salonu",
+   "stops": [
+    {
+     "label": "Wejście do salonu",
+     "desc": "prototyp",
+     "at": "wejście",
+     "chips": [
+      "*klikasz zamiast czytać"
+     ]
+    },
+    {
+     "label": "Model A · B · C",
+     "desc": "wsiadasz do każdego",
+     "at": "modelu",
+     "chips": [
+      "model A",
+      "model B",
+      "*model C"
+     ],
+     "chips_at": [
+      "A",
+      "B",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "style": "slam",
+   "at": "Możemy",
+   "until": 44.2,
+   "label": "Prototyp",
+   "lines": [
+    "DOTKNIJ",
+    "każdego modułu, zanim",
+    "ZAPŁACISZ"
+   ]
+  }
+ ]
+}

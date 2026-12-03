@@ -1,0 +1,137 @@
+{
+ "clip": "r2711-v1",
+ "brand": "flowbiz",
+ "formats": [
+  "reels"
+ ],
+ "hook": {
+  "text": "Przestałem pisać do AI. Mówię.",
+  "poster": "Przestałem pisać do AI. [Mówię]",
+  "poster_sub": "ChatGPT i Claude odpowiadają mi lepiej.",
+  "until": "Długo",
+  "poster_logos": [
+   "openai",
+   "claude",
+   {
+    "img": "site-screens/wispr/wispr-mark.svg"
+   }
+  ]
+ },
+ "cover": {
+  "kicker": "AI na co dzień · dyktowanie"
+ },
+ "topic": {
+  "kicker": "Mówię zamiast pisać",
+  "text": "Więcej słów, *więcej kontekstu",
+  "sub": "dyktowanie do dowolnego okna"
+ },
+ "events": [
+  {
+   "type": "mockup",
+   "name": "dictation",
+   "at": "Długo",
+   "until": "Po pierwsze",
+   "app": "ChatGPT",
+   "short": "napisz maila do klienta",
+   "switch_at": "Dziś",
+   "short_tag": "4 słowa",
+   "long": "Napisz maila do klienta, który pytał o termin. Przeproś za opóźnienie, podaj nowy termin na piątek i zaproponuj rabat na kolejne zamówienie. Ton uprzejmy, ale konkretny.",
+   "mic": "mówię"
+  },
+  {
+   "type": "list",
+   "at": "Po pierwsze",
+   "until": "trzy razy",
+   "kicker": "Dlaczego mówię",
+   "items": [
+    {
+     "text": "Szybciej",
+     "at": "Po pierwsze"
+    },
+    {
+     "text": "Więcej kontekstu",
+     "at": "Po drugie"
+    },
+    {
+     "text": "Naturalniej",
+     "at": "trzecie"
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "style": "burst",
+   "at": "trzy razy",
+   "until": "+2.8",
+   "label": "W tym samym czasie",
+   "num": "3×",
+   "bottom": "więcej słów niż napiszę"
+  },
+  {
+   "type": "mockup",
+   "name": "kinetic",
+   "at": "Jak mówisz",
+   "until": "I po trzecie",
+   "lines": [
+    "Mówisz: *przykłady.",
+    "Piszesz: trzy słowa."
+   ]
+  },
+  {
+   "type": "mockup",
+   "name": "kinetic",
+   "at": "naturalniej",
+   "until": "+3.2",
+   "lines": [
+    "Mówię jak",
+    "do *pracownika."
+   ]
+  },
+  {
+   "type": "mockup",
+   "name": "site_scroll",
+   "at": "Używam",
+   "until": "I uczciwie",
+   "kicker": "Wispr Flow · dyktowanie do każdego okna",
+   "img": "site-screens/wispr/home.png",
+   "icon": "site-screens/wispr/wispr-mark.svg",
+   "url": "wisprflow.ai",
+   "zoom": 1.7,
+   "highlight": [
+    520,
+    290,
+    410,
+    230
+   ],
+   "highlight_at": "Wispr",
+   "scroll_to": 1250
+  },
+  {
+   "type": "mockup",
+   "name": "kinetic",
+   "at": "jedni",
+   "until": "+3.4",
+   "lines": [
+    "Jedni wolą pisać,",
+    "drudzy *mówić."
+   ],
+   "kicker": "I uczciwie"
+  },
+  {
+   "type": "beat",
+   "style": "slam",
+   "at": "AI nie potrzebuje",
+   "until": 58.5,
+   "label": "Mówienie daje kontekst za darmo",
+   "lines": [
+    "NIE ZDANIA",
+    "AI potrzebuje",
+    "KONTEKSTU"
+   ]
+  }
+ ],
+ "cta": {
+  "youtube": "Więcej na kanale YouTube"
+ },
+ "captions_over_topic": true
+}

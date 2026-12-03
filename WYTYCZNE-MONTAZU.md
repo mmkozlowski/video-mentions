@@ -32,8 +32,10 @@ traci to, co ma najcenniejsze.
 |---|---|
 | „Yyy”, „eee” | wycinamy zawsze |
 | Cisza dłuższa niż ~0,7 s | skracamy, ale **zostaje oddech** (~0,2 s z każdej strony) — „zbyt mocno te pauzy wyciąłeś” |
+| **Pauza w środku zdania** (✅ 01.12) | dłuższa niż ~0,4 s → zostaje ~0,25 s (0,12 s z każdej strony) — „w trakcie zdania wygląda, jakbym się zaciął”. Na końcu zdania pauza zostaje naturalna (do ~0,5 s). Granice z sygnału, nie z czasów Whispera — ten rozciąga słowo na całą ciszę. Na sklejce liczy się cisza z obu stron razem |
 | Dubel (to samo zdanie 2–3 razy) | zostaje **ostatnie, najlepsze podejście**, w całości — nie sklejamy pół zdania z jednego dubla i pół z drugiego |
 | Falstart („przez którą w ogóle… przez którą…”) | wycinamy porzucony początek; sprawdzamy na słuch, że nie zostało ani jedno słowo z niego |
+| **Zająknięcie / powtórzone słowo** (✅ 01.12) | „ale nie, ale nie”, „krótko, krótko”, „za za co nie płacisz”, „czyli dyktować… czyli dyktowania” → zostaje **ostatnia, czysta próba**. **Whisper tego nie pokazuje** — skleja powtórkę w jedno rozciągnięte słowo („dyktowania” 2,2 s, „w” 1,9 s). Wykrywanie: każde słowo dłuższe niż 0,8 s i niż 0,35 s + 0,09 s/znak, w którym jest > 0,6 s mowy (nie ciszy), idzie do weryfikacji: transkrypcja wycinka w połówkach + obwiednia RMS → granice cięcia w dołkach sygnału. Narzędzie: `stutter_scan` / `SRC_CUTS` w `export_library_clips.py` (rolki 27.11) |
 | Gest, wycieranie twarzy, poprawianie się | wycinamy |
 | Pauza przed ważną nazwą („…i to jest Open Mercato”) | skracamy — cisza przed puentą ma trwać chwilę, nie sekundę |
 | Zdanie, które „nie pasuje do obrazu” | najpierw sprawdź, czy nie mówi właśnie o tym, co widać |
@@ -131,6 +133,34 @@ Wszystkie układy z klatkami i podpowiedzią, kiedy którego użyć: [`KATALOG-U
   pasek dolny, przebitka, twarz w okienku przy planszy. Wzorzec, który Mateusz pochwalił:
   odcinek „Oferty w 5 minut” (`ep-open-mercato-offers`).
 - **Wstawka pokazuje to, o czym jest mowa** — schemat, liczbę, listę — a nie ozdobnik.
+- **Rolka: ekrany na cały pion zamiast samej twarzy (✅ 01.12, „wrzucaj więcej ekranów na całą stronę… żeby to było
+  dynamiczne i chętnie oglądane, a nie tylko moja twarz”).** W rolce co kilka sekund pełnoekranowy ekran: to, o czym
+  mowa, pokazane jak na telefonie albo w systemie — lista zadań, która przytłacza, rozmowa na Telegramie z asystentem,
+  okno czatu AI, formularz w systemie, kinetyczne hasło. Cel: ok. połowa czasu rolki na ekranach, twarz wraca między
+  nimi choćby na 1–2 s. Gdy mowa o narzędziu (Telegram, czat AI, system) — pokaż jego ekran, nie kartę z nazwą.
+- **Standard każdej rolki (✅ 01.12 wieczór, „to są standardowe wytyczne do wszystkich rolek”):**
+  - **Okładka z ikonami narzędzi** — nad etykietą serii 1–3 kafelki z logo tego, czego używam w tym temacie
+    (asystent: Telegram + Hermes + Obsidian; czaty: ChatGPT + Claude; Open Mercato; Wispr Flow). Rolka ma być
+    chętniej klikana. Pole `hook.poster_logos`. Ikony widoczne od klatki 0 (okładka = klatka 0).
+  - **Różne przejścia między ekranami** — nie jedno przenikanie w kółko: kurtyna, wjazd z boku, koło, wjazd z dołu,
+    najazd, żaluzja (cykl automatyczny w `package.py`, `enter` w zdarzeniu wymusza konkretne).
+  - **Mieszaj ekrany z katalogu** — linia z przystankami (`timeline`) przy wyliczeniu, okno promptu (`master_prompt`),
+    słownik, historia zmian, warstwy uprawnień, moduły, schodki, logotypy, makiety rolek. Ta sama lista tekstowa
+    dwa razy w rolce to sygnał, że brakuje ekranu. Twarz nie musi być widoczna cały czas.
+  - **Interfejs bliski oryginałowi** — ChatGPT ciemny, z logo i polem „Zapytaj o cokolwiek”; Telegram jak w telefonie.
+  - **Pada nazwa narzędzia → ekran z jego strony + logo** (zrzut strony w `packaging/brand/site-screens/<narzędzie>/`,
+    `site_scroll` z przybliżeniem hasła). Ikona z ich strony, nie zgadywana.
+  - **Telegram: realne przykłady z życia, pełne wiadomości** — głosówka z treścią, odpowiedź z klientem, terminem,
+    przypomnieniem, przyciskami; nie dwusłowne dymki. Awatar bota = logo Hermesa. Nazw prawdziwych klientów nie
+    pokazujemy — branża zamiast nazwy („klient od mebli tapicerowanych”).
+  - **Pokazujemy prawdziwy materiał, gdy istnieje** — np. pełny master prompt z karty rolki, nie jedno wymyślone pytanie.
+  - **Bez zapowiedzi kolejnych rolek i bez próśb o słowo w komentarzu** (jak w TOP 10): „w następnej rolce…”,
+    „już niedługo Wam opowiem”, „napisz w komentarzu EXCEL” wycinamy — kolejność publikacji i tak się zmienia,
+    a social edukuje, nie zbiera leadów. Wyjątek tylko na wyraźną decyzję MK.
+  - **Treść ilustracyjna nie zmyśla faktów o firmie Mateusza** — decyzje, cele, klienci na ekranach to przykłady
+    z jego słów albo neutralne branże; żadnych wymyślonych liczb ani planów Flowbiz.
+- **Kadr (✅ 01.12):** nad głową zapas jak w J3/Z1 — gdy w danym fragmencie nagrania siedzę wyżej, kadr przesuwamy
+  (`CROP_FIX`). Nagranie w innym świetle (żółte) dostaje własną korektę koloru (`GRADE_FIX`), nie podbicie nasycenia.
 - **Tekst nie może być za duży** — na poziomym filmie hasło ma się zmieścić w jednej
   linii z zapasem („tekst za wysoki”).
 - **Przekreślenie leży na tekście**, nie obok niego.
@@ -205,6 +235,8 @@ Film idzie do oceny dopiero po tej liście:
 
 - [ ] obejrzany w całości, ze słuchawkami
 - [ ] żadnego urwanego słowa, dubla ani falstartu (sprawdzone też transkrypcją gotowego pliku)
+- [ ] skaner zająknięć przepuszczony, każde podejrzane słowo sprawdzone wycinkiem (Whisper skleja powtórki)
+- [ ] okładka z ikonami narzędzi, ekrany z różnymi przejściami, nazwa narzędzia = jego ekran i logo
 - [ ] twarz ostra w każdym fragmencie
 - [ ] obraz i dźwięk w synchronie od początku do końca
 - [ ] nic nie siedzi w strefach zakazanych, nic nie zasłania twarzy

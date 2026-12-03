@@ -1,0 +1,127 @@
+{
+ "clip": "r2711-vc3",
+ "brand": "flowbiz",
+ "formats": [
+  "reels"
+ ],
+ "hook": {
+  "text": "Prototyp to jeszcze nie system.",
+  "poster": "Prototyp to jeszcze [nie system]",
+  "poster_sub": "Różnicę zobaczysz po pierwszym wycieku.",
+  "until": "Żeby",
+  "poster_logos": [
+   "claude",
+   "github"
+  ]
+ },
+ "cover": {
+  "kicker": "Vibe coding · system w firmie"
+ },
+ "topic": {
+  "kicker": "Vibe coding",
+  "text": "Prototyp to *szkic",
+  "sub": "system stawiasz na fundamencie"
+ },
+ "events": [
+  {
+   "type": "mockup",
+   "name": "kinetic",
+   "at": "ale jest",
+   "until": "Ten moment",
+   "lines": [
+    "Prototyp zaczyna",
+    "trzymać *pieniądze firmy."
+   ]
+  },
+  {
+   "type": "mockup",
+   "name": "timeline",
+   "at": "Po pierwsze",
+   "until": "Co wtedy",
+   "kicker": "4 sygnały: czas na system",
+   "stops": [
+    {
+     "label": "Dane",
+     "desc": "osobowe albo pieniądze",
+     "at": "Po pierwsze",
+     "chips": [
+      "*prawdziwe dane klientów"
+     ]
+    },
+    {
+     "label": "Ludzie",
+     "desc": "więcej niż jedna osoba",
+     "at": "Po drugie",
+     "chips": [
+      "uprawnienia",
+      "historia zmian"
+     ],
+     "chips_at": [
+      "uprawnień",
+      "historii"
+     ]
+    },
+    {
+     "label": "Zależność",
+     "desc": "firma od tego zależy",
+     "at": "Po trzecie",
+     "chips": [
+      "*awaria = przestój"
+     ],
+     "chips_at": [
+      "Awaria"
+     ]
+    },
+    {
+     "label": "Czarna skrzynka",
+     "desc": "nikt nie wie, jak działa",
+     "at": "czwarte",
+     "chips": [
+      "*łącznie z Tobą"
+     ],
+     "chips_at": [
+      "łącznie"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "mockup",
+   "name": "layers",
+   "at": "Co wtedy",
+   "until": "Ja też"
+  },
+  {
+   "type": "logos",
+   "at": "Ja też",
+   "until": "+3.0",
+   "kicker": "Vibe coding u mnie",
+   "items": [
+    {
+     "logo": "claude",
+     "name": "Claude"
+    },
+    {
+     "logo": "github",
+     "name": "GitHub"
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "style": "slam",
+   "at": "vibecoding to",
+   "until": 57.3,
+   "label": "Nie mieszaj tych pojęć",
+   "lines": [
+    "VIBE CODING",
+    "to szkic, nie",
+    "SYSTEM"
+   ]
+  }
+ ],
+ "cta": {
+  "youtube": "Więcej na kanale YouTube"
+ },
+ "captions_over_topic": true
+}

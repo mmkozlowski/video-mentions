@@ -1,0 +1,145 @@
+{
+ "clip": "r2711-a8",
+ "brand": "flowbiz",
+ "formats": [
+  "reels"
+ ],
+ "hook": {
+  "text": "Nie pisz AI o firmie. Daj się przepytać.",
+  "poster": "Nie pisz AI o firmie. [Daj się przepytać]",
+  "poster_sub": "Jeden prompt, cztery rzeczy o Twojej firmie.",
+  "until": "Większość",
+  "poster_logos": [
+   "openai",
+   "claude",
+   "googlegemini"
+  ]
+ },
+ "cover": {
+  "kicker": "AI w firmie · prompt"
+ },
+ "topic": {
+  "kicker": "Prompt w opisie",
+  "text": "AI pyta, *Ty odpowiadasz",
+  "sub": "mapa firmy w jednej rozmowie"
+ },
+ "events": [
+  {
+   "type": "mockup",
+   "name": "kinetic",
+   "at": "Większość",
+   "until": "+8.0",
+   "lines": [
+    "Wypracowanie o firmie?",
+    "*Połowa i tak pomija."
+   ]
+  },
+  {
+   "type": "mockup",
+   "name": "master_prompt",
+   "at": "Wklejam",
+   "until": "Cztery",
+   "app": "ChatGPT",
+   "logo": "openai",
+   "send_at": "konsultanta",
+   "prompt": "Jesteś doświadczonym konsultantem od organizacji małych i średnich firm.\nTwoim zadaniem jest pomóc mi zbudować KONTEKST mojej firmy, czyli opis,\nz którego później będzie korzystał mój asystent AI.\n\nZasady rozmowy:\n- Zadawaj maksymalnie 3 pytania naraz. Czekaj na moje odpowiedzi.\n- Jeśli odpowiadam ogólnie, dopytaj o przykład z ostatniego tygodnia.\n- Nie zgaduj. Jeśli czegoś nie wiesz, zapytaj.\n- Pomiń dane osobowe: zamiast nazwisk używaj ról (np. „kierownik produkcji”).\n\nPrzejdź ze mną przez 6 etapów, po kolei:\n1. Firma: czym się zajmujemy, dla kogo, ile osób, co sprzedajemy najczęściej.\n2. Działy: jakie mamy działy albo obszary i kto nimi kieruje.\n3. Role i odpowiedzialności: dla każdej roli: za co odpowiada, co decyduje\n   sama, co musi z kimś uzgodnić, czego potrzebuje od innych.\n4. Procesy: 3 najważniejsze procesy, krok po kroku (kto, co dostaje,\n   co oddaje dalej, w jakim narzędziu), i gdzie najczęściej się sypie.\n5. Słownik firmy: nasze skróty, nazwy produktów, statusy, żargon.\n6. Wiedza w głowach: co wie tylko jedna osoba i co by się stało,\n   gdyby jutro jej nie było.\n\nPo każdym etapie:\n- podsumuj go w punktach, w formacie gotowym do zapisania jako osobna notatka\n  (jeden temat = jedna notatka, z tytułem i datą),\n- wypisz, czego jeszcze brakuje i o co dopytasz później.\n\nNa koniec ułóż spis wszystkich notatek i zaproponuj, co uzupełniać\nco tydzień, żeby kontekst rósł razem z firmą.\nZacznij od pierwszych 3 pytań o etap 1.",
+   "keys": [
+    "KONTEKST"
+   ],
+   "heads": [
+    {
+     "text": "Jesteś",
+     "at": "prompt"
+    },
+    {
+     "text": "Zasady rozmowy:",
+     "at": "daję"
+    },
+    {
+     "text": "Przejdź ze mną",
+     "at": "przepytać"
+    },
+    {
+     "text": "Po każdym etapie:",
+     "at": "Jak"
+    }
+   ],
+   "reply": "Świetnie, zaczynamy od etapu 1. <b>Pytanie 1:</b> czym zajmuje się Twoja firma i dla kogo? <b>2:</b> ile osób pracuje? <b>3:</b> co sprzedajecie najczęściej?"
+  },
+  {
+   "type": "mockup",
+   "name": "timeline",
+   "at": "Cztery",
+   "until": "Jedna zasada",
+   "kicker": "Co zbuduje prompt",
+   "stops": [
+    {
+     "label": "Działy",
+     "desc": "kto jest w firmie i za co odpowiada",
+     "at": "działy",
+     "chips": [
+      "Sprzedaż",
+      "Produkcja",
+      "Biuro"
+     ]
+    },
+    {
+     "label": "Role",
+     "desc": "i odpowiedzialności",
+     "at": "role",
+     "chips": [
+      "kto decyduje",
+      "kto robi",
+      "*kto tylko wie"
+     ],
+     "chips_at": [
+      "Kto decyduje",
+      "kto robi",
+      "kto tylko"
+     ]
+    },
+    {
+     "label": "Procesy",
+     "desc": "krok po kroku",
+     "at": "procesy",
+     "flow": true,
+     "chips": [
+      "zapytanie",
+      "oferta",
+      "zamówienie",
+      "faktura"
+     ]
+    },
+    {
+     "label": "Dziury",
+     "desc": "gdzie wiedza siedzi w jednej głowie",
+     "at": "dziury",
+     "chips": [
+      "tylko jedna osoba wie",
+      "*co, jeśli jej jutro nie będzie?"
+     ],
+     "chips_at": [
+      "głowie",
+      "dlaczego"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "style": "strike",
+   "at": "Jedna zasada",
+   "until": "+3.2",
+   "label": "Do darmowego czatu",
+   "main": "Dane klientów",
+   "sub": [
+    "ani",
+    "pracowników"
+   ]
+  }
+ ],
+ "cta": {
+  "youtube": "Więcej na kanale YouTube"
+ },
+ "captions_over_topic": true
+}

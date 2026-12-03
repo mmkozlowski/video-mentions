@@ -86,6 +86,28 @@ makieta to funkcja w `projects/recording-library/tools/mockups.py`.
 | `spec` <br><img src="projects/recording-library/final/catalog/mockup-spec.jpg" width="200"> | specyfikacja: problem w liczbach | | `glossary` <br><img src="projects/recording-library/final/catalog/mockup-glossary.jpg" width="200"> | słownik — to samo słowo, dwa znaczenia |
 | `checklist` <br><img src="projects/recording-library/final/catalog/mockup-checklist.jpg" width="200"> | lista wymagań odhaczana po kolei | | `history` <br><img src="projects/recording-library/final/catalog/mockup-history.jpg" width="120"> | historia zmian rekordu |
 
+### Ekrany rolek (✅ 01.12) — treść ze storyboardu
+
+Makiety w `projects/recording-library/tools/mockups_reels.py`: teksty i momenty podajesz w zdarzeniu, więc pasują do
+każdej rolki (pierwsze użycie: rolki `r2711-*`).
+
+| Makieta | Pokazuje | Pola |
+|---|---|---|
+| `task_pile` | lista zadań rośnie coraz szybciej, licznik, „po terminie”, pytanie na koniec | `title`, `tasks`, `total`, `overdue`, `punch`, `punch_at` |
+| `telegram` + `messages` | telefon z Telegramem na cały pion, własna rozmowa z asystentem | `chat`, `messages[{who, text|buttons, at}]` |
+| `ai_chat` | okno czatu AI, pytania i odpowiedzi po kolei | `app`, `messages[{who: me/ai, text, at}]` |
+| `dictation` | krótki wpis z klawiatury → dyktowanie z falą i długim tekstem | `short`, `long`, `switch_at` |
+| `steps` | schodki zapalane na słowach | `steps[{label, desc, at}]` |
+| `om_field` | Open Mercato: nowe pole własne → pole w ofercie, filtr, eksport | `field`, `kind`, `value`, `name_at`… `chips_at` |
+| `pile_grid` | siatka kopii tego samego rekordu z licznikiem | `label`, `count`, `foot` |
+| `master_prompt` (✅ 01.12 wiecz.) | okno ChatGPT z wklejonym długim promptem: przewija się, sekcje podświetlają się na słowach, po wysłaniu dymek + pierwsze pytanie AI | `prompt`, `heads[{text, at}]`, `keys`, `send_at`, `reply` |
+| `timeline` (✅ 01.12 wiecz.) | linia z przystankami, kamera jedzie do kolejnego punktu, gdy go mówię; chipy pod punktem, `flow` = strzałki; węzeł z logo | `kicker`, `stops[{label, desc, at, logo, chips, chips_at, flow}]` |
+| `site_scroll` (✅ 01.12 wiecz.) | strona narzędzia w przeglądarce (zrzut z `packaging/brand/site-screens/`), ramka na haśle, przewijanie | `img`, `icon`, `url`, `zoom`, `highlight`, `highlight_at`, `scroll_to` |
+
+**Okładka z ikonami** (`hook.poster_logos`: nazwy z `brand/logos` albo `{"img": ścieżka}`), **przejścia plansz** w cyklu
+(kurtyna, wjazd z boku, koło, wjazd z dołu, najazd, żaluzja; `enter` w zdarzeniu wymusza), **awatar bota w Telegramie**
+(`avatar_logo`), **dyktowanie w stylu ChatGPT** (`dictation` z `app: "ChatGPT"`).
+
 ## 6. Zakończenie
 
 | Układ | Kiedy | Rolka | Odcinek |

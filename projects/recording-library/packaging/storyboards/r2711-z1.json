@@ -1,0 +1,75 @@
+{
+ "clip": "r2711-z1",
+ "brand": "flowbiz",
+ "formats": [
+  "reels"
+ ],
+ "hook": {
+  "text": "Płacisz dostawcy za każde nowe pole?",
+  "poster": "Płacisz dostawcy za [każde] nowe pole?",
+  "poster_sub": "To nie Ty masz system, tylko system ma Ciebie.",
+  "until": "Potrzebujesz",
+  "poster_logos": [
+   "openmercato"
+  ]
+ },
+ "cover": {
+  "kicker": "Open Mercato · własny system"
+ },
+ "topic": {
+  "kicker": "Nowe pole w systemie",
+  "text": "Dokładasz, *kiedy potrzebujesz",
+  "sub": "bez zgłoszenia do dostawcy"
+ },
+ "events": [
+  {
+   "type": "mockup",
+   "name": "kinetic",
+   "at": "a dostawca",
+   "until": "U mnie",
+   "lines": [
+    "Zgłosić.",
+    "Wycenić.",
+    "*Miesiące."
+   ],
+   "kicker": "Nowe pole u dostawcy"
+  },
+  {
+   "type": "mockup",
+   "name": "om_field",
+   "at": "Po pierwsze",
+   "until": "I uczciwie",
+   "field": "Termin próbki",
+   "kind": "Data",
+   "value": "12.12.2026",
+   "name_at": "Po drugie",
+   "kind_at": "datą",
+   "save_at": "gotowe",
+   "offer_at": "Po trzecie",
+   "chips_at": "filtrować"
+  },
+  {
+   "type": "title",
+   "at": "I uczciwie",
+   "until": "Nie płacisz",
+   "kicker": "Uczciwie",
+   "text": "Pole doda każdy. *Proces to robota techniczna."
+  },
+  {
+   "type": "beat",
+   "style": "slam",
+   "at": "Nie płacisz",
+   "until": 49.4,
+   "label": "Własny system",
+   "lines": [
+    "NIE PŁACISZ",
+    "za każde pole —",
+    "DOKŁADASZ"
+   ]
+  }
+ ],
+ "cta": {
+  "youtube": "Więcej na kanale YouTube"
+ },
+ "captions_over_topic": true
+}

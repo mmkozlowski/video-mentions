@@ -1,0 +1,114 @@
+{
+ "clip": "r2711-1",
+ "brand": "flowbiz",
+ "formats": [
+  "reels"
+ ],
+ "hook": {
+  "text": "Kto do cholery zmienił cenę tego produktu? Nikt nic nie wie, jak zawsze.",
+  "poster": "Kto zmienił [cenę]?",
+  "poster_sub": "Nikt nic nie wie. Jak zawsze.",
+  "until": "Excel",
+  "poster_logos": [
+   "excel",
+   "openmercato"
+  ]
+ },
+ "cover": {
+  "kicker": "Systemy w firmie · logi"
+ },
+ "topic": {
+  "kicker": "Logi w systemie",
+  "text": "Kto, kiedy, *co było przed i po",
+  "sub": "dziennik pokładowy systemu"
+ },
+ "cta": {
+  "youtube": "Więcej na kanale YouTube"
+ },
+ "captions_over_topic": true,
+ "events": [
+  {
+   "type": "mockup",
+   "name": "kinetic",
+   "at": "handlowiec",
+   "until": "Logi to",
+   "lines": [
+    "Handlowiec?",
+    "Szef?",
+    "*Pani z biura?"
+   ],
+   "kicker": "Excel: historia wersji"
+  },
+  {
+   "type": "title",
+   "at": "Logi to",
+   "until": "trzy rzeczy",
+   "kicker": "Logi",
+   "text": "Dziennik pokładowy *systemu",
+   "sub": "zaglądasz, kiedy coś się sypie"
+  },
+  {
+   "type": "mockup",
+   "name": "timeline",
+   "at": "trzy rzeczy",
+   "until": "A do tego",
+   "kicker": "3 rzeczy w logu",
+   "stops": [
+    {
+     "label": "Kto",
+     "desc": "konkretna osoba",
+     "at": "kto",
+     "chips": [
+      "*na pewno nie „admin”"
+     ]
+    },
+    {
+     "label": "Kiedy",
+     "desc": "dzień i godzina",
+     "at": "kiedy",
+     "chips": [
+      "wt 02.12 · 09:14"
+     ]
+    },
+    {
+     "label": "Przed i po",
+     "desc": "co się zmieniło",
+     "at": "przed",
+     "flow": true,
+     "chips": [
+      "120 zł",
+      "98 zł"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "mockup",
+   "name": "history",
+   "at": "A do tego",
+   "until": "A teraz"
+  },
+  {
+   "type": "mockup",
+   "name": "kinetic",
+   "at": "A teraz",
+   "until": "Logi to nie",
+   "lines": [
+    "A teraz dane",
+    "zmienia też *AI?"
+   ]
+  },
+  {
+   "type": "beat",
+   "style": "slam",
+   "at": "Logi to nie",
+   "until": "+4.2",
+   "label": "Logi",
+   "lines": [
+    "LOGI",
+    "to odpowiedź na pytanie",
+    "KTO CO ZROBIŁ"
+   ]
+  }
+ ]
+}
