@@ -35,9 +35,6 @@ SOURCES = {
     "r2711": YT_DIR / "27-11",
     # rolki z odcinka 14 (BOM, nagrania bom3/bom4) — ten sam eksport, skrypt _robocze/odcinek14_rolki.py
     "o14": YT_DIR / "27-11",
-    # rolki z odcinka o pamiątkach (03.12) — cięte z czystego mastera biblioteki ep-rezon (surówka sesji poza dyskiem),
-    # skrypt _robocze/pamiatki_rolki.py
-    "eprezon": YT_DIR / "27-11",
 }
 
 # Kadr źródła: 1280×720, kamera statyczna, twarz w okolicy x≈700–720.
@@ -68,7 +65,6 @@ FACE_CENTER_X = {
     "dubs": 640,
     "r2711": 640,   # master z eksportu ma twarz na środku kadru
     "o14": 640,
-    "eprezon": 640,
 }
 
 
