@@ -26,3 +26,6 @@ Pełny eksport bez strat (03.12, wynik identyczny 61/61 kart):
 
 Nowa seria rolek = prefiks w `SERIES` (`scorecard.py`), inaczej grupa „Reklamy z promptera (8.10)”.
 Powiązane: [[studio-czyta-spis-po-eksporcie]].
+
+**03.12 po scaleniu:** wszystkie gałęzie z rolkami i storyboardy z `cerith` są na main (b8eff51) — pełny eksport
+z samego main + filmy i `build/`/`raw/` (kroki 1–3, 5) daje 61/61 kart; krok 4 tylko dla pracy spoza main.

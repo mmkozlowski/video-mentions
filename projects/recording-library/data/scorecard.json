@@ -541,7 +541,7 @@
    "predictor": null,
    "file": "ad-27-w11__reels-S.mp4",
    "rank": 40,
-   "grade": "A"
+   "grade": "B"
   },
   {
    "id": "ad-28-w1--ai-slupsk",
@@ -622,7 +622,7 @@
    "kind": "rolka",
    "format": "reels",
    "brand": "flowbiz",
-   "duration": 33.9,
+   "duration": 34.2,
    "series": "extra",
    "seriesName": "Reklamy z promptera (8.10)",
    "hook_text": "Programista: 3 miesiące. ChatGPT: 3 dni. Kto kłamie?",
@@ -635,7 +635,7 @@
    "words_3s": 6,
    "syl_s": 5.11,
    "events": 6,
-   "events_per_min": 10.6,
+   "events_per_min": 10.5,
    "parts": {
     "hook": 1.0,
     "delivery": 0.5,
@@ -694,7 +694,7 @@
    "kind": "reklama",
    "format": "ad",
    "brand": "aislupsk",
-   "duration": 32.9,
+   "duration": 30.6,
    "series": "extra",
    "seriesName": "AI Słupsk — warsztaty",
    "hook_text": "Twój pracownik właśnie wkleił umowę klienta do ChatGPT",
@@ -707,7 +707,7 @@
    "words_3s": 9,
    "syl_s": 5.13,
    "events": 6,
-   "events_per_min": 10.9,
+   "events_per_min": 11.8,
    "parts": {
     "hook": 1.0,
     "delivery": 0.75,
@@ -730,7 +730,7 @@
    "kind": "rolka",
    "format": "reels",
    "brand": "aislupsk",
-   "duration": 32.9,
+   "duration": 30.6,
    "series": "extra",
    "seriesName": "AI Słupsk — warsztaty",
    "hook_text": "Twój pracownik właśnie wkleił umowę klienta do ChatGPT",
@@ -743,7 +743,7 @@
    "words_3s": 9,
    "syl_s": 5.13,
    "events": 6,
-   "events_per_min": 10.9,
+   "events_per_min": 11.8,
    "parts": {
     "hook": 1.0,
     "delivery": 0.75,
@@ -791,7 +791,7 @@
    },
    "score": 80,
    "predictor": null,
-   "file": "ch-doram-5-70-94--zajawka__feed-F.mp4",
+   "file": "ch-doram-5-70-94--zajawka__feed-F--with-dubs.mp4",
    "rank": 36,
    "grade": "A"
   },
@@ -1007,7 +1007,7 @@
    },
    "score": 91,
    "predictor": null,
-   "file": "ch-doram-6-kody-od-generowania__reels-F.mp4",
+   "file": "ch-doram-6-kody-od-generowania__reels-F--with-dubs.mp4",
    "rank": 14,
    "grade": "A"
   },
@@ -1054,7 +1054,7 @@
    "kind": "rolka",
    "format": "reels",
    "brand": "flowbiz",
-   "duration": 88.3,
+   "duration": 103.3,
    "series": "ep-marpasz",
    "seriesName": "Marpasz — pasza",
    "hook_text": "100 godzin miesięcznie mniej ręcznej pracy",
@@ -1067,20 +1067,20 @@
    "words_3s": 6,
    "syl_s": 4.65,
    "events": 6,
-   "events_per_min": 4.1,
+   "events_per_min": 3.5,
    "parts": {
     "hook": 1.0,
     "delivery": 0.5,
     "opening": 0.86,
     "length": 0.0,
     "specific": 1.0,
-    "dynamics": 0.51,
+    "dynamics": 0.44,
     "cta": 1.0
    },
-   "score": 78,
+   "score": 77,
    "predictor": null,
    "file": "ch-marpasz-2-100-godzin__reels-F.mp4",
-   "rank": 41,
+   "rank": 42,
    "grade": "B"
   },
   {
@@ -1115,7 +1115,7 @@
    },
    "score": 85,
    "predictor": null,
-   "file": "ch-module-1-kartka__reels-F.mp4",
+   "file": "ch-module-1-kartka__reels-F--with-dubs.mp4",
    "rank": 24,
    "grade": "A"
   },
@@ -1511,7 +1511,7 @@
    },
    "score": 94,
    "predictor": null,
-   "file": "ch-offers-1-oferta-5-minut--zajawka__feed-F.mp4",
+   "file": "ch-offers-1-oferta-5-minut--zajawka__feed-F--with-dubs.mp4",
    "rank": 5,
    "grade": "A"
   },
@@ -1907,8 +1907,8 @@
    },
    "score": 78,
    "predictor": null,
-   "file": "ch-om-8-komu-odradzam__reels-F.mp4",
-   "rank": 42,
+   "file": "ch-om-8-komu-odradzam__reels-F--with-dubs.mp4",
+   "rank": 41,
    "grade": "B"
   },
   {
@@ -1944,7 +1944,7 @@
    "score": 58,
    "predictor": null,
    "file": "ch-om-9-cztery-branze__reels-F.mp4",
-   "rank": 98,
+   "rank": 94,
    "grade": "C"
   },
   {
@@ -1979,7 +1979,7 @@
    },
    "score": 76,
    "predictor": null,
-   "file": "ch-rezon-2-ustka-rowy--hak--zajawka__feed-F.mp4",
+   "file": "ch-rezon-2-ustka-rowy--hak--zajawka__feed-F--with-dubs.mp4",
    "rank": 45,
    "grade": "B"
   },
@@ -2020,6 +2020,78 @@
    "grade": "B"
   },
   {
+   "id": "ch-rezon-r1-ustka-rowy",
+   "clip": "ch-rezon-r1-ustka-rowy",
+   "title": "Tysiące sztuk „Ustka” nie pójdą do Rowów",
+   "kind": "rolka",
+   "format": "reels",
+   "brand": "flowbiz",
+   "duration": 41.9,
+   "series": "ep-rezon",
+   "seriesName": "Rezon — pamiątki",
+   "hook_text": "Dziesiątki tysięcy sztuk. Nie sprzedały się.",
+   "cover_text": "",
+   "cta_text": "",
+   "hook_ed": 3,
+   "delivery_ed": 3,
+   "first_word_s": 0.08,
+   "cover_s": 2.2,
+   "words_3s": 9,
+   "syl_s": 5.59,
+   "events": 7,
+   "events_per_min": 10.0,
+   "parts": {
+    "hook": 0.5,
+    "delivery": 0.5,
+    "opening": 1.0,
+    "length": 1.0,
+    "specific": 0.5,
+    "dynamics": 1.0,
+    "cta": 0.0
+   },
+   "score": 60,
+   "predictor": null,
+   "file": "ch-rezon-r1-ustka-rowy__reels-F.mp4",
+   "rank": 85,
+   "grade": "C"
+  },
+  {
+   "id": "ch-rezon-r2-panel-klienta",
+   "clip": "ch-rezon-r2-panel-klienta",
+   "title": "Klient sam składa zamówienie, handlowiec ma swój panel",
+   "kind": "rolka",
+   "format": "reels",
+   "brand": "flowbiz",
+   "duration": 47.1,
+   "series": "ep-rezon",
+   "seriesName": "Rezon — pamiątki",
+   "hook_text": "Zamówienia od klientów na karteczkach?",
+   "cover_text": "",
+   "cta_text": "",
+   "hook_ed": 3,
+   "delivery_ed": 3,
+   "first_word_s": 0.11,
+   "cover_s": 2.2,
+   "words_3s": 6,
+   "syl_s": 6.07,
+   "events": 8,
+   "events_per_min": 10.2,
+   "parts": {
+    "hook": 0.5,
+    "delivery": 0.5,
+    "opening": 0.86,
+    "length": 1.0,
+    "specific": 0.0,
+    "dynamics": 1.0,
+    "cta": 0.0
+   },
+   "score": 53,
+   "predictor": null,
+   "file": "ch-rezon-r2-panel-klienta__reels-F.mp4",
+   "rank": 104,
+   "grade": "C"
+  },
+  {
    "id": "ch-vacu-1-chatgpt-zapomina--zajawka",
    "clip": "ch-vacu-1-chatgpt-zapomina",
    "title": "ChatGPT przestaje pamiętać Twoje wytyczne",
@@ -2053,7 +2125,7 @@
    "predictor": null,
    "file": "ch-vacu-1-chatgpt-zapomina--zajawka__feed-F.mp4",
    "rank": 39,
-   "grade": "A"
+   "grade": "B"
   },
   {
    "id": "ch-vibe-1-baza-danych",
@@ -2134,7 +2206,7 @@
    "score": 54,
    "predictor": null,
    "file": "ch-vibe-2-magiczne-sesje__reels-F.mp4",
-   "rank": 110,
+   "rank": 102,
    "grade": "C"
   },
   {
@@ -2206,7 +2278,7 @@
    "score": 52,
    "predictor": null,
    "file": "ch-vibe-4-framework__reels-F.mp4",
-   "rank": 113,
+   "rank": 107,
    "grade": "C"
   },
   {
@@ -2242,7 +2314,7 @@
    "score": 59,
    "predictor": null,
    "file": "ch-vibe-5-gliniane-nogi__reels-F.mp4",
-   "rank": 96,
+   "rank": 93,
    "grade": "C"
   },
   {
@@ -2314,7 +2386,7 @@
    "score": 56,
    "predictor": null,
    "file": "ch-vibe-7-nie-dla-kazdego__reels-F.mp4",
-   "rank": 106,
+   "rank": 100,
    "grade": "C"
   },
   {
@@ -2349,7 +2421,7 @@
    },
    "score": 68,
    "predictor": null,
-   "file": "ep-8-wdrozen__youtube-F.mp4",
+   "file": "ep-8-wdrozen__youtube-F--with-inserts.mp4",
    "rank": 59,
    "grade": "B"
   },
@@ -2385,8 +2457,8 @@
    },
    "score": 60,
    "predictor": null,
-   "file": "ep-doram__youtube-F.mp4",
-   "rank": 89,
+   "file": "ep-doram__youtube-F--with-inserts.mp4",
+   "rank": 86,
    "grade": "C"
   },
   {
@@ -2421,7 +2493,7 @@
    },
    "score": 64,
    "predictor": null,
-   "file": "ep-marpasz__youtube-F.mp4",
+   "file": "ep-marpasz__youtube-F--with-inserts.mp4",
    "rank": 64,
    "grade": "B"
   },
@@ -2457,7 +2529,7 @@
    },
    "score": 70,
    "predictor": null,
-   "file": "ep-module__youtube-F.mp4",
+   "file": "ep-module__youtube-F--with-inserts.mp4",
    "rank": 55,
    "grade": "B"
   },
@@ -2493,8 +2565,8 @@
    },
    "score": 57,
    "predictor": null,
-   "file": "ep-open-mercato-offers__youtube-F.mp4",
-   "rank": 105,
+   "file": "ep-open-mercato-offers__youtube-F--with-inserts.mp4",
+   "rank": 99,
    "grade": "C"
   },
   {
@@ -2529,8 +2601,8 @@
    },
    "score": 58,
    "predictor": null,
-   "file": "ep-rezon__youtube-F.mp4",
-   "rank": 99,
+   "file": "ep-rezon__youtube-F--with-inserts.mp4",
+   "rank": 95,
    "grade": "C"
   },
   {
@@ -2565,8 +2637,8 @@
    },
    "score": 58,
    "predictor": null,
-   "file": "ep-vacuactiv__youtube-F.mp4",
-   "rank": 100,
+   "file": "ep-vacuactiv__youtube-F--with-inserts.mp4",
+   "rank": 96,
    "grade": "C"
   },
   {
@@ -2710,7 +2782,7 @@
    "score": 58,
    "predictor": null,
    "file": "ins-a3__youtube-F.mp4",
-   "rank": 101,
+   "rank": 97,
    "grade": "C"
   },
   {
@@ -2746,187 +2818,7 @@
    "score": 60,
    "predictor": null,
    "file": "ins-a4__youtube-F.mp4",
-   "rank": 90,
-   "grade": "C"
-  },
-  {
-   "id": "ins-back-8",
-   "clip": "ins-back-8",
-   "title": "Dogrywka: powrót do ośmiu wdrożeń (47d)",
-   "kind": "odcinek",
-   "format": "youtube",
-   "brand": "flowbiz",
-   "duration": 2.6,
-   "series": "dubs",
-   "seriesName": "Reklamy z promptera (8.10)",
-   "hook_text": "",
-   "cover_text": "",
-   "cta_text": "",
-   "hook_ed": 3,
-   "delivery_ed": 4,
-   "first_word_s": 0.0,
-   "cover_s": 0,
-   "words_3s": 7,
-   "syl_s": 5.08,
-   "events": 1,
-   "events_per_min": 22.7,
-   "parts": {
-    "hook": 0.5,
-    "delivery": 0.75,
-    "opening": 1.0,
-    "length": 0.0,
-    "specific": 0.0,
-    "dynamics": 1.0,
-    "cta": 1.0
-   },
-   "score": 62,
-   "predictor": null,
-   "file": "ins-back-8__youtube-F.mp4",
-   "rank": 69,
-   "grade": "B"
-  },
-  {
-   "id": "ins-back-doram",
-   "clip": "ins-back-doram",
-   "title": "Dogrywka: powrót do zamówień z Excela (47b)",
-   "kind": "odcinek",
-   "format": "youtube",
-   "brand": "flowbiz",
-   "duration": 2.1,
-   "series": "dubs",
-   "seriesName": "Reklamy z promptera (8.10)",
-   "hook_text": "",
-   "cover_text": "",
-   "cta_text": "",
-   "hook_ed": 3,
-   "delivery_ed": 4,
-   "first_word_s": 0.0,
-   "cover_s": 0,
-   "words_3s": 8,
-   "syl_s": 7.43,
-   "events": 1,
-   "events_per_min": 28.3,
-   "parts": {
-    "hook": 0.5,
-    "delivery": 0.75,
-    "opening": 1.0,
-    "length": 0.0,
-    "specific": 0.0,
-    "dynamics": 1.0,
-    "cta": 1.0
-   },
-   "score": 62,
-   "predictor": null,
-   "file": "ins-back-doram__youtube-F.mp4",
-   "rank": 70,
-   "grade": "B"
-  },
-  {
-   "id": "ins-back-offers",
-   "clip": "ins-back-offers",
-   "title": "Dogrywka: powrót do ofert (47a)",
-   "kind": "odcinek",
-   "format": "youtube",
-   "brand": "flowbiz",
-   "duration": 2.4,
-   "series": "dubs",
-   "seriesName": "Reklamy z promptera (8.10)",
-   "hook_text": "",
-   "cover_text": "",
-   "cta_text": "",
-   "hook_ed": 3,
-   "delivery_ed": 4,
-   "first_word_s": 0.16,
-   "cover_s": 0,
-   "words_3s": 5,
-   "syl_s": 5.08,
-   "events": 1,
-   "events_per_min": 25.5,
-   "parts": {
-    "hook": 0.5,
-    "delivery": 0.75,
-    "opening": 0.71,
-    "length": 0.0,
-    "specific": 0.0,
-    "dynamics": 1.0,
-    "cta": 1.0
-   },
-   "score": 58,
-   "predictor": null,
-   "file": "ins-back-offers__youtube-F.mp4",
-   "rank": 102,
-   "grade": "C"
-  },
-  {
-   "id": "ins-back-rezon",
-   "clip": "ins-back-rezon",
-   "title": "Dogrywka: powrót do pamiątek (47c)",
-   "kind": "odcinek",
-   "format": "youtube",
-   "brand": "flowbiz",
-   "duration": 3.1,
-   "series": "dubs",
-   "seriesName": "Reklamy z promptera (8.10)",
-   "hook_text": "",
-   "cover_text": "",
-   "cta_text": "",
-   "hook_ed": 3,
-   "delivery_ed": 4,
-   "first_word_s": 0.0,
-   "cover_s": 0,
-   "words_3s": 5,
-   "syl_s": 4.67,
-   "events": 1,
-   "events_per_min": 19.4,
-   "parts": {
-    "hook": 0.5,
-    "delivery": 0.75,
-    "opening": 0.71,
-    "length": 0.0,
-    "specific": 0.0,
-    "dynamics": 1.0,
-    "cta": 1.0
-   },
-   "score": 58,
-   "predictor": null,
-   "file": "ins-back-rezon__youtube-F.mp4",
-   "rank": 103,
-   "grade": "C"
-  },
-  {
-   "id": "ins-back",
-   "clip": "ins-back",
-   "title": "Dogrywka: powrót do tematu (47e)",
-   "kind": "odcinek",
-   "format": "youtube",
-   "brand": "flowbiz",
-   "duration": 1.8,
-   "series": "dubs",
-   "seriesName": "Reklamy z promptera (8.10)",
-   "hook_text": "",
-   "cover_text": "",
-   "cta_text": "",
-   "hook_ed": 3,
-   "delivery_ed": 4,
-   "first_word_s": 0.0,
-   "cover_s": 0,
-   "words_3s": 4,
-   "syl_s": 7.14,
-   "events": 1,
-   "events_per_min": 34.3,
-   "parts": {
-    "hook": 0.5,
-    "delivery": 0.75,
-    "opening": 0.57,
-    "length": 0.0,
-    "specific": 0.0,
-    "dynamics": 1.0,
-    "cta": 1.0
-   },
-   "score": 56,
-   "predictor": null,
-   "file": "ins-back__youtube-F.mp4",
-   "rank": 107,
+   "rank": 87,
    "grade": "C"
   },
   {
@@ -2962,7 +2854,7 @@
    "score": 62,
    "predictor": null,
    "file": "ins-bye__youtube-F.mp4",
-   "rank": 71,
+   "rank": 69,
    "grade": "B"
   },
   {
@@ -2998,7 +2890,7 @@
    "score": 62,
    "predictor": null,
    "file": "ins-case-10__youtube-F.mp4",
-   "rank": 72,
+   "rank": 70,
    "grade": "B"
   },
   {
@@ -3034,7 +2926,7 @@
    "score": 58,
    "predictor": null,
    "file": "ins-case-11__youtube-F.mp4",
-   "rank": 104,
+   "rank": 98,
    "grade": "C"
   },
   {
@@ -3070,7 +2962,7 @@
    "score": 60,
    "predictor": null,
    "file": "ins-case-12__youtube-F.mp4",
-   "rank": 91,
+   "rank": 88,
    "grade": "C"
   },
   {
@@ -3106,7 +2998,7 @@
    "score": 56,
    "predictor": null,
    "file": "ins-case-6__youtube-F.mp4",
-   "rank": 108,
+   "rank": 101,
    "grade": "C"
   },
   {
@@ -3142,7 +3034,7 @@
    "score": 60,
    "predictor": null,
    "file": "ins-case-7__youtube-F.mp4",
-   "rank": 92,
+   "rank": 89,
    "grade": "C"
   },
   {
@@ -3178,7 +3070,7 @@
    "score": 62,
    "predictor": null,
    "file": "ins-case-8__youtube-F.mp4",
-   "rank": 73,
+   "rank": 71,
    "grade": "B"
   },
   {
@@ -3214,7 +3106,7 @@
    "score": 62,
    "predictor": null,
    "file": "ins-case-9__youtube-F.mp4",
-   "rank": 74,
+   "rank": 72,
    "grade": "B"
   },
   {
@@ -3250,7 +3142,7 @@
    "score": 62,
    "predictor": null,
    "file": "ins-contact__youtube-F.mp4",
-   "rank": 75,
+   "rank": 73,
    "grade": "B"
   },
   {
@@ -3286,7 +3178,7 @@
    "score": 60,
    "predictor": null,
    "file": "ins-g27__feed-F.mp4",
-   "rank": 93,
+   "rank": 90,
    "grade": "C"
   },
   {
@@ -3322,7 +3214,7 @@
    "score": 45,
    "predictor": null,
    "file": "ins-g27__reels-F.mp4",
-   "rank": 118,
+   "rank": 113,
    "grade": "C"
   },
   {
@@ -3358,7 +3250,7 @@
    "score": 62,
    "predictor": null,
    "file": "ins-g28__feed-F.mp4",
-   "rank": 76,
+   "rank": 74,
    "grade": "B"
   },
   {
@@ -3394,7 +3286,7 @@
    "score": 48,
    "predictor": null,
    "file": "ins-g28__reels-F.mp4",
-   "rank": 114,
+   "rank": 109,
    "grade": "C"
   },
   {
@@ -3430,7 +3322,7 @@
    "score": 62,
    "predictor": null,
    "file": "ins-g29--doram__feed-F.mp4",
-   "rank": 77,
+   "rank": 75,
    "grade": "B"
   },
   {
@@ -3466,7 +3358,7 @@
    "score": 62,
    "predictor": null,
    "file": "ins-g29__feed-F.mp4",
-   "rank": 78,
+   "rank": 76,
    "grade": "B"
   },
   {
@@ -3502,8 +3394,8 @@
    "score": 62,
    "predictor": null,
    "file": "ins-g30__feed-F.mp4",
-   "rank": 79,
-   "grade": "B"
+   "rank": 77,
+   "grade": "C"
   },
   {
    "id": "ins-g30",
@@ -3538,7 +3430,7 @@
    "score": 48,
    "predictor": null,
    "file": "ins-g30__reels-F.mp4",
-   "rank": 115,
+   "rank": 110,
    "grade": "C"
   },
   {
@@ -3574,8 +3466,8 @@
    "score": 62,
    "predictor": null,
    "file": "ins-g30__youtube-F.mp4",
-   "rank": 80,
-   "grade": "B"
+   "rank": 78,
+   "grade": "C"
   },
   {
    "id": "ins-h31",
@@ -3610,7 +3502,7 @@
    "score": 35,
    "predictor": null,
    "file": "ins-h31__reels-F.mp4",
-   "rank": 119,
+   "rank": 114,
    "grade": "C"
   },
   {
@@ -3646,7 +3538,7 @@
    "score": 60,
    "predictor": null,
    "file": "ins-h32__feed-F.mp4",
-   "rank": 94,
+   "rank": 91,
    "grade": "C"
   },
   {
@@ -3682,7 +3574,7 @@
    "score": 48,
    "predictor": null,
    "file": "ins-h33__reels-F.mp4",
-   "rank": 116,
+   "rank": 111,
    "grade": "C"
   },
   {
@@ -3718,7 +3610,7 @@
    "score": 48,
    "predictor": null,
    "file": "ins-h35__reels-F.mp4",
-   "rank": 117,
+   "rank": 112,
    "grade": "C"
   },
   {
@@ -3754,115 +3646,7 @@
    "score": 60,
    "predictor": null,
    "file": "ins-hello-offers__youtube-F.mp4",
-   "rank": 95,
-   "grade": "C"
-  },
-  {
-   "id": "ins-intro-b",
-   "clip": "ins-intro-b",
-   "title": "Przerywnik: przedstawienie wariant B (44i + 46b + 47)",
-   "kind": "odcinek",
-   "format": "youtube",
-   "brand": "flowbiz",
-   "duration": 23.0,
-   "series": "dubs",
-   "seriesName": "Reklamy z promptera (8.10)",
-   "hook_text": "",
-   "cover_text": "",
-   "cta_text": "",
-   "hook_ed": 3,
-   "delivery_ed": 4,
-   "first_word_s": 0.01,
-   "cover_s": 0,
-   "words_3s": 8,
-   "syl_s": 5.0,
-   "events": 2,
-   "events_per_min": 5.2,
-   "parts": {
-    "hook": 0.5,
-    "delivery": 0.75,
-    "opening": 1.0,
-    "length": 0.0,
-    "specific": 0.0,
-    "dynamics": 0.65,
-    "cta": 1.0
-   },
-   "score": 59,
-   "predictor": null,
-   "file": "ins-intro-b__youtube-F.mp4",
-   "rank": 97,
-   "grade": "C"
-  },
-  {
-   "id": "ins-intro-krotkie",
-   "clip": "ins-intro-krotkie",
-   "title": "Przerywnik: przedstawienie krótkie (44h + 46b)",
-   "kind": "odcinek",
-   "format": "youtube",
-   "brand": "flowbiz",
-   "duration": 19.2,
-   "series": "dubs",
-   "seriesName": "Reklamy z promptera (8.10)",
-   "hook_text": "",
-   "cover_text": "",
-   "cta_text": "",
-   "hook_ed": 3,
-   "delivery_ed": 4,
-   "first_word_s": 0.39,
-   "cover_s": 0,
-   "words_3s": 5,
-   "syl_s": 4.38,
-   "events": 2,
-   "events_per_min": 6.2,
-   "parts": {
-    "hook": 0.5,
-    "delivery": 0.75,
-    "opening": 0.71,
-    "length": 0.0,
-    "specific": 0.0,
-    "dynamics": 0.78,
-    "cta": 1.0
-   },
-   "score": 56,
-   "predictor": null,
-   "file": "ins-intro-krotkie__youtube-F.mp4",
-   "rank": 109,
-   "grade": "C"
-  },
-  {
-   "id": "ins-intro-pelne",
-   "clip": "ins-intro-pelne",
-   "title": "Przerywnik: przedstawienie pełne (44h + 45 + 46b + 47)",
-   "kind": "odcinek",
-   "format": "youtube",
-   "brand": "flowbiz",
-   "duration": 34.2,
-   "series": "dubs",
-   "seriesName": "Reklamy z promptera (8.10)",
-   "hook_text": "",
-   "cover_text": "",
-   "cta_text": "",
-   "hook_ed": 3,
-   "delivery_ed": 4,
-   "first_word_s": 0.39,
-   "cover_s": 0,
-   "words_3s": 5,
-   "syl_s": 4.82,
-   "events": 2,
-   "events_per_min": 3.5,
-   "parts": {
-    "hook": 0.5,
-    "delivery": 0.75,
-    "opening": 0.71,
-    "length": 0.0,
-    "specific": 0.0,
-    "dynamics": 0.44,
-    "cta": 1.0
-   },
-   "score": 53,
-   "predictor": null,
-   "file": "ins-intro-pelne__youtube-F.mp4",
-   "rank": 111,
+   "rank": 92,
    "grade": "C"
   },
   {
@@ -3898,7 +3682,7 @@
    "score": 53,
    "predictor": null,
    "file": "ins-intro__youtube-F.mp4",
-   "rank": 112,
+   "rank": 105,
    "grade": "C"
   },
   {
@@ -3934,7 +3718,7 @@
    "score": 62,
    "predictor": null,
    "file": "ins-lead-doram__youtube-F.mp4",
-   "rank": 81,
+   "rank": 79,
    "grade": "C"
   },
   {
@@ -3970,7 +3754,7 @@
    "score": 62,
    "predictor": null,
    "file": "ins-lead-rezon__youtube-F.mp4",
-   "rank": 82,
+   "rank": 80,
    "grade": "C"
   },
   {
@@ -4006,7 +3790,7 @@
    "score": 62,
    "predictor": null,
    "file": "ins-mid-long__youtube-F.mp4",
-   "rank": 83,
+   "rank": 81,
    "grade": "C"
   },
   {
@@ -4042,7 +3826,7 @@
    "score": 62,
    "predictor": null,
    "file": "ins-mid__youtube-F.mp4",
-   "rank": 84,
+   "rank": 82,
    "grade": "C"
   },
   {
@@ -4078,79 +3862,7 @@
    "score": 62,
    "predictor": null,
    "file": "ins-outro__youtube-F.mp4",
-   "rank": 85,
-   "grade": "C"
-  },
-  {
-   "id": "ins-tr-ciekawa",
-   "clip": "ins-tr-ciekawa",
-   "title": "Dogrywka: I tu zaczyna się najciekawsza część (17)",
-   "kind": "odcinek",
-   "format": "youtube",
-   "brand": "flowbiz",
-   "duration": 1.9,
-   "series": "dubs",
-   "seriesName": "Reklamy z promptera (8.10)",
-   "hook_text": "",
-   "cover_text": "",
-   "cta_text": "",
-   "hook_ed": 3,
-   "delivery_ed": 4,
-   "first_word_s": 0.0,
-   "cover_s": 0,
-   "words_3s": 7,
-   "syl_s": 6.49,
-   "events": 1,
-   "events_per_min": 32.4,
-   "parts": {
-    "hook": 0.5,
-    "delivery": 0.75,
-    "opening": 1.0,
-    "length": 0.0,
-    "specific": 0.0,
-    "dynamics": 1.0,
-    "cta": 1.0
-   },
-   "score": 62,
-   "predictor": null,
-   "file": "ins-tr-ciekawa__youtube-F.mp4",
-   "rank": 86,
-   "grade": "C"
-  },
-  {
-   "id": "ins-tr-haczyk",
-   "clip": "ins-tr-haczyk",
-   "title": "Dogrywka: Brzmi prosto? No to zobacz, gdzie był haczyk (18)",
-   "kind": "odcinek",
-   "format": "youtube",
-   "brand": "flowbiz",
-   "duration": 3.4,
-   "series": "dubs",
-   "seriesName": "Reklamy z promptera (8.10)",
-   "hook_text": "",
-   "cover_text": "",
-   "cta_text": "",
-   "hook_ed": 3,
-   "delivery_ed": 4,
-   "first_word_s": 0.0,
-   "cover_s": 0,
-   "words_3s": 8,
-   "syl_s": 4.04,
-   "events": 1,
-   "events_per_min": 17.6,
-   "parts": {
-    "hook": 0.5,
-    "delivery": 0.75,
-    "opening": 1.0,
-    "length": 0.0,
-    "specific": 0.0,
-    "dynamics": 1.0,
-    "cta": 1.0
-   },
-   "score": 62,
-   "predictor": null,
-   "file": "ins-tr-haczyk__youtube-F.mp4",
-   "rank": 87,
+   "rank": 83,
    "grade": "C"
   },
   {
@@ -4186,7 +3898,115 @@
    "score": 62,
    "predictor": null,
    "file": "ins-yt-sub__youtube-F.mp4",
-   "rank": 88,
+   "rank": 84,
+   "grade": "C"
+  },
+  {
+   "id": "o14-b1",
+   "clip": "o14-b1",
+   "title": "Tkanina nie wchodzi do BOM-u: 200 poduszek za niecałe 8 czy 5 tys.",
+   "kind": "rolka",
+   "format": "reels",
+   "brand": "flowbiz",
+   "duration": 45.1,
+   "series": "o14",
+   "seriesName": "Produkcja mebli — BOM (odc. 14)",
+   "hook_text": "Tkanina nie wchodzi do BOM-u.",
+   "cover_text": "",
+   "cta_text": "",
+   "hook_ed": 3,
+   "delivery_ed": 3,
+   "first_word_s": 0.0,
+   "cover_s": 2.2,
+   "words_3s": 8,
+   "syl_s": 5.71,
+   "events": 5,
+   "events_per_min": 6.6,
+   "parts": {
+    "hook": 0.5,
+    "delivery": 0.5,
+    "opening": 1.0,
+    "length": 1.0,
+    "specific": 0.0,
+    "dynamics": 0.83,
+    "cta": 0.0
+   },
+   "score": 53,
+   "predictor": null,
+   "file": "o14-b1__reels-F.mp4",
+   "rank": 106,
+   "grade": "C"
+  },
+  {
+   "id": "o14-b2",
+   "clip": "o14-b2",
+   "title": "Excel po niemiecku: 16 na 16 pozycji dopasowanych",
+   "kind": "rolka",
+   "format": "reels",
+   "brand": "flowbiz",
+   "duration": 50.2,
+   "series": "o14",
+   "seriesName": "Produkcja mebli — BOM (odc. 14)",
+   "hook_text": "Klient przysyła Excela z zamówieniem po niemiecku.",
+   "cover_text": "",
+   "cta_text": "",
+   "hook_ed": 3,
+   "delivery_ed": 3,
+   "first_word_s": 0.0,
+   "cover_s": 2.2,
+   "words_3s": 8,
+   "syl_s": 5.58,
+   "events": 6,
+   "events_per_min": 7.2,
+   "parts": {
+    "hook": 0.5,
+    "delivery": 0.5,
+    "opening": 1.0,
+    "length": 0.99,
+    "specific": 0.0,
+    "dynamics": 0.9,
+    "cta": 0.0
+   },
+   "score": 54,
+   "predictor": null,
+   "file": "o14-b2__reels-F.mp4",
+   "rank": 103,
+   "grade": "C"
+  },
+  {
+   "id": "o14-b3",
+   "clip": "o14-b3",
+   "title": "Ile pól na start? Specyfikacja zamiast migracji po roku",
+   "kind": "rolka",
+   "format": "reels",
+   "brand": "flowbiz",
+   "duration": 55.0,
+   "series": "o14",
+   "seriesName": "Produkcja mebli — BOM (odc. 14)",
+   "hook_text": "Ile pól na start?",
+   "cover_text": "",
+   "cta_text": "",
+   "hook_ed": 3,
+   "delivery_ed": 3,
+   "first_word_s": 0.11,
+   "cover_s": 2.2,
+   "words_3s": 8,
+   "syl_s": 6.37,
+   "events": 6,
+   "events_per_min": 6.5,
+   "parts": {
+    "hook": 0.5,
+    "delivery": 0.5,
+    "opening": 1.0,
+    "length": 0.8,
+    "specific": 0.0,
+    "dynamics": 0.82,
+    "cta": 0.0
+   },
+   "score": 51,
+   "predictor": null,
+   "file": "o14-b3__reels-F.mp4",
+   "rank": 108,
    "grade": "C"
   },
   {
@@ -4221,7 +4041,7 @@
    },
    "score": 69,
    "predictor": null,
-   "file": "zaj-8-wdrozen__feed-F.mp4",
+   "file": "zaj-8-wdrozen__feed-F--with-dubs.mp4",
    "rank": 57,
    "grade": "B"
   },
