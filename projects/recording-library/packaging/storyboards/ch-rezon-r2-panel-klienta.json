@@ -1,0 +1,117 @@
+{
+ "clip": "ch-rezon-r2-panel-klienta",
+ "brand": "flowbiz",
+ "formats": [
+  "reels"
+ ],
+ "captions_over_topic": true,
+ "endcard": {
+  "reels": 4.5
+ },
+ "endcard_youtube": {
+  "title": "Zobacz cały odcinek na *YouTube",
+  "sub": "Producent pamiątek znad morza · system B2B w Open Mercato"
+ },
+ "hook": {
+  "text": "Zamówienia od klientów na karteczkach?",
+  "poster": "Zamówienia [na karteczkach]?",
+  "poster_sub": "Klient sam składa zamówienie w panelu B2B. Handlowiec ma swój panel.",
+  "until": "karteczkach",
+  "poster_logos": [
+   "openmercato"
+  ]
+ },
+ "cover": {
+  "kicker": "Case study · pamiątki znad morza"
+ },
+ "topic": {
+  "kicker": "Panel klienta B2B",
+  "text": "Klient zamawia *sam",
+  "sub": "a handlowiec widzi swoich klientów"
+ },
+ "cta": {
+  "youtube": "Cały odcinek na kanale YouTube"
+ },
+ "yt_bar": {
+  "at": "oczywiście"
+ },
+ "events": [
+  {
+   "type": "broll",
+   "at": "karteczkach",
+   "until": "często",
+   "src": "assets/broll/hf/video/h18-karteczki-zamowienia.mp4",
+   "full": true
+  },
+  {
+   "type": "list",
+   "at": "często",
+   "until": "Dzięki",
+   "kicker": "Karteczki powodowały",
+   "items": [
+    {
+     "text": "Błędy",
+     "at": "błędy"
+    },
+    {
+     "text": "Nadprodukcje",
+     "at": "nadprodukcje"
+    }
+   ]
+  },
+  {
+   "type": "mockup",
+   "name": "site_scroll",
+   "at": "Open",
+   "until": "loguje",
+   "kicker": "Open Mercato · panel B2B",
+   "img": "site-screens/openmercato/home.png",
+   "icon": "site-screens/openmercato/openmercato-mark.svg",
+   "url": "openmercato.com",
+   "zoom": 1.0,
+   "highlight": [
+    1075,
+    175,
+    195,
+    150
+   ],
+   "highlight_at": "Mercato",
+   "scroll_to": 0
+  },
+  {
+   "type": "mockup",
+   "name": "b2b",
+   "at": "loguje",
+   "until": "Dzięki",
+   "v_zoom": 1.75
+  },
+  {
+   "type": "mockup",
+   "name": "kinetic",
+   "at": "powiadomienie",
+   "until": "Jeśli",
+   "lines": [
+    "Biuro: wpadło",
+    "*nowe zamówienie"
+   ]
+  },
+  {
+   "type": "mockup",
+   "name": "b2b",
+   "mode": "rep",
+   "at": "handlowiec",
+   "until": "a klient",
+   "v_zoom": 1.75
+  },
+  {
+   "type": "mockup",
+   "name": "kinetic",
+   "at": "a klient",
+   "until": "+3.2",
+   "lines": [
+    "Klient widzi",
+    "tylko *swoje zamówienia"
+   ]
+  }
+ ]
+}

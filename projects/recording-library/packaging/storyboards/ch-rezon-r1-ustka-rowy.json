@@ -1,0 +1,111 @@
+{
+ "clip": "ch-rezon-r1-ustka-rowy",
+ "brand": "flowbiz",
+ "formats": [
+  "reels"
+ ],
+ "captions_over_topic": true,
+ "endcard": {
+  "reels": 4.5
+ },
+ "endcard_youtube": {
+  "title": "Zobacz cały odcinek na *YouTube",
+  "sub": "Producent pamiątek znad morza · system B2B w Open Mercato"
+ },
+ "hook": {
+  "text": "Dziesiątki tysięcy sztuk. Nie sprzedały się.",
+  "poster": "Dziesiątki tysięcy sztuk. [Nie sprzedały się.]",
+  "poster_sub": "Każda miejscowość ma swój napis. Wzoru „Ustka” nie dasz do Rowów ani do Łeby.",
+  "until": "produkujemy",
+  "poster_logos": [
+   "openmercato"
+  ]
+ },
+ "cover": {
+  "kicker": "Case study · pamiątki znad morza"
+ },
+ "topic": {
+  "kicker": "Pamiątki znad morza",
+  "text": "Produkcja *na zamówienie",
+  "sub": "zamiast towaru na zapas"
+ },
+ "cta": {
+  "youtube": "Cały odcinek na kanale YouTube"
+ },
+ "yt_bar": {
+  "at": "Handlowiec"
+ },
+ "events": [
+  {
+   "type": "broll",
+   "at": "produkujemy",
+   "until": "okazuje",
+   "src": "assets/broll/hf/video/h09-nadprodukcja-ustka.mp4",
+   "full": true
+  },
+  {
+   "type": "beat",
+   "style": "strike",
+   "at": "okazuje",
+   "until": "Każda",
+   "label": "Produkcja na zapas",
+   "main": "TYSIĄCE SZTUK",
+   "sub": [
+    "Wyprodukowane.",
+    "Niesprzedane."
+   ]
+  },
+  {
+   "type": "mockup",
+   "name": "kinetic",
+   "at": "Każda",
+   "until": "To",
+   "lines": [
+    "Każda miejscowość",
+    "ma *swój napis"
+   ]
+  },
+  {
+   "type": "mockup",
+   "name": "coast",
+   "at": "przypuśćmy",
+   "until": "Dzięki",
+   "kicker": "Wzór z nazwą miejscowości",
+   "note_html": "Półprodukty „Ustka” — <b>nie zrobisz z nich towaru do Rowów ani do Łeby</b>"
+  },
+  {
+   "type": "broll",
+   "at": "Handlowiec",
+   "until": "kiedy",
+   "src": "assets/broll/hf/video/h10-sklep-pamiatki-tablet.mp4",
+   "full": true
+  },
+  {
+   "type": "mockup",
+   "name": "steps",
+   "at": "kiedy",
+   "until": "dostawy",
+   "steps": [
+    {
+     "label": "Tablet",
+     "desc": "handlowiec pokazuje wzory"
+    },
+    {
+     "label": "Decyzja",
+     "desc": "klient wybiera",
+     "at": "zdecyduje"
+    },
+    {
+     "label": "Produkcja",
+     "desc": "na zamówienie",
+     "at": "zamówienie"
+    },
+    {
+     "label": "Dostawa",
+     "desc": "szybciej",
+     "at": "przyspieszyć"
+    }
+   ]
+  }
+ ]
+}

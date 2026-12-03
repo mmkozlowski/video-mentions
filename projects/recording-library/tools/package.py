@@ -1048,6 +1048,14 @@ class Composition:
                     f'<div class="end-sub">{esc(lines.get("sub", "Słupsk · Pomorze · Zachodniopomorskie"))}</div>'
                     f'<div class="end-btn">{esc(lines.get("button", self.brand["web"]))}</div>'
                     + (f'<div class="end-phone">tel. {esc(self.brand["phone"])}</div>' if SHOW_PHONE else ""))
+        elif self.fmt == "reels" and self.board.get("endcard_youtube"):
+            # 03.12 (MK, FB: najlepiej klikają się rolki z planszą „Zobacz cały odcinek na YouTube”) — rolka z odcinka
+            # kończy się zaproszeniem do pełnego odcinka, wzór planszy zajawki 4:5 (logo YouTube + opis + kanał)
+            yt = self.board["endcard_youtube"] if isinstance(self.board["endcard_youtube"], dict) else {}
+            body = (f'<div class="end-yt end-yt-big">{logo("youtube", 132, "#FF0000")}</div>'
+                    + self.end_title(yt.get("title", "Zobacz cały odcinek *na YouTube"))
+                    + (f'<div class="end-sub end-ep">{esc(yt["sub"])}</div>' if yt.get("sub") else "")
+                    + f'<div class="end-sub">kanał Mateusz Kozłowski · oszczędzaj w firmie z AI</div>')
         else:
             lines = cta.get("reels", {})
             if not lines or "komentarz" in (lines.get("title", "") + lines.get("kicker", "")).lower():
@@ -1079,7 +1087,17 @@ class Composition:
             self.js.append(f'tl.fromTo("#{cid} .end-btn",{{scale:1}},{{scale:1.05,duration:0.5,yoyo:true,repeat:3,ease:"sine.inOut"}},{self.q(start + 0.9)});')
 
     def yt_badge(self):
-        """Zajawka: znaczek „Cały odcinek na YouTube” od końca hooka do planszy końcowej."""
+        """Zajawka: znaczek „Cały odcinek na YouTube” od końca hooka do planszy końcowej.
+        Rolka z `yt_bar` (03.12): pasek „Zobacz cały odcinek na YouTube” od słowa `at` do planszy końcowej,
+        nad dolną strefą zakazaną i ponad ekranami pełnoekranowymi."""
+        bar = self.board.get("yt_bar") if self.fmt == "reels" else None
+        if bar:
+            start = self.q(self.clock.at(bar["at"], floor=0))
+            cid = self.uid("ytbar")
+            self.html.append(f'<div class="yt-bar clip" id="{cid}" data-start="{start}" data-duration="{self.q(self.clip_len - start)}" data-track-index="8">'
+                             f'{logo("youtube", 46, "#FF0000")}<span>{esc(bar.get("text", "Zobacz cały odcinek na YouTube"))}</span></div>')
+            self.js.append(f'tl.fromTo("#{cid}",{{opacity:0,y:30}},{{opacity:1,y:0,duration:0.45,ease:"power3.out"}},{start});')
+            return
         if self.fmt != "feed":
             return
         start = self.q(max(self.hook_end or 0, 1.0) + 0.3)
@@ -1285,6 +1303,8 @@ html,body{{width:100%;height:100%;overflow:hidden;background:{bg};color:{text};f
 .yt-badge{{position:absolute;left:32px;top:32px;display:flex;align-items:center;gap:12px;padding:10px 18px 10px 14px;border-radius:40px;background:rgba(0,0,0,.72);color:#fff;font-size:26px;font-weight:700;z-index:6}}
 .end-yt{{display:flex;align-items:center;gap:22px;font-size:40px;font-weight:800;color:{text}}}
 .end-checks{{display:flex;flex-wrap:wrap;gap:10px 30px;font-size:36px;font-weight:700}} .end-checks b{{color:{accent};margin-right:10px}}
+.yt-bar{{position:absolute;left:50%;top:1556px;transform:translateX(-50%);display:flex;align-items:center;gap:16px;padding:14px 30px 14px 22px;border-radius:48px;background:rgba(0,0,0,.82);border:2px solid rgba(255,255,255,.18);color:#fff;font-size:36px;font-weight:800;white-space:nowrap;z-index:8}}
+.end-yt-big{{margin-bottom:-10px}} .end-ep{{font-size:38px;font-weight:700}}
 .end-yt-small{{font-size:30px;gap:16px;margin-top:22px;font-weight:700;opacity:.92}}
 .flash{{position:absolute;inset:0;background:#fff;opacity:0;z-index:10;pointer-events:none}}
 .broll-full{{position:absolute;inset:0;z-index:7;background:#000}} .broll-full video{{width:100%;height:100%;object-fit:cover}}

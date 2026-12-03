@@ -192,7 +192,16 @@ def flash(title, text):
 
 
 def slate(comp, ev, start, end, inner):
-    return own_slate(comp, start, end, "omx", OM_CSS, inner, pip=ev.get("pip", True))
+    sid = own_slate(comp, start, end, "omx", OM_CSS, inner, pip=ev.get("pip", True))
+    # 03.12 (rolki pamiątek): okno 1200×600 w pionie jest nieczytelne — `v_zoom` przybliża je i przesuwa kamerę
+    # od lewej do prawej przez cały czas planszy (opt-in, inne storyboardy bez zmian)
+    z = ev.get("v_zoom") if getattr(comp, "vertical", False) else None
+    if z:
+        pan = round(max(0.0, (1200 * z - 1000) / 2), 1)
+        comp.js.append(f'tl.set("#{sid} .omx-win",{{scale:{z},x:{pan}}},{comp.q(start)});')
+        comp.js.append(f'tl.to("#{sid} .omx-win",{{x:{-pan},duration:{comp.q(max(1.0, end - start - 0.6))},ease:"sine.inOut"}},{comp.q(start + 0.3)});')
+        comp.js.append(f'tl.set("#{sid} .series-tag",{{opacity:0}},{comp.q(start)});')
+    return sid
 
 
 def press(comp, selector, at):
