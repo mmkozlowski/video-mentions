@@ -23,6 +23,7 @@ from pathlib import Path
 
 from assemble_short import PLAN as SHORTS_WITH_DUBS
 from sources import DATA, PROJECT
+from studio_merge import merge_cards
 
 REPO = PROJECT.parent.parent
 FINAL = PROJECT / "final"
@@ -169,8 +170,13 @@ def main():
     index["generatedAt"] = now
     write_json(INDEX, index)
     print(f"{len(videos)} filmów w {len(groups)} seriach ({published} nowych wersji) → {INDEX} [{origin['branch']} {origin['commit']}]")
-    main_v2(rows, history, ledger, origin, removed)
+    merged = main_v2(rows, history, ledger, origin, removed)
     write_json(ledger_file, ledger)
+    # Studio czyta spis v2 — liczba filmów i serie w indeksie mają się zgadzać z nim, nie z wierszami tego worktree
+    project.update(groups=list(dict.fromkeys(c["group"] for c in merged)), videos=len(merged),
+                   formats=[k for k in KIND_ORDER if any(c["kind"] == k for c in merged)])
+    index["projects"] = [p for p in index["projects"] if p["id"] != project["id"]] + [project]
+    write_json(INDEX, index)
     import export_lines
     export_lines.main()
 
@@ -289,11 +295,16 @@ def main_v2(rows, history, ledger, origin, removed):
     for card in cards.values():   # wariant główny: bazowy, a jeśli go nie ma — pierwszy
         base = next((v for v in card["variants"] if v["id"] == card["id"]), card["variants"][0])
         card["primary"] = {"variant": base["id"], "format": base["formats"][0]["format"] if base["formats"] else None}
+    # 05.12 (wiersz 34): scalanie z poprzednim spisem — worktree zna tylko swoje klipy, a spis jest wspólny
+    previous = json.load(open(MANIFEST_V2)).get("cards", []) if MANIFEST_V2.exists() else []
+    fresh = len(cards)
+    cards = {c["id"]: c for c in merge_cards(previous, list(cards.values()), lambda rel: (OUT / rel).is_file(), rejected)}
     now = datetime.datetime.now().isoformat(timespec="seconds")
     write_json(MANIFEST_V2, {"version": 2, "project": PROJECT.name, "name": "Rolki i odcinki YouTube", "generatedAt": now,
                              "root": "..", "source": origin, "cards": list(cards.values())})
-    print(f"v2: {len(cards)} kart, {sum(len(c['variants']) for c in cards.values())} wariantów, "
+    print(f"v2: {len(cards)} kart ({fresh} z tego eksportu, {len(previous)} w poprzednim spisie), {sum(len(c['variants']) for c in cards.values())} wariantów, "
           f"{len(jobs)} plików, {built} nowych podglądów, pominięte odrzucone: {len(rejected)}")
+    return list(cards.values())
 
 
 if __name__ == "__main__":
