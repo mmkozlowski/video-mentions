@@ -153,6 +153,10 @@ Wszystkie układy z klatkami i podpowiedzią, kiedy którego użyć: [`KATALOG-U
   - **Telegram: realne przykłady z życia, pełne wiadomości** — głosówka z treścią, odpowiedź z klientem, terminem,
     przypomnieniem, przyciskami; nie dwusłowne dymki. Awatar bota = logo Hermesa. Nazw prawdziwych klientów nie
     pokazujemy — branża zamiast nazwy („klient od mebli tapicerowanych”).
+    Od 05.12 (MK o J3: „podobne do tego, co mam na co dzień, z zamazanymi nazwami klientów i nazwiskami, też co ze
+    sprzedażą”): układ jak prawdziwy brief z `/daily-start` (PLAN DNIA, 3 priorytety z „done:”, STOP, BLOKADA,
+    DECYZJA) plus blok 💰 Sprzedaż (oferty, demo, follow-upy, leady) i rozliczenia. Nazwy firm i nazwiska w
+    `<span class='tgx-x'>…</span>` (rozmycie 6 px), pod spodem zawsze ZMYŚLONY tekst, obok branża.
   - **Pokazujemy prawdziwy materiał, gdy istnieje** — np. pełny master prompt z karty rolki, nie jedno wymyślone pytanie.
   - **Bez zapowiedzi kolejnych rolek i bez próśb o słowo w komentarzu** (jak w TOP 10): „w następnej rolce…”,
     „już niedługo Wam opowiem”, „napisz w komentarzu EXCEL” wycinamy — kolejność publikacji i tak się zmienia,
