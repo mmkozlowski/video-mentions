@@ -92,17 +92,23 @@ def vertical_filter(source):
     )
 
 
-def splice_graph(ranges, offset, vertical_of=None):
+def splice_graph(ranges, offset, vertical_of=None, tail_pad=0.0):
     """Sklejka dubli jednym przebiegiem: trim/atrim per przedział + concat.
 
     Na każdej sklejce 12 ms fade dźwięku — bez tego cięcie w środku fali trzaska.
+    08.12: `tail_pad` — gdy po ostatnim słowie nie ma w nagraniu ciszy, dogrywamy ją (wyciszenie 60 ms + cisza,
+    obraz zamrożony), żeby rolka kończyła się 0,3–0,5 s ciszy (tools/sound_edges.py, kontrola: edge_check.py).
     """
     parts, labels = [], ""
     for i, (a, b) in enumerate(ranges):
         s, e = a - offset, b - offset
-        parts.append(f"[0:v]trim=start={s:.3f}:end={e:.3f},setpts=PTS-STARTPTS[v{i}]")
+        last = i == len(ranges) - 1 and tail_pad > 0
+        vpad = f",tpad=stop_mode=clone:stop_duration={tail_pad:.3f}" if last else ""
+        fade_out = (f"afade=t=out:st={max(0, e - s - 0.06):.3f}:d=0.06,apad=pad_dur={tail_pad:.3f}" if last
+                    else f"afade=t=out:st={max(0, e - s - 0.012):.3f}:d=0.012")
+        parts.append(f"[0:v]trim=start={s:.3f}:end={e:.3f},setpts=PTS-STARTPTS{vpad}[v{i}]")
         parts.append(f"[0:a]atrim=start={s:.3f}:end={e:.3f},asetpts=PTS-STARTPTS,"
-                     f"afade=t=in:d=0.012,afade=t=out:st={max(0, e - s - 0.012):.3f}:d=0.012[a{i}]")
+                     f"afade=t=in:d=0.012,{fade_out}[a{i}]")
         labels += f"[v{i}][a{i}]"
     post = f",{vertical_filter(vertical_of)}" if vertical_of else ""
     parts.append(f"{labels}concat=n={len(ranges)}:v=1:a=1[vc][a];[vc]{COLOR_GRADE}{post}[v]")
@@ -114,7 +120,7 @@ def render(clip, kind, out):
     # okno źródła od najwcześniejszego do najpóźniejszego, inaczej zakres spoza okna wypadał po cichu
     offset = max(0.0, min(a for a, _ in clip["ranges"]) - 1.0)
     span = max(b for _, b in clip["ranges"]) - offset + 0.5
-    graph = splice_graph(clip["ranges"], offset, clip["source"] if kind == "vertical" else None)
+    graph = splice_graph(clip["ranges"], offset, clip["source"] if kind == "vertical" else None, clip.get("tail_pad", 0.0))
     subprocess.run(
         ["ffmpeg", "-y", "-v", "error", "-ss", f"{offset:.3f}", "-t", f"{span:.3f}",
          "-i", str(SOURCES[clip["source"]]), "-filter_complex", graph, "-map", "[v]", "-map", "[a]",
@@ -137,7 +143,7 @@ def main(argv):
         folder = LIBRARY / clip["id"]
         folder.mkdir(parents=True, exist_ok=True)
         master = folder / "master.mp4"
-        recipe = {"source": clip["source"], "ranges": clip["ranges"]}
+        recipe = {"source": clip["source"], "ranges": clip["ranges"], **({"tail_pad": clip["tail_pad"]} if clip.get("tail_pad") else {})}
         recipe_file = folder / "recipe.json"
         fresh = recipe_file.exists() and json.load(open(recipe_file)) == recipe
         wants_vertical = vertical and clip["kind"] != "episode"

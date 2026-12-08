@@ -84,8 +84,12 @@ def check(path, splices=(), label=None, with_text=True):
     # przed pierwszym słowem — pierwsze 20 ms co najmniej 15 dB pod mową; koniec wymaga prawdziwej ciszy
     head, tail = env[0] if env else -90.0, level(env[-k:])
     quiet = max(SILENCE_ABS, speech - SILENCE_REL)
-    if head > speech - SPLICE_REL:
-        fail.append(f"początek w środku dźwięku: {head:.1f} dB w pierwszych 20 ms (mowa {speech:.1f} dB, dołek < {speech - SPLICE_REL:.1f})")
+    # przy mowie ciągłej (bez pauzy przed pierwszym słowem) start zalicza lokalny dołek: pierwsze 20 ms nie głośniej
+    # niż najcichsze okno w 60 ms za nimi + 3 dB — inaczej cięcie leży w środku głoski
+    local_min = min(env[1:4]) if len(env) > 3 else head
+    if head > speech - SPLICE_REL and head > local_min + 3.0:
+        fail.append(f"początek w środku dźwięku: {head:.1f} dB w pierwszych 20 ms (mowa {speech:.1f} dB, "
+                    f"brak ciszy < {speech - SPLICE_REL:.1f} i dołka — najcichsze dalej {local_min:.1f})")
     if tail > quiet:
         fail.append(f"koniec w mowie (urwane słowo): {tail:.1f} dB w ostatnich {EDGE * 1000:.0f} ms (mowa {speech:.1f} dB, cisza < {quiet:.1f})")
     for t in splices:

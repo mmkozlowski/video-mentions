@@ -33,6 +33,8 @@ jednego klienta/produktu leżą w `projects/<nazwa>/ai/`, nie tutaj.
 - [Studio czyta spis po eksporcie](memory/studio-czyta-spis-po-eksporcie.md) — po renderze `export_studio.py`, inaczej panel nie widzi zmian; uwagi agencji w `flowbiz-ads-studio/data/videos/`
 - [Eksport Studia z sumy wejść](memory/eksport-studia-z-sumy-wejsc.md) — spis v2 nadpisywany z LOKALNEGO worktree; niepełny worktree (też auto-eksport po renderze) kasuje karty; pełny eksport = suma wejść + próba na kopii
 - [Eksport Studia z worktree kasuje karty](memory/eksport-studia-z-worktree-kasuje-karty.md) — `export_studio` nadpisuje spis plikami jednego worktree; nowe filmy dopisuj skryptem scalającym
+- [Korekta znaczeniowa transkryptu](memory/korekta-znaczeniowa-transkryptu.md) — przed cięciem transkrypt + karta odcinka: „wyboru”→„wyrobu”, „architektura informacji”→„systemu”; autokorekty tnij sam, zamiany słów listą do MK przed renderem
+- [Znaczniki Whispera ucinają końcówki](memory/whisper-znaczniki-ucinaja-koncowki.md) — turbo kończy słowo przed „ć/p/m”; koniec cięcia z obwiedni RMS, bramka `edge_check.py` w `package.py --render`
 - [Historia zmian per film](memory/historia-zmian-per-film.md) — każda poprawka (też z kontroli i zmian stylu) → tools/history.py przed renderem; galeria pokazuje ją pod filmem
 - [Pion: jedno na raz](memory/pion-jedno-na-raz.md) — jedno zdanie = jedno tło, zdania po kolei, hook z grafiką i jako nagłówek, nic na głowie, tylko paleta A
 - [Whisper dokleja „yyy” do słowa](memory/whisper-dokleja-yyy-do-slowa.md) — „yyy” i cisza w środku słowa: wykrywaj w audio (fillers.py); tnij tylko po sygnale, słowa chronią; pauzy zostawiaj ~0,4 s (za mocne cięcie = skarga)

@@ -43,6 +43,62 @@ traci to, co ma najcenniejsze.
 **Nigdy nie tniemy w środku słowa.** Każde cięcie siedzi w ciszy między słowami. Urwane
 „nie” albo „rację” na końcu zdania to błąd, nawet jeśli trwa ułamek sekundy.
 
+### Korekta znaczeniowa transkryptu — PRZED cięciem (✅ 08.12)
+
+Skaner zająknięć łapie powtórki akustyczne, ale nie przejęzyczenia znaczeniowe. Dwa przykłady, które przeszły
+przez cały montaż i wyłapał je dopiero Mateusz: „bill of materials **wyboru**, wyrobu” (r2711-z8, o14-b1)
+i „zmienić architekturę **informacji**, architekturę systemu” (o14-b3). Dlatego przed pierwszym cięciem:
+
+1. **Claude czyta cały transkrypt** razem z kartą odcinka/rolki (vault `marketing/content/pipeline/`, odcinek
+   w `marketing/content/youtube/`) i słowniczkiem tematu (nazwy narzędzi, terminy, liczby z karty).
+2. Oznacza **każde podejrzane miejsce**: czas, co padło, co prawdopodobnie miało paść. Szuka: złego słowa zamiast
+   właściwego („wyboru” → „wyrobu”), złego terminu („architektura informacji” → „systemu”), autokorekt „X… Y”,
+   urwanych zdań, liczb niezgodnych z kartą (i z tym, co sam wylicza — „trzy klocki” przy czterech).
+3. **Autokorekty tnie sam** — wycina pierwszą próbę (jak zająknięcie: dołek RMS, transkrypcja w połówkach).
+4. **Zamiany słów i terminów, których nie da się wyciąć bez zmiany sensu**, wypisuje Mateuszowi jako listę
+   **przed renderem, nie po** (rolka, czas, co padło, co miało paść, propozycja: wyciąć / dograć / zostawić).
+
+Błąd Whispera to nie przejęzyczenie („Biel of Materials”) — przy wątpliwości odsłuch wycinka, nie zgadywanie.
+
+### Granice słów i kontrola krawędzi — automatycznie po każdym cięciu (✅ 08.12)
+
+Mateusz 08.12: „nie możemy tak urywać słów” — r2711-a2 kończył się na „dost…”, r2711-j3 na „robi…” i „rusza…”.
+Mateusz domawia; ucinał **pipeline**: koniec zakresu liczony ze znacznika słowa Whispera (turbo kończy słowo
+przed cichą końcową głoską „ć”, „p”, „m”), a nie z dźwięku.
+
+- **Początek i koniec rolki oraz każde cięcie wypadają na granicy słowa według sygnału**: koniec słowa = moment,
+  w którym obwiednia RMS trwale spada do ciszy, nie znacznik Whispera. Znacznik wskazuje tylko okolicę.
+- **Koniec rolki: cisza 0,3–0,5 s z wyciszeniem.** Gdy w nagraniu jej nie ma (mówca mówił dalej), eksport
+  dogrywa ją sam (`export_library_clips.export`: wyciszenie 60 ms + cisza, obraz zamrożony).
+- **Kontrola automatyczna = bramka:** `tools/edge_check.py` (wołana przez `package.py --render`):
+  ostatnie 80 ms mastera to cisza (< −45 dB albo 25 dB pod mową), pierwsze 20 ms w dołku (15 dB pod mową),
+  transkrypcja **pierwszych i ostatnich 2 s** — ostatnie słowo kończy zdanie. FAIL = render wstrzymany, plik nie
+  idzie do Studia (`tools/studio_publish.py` też go odrzuca). Sklejki w środku: ostrzeżenie do odsłuchu.
+- **Każde cięcie ma zmianę planu** (§3) — także dwa cięcia blisko siebie (≥ 0,6 s).
+- **Gdzie to siedzi:** rolki 27.11 i odc. 14 — `snap_edges` w `~/Youtube Projects/27-11/_robocze/export_library_clips.py`;
+  stary tor (`edl.py` → `build_clips.py` → `cut.py`) — `tools/sound_edges.py` + `tail_pad` w `cut.py`. Ręcznie
+  zmierzony koniec w `edl.py` (4-elementowy zakres) ma pierwszeństwo przed dociąganiem.
+- **Start:** gdy wpada w ogon poprzedniego słowa — pierwsza cisza w 150 ms za nim; nigdy nie cofamy startu dalej niż
+  50 ms (cofanie wciąga końcówkę poprzedniego zdania — J2 „…minucie.”, S4 „…agenta.”).
+
+**Który model do znaczników — pomiar 08.12 (10 słów z o14-b3, r2711-z8, -a2, -j3, rzeczywisty koniec z obwiedni
+i widma, potwierdzony odsłuchem przez transkrypcję wycinków):**
+
+| Metoda | Średni błąd końca | Maks. | Uwagi |
+|---|---|---|---|
+| Stary pipeline (znacznik turbo w kontekście pliku) | 322 ms za wcześnie | 400 ms | cięcie +0,15 s nadal 160–250 ms w dźwięku |
+| (a) turbo + word_timestamps na wycinku | 64 ms | 220 ms | raz gruby błąd −470 ms; tekst najpewniejszy |
+| (b) large-v3 + wymuszone dopasowanie wav2vec2 PL (lokalnie) | 36 ms | 60 ms | ok. +2 s/wywołanie, 2,2 GB modeli; large-v3 **zgubił dwa słowa** („informacji, architekturę”) |
+| (c) obwiednia RMS, −45 dB / 60 ms | 65 ms | 150 ms | samo „początek ciszy” gubi ciche „ć”/„p” po zwarciu |
+| (c′) obwiednia, szum tła +20 dB (≤ −50 dB) / 120 ms | 35 ms | 70 ms | zawsze odrobinę za późno — po bezpiecznej stronie |
+
+**Decyzja:** tekst z turbo (a), koniec cięcia z obwiedni (c) **z zachowaniem 0,3–0,45 s nagrania za początkiem
+ciszy** — ciche „ć”/„p”, które samo (c) uznaje za ciszę, mieści się w tym ogonie, więc słowo zostaje całe; brak ciszy
+w 0,7 s → najgłębszy dołek + dograna cisza. (b) nie wchodzi jako domyślne: dokładniejsze o ~30 ms, ale wolniejsze
+i z ryzykiem zgubienia słów; zostaje opcją przy cięciu w środku ciągłej mowy (np. „potrzebne → I teraz”). Wynik
+każdego cięcia i tak przechodzi bramkę `edge_check`. Ustalenie: Mateusz domawia słowa — wszystkie 10 końcówek
+jest w nagraniu.
+
 **Przy dublu zostaje wersja, którą wybrał autor.** Jeśli w uwagach pada „zostaw drugie”
 albo „trzecie” — to jest decyzja, nie sugestia.
 
@@ -240,6 +296,8 @@ Film idzie do oceny dopiero po tej liście:
 - [ ] obejrzany w całości, ze słuchawkami
 - [ ] żadnego urwanego słowa, dubla ani falstartu (sprawdzone też transkrypcją gotowego pliku)
 - [ ] skaner zająknięć przepuszczony, każde podejrzane słowo sprawdzone wycinkiem (Whisper skleja powtórki)
+- [ ] korekta znaczeniowa transkryptu zrobiona przed cięciem (§2), lista zamian słów poszła do Mateusza przed renderem
+- [ ] `edge_check.py` zaliczony: początek, koniec i cięcia na granicy słowa, ostatnie 2 s kończą zdanie (§2)
 - [ ] okładka z ikonami narzędzi, ekrany z różnymi przejściami, nazwa narzędzia = jego ekran i logo
 - [ ] twarz ostra w każdym fragmencie
 - [ ] obraz i dźwięk w synchronie od początku do końca

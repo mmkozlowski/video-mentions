@@ -571,7 +571,8 @@ CHAPTERS += [
          title="Warsztat: 70 pytań po rolach", ranges=[(145.0, 160.7), (189.4, 220.5)], hook=4, delivery=4,
          cta="none"),
     dict(id="ch-module-3-wtorek-rano", source="module-build", parent="ep-module",
-         title="Co robisz rękami we wtorek rano?", ranges=[(220.6, 250.0, None, 249.95), (253.1, 267.3), (293.4, 304.3)], hook=4, delivery=3,
+         # 08.12: start w ciszy przed „Bo” (220,25–220,36) — wcześniej wchodził w środek słowa (edge_check FAIL)
+         title="Co robisz rękami we wtorek rano?", ranges=[(220.6, 250.0, 220.34, 249.95), (253.1, 267.3), (293.4, 304.3)], hook=4, delivery=3,
          cta="none"),
     dict(id="ch-module-4-droga-kartki", source="module-build", parent="ep-module",
          title="Jedną kartkę dotyka kilkanaście osób", ranges=[(306.3, 360.9)], hook=4, delivery=4, cta="none"),
@@ -588,6 +589,8 @@ CHAPTERS += [
          title="Dobra specyfikacja = 70–90% trafności", ranges=[(256.2, 314.0)], hook=4, delivery=3,
          cta="none"),
     dict(id="ch-module-9-wyjatki", source="module-retake", parent="ep-module",
+         # 08.12: koniec wg dźwięku obejmuje „płaci… płaci.” (wcześniej drugie „płaci” ucięte na nagłosie);
+         # wersja kończąca na pierwszym „płaci” (345,72) oblewa edge_check (brak końca zdania) — powtórka do decyzji MK
          title="On zna wzorce, Ty znasz wyjątki", ranges=[(314.4, 344.5)], hook=5, delivery=4, cta="none"),
     dict(id="ch-module-10-powtarzalnosc", source="module-retake", parent="ep-module",
          title="Jedno słowo: powtarzalność", ranges=[(346.4, 400.6)], hook=4, delivery=4, cta="comment"),

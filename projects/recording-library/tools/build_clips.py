@@ -11,7 +11,8 @@ import json
 
 import edl
 from fillers import filler_spans, subtract
-from sources import DATA, load_words
+from sound_edges import snap_clip_edges
+from sources import DATA, SOURCES, load_words
 
 PAD_HEAD = 0.35      # oddech przed pierwszym słowem klipu
 PAD_SPLICE = 0.18    # na sklejce między dublami
@@ -80,9 +81,24 @@ def main():
     words = {s: load_words(s) for s in used}
     clips = []
 
+    previous = {c["id"]: c for c in json.load(open(DATA / "clips.json"))} if (DATA / "clips.json").exists() else {}
+
     def add(entry, kind, source, clip_id):
+        if not SOURCES[source].exists() and clip_id in previous:
+            # 08.12: bez surówki na tej maszynie filler_spans nie widzi sygnału i cięcia „yyy” znikały z zakresów
+            # (74 klipy sesji 8.10 / Doram / Vacuactiv spłaszczone do jednego zakresu) — zostaje poprzedni wpis
+            clips.append(previous[clip_id])
+            return
         ranges, text = snap(words[source], entry["ranges"], source)
-        duration = round(sum(b - a for a, b in ranges), 2)
+        tail_pad = 0.0
+        if kind in ("ad", "chapter"):
+            # 08.12: krawędzie wg dźwięku (sound_edges) — ręcznie zmierzony koniec (4-elementowy zakres) zostaje
+            following = [w["start"] for w in words[source] if w["start"] >= ranges[-1][1] - 0.05]
+            ranges, tail_pad = snap_clip_edges(source, ranges, keep_end=len(entry["ranges"][-1]) == 4 and entry["ranges"][-1][3] is not None,
+                                               next_start=min(following) if following else None)
+            if len(entry["ranges"][-1]) == 4 and entry["ranges"][-1][3] is not None:
+                tail_pad = 0.3                                        # ręczny koniec w ciszy — dogranie do pełnych 0,3 s+
+        duration = round(sum(b - a for a, b in ranges) + tail_pad, 2)
         score, prio = priority(entry["hook"], entry["delivery"])
         brand = entry.get("brand", "flowbiz")
         clips.append({
@@ -92,6 +108,7 @@ def main():
             "title": entry["title"], "brand": brand,
             "ranges": ranges, "start": ranges[0][0], "end": ranges[-1][1],
             "duration": duration, "splices": len(ranges) - 1,
+            **({"tail_pad": tail_pad} if tail_pad else {}),
             "hook_line": " ".join(text[0].split()[:14]),
             "transcript": " ".join(text),
             "scores": {"hook": entry["hook"], "delivery": entry["delivery"], "total": score},
