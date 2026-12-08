@@ -1896,5 +1896,44 @@
     "0:04 — wycięte „tutaj to” → „no to nie było tutaj żadnej magii”"
    ]
   }
+ ],
+ "o14-b3": [
+  {
+   "date": "2026-12-08",
+   "by": "Mateusz (08.12), wykonanie: Claude",
+   "changes": [
+    "0:32 — wycięte „architekturę informacji,” (autokorekta): zostaje „zmienić architekturę systemu”; cięcie w dołku sygnału, zmiana planu na obu sąsiednich sklejkach (rolka krótsza o ok. 1,5 s)",
+    "koniec — „potrzebne.” bez wdechu następnego zdania, 0,4 s ciszy z wyciszeniem (kontrola krawędzi)"
+   ]
+  }
+ ],
+ "r2711-z8": [
+  {
+   "date": "2026-12-08",
+   "by": "Mateusz (08.12), wykonanie: Claude",
+   "changes": [
+    "0:05 — wycięte przejęzyczenie „wyboru,”: zostaje „bill of materials wyrobu”",
+    "koniec — „kolorem.” było ucięte na ostatniej głosce; koniec po słowie + cisza (kontrola krawędzi)"
+   ]
+  }
+ ],
+ "r2711-a2": [
+  {
+   "date": "2026-12-08",
+   "by": "Mateusz (08.12), wykonanie: Claude",
+   "changes": [
+    "koniec — „dostęp” było urwane („dost…”); koniec po pełnym słowie, 0,45 s ciszy z wyciszeniem"
+   ]
+  }
+ ],
+ "r2711-j3": [
+  {
+   "date": "2026-12-08",
+   "by": "Mateusz (08.12), wykonanie: Claude",
+   "changes": [
+    "0:02 — hook kończył się na „robi…”; teraz pełne „czego dziś nie robić.”",
+    "koniec — „rusza…” urwane; teraz pełne „czego nie ruszać.” z ciszą"
+   ]
+  }
  ]
 }

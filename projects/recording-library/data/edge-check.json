@@ -1,0 +1,67 @@
+{
+ "o14-b3": {
+  "label": "o14-b3",
+  "file": "/Users/mac/orca/workspaces/video-mentions/rolki-odcinek14/projects/recording-library/build/library/o14-b3/master.mp4",
+  "ok": true,
+  "fail": [],
+  "warn": [
+   "sklejka 8.43 s: mowa przed cięciem (-22.1 dB) — odsłuchaj",
+   "sklejka 14.69 s: mowa przed cięciem (-14.9 dB) — odsłuchaj",
+   "sklejka 29.23 s: mowa przed cięciem (-27.2 dB) — odsłuchaj",
+   "sklejka 32.61 s: mowa przed cięciem (-26.0 dB) — odsłuchaj",
+   "sklejka 32.61 s: mowa po cięciem (-17.0 dB) — odsłuchaj",
+   "sklejka 33.38 s: mowa przed cięciem (-21.0 dB) — odsłuchaj",
+   "sklejka 34.12 s: mowa przed cięciem (-15.1 dB) — odsłuchaj",
+   "sklejka 34.12 s: mowa po cięciem (-19.5 dB) — odsłuchaj",
+   "sklejka 38.94 s: mowa przed cięciem (-11.4 dB) — odsłuchaj",
+   "sklejka 38.94 s: mowa po cięciem (-13.2 dB) — odsłuchaj"
+  ],
+  "speech_db": -14.5,
+  "head_db": -33.8,
+  "tail_db": -180.0,
+  "head": "Raz, dwa, trzy, cztery, pięć.",
+  "tail": "czy to będzie potrzebne."
+ },
+ "r2711-z8": {
+  "label": "r2711-z8",
+  "file": "/Users/mac/orca/workspaces/video-mentions/rolki-odcinek14/projects/recording-library/build/library/r2711-z8/master.mp4",
+  "ok": true,
+  "fail": [],
+  "warn": [
+   "sklejka 5.11 s: mowa przed cięciem (-15.7 dB) — odsłuchaj",
+   "sklejka 13.93 s: mowa przed cięciem (-15.4 dB) — odsłuchaj",
+   "sklejka 13.93 s: mowa po cięciem (-28.3 dB) — odsłuchaj"
+  ],
+  "speech_db": -14.8,
+  "head_db": -34.6,
+  "tail_db": -67.2,
+  "head": "I tu jest pierwsza ważna decyzja.",
+  "tail": "różniących się tylko kolorem."
+ },
+ "r2711-a2": {
+  "label": "r2711-a2",
+  "file": "/Users/mac/orca/workspaces/video-mentions/rolki-odcinek14/projects/recording-library/build/library/r2711-a2/master.mp4",
+  "ok": true,
+  "fail": [],
+  "warn": [
+   "sklejka 11.94 s: mowa po cięciem (-25.8 dB) — odsłuchaj"
+  ],
+  "speech_db": -14.6,
+  "head_db": -47.4,
+  "tail_db": -40.7,
+  "head": "Jada autem, mówię do telefonu.",
+  "tail": "do której ma dostęp."
+ },
+ "r2711-j3": {
+  "label": "r2711-j3",
+  "file": "/Users/mac/orca/workspaces/video-mentions/rolki-odcinek14/projects/recording-library/build/library/r2711-j3/master.mp4",
+  "ok": true,
+  "fail": [],
+  "warn": [],
+  "speech_db": -14.7,
+  "head_db": -85.7,
+  "tail_db": -50.2,
+  "head": "Każdego ranka AI mówi mi",
+  "tail": "mówi czego nie ruszać."
+ }
+}
