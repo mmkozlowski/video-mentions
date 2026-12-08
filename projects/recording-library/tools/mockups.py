@@ -1478,6 +1478,8 @@ TG_CSS = """
 .tgx-b{padding:7px 11px;border-radius:17px;font-size:17px;line-height:22px;box-shadow:0 1px .5px rgba(0,0,0,.13)}
 .tgx-row.in .tgx-b{background:#fff;border-bottom-left-radius:5px} .tgx-row.out .tgx-b{background:#e1fec6;border-bottom-right-radius:5px}
 .tgx-b b{font-weight:600}
+/* 05.12: nazwy klientów i nazwiska rozmyte jak na zrzucie z telefonu — pod spodem zawsze zmyślony tekst */
+.tgx-x{filter:blur(6px);background:rgba(0,0,0,.06);border-radius:4px;padding:0 2px}
 .tgx-meta{float:right;margin:7px 0 -3px 10px;font-size:12.5px;color:#a1aab3} .tgx-row.out .tgx-meta{color:#4fae4e}
 .tgx-ikb{display:flex;gap:3px} .tgx-ikb span{flex:1;min-height:40px;padding:9px 10px;border-radius:10px;background:rgba(56,92,52,.42);color:#fff;
   font-size:15.5px;font-weight:600;text-align:center}
