@@ -1,0 +1,42 @@
+[
+{
+"file": "/Users/mac/Youtube Projects/27-11/BOM moduł w firmie produkujacej meble/bom3.mov",
+"start": 445.51,
+"end": 450.62,
+"next_word_start": 451.76,
+"prev_word_end": 445.48,
+"padded": false
+},
+{
+"file": "/Users/mac/Youtube Projects/27-11/BOM moduł w firmie produkujacej meble/bom3.mov",
+"start": 451.72,
+"end": 453.027,
+"next_word_start": 453.84,
+"prev_word_end": 451.42,
+"padded": false
+},
+{
+"file": "/Users/mac/Youtube Projects/27-11/BOM moduł w firmie produkujacej meble/bom3.mov",
+"start": 453.684,
+"end": 457.324,
+"next_word_start": 457.64,
+"prev_word_end": 452.54,
+"padded": false
+},
+{
+"file": "/Users/mac/Youtube Projects/27-11/BOM moduł w firmie produkujacej meble/bom3.mov",
+"start": 457.58,
+"end": 461.45,
+"next_word_start": 463.46,
+"prev_word_end": 456.46,
+"padded": false
+},
+{
+"file": "/Users/mac/Youtube Projects/27-11/BOM moduł w firmie produkujacej meble/bom3.mov",
+"start": 480.16,
+"end": 494.8,
+"next_word_start": 495.4,
+"prev_word_end": 480.04,
+"padded": true
+}
+]

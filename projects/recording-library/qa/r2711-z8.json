@@ -1,0 +1,369 @@
+{
+ "id": "r2711-z8",
+ "file": "final/samples/r2711-z8__reels-F.mp4",
+ "checked_at": "2026-12-08T21:14:48",
+ "ok": true,
+ "items": {
+  "A": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "edge_check"
+  },
+  "B": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "edge_check"
+  },
+  "C": {
+   "ok": true,
+   "time": null,
+   "quote": "",
+   "note": "Każda sklejka (4.95, 8.30, 12.18) łączy pełne zdania. Po „Materials.” nie zostało żadne słowo-poprawka."
+  },
+  "D": {
+   "ok": true,
+   "time": null,
+   "quote": "",
+   "note": "Trop z 4.91 to tylko 120 ms dźwięku w luce, a połówka „roz” nie jest słowem. Brak wypełniacza, powtórki i rozciągniętego słowa. Wersja z podpowiedzią wypełniaczy nie pokazuje żadnego yyy ani eee."
+  },
+  "E": {
+   "ok": true,
+   "time": null,
+   "quote": "",
+   "note": "Na sklejkach nie ma zbitek. „Bill of Materials. Wyrób wie tylko…”, „zużywa, którą tkaninę…” i „zamówienia. Dlaczego tak?” są zrozumiałe."
+  },
+  "F": {
+   "ok": true,
+   "time": null,
+   "quote": "Bill of Materials",
+   "note": "Termin nie ma rozwinięcia w mowie ani na planszy. Mowa jednak tłumaczy go przez kontekst: „wyrób wie tylko, ile metrów zużywa”, a plansze to „Kartoteka wyrobu” i „Katalog: jaki wyrób / Zamówienie: w czym”. Wątpliwość bez dowodu, więc przepuszczam."
+  },
+  "G": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "zoom-cut albo przebitka z rysunkiem (WYTYCZNE §2)"
+  }
+ },
+ "transcript": [
+  {
+   "word": "I",
+   "start": 0.0,
+   "end": 0.28
+  },
+  {
+   "word": "tu",
+   "start": 0.28,
+   "end": 0.4
+  },
+  {
+   "word": "jest",
+   "start": 0.4,
+   "end": 0.6
+  },
+  {
+   "word": "pierwsza",
+   "start": 0.6,
+   "end": 1.3
+  },
+  {
+   "word": "ważna",
+   "start": 1.3,
+   "end": 1.58
+  },
+  {
+   "word": "decyzja.",
+   "start": 1.58,
+   "end": 1.96
+  },
+  {
+   "word": "Tkanina",
+   "start": 2.16,
+   "end": 2.62
+  },
+  {
+   "word": "nie",
+   "start": 2.62,
+   "end": 2.84
+  },
+  {
+   "word": "wchodzi",
+   "start": 2.84,
+   "end": 3.34
+  },
+  {
+   "word": "do",
+   "start": 3.34,
+   "end": 3.74
+  },
+  {
+   "word": "Bill",
+   "start": 3.74,
+   "end": 4.14
+  },
+  {
+   "word": "of",
+   "start": 4.14,
+   "end": 4.4
+  },
+  {
+   "word": "Materials.",
+   "start": 4.4,
+   "end": 4.92
+  },
+  {
+   "word": "Wyrób",
+   "start": 5.6,
+   "end": 5.82
+  },
+  {
+   "word": "wie",
+   "start": 5.82,
+   "end": 5.98
+  },
+  {
+   "word": "tylko",
+   "start": 5.98,
+   "end": 6.28
+  },
+  {
+   "word": "ile",
+   "start": 6.28,
+   "end": 6.58
+  },
+  {
+   "word": "metrów",
+   "start": 6.58,
+   "end": 7.16
+  },
+  {
+   "word": "zużywa,",
+   "start": 7.16,
+   "end": 7.68
+  },
+  {
+   "word": "którą",
+   "start": 8.1,
+   "end": 8.58
+  },
+  {
+   "word": "tkaninę",
+   "start": 8.58,
+   "end": 9.26
+  },
+  {
+   "word": "wybierasz",
+   "start": 9.26,
+   "end": 9.74
+  },
+  {
+   "word": "dopiero",
+   "start": 9.74,
+   "end": 10.18
+  },
+  {
+   "word": "przy",
+   "start": 10.18,
+   "end": 10.76
+  },
+  {
+   "word": "tworzeniu",
+   "start": 10.76,
+   "end": 11.46
+  },
+  {
+   "word": "zamówienia.",
+   "start": 11.46,
+   "end": 12.04
+  },
+  {
+   "word": "Dlaczego",
+   "start": 12.38,
+   "end": 12.94
+  },
+  {
+   "word": "tak?",
+   "start": 12.94,
+   "end": 13.2
+  },
+  {
+   "word": "Bo",
+   "start": 13.42,
+   "end": 13.66
+  },
+  {
+   "word": "katalog",
+   "start": 13.66,
+   "end": 14.06
+  },
+  {
+   "word": "odpowiada",
+   "start": 14.06,
+   "end": 14.4
+  },
+  {
+   "word": "na",
+   "start": 14.4,
+   "end": 14.54
+  },
+  {
+   "word": "pytanie",
+   "start": 14.54,
+   "end": 14.82
+  },
+  {
+   "word": "co",
+   "start": 14.82,
+   "end": 15.12
+  },
+  {
+   "word": "to",
+   "start": 15.12,
+   "end": 15.28
+  },
+  {
+   "word": "za",
+   "start": 15.28,
+   "end": 15.46
+  },
+  {
+   "word": "wyrób,",
+   "start": 15.46,
+   "end": 15.92
+  },
+  {
+   "word": "a",
+   "start": 16.04,
+   "end": 16.36
+  },
+  {
+   "word": "zamówienie",
+   "start": 16.36,
+   "end": 16.78
+  },
+  {
+   "word": "na",
+   "start": 16.78,
+   "end": 16.94
+  },
+  {
+   "word": "pytanie",
+   "start": 16.94,
+   "end": 17.24
+  },
+  {
+   "word": "w",
+   "start": 17.24,
+   "end": 17.44
+  },
+  {
+   "word": "czym",
+   "start": 17.44,
+   "end": 17.68
+  },
+  {
+   "word": "i",
+   "start": 17.68,
+   "end": 17.96
+  },
+  {
+   "word": "dla",
+   "start": 17.96,
+   "end": 18.12
+  },
+  {
+   "word": "kogo.",
+   "start": 18.12,
+   "end": 18.4
+  },
+  {
+   "word": "Jak",
+   "start": 18.7,
+   "end": 19.04
+  },
+  {
+   "word": "to",
+   "start": 19.04,
+   "end": 19.28
+  },
+  {
+   "word": "wymieszasz,",
+   "start": 19.28,
+   "end": 20.46
+  },
+  {
+   "word": "po",
+   "start": 20.6,
+   "end": 21.2
+  },
+  {
+   "word": "miesiącu",
+   "start": 21.2,
+   "end": 21.62
+  },
+  {
+   "word": "masz",
+   "start": 21.62,
+   "end": 21.96
+  },
+  {
+   "word": "100",
+   "start": 21.96,
+   "end": 22.26
+  },
+  {
+   "word": "kopii",
+   "start": 22.26,
+   "end": 22.62
+  },
+  {
+   "word": "tej",
+   "start": 22.62,
+   "end": 22.74
+  },
+  {
+   "word": "samej",
+   "start": 22.74,
+   "end": 23.06
+  },
+  {
+   "word": "poduszki",
+   "start": 23.06,
+   "end": 23.52
+  },
+  {
+   "word": "różniących",
+   "start": 23.52,
+   "end": 24.52
+  },
+  {
+   "word": "się",
+   "start": 24.52,
+   "end": 24.66
+  },
+  {
+   "word": "tylko",
+   "start": 24.66,
+   "end": 24.94
+  },
+  {
+   "word": "kolorem.",
+   "start": 24.94,
+   "end": 25.38
+  }
+ ],
+ "hints": [
+  {
+   "czas_master": 5.16,
+   "czas_rolka": 4.91,
+   "rodzaj": "dźwięk bez słowa",
+   "cytat": "120 ms mowy w luce 5.16–5.88 s",
+   "połówki": [
+    "roz",
+    "wyrób wie tylko,"
+   ]
+  }
+ ]
+}

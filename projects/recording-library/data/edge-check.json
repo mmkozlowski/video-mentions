@@ -28,13 +28,11 @@
   "ok": true,
   "fail": [],
   "warn": [
-   "sklejka 5.11 s: mowa przed cięciem (-15.7 dB) — odsłuchaj",
-   "sklejka 13.93 s: mowa przed cięciem (-15.4 dB) — odsłuchaj",
-   "sklejka 13.93 s: mowa po cięciem (-28.3 dB) — odsłuchaj"
+   "sklejka 12.79 s: mowa po cięciem (-28.3 dB) — odsłuchaj"
   ],
-  "speech_db": -14.8,
+  "speech_db": -14.7,
   "head_db": -34.6,
-  "tail_db": -67.2,
+  "tail_db": -48.1,
   "head": "I tu jest pierwsza ważna decyzja.",
   "tail": "różniących się tylko kolorem."
  },
@@ -48,27 +46,32 @@
   ],
   "speech_db": -14.6,
   "head_db": -47.4,
-  "tail_db": -40.7,
+  "tail_db": -63.2,
   "head": "Jada autem, mówię do telefonu.",
-  "tail": "do której ma dostęp."
+  "tail": "Doctorej Madostęp."
  },
  "r2711-j3": {
   "label": "r2711-j3",
   "file": "/Users/mac/orca/workspaces/video-mentions/rolki-odcinek14/projects/recording-library/build/library/r2711-j3/master.mp4",
-  "ok": true,
-  "fail": [],
+  "ok": false,
+  "fail": [
+   "ostatnie słowo nie kończy zdania: „…mówi czego nie ruszać”"
+  ],
   "warn": [],
-  "speech_db": -14.7,
+  "speech_db": -14.8,
   "head_db": -85.7,
-  "tail_db": -50.2,
+  "tail_db": -76.3,
   "head": "Każdego ranka AI mówi mi",
-  "tail": "mówi czego nie ruszać."
+  "tail": "mówi czego nie ruszać"
  },
  "r2711-s4": {
   "label": "r2711-s4",
   "file": "/Users/mac/orca/workspaces/video-mentions/rolki-odcinek14/projects/recording-library/build/library/r2711-s4/master.mp4",
-  "ok": true,
-  "fail": [],
+  "ok": false,
+  "fail": [
+   "cięcie 1/5 (źródło 545.19 s, B): zakres zaczyna się urywkiem 120 ms dźwięku, potem 470 ms ciszy — końcówka poprzedniego słowa",
+   "cięcie 2/5 (źródło 550.17 s, A): słowo brzmi dalej za końcem zakresu (bez ciszy, -26 dB) — urwane słowo"
+  ],
   "warn": [
    "sklejka 4.81 s: mowa przed cięciem (-24.5 dB) — odsłuchaj"
   ],
@@ -86,25 +89,23 @@
   "warn": [
    "sklejka 5.20 s: mowa przed cięciem (-24.4 dB) — odsłuchaj"
   ],
-  "speech_db": -14.5,
+  "speech_db": -14.4,
   "head_db": -75.0,
-  "tail_db": -180.0,
+  "tail_db": -50.3,
   "head": "Płacić dostawcy za każde nowe pole w środku.",
-  "tail": "Kiedy potrzebujesz."
+  "tail": "dokładasz kiedy potrzebujesz."
  },
  "r2711-a8": {
   "label": "r2711-a8",
   "file": "/Users/mac/orca/workspaces/video-mentions/rolki-odcinek14/projects/recording-library/build/library/r2711-a8/master.mp4",
   "ok": true,
   "fail": [],
-  "warn": [
-   "sklejka 3.43 s: mowa przed cięciem (-19.1 dB) — odsłuchaj"
-  ],
+  "warn": [],
   "speech_db": -14.5,
-  "head_db": -24.5,
-  "tail_db": -180.0,
-  "head": "Nie pisz AI o swojej firmie",
-  "tail": "umie o nią pytać."
+  "head_db": -56.8,
+  "tail_db": -42.1,
+  "head": "Nie pisz AI o swojej firmie, daj mu",
+  "tail": "świetnie umie o nią pytać."
  },
  "r2711-k1": {
   "label": "r2711-k1",
@@ -147,9 +148,9 @@
    "sklejka 12.57 s: mowa przed cięciem (-21.6 dB) — odsłuchaj",
    "sklejka 25.59 s: mowa przed cięciem (-20.7 dB) — odsłuchaj",
    "sklejka 25.59 s: mowa po cięciem (-14.2 dB) — odsłuchaj",
-   "sklejka 32.68 s: mowa po cięciem (-19.7 dB) — odsłuchaj"
+   "sklejka 32.68 s: mowa po cięciem (-12.6 dB) — odsłuchaj"
   ],
-  "speech_db": -14.3,
+  "speech_db": -14.4,
   "head_db": -54.1,
   "tail_db": -180.0,
   "head": "WordPress jest darmowy.",
@@ -161,13 +162,15 @@
   "ok": true,
   "fail": [],
   "warn": [
-   "sklejka 4.19 s: mowa przed cięciem (-16.2 dB) — odsłuchaj",
-   "sklejka 44.33 s: mowa przed cięciem (-18.5 dB) — odsłuchaj",
-   "sklejka 52.11 s: mowa przed cięciem (-15.3 dB) — odsłuchaj",
-   "sklejka 52.11 s: mowa po cięciem (-16.7 dB) — odsłuchaj"
+   "sklejka 20.36 s: mowa przed cięciem (-20.7 dB) — odsłuchaj",
+   "sklejka 42.18 s: mowa przed cięciem (-19.6 dB) — odsłuchaj",
+   "sklejka 46.38 s: mowa przed cięciem (-20.6 dB) — odsłuchaj",
+   "sklejka 46.38 s: mowa po cięciem (-23.1 dB) — odsłuchaj",
+   "sklejka 48.90 s: mowa przed cięciem (-25.5 dB) — odsłuchaj",
+   "sklejka 48.90 s: mowa po cięciem (-22.3 dB) — odsłuchaj"
   ],
   "speech_db": -14.7,
-  "head_db": -69.4,
+  "head_db": -82.0,
   "tail_db": -180.0,
   "head": "Prototyp i system wyglądają tak samo.",
   "tail": "Nie mieszaj tych dwóch pojęć."
@@ -177,11 +180,13 @@
   "file": "/Users/mac/orca/workspaces/video-mentions/rolki-odcinek14/projects/recording-library/build/library/r2711-j2/master.mp4",
   "ok": true,
   "fail": [],
-  "warn": [],
-  "speech_db": -14.5,
-  "head_db": -35.4,
-  "tail_db": -75.8,
-  "head": "Po każdym spotkaniu mam analizę.",
+  "warn": [
+   "sklejka 34.00 s: mowa po cięciem (-20.3 dB) — odsłuchaj"
+  ],
+  "speech_db": -14.6,
+  "head_db": -55.3,
+  "tail_db": -73.8,
+  "head": "Po każdym spotkaniu mam analizę",
   "tail": "a ja wysyłam."
  },
  "r2711-a7": {
@@ -190,13 +195,12 @@
   "ok": true,
   "fail": [],
   "warn": [
-   "sklejka 5.53 s: mowa przed cięciem (-18.7 dB) — odsłuchaj",
-   "sklejka 28.36 s: mowa przed cięciem (-14.2 dB) — odsłuchaj"
+   "sklejka 28.43 s: mowa przed cięciem (-19.0 dB) — odsłuchaj"
   ],
   "speech_db": -14.6,
-  "head_db": -30.7,
-  "tail_db": -78.0,
-  "head": "Dlaczego pół roku temu podjęcie",
+  "head_db": -83.5,
+  "tail_db": -78.5,
+  "head": "Dlaczego pół roku temu podjęli się tę decyzję?",
   "tail": "którego szef mówi."
  },
  "ch-vibe-1-baza-danych": {
@@ -349,18 +353,20 @@
   "ok": true,
   "fail": [],
   "warn": [
-   "sklejka 5.73 s: mowa przed cięciem (-28.2 dB) — odsłuchaj",
-   "sklejka 20.01 s: mowa przed cięciem (-16.3 dB) — odsłuchaj",
-   "sklejka 21.98 s: mowa przed cięciem (-16.7 dB) — odsłuchaj",
-   "sklejka 21.98 s: mowa po cięciem (-21.4 dB) — odsłuchaj",
-   "sklejka 28.92 s: mowa przed cięciem (-19.5 dB) — odsłuchaj",
-   "sklejka 33.83 s: mowa przed cięciem (-18.1 dB) — odsłuchaj"
+   "sklejka 5.73 s: mowa przed cięciem (-28.3 dB) — odsłuchaj",
+   "sklejka 20.01 s: mowa przed cięciem (-16.5 dB) — odsłuchaj",
+   "sklejka 22.05 s: mowa przed cięciem (-22.4 dB) — odsłuchaj",
+   "sklejka 22.05 s: mowa po cięciem (-18.0 dB) — odsłuchaj",
+   "sklejka 28.99 s: mowa przed cięciem (-17.2 dB) — odsłuchaj",
+   "sklejka 31.70 s: mowa przed cięciem (-15.9 dB) — odsłuchaj",
+   "sklejka 31.70 s: mowa po cięciem (-21.6 dB) — odsłuchaj",
+   "sklejka 32.69 s: mowa przed cięciem (-19.6 dB) — odsłuchaj"
   ],
-  "speech_db": -14.5,
-  "head_db": -54.4,
-  "tail_db": -180.0,
+  "speech_db": -14.6,
+  "head_db": -54.5,
+  "tail_db": -46.6,
   "head": "Kto do cholery zmienił",
-  "tail": "kto co zrobił."
+  "tail": "Kto co zrobił?"
  },
  "ch-om-7-trzy-zarzuty": {
   "label": "ch-om-7-trzy-zarzuty",
@@ -405,8 +411,11 @@
  "r2711-vc2": {
   "label": "r2711-vc2",
   "file": "/Users/mac/orca/workspaces/video-mentions/rolki-odcinek14/projects/recording-library/build/library/r2711-vc2/master.mp4",
-  "ok": true,
-  "fail": [],
+  "ok": false,
+  "fail": [
+   "cięcie 1/6 (źródło 730.45 s, A): słowo brzmi dalej za końcem zakresu (150 ms, -30 dB) — urwane słowo",
+   "cięcie 3/6 (źródło 745.85 s, A): słowo brzmi dalej za końcem zakresu (bez ciszy, -20 dB) — urwane słowo"
+  ],
   "warn": [
    "sklejka 6.04 s: mowa przed cięciem (-15.2 dB) — odsłuchaj",
    "sklejka 10.84 s: mowa przed cięciem (-14.5 dB) — odsłuchaj",
@@ -421,8 +430,11 @@
  "r2711-e6": {
   "label": "r2711-e6",
   "file": "/Users/mac/orca/workspaces/video-mentions/rolki-odcinek14/projects/recording-library/build/library/r2711-e6/master.mp4",
-  "ok": true,
-  "fail": [],
+  "ok": false,
+  "fail": [
+   "cięcie 5/11 (źródło 989.18 s, B): dźwięk słowa przed startem zakresu (-44 dB) — start w środku słowa",
+   "cięcie 5/11 (źródło 989.18 s, B): zakres zaczyna się urywkiem 160 ms dźwięku, potem 350 ms ciszy — końcówka poprzedniego słowa"
+  ],
   "warn": [
    "sklejka 5.57 s: mowa przed cięciem (-26.7 dB) — odsłuchaj",
    "sklejka 11.25 s: mowa przed cięciem (-28.7 dB) — odsłuchaj",
@@ -450,8 +462,11 @@
  "r2711-r1": {
   "label": "r2711-r1",
   "file": "/Users/mac/orca/workspaces/video-mentions/rolki-odcinek14/projects/recording-library/build/library/r2711-r1/master.mp4",
-  "ok": true,
-  "fail": [],
+  "ok": false,
+  "fail": [
+   "cięcie 3/5 (źródło 1092.33 s, A): słowo brzmi dalej za końcem zakresu (210 ms, -43 dB) — urwane słowo",
+   "cięcie 4/5 (źródło 1119.67 s, A): słowo brzmi dalej za końcem zakresu (160 ms, -23 dB) — urwane słowo"
+  ],
   "warn": [
    "sklejka 15.89 s: mowa przed cięciem (-21.4 dB) — odsłuchaj",
    "sklejka 34.12 s: mowa przed cięciem (-20.2 dB) — odsłuchaj"
@@ -465,8 +480,10 @@
  "r2711-i5": {
   "label": "r2711-i5",
   "file": "/Users/mac/orca/workspaces/video-mentions/rolki-odcinek14/projects/recording-library/build/library/r2711-i5/master.mp4",
-  "ok": true,
-  "fail": [],
+  "ok": false,
+  "fail": [
+   "cięcie 2/10 (źródło 164.61 s, A): słowo brzmi dalej za końcem zakresu (bez ciszy, -24 dB) — urwane słowo"
+  ],
   "warn": [
    "sklejka 6.78 s: mowa przed cięciem (-15.9 dB) — odsłuchaj",
    "sklejka 6.78 s: mowa po cięciem (-19.1 dB) — odsłuchaj",

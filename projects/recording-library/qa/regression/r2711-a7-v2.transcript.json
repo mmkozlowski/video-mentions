@@ -1,0 +1,695 @@
+{
+"words": [
+{
+"word": "Dlaczego",
+"start": 0.0,
+"end": 0.7
+},
+{
+"word": "pół",
+"start": 0.7,
+"end": 0.98
+},
+{
+"word": "roku",
+"start": 0.98,
+"end": 1.2
+},
+{
+"word": "temu",
+"start": 1.2,
+"end": 1.42
+},
+{
+"word": "podjęli",
+"start": 1.42,
+"end": 1.84
+},
+{
+"word": "się",
+"start": 1.84,
+"end": 1.9
+},
+{
+"word": "tę",
+"start": 1.9,
+"end": 2.02
+},
+{
+"word": "decyzję?",
+"start": 2.02,
+"end": 2.38
+},
+{
+"word": "Nikt",
+"start": 2.5,
+"end": 2.72
+},
+{
+"word": "nie",
+"start": 2.72,
+"end": 2.84
+},
+{
+"word": "pamięta.",
+"start": 2.84,
+"end": 3.26
+},
+{
+"word": "U",
+"start": 3.42,
+"end": 3.58
+},
+{
+"word": "mnie",
+"start": 3.58,
+"end": 3.78
+},
+{
+"word": "pamięta.",
+"start": 3.78,
+"end": 4.46
+},
+{
+"word": "Mój",
+"start": 4.64,
+"end": 4.76
+},
+{
+"word": "asystent.",
+"start": 4.76,
+"end": 5.16
+},
+{
+"word": "Siedzicie",
+"start": 5.48,
+"end": 5.96
+},
+{
+"word": "na",
+"start": 5.96,
+"end": 6.06
+},
+{
+"word": "spotkaniu,",
+"start": 6.06,
+"end": 6.52
+},
+{
+"word": "ktoś",
+"start": 6.66,
+"end": 6.78
+},
+{
+"word": "pyta,",
+"start": 6.78,
+"end": 7.04
+},
+{
+"word": "a",
+"start": 7.12,
+"end": 7.22
+},
+{
+"word": "czemu",
+"start": 7.22,
+"end": 7.44
+},
+{
+"word": "my",
+"start": 7.44,
+"end": 7.6
+},
+{
+"word": "to",
+"start": 7.6,
+"end": 8.02
+},
+{
+"word": "w",
+"start": 8.02,
+"end": 8.38
+},
+{
+"word": "ogóle",
+"start": 8.38,
+"end": 8.6
+},
+{
+"word": "tak",
+"start": 8.6,
+"end": 8.82
+},
+{
+"word": "robimy?",
+"start": 8.82,
+"end": 9.2
+},
+{
+"word": "I",
+"start": 9.36,
+"end": 9.44
+},
+{
+"word": "nikt",
+"start": 9.44,
+"end": 9.62
+},
+{
+"word": "nie",
+"start": 9.62,
+"end": 9.72
+},
+{
+"word": "pamięta,",
+"start": 9.72,
+"end": 10.14
+},
+{
+"word": "więc",
+"start": 10.3,
+"end": 10.58
+},
+{
+"word": "rozmawiacie",
+"start": 10.58,
+"end": 11.08
+},
+{
+"word": "o",
+"start": 11.08,
+"end": 11.2
+},
+{
+"word": "tym",
+"start": 11.2,
+"end": 11.3
+},
+{
+"word": "drugi",
+"start": 11.3,
+"end": 11.56
+},
+{
+"word": "raz?",
+"start": 11.56,
+"end": 11.84
+},
+{
+"word": "Praktycznie",
+"start": 12.04,
+"end": 12.48
+},
+{
+"word": "od",
+"start": 12.48,
+"end": 12.66
+},
+{
+"word": "zera.",
+"start": 12.66,
+"end": 12.9
+},
+{
+"word": "Dlatego",
+"start": 13.5,
+"end": 13.86
+},
+{
+"word": "nagrywam",
+"start": 13.86,
+"end": 14.46
+},
+{
+"word": "każde",
+"start": 14.46,
+"end": 14.76
+},
+{
+"word": "spotkanie.",
+"start": 14.76,
+"end": 15.22
+},
+{
+"word": "Nie",
+"start": 15.3,
+"end": 15.34
+},
+{
+"word": "dla",
+"start": 15.34,
+"end": 15.5
+},
+{
+"word": "klienta,",
+"start": 15.5,
+"end": 15.94
+},
+{
+"word": "tylko",
+"start": 16.0,
+"end": 16.18
+},
+{
+"word": "dla",
+"start": 16.18,
+"end": 16.42
+},
+{
+"word": "siebie",
+"start": 16.42,
+"end": 16.92
+},
+{
+"word": "za",
+"start": 16.92,
+"end": 17.44
+},
+{
+"word": "pół",
+"start": 17.44,
+"end": 17.6
+},
+{
+"word": "roku.",
+"start": 17.6,
+"end": 17.86
+},
+{
+"word": "I",
+"start": 18.18,
+"end": 18.36
+},
+{
+"word": "mam",
+"start": 18.36,
+"end": 18.48
+},
+{
+"word": "na",
+"start": 18.48,
+"end": 18.56
+},
+{
+"word": "to",
+"start": 18.56,
+"end": 18.66
+},
+{
+"word": "trzy",
+"start": 18.66,
+"end": 18.86
+},
+{
+"word": "nawyki.",
+"start": 18.86,
+"end": 19.22
+},
+{
+"word": "Po",
+"start": 19.36,
+"end": 19.46
+},
+{
+"word": "pierwsze",
+"start": 19.46,
+"end": 19.68
+},
+{
+"word": "nagrywam",
+"start": 19.68,
+"end": 20.08
+},
+{
+"word": "spotkania.",
+"start": 20.08,
+"end": 20.52
+},
+{
+"word": "Transkrypcja,",
+"start": 20.72,
+"end": 21.2
+},
+{
+"word": "czyli",
+"start": 21.36,
+"end": 21.66
+},
+{
+"word": "spisanie",
+"start": 21.66,
+"end": 22.12
+},
+{
+"word": "tekstu",
+"start": 22.12,
+"end": 22.46
+},
+{
+"word": "rozmowy",
+"start": 22.46,
+"end": 22.74
+},
+{
+"word": "trafia",
+"start": 22.74,
+"end": 23.0
+},
+{
+"word": "do",
+"start": 23.0,
+"end": 23.12
+},
+{
+"word": "pamięci",
+"start": 23.12,
+"end": 23.5
+},
+{
+"word": "firmy",
+"start": 23.5,
+"end": 23.86
+},
+{
+"word": "sama.",
+"start": 23.86,
+"end": 24.24
+},
+{
+"word": "Po",
+"start": 24.54,
+"end": 24.68
+},
+{
+"word": "drugie",
+"start": 24.68,
+"end": 24.94
+},
+{
+"word": "zapada",
+"start": 24.94,
+"end": 25.34
+},
+{
+"word": "decyzja,",
+"start": 25.34,
+"end": 25.76
+},
+{
+"word": "mówię",
+"start": 25.88,
+"end": 26.12
+},
+{
+"word": "ją",
+"start": 26.12,
+"end": 26.32
+},
+{
+"word": "asystentowi.",
+"start": 26.32,
+"end": 27.18
+},
+{
+"word": "Jedno",
+"start": 27.62,
+"end": 27.9
+},
+{
+"word": "zdanie,",
+"start": 27.9,
+"end": 28.24
+},
+{
+"word": "co",
+"start": 28.48,
+"end": 28.58
+},
+{
+"word": "i",
+"start": 28.58,
+"end": 28.82
+},
+{
+"word": "dlaczego.",
+"start": 28.82,
+"end": 29.16
+},
+{
+"word": "i",
+"start": 29.16,
+"end": 29.48
+},
+{
+"word": "po",
+"start": 29.48,
+"end": 29.64
+},
+{
+"word": "trzecie",
+"start": 29.64,
+"end": 29.98
+},
+{
+"word": "asystent",
+"start": 29.98,
+"end": 30.64
+},
+{
+"word": "to",
+"start": 30.64,
+"end": 30.82
+},
+{
+"word": "porządkuje.",
+"start": 30.82,
+"end": 31.5
+},
+{
+"word": "Przypina",
+"start": 32.08,
+"end": 32.76
+},
+{
+"word": "decyzję",
+"start": 32.76,
+"end": 33.24
+},
+{
+"word": "do",
+"start": 33.24,
+"end": 33.64
+},
+{
+"word": "klienta",
+"start": 33.64,
+"end": 34.12
+},
+{
+"word": "albo",
+"start": 34.12,
+"end": 34.34
+},
+{
+"word": "do",
+"start": 34.34,
+"end": 34.48
+},
+{
+"word": "projektu.",
+"start": 34.48,
+"end": 35.0
+},
+{
+"word": "U",
+"start": 35.28,
+"end": 35.66
+},
+{
+"word": "mnie",
+"start": 35.66,
+"end": 35.82
+},
+{
+"word": "transkrypcje",
+"start": 35.82,
+"end": 36.58
+},
+{
+"word": "spotkań",
+"start": 36.58,
+"end": 37.18
+},
+{
+"word": "wpadają",
+"start": 37.18,
+"end": 37.68
+},
+{
+"word": "do",
+"start": 37.68,
+"end": 37.84
+},
+{
+"word": "pamięci",
+"start": 37.84,
+"end": 38.32
+},
+{
+"word": "filmy",
+"start": 38.32,
+"end": 38.76
+},
+{
+"word": "automatycznie,",
+"start": 38.76,
+"end": 39.48
+},
+{
+"word": "a",
+"start": 39.64,
+"end": 39.72
+},
+{
+"word": "agenci",
+"start": 39.72,
+"end": 40.06
+},
+{
+"word": "je",
+"start": 40.06,
+"end": 40.28
+},
+{
+"word": "analizują",
+"start": 40.28,
+"end": 40.94
+},
+{
+"word": "co",
+"start": 40.94,
+"end": 41.36
+},
+{
+"word": "15",
+"start": 41.36,
+"end": 41.76
+},
+{
+"word": "minut.",
+"start": 41.76,
+"end": 42.1
+},
+{
+"word": "Pamięć",
+"start": 42.56,
+"end": 43.08
+},
+{
+"word": "firmy",
+"start": 43.08,
+"end": 43.34
+},
+{
+"word": "to",
+"start": 43.34,
+"end": 43.52
+},
+{
+"word": "nie",
+"start": 43.52,
+"end": 43.74
+},
+{
+"word": "jest",
+"start": 43.74,
+"end": 44.06
+},
+{
+"word": "głowa",
+"start": 44.06,
+"end": 44.62
+},
+{
+"word": "szefa,",
+"start": 44.62,
+"end": 44.94
+},
+{
+"word": "to",
+"start": 44.96,
+"end": 45.18
+},
+{
+"word": "miejsce,",
+"start": 45.18,
+"end": 45.5
+},
+{
+"word": "do",
+"start": 45.56,
+"end": 45.72
+},
+{
+"word": "którego",
+"start": 45.72,
+"end": 46.1
+},
+{
+"word": "szef",
+"start": 46.1,
+"end": 46.54
+},
+{
+"word": "mówi.",
+"start": 46.54,
+"end": 47.34
+}
+],
+"hints": [
+{
+"czas_master": 48.86,
+"czas_rolka": 46.53,
+"rodzaj": "zająknięcie w słowie (przerwa w środku)",
+"cytat": "mówi. 0.82 s, przerwa 48.92 s",
+"połówki": [
+"muzyka",
+"Mówi."
+]
+}
+],
+"screens": [
+"Na spotkaniu",
+"„Czemu my to",
+"w ogóle tak robimy?”",
+"*Nikt nie pamięta.",
+"Nagrywam spotkanie",
+"3 nawyki",
+"Nagrywam",
+"każde spotkanie",
+"transkrypcja",
+"*sama trafia do pamięci firmy",
+"Mówię decyzję",
+"asystentowi",
+"*jedno zdanie: co i dlaczego",
+"Porządkuje",
+"asystent",
+"*do klienta albo projektu",
+"🎤 Notatka głosowa · 0:14  „Decyzja: wstrzymujemy kampanię Google do stycznia, bo koszt leada wzrósł dwa razy, a nie mamy mocy na obsługę.” ",
+"📌  Decyzja zapisana  projekt: marketing · 01.12 co: kampania Google wstrzymana do stycznia dlaczego: koszt leada ×2, brak mocy ⏰ wrócę do tego 05.01",
+"🗂 Transkrypcje spotkań: 3 nowe przeanalizowane · 2 decyzje dopięte do klientów",
+"Pamięć firmy",
+"PAMIĘĆ FIRMY",
+"to nie głowa szefa —",
+"TO MIEJSCE"
+],
+"splices": [
+3.41,
+5.27,
+7.78,
+12.08,
+21.41,
+27.01
+],
+"fillers": "[0.0s] Dlaczego pół roku temu podjęli się tę decyzję? Nikt nie pamięta. U mnie pamięta. Mój asystent E. [5.3s] W sieci na spotkaniu ktoś pyta, a czemu my to w ogóle tak robimy? I nikt nie pamięta, więc rozmawiacie o tym drugi raz, praktycznie od zera. [13.2s] Dlatego nagrywam każde spotkanie, nie dla klienta, tylko dla siebie za pół roku. [18.0s] I ma na to trzy nawyki. Po pierwsze, nagrywam spotkania. Transkrypcja, czyli spisanie tekstu rozmowy trafia do pamięci firmy sama. Po drugie, zapada decyzja, mówię ją, asystent... [27.4s] Jedno zdanie, co i dlaczego. I po trzecie, asystent to porządkuje. Przypina decyzję do klienta albo do projektu. [35.1s] U mnie transkrypcje spotkań wpadają do pamięci filmy automatycznie, a agenci je analizują co 15 minut. [42.3s] Pamięć firmy to nie jest głowa szefa. To miejsce, do którego szef mówi. [50.3s] Dziękuje za oglądanie."
+}

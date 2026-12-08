@@ -1,0 +1,239 @@
+#!/usr/bin/env python3
+"""Kontrola sensu GOTOWEJ rolki przed publikacją → qa/<id>.json (punkty A–G, każdy z oceną i cytatem miejsca).
+
+MK 08.12: „rolki mają przestać do mnie trafiać z błędami”. Katalog błędów i przyczyny: qa/cut-errors.jsonl,
+WYTYCZNE-MONTAZU §2 „Gdzie i dlaczego urywamy”.
+
+  A urwane słowo na końcu / na cięciu       — edge_check (master + cięcia na nagraniu źródłowym), deterministycznie
+  B urwane słowo na początku / start w słowie — edge_check, deterministycznie
+  C zdanie wyrwane z kontekstu               — przegląd przez model
+  D zająknięcie, wypełniacz, zbitka           — filler_scan (tropy + transkrypcja połówek) → przegląd przez model
+  E fragment niezrozumiały                    — przegląd przez model (transkrypt gotowego pliku)
+  F pojęcie bez wyjaśnienia dla widza        — przegląd przez model (mowa + teksty z ekranów storyboardu)
+  G widoczne cięcie bez przykrycia           — skrypt: sklejka bez zmiany planu (zoom-cut) i bez planszy/przebitki
+
+Transkrypcja lokalna (mlx whisper turbo, gotowy plik z final/samples). Przegląd: `claude -p` — idzie sam TEKST
+transkryptu i tekstów z ekranów, nigdy nagranie. Przykłady (few-shot) z qa/cut-errors.jsonl.
+
+  python3 tools/qa_review.py r2711-z8 [--file final/samples/r2711-z8__reels-F.mp4]
+  python3 tools/qa_review.py r2711-z8 --override "powód" --by Mateusz   # ręczny wyjątek, zapisany w qa/<id>.json
+"""
+import argparse
+import datetime
+import json
+import re
+import subprocess
+import tempfile
+from pathlib import Path
+
+import edge_check
+import filler_scan
+from sources import LIBRARY, PROJECT
+
+QA = PROJECT / "qa"
+ERRORS = QA / "cut-errors.jsonl"
+FINAL = PROJECT / "final" / "samples"
+STORYBOARDS = PROJECT / "packaging" / "storyboards"
+TEMPO = 1.05            # package.py: rolki przyspieszone 1,05×
+ZOOM_GAP = 0.6          # package.zooms(): sklejka bliżej niż 0,6 s od poprzedniej nie dostaje zmiany planu
+CATEGORIES = {
+    "A": "urwane słowo na końcu albo na cięciu",
+    "B": "urwane słowo na początku albo start w środku słowa",
+    "C": "zdanie wyrwane z kontekstu (fragment bez zdania, do którego należy; słowo-poprawka zostawione samo)",
+    "D": "zająknięcie, wypełniacz (yyy, eee, y cy), powtórzona sylaba, zaczęte i porzucone słowo, zbitka liter",
+    "E": "fragment niezrozumiały albo bez sensu (np. zbitka po sklejce dwóch ujęć)",
+    "F": "pojęcie albo etap bez wyjaśnienia dla widza (ani w mowie, ani na ekranie w tej samej scenie)",
+    "G": "widoczne cięcie bez przykrycia (brak zoom-cut i brak planszy/przebitki)",
+}
+
+
+def load_examples(exclude=None):
+    if not ERRORS.exists():
+        return []
+    rows = [json.loads(line) for line in open(ERRORS) if line.strip()]
+    return [r for r in rows if r["id"] != exclude]
+
+
+def transcribe_words(path):
+    with tempfile.TemporaryDirectory() as tmp:
+        wav = Path(tmp) / "a.wav"
+        subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", str(path), "-ac", "1", "-ar", "16000", str(wav)], check=True)
+        subprocess.run(["mlx_whisper", str(wav), "--model", "mlx-community/whisper-large-v3-turbo", "--language", "pl",
+                        "--word-timestamps", "True", "--condition-on-previous-text", "False",
+                        "--output-format", "json", "--output-dir", tmp], capture_output=True)
+        out = Path(tmp) / "a.json"
+        data = json.load(open(out)) if out.exists() else {"segments": []}
+    return [{"word": w["word"].strip(), "start": round(w["start"], 2), "end": round(w["end"], 2)}
+            for s in data["segments"] for w in s.get("words", [])]
+
+
+def filler_text(path, words, window=8.0):
+    """Transkrypcja z podpowiedzią wypełniaczy w oknach ~8 s — Whisper wtedy zapisuje yyy/eee zamiast je wygładzać.
+    Granice okien w NAJDŁUŻSZEJ przerwie między słowami (okno ucięte w środku słowa = Whisper dopisuje słowo
+    z domysłu i wygląda to na powtórkę — fałszywy alarm p1 08.12). Pętle („yyy, yyy, yyy…”) → „[pętla]”."""
+    duration = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(path)],
+                                    capture_output=True, text=True).stdout or 0)
+    gaps = [((a["end"] + b["start"]) / 2, b["start"] - a["end"]) for a, b in zip(words, words[1:])]
+    bounds, t = [0.0], 0.0
+    while t + window < duration:
+        near = [g for g in gaps if t + window * 0.6 < g[0] < t + window * 1.4]
+        t = max(near, key=lambda g: g[1])[0] if near else t + window
+        bounds.append(t)
+    bounds.append(duration)
+    out = []
+    for a, b in zip(bounds, bounds[1:]):
+        text = edge_check.transcribe(path, a, b, prompt=filler_scan.PROMPT)
+        text = re.sub(r"\b(\w+)(?:[,.!?]?\s+\1\b){3,}[,.!?]?", "[pętla]", text, flags=re.I)
+        out.append(f"[{a:.1f}s] {text}")
+    return " ".join(out)
+
+
+def half_texts(path, start, end):
+    mid = (start + end) / 2
+    return [edge_check.transcribe(path, max(0, start - 0.25), mid), edge_check.transcribe(path, mid, end + 0.25)]
+
+
+def screen_texts(clip):
+    board = STORYBOARDS / f"{clip}.json"
+    if not board.exists():
+        return []
+    texts = []
+
+    def walk(node):
+        if isinstance(node, dict):
+            for key in ("label", "desc", "title", "kicker", "text", "lines", "chips", "app"):
+                value = node.get(key)
+                if isinstance(value, str):
+                    texts.append(re.sub("<[^>]+>", " ", value))
+                elif isinstance(value, list):
+                    texts.extend(v for v in value if isinstance(v, str))
+            for value in node.values():
+                walk(value)
+        elif isinstance(node, list):
+            for value in node:
+                walk(value)
+    walk(json.load(open(board)).get("events", []))
+    return texts
+
+
+def visible_cuts(clip):
+    """G: sklejki bez zmiany planu (bliżej niż ZOOM_GAP od poprzedniej) — w rolce po przyspieszeniu."""
+    splices_file = LIBRARY / clip / "splices.json"
+    splices = json.load(open(splices_file)) if splices_file.exists() else []
+    out = []
+    for prev, cur in zip(splices, splices[1:]):
+        if cur - prev < ZOOM_GAP:
+            out.append({"time": round(cur / TEMPO, 2), "quote": f"sklejki {prev:.2f} i {cur:.2f} s (master) — druga bez zmiany planu"})
+    return out
+
+
+def ask_model(prompt):
+    run = subprocess.run(["claude", "-p", "--model", "sonnet", "--output-format", "json", prompt],
+                         capture_output=True, text=True, timeout=600)
+    reply = json.loads(run.stdout)["result"] if run.stdout.strip().startswith("{") else run.stdout
+    found = re.search(r"\{.*\}", reply, re.S)
+    return json.loads(found.group(0))
+
+
+def review(clip, words, examples=(), hints=(), screens=(), splices=(), fillers=""):
+    shots = "\n".join(f"- [{e['category']}] {e['id']} {e['version']}: „{e['context']}” — przyczyna: {e['cause']}"
+                      for e in examples)
+    lines = " ".join(f"{w['word']}[{w['start']:.1f}]" for w in words)
+    prompt = f"""Jesteś kontrolerem jakości montażu krótkich rolek (polski, mówi jedna osoba — Mateusz). Oceniasz GOTOWĄ rolkę
+po transkrypcji. Zgłaszasz tylko to, co widz usłyszy jako błąd; styl mówienia, kolokwializmy i retoryczne powtórzenia
+(„…nie zagląda. Zaglądasz tam…”) NIE są błędem. Błędy samego Whispera w pisowni nazw (Claude/Cloud) pomijasz.
+
+Zasady oceny:
+- Tropy z detektora są SZUMNE: transkrypcja krótkich połówek często zmyśla słowa („Dzięki.”, „Mój”). Zgłaszasz D tylko,
+  gdy w transkrypcie gotowej rolki albo w tropie widać KONKRETNIE: wypełniacz (yyy, eee), powtórzoną frazę
+  („tego więcej niż, używa tego więcej niż”), urwane i zaczęte od nowa słowo albo słowo rozciągnięte > 1,2 s w środku zdania.
+  Pierwsze i ostatnie słowo rolki bywa rozciągnięte przez ciszę — to nie zająknięcie.
+- Słowo-poprawka po przejęzyczeniu („wyboru, wyrobu”, „Materials wyrobu.”), które zostaje samo bez zdania = C.
+- F: pojęcie branżowe albo etap z wyliczanki, którego nie tłumaczy ani mowa, ani TEKST NA EKRANIE (lista niżej) — w tym
+  urwane, eliptyczne zdania typu „a trzeci na pozycjonowanie”. Skrót, który plansza rozwija, jest OK.
+- E: zbitka, której widz nie zrozumie (np. sklejka zostawiła „Presja darmowa” zamiast „Darmowe”); zwykła literówka Whispera to nie E.
+- Wątpliwość bez dowodu = ok: true (lepiej przepuścić niż zablokować rolkę zaakceptowaną przez MK).
+
+Kategorie do oceny:
+C: {CATEGORIES['C']}
+D: {CATEGORIES['D']}
+E: {CATEGORIES['E']}
+F: {CATEGORIES['F']}
+
+Prawdziwe błędy z wcześniejszych rolek (ucz się z nich):
+{shots or '- (brak)'}
+
+Transkrypt gotowej rolki (słowo[czas s]):
+{lines}
+
+Ta sama rolka transkrybowana z podpowiedzią wypełniaczy (okna 8 s; tu widać yyy/eee, które zwykły transkrypt wygładza;
+„[pętla]” = artefakt Whispera, ignoruj): {fillers or '(brak)'}
+
+Sklejki (czas w rolce, s): {', '.join(f'{t:.2f}' for t in splices) or 'brak'}
+Tropy z detektora zająknięć (do weryfikacji — połówki to transkrypcja dwóch połówek podejrzanego słowa):
+{json.dumps(list(hints), ensure_ascii=False) or '[]'}
+Teksty na ekranie (plansze, podpisy): {json.dumps(list(screens), ensure_ascii=False)}
+
+Odpowiedz WYŁĄCZNIE obiektem JSON:
+{{"C": {{"ok": true/false, "time": s albo null, "quote": "cytat miejsca", "note": "krótko"}}, "D": {{...}}, "E": {{...}}, "F": {{...}}}}"""
+    verdict = ask_model(prompt)
+    return {"items": {k: {"ok": bool(verdict.get(k, {}).get("ok", True)), "time": verdict.get(k, {}).get("time"),
+                          "quote": verdict.get(k, {}).get("quote", ""), "note": verdict.get(k, {}).get("note", "")}
+                      for k in "CDEF"}}
+
+
+def build(clip, final_file=None):
+    final_file = Path(final_file) if final_file else FINAL / f"{clip}__reels-F.mp4"
+    edge = edge_check.check_clip(clip, with_text=False)
+    words = transcribe_words(final_file)
+    master = LIBRARY / clip / "master.mp4"
+    hits, _ = filler_scan.scan(master)
+    hints = [{"czas_master": round(t, 2), "czas_rolka": round(t / TEMPO, 2), "rodzaj": kind, "cytat": quote,
+              **({"połówki": half_texts(master, t, t + 1.2)} if "słow" in kind else {})} for t, kind, quote in hits]
+    splices = [round(t / TEMPO, 2) for t in json.load(open(LIBRARY / clip / "splices.json"))]
+    sense = review(clip, words, load_examples(exclude=clip), hints, screen_texts(clip), splices, filler_text(final_file, words))
+    a_fails = [f for f in edge["fail"] if "B)" not in f]
+    b_fails = [f for f in edge["fail"] if "B)" in f]
+    g = visible_cuts(clip)
+    items = {"A": {"ok": not a_fails, "quote": "; ".join(a_fails), "time": None, "note": "edge_check"},
+             "B": {"ok": not b_fails, "quote": "; ".join(b_fails), "time": None, "note": "edge_check"},
+             **sense["items"],
+             "G": {"ok": not g, "quote": "; ".join(x["quote"] for x in g), "time": g[0]["time"] if g else None,
+                   "note": "zoom-cut albo przebitka z rysunkiem (WYTYCZNE §2)"}}
+    return {"id": clip, "file": str(final_file.relative_to(PROJECT)) if final_file.is_relative_to(PROJECT) else str(final_file),
+            "checked_at": datetime.datetime.now().isoformat(timespec="seconds"),
+            "ok": all(i["ok"] for i in items.values()), "items": items, "transcript": words, "hints": hints}
+
+
+def save(result):
+    QA.mkdir(exist_ok=True)
+    (QA / f"{result['id']}.json").write_text(json.dumps(result, ensure_ascii=False, indent=1) + "\n")
+
+
+def show(result):
+    print(f"{'✓' if result['ok'] else '✗'} {result['id']}" + (" (wyjątek: " + result["override"]["reason"] + ")" if result.get("override") else ""))
+    for key, item in result["items"].items():
+        if not item["ok"]:
+            print(f"   {key} {CATEGORIES[key]}: {item.get('time')} s — {item['quote']} {item.get('note', '')}")
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("clips", nargs="+")
+    ap.add_argument("--file")
+    ap.add_argument("--override", help="ręczny wyjątek: powód (zapisany w qa/<id>.json)")
+    ap.add_argument("--by", default="Mateusz")
+    a = ap.parse_args()
+    for clip in a.clips:
+        if a.override:
+            path = QA / f"{clip}.json"
+            result = json.load(open(path)) if path.exists() else {"id": clip, "items": {}, "ok": False}
+            result["override"] = {"reason": a.override, "by": a.by, "at": datetime.datetime.now().isoformat(timespec="seconds")}
+        else:
+            result = build(clip, a.file)
+        save(result)
+        show(result)
+
+
+if __name__ == "__main__":
+    main()

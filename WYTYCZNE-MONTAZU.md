@@ -30,7 +30,7 @@ traci to, co ma najcenniejsze.
 
 | Sytuacja | Co robimy |
 |---|---|
-| „Yyy”, „eee” | wycinamy zawsze |
+| „Yyy”, „eee” — **każde zająknięcie i wypełniacz** (✅ 08.12, kategoria D) | wycinamy zawsze: „yyy”, „eee”, „uu”, „y cy”, powtórzona sylaba, zaczęte i porzucone słowo, zbitka liter. Cięcie z krótkim przenikaniem dźwięku (10–15 ms) w dołkach sygnału, w obrazie zmiana planu (zoom-cut) albo przebitka (§3). Wykrywanie niżej: „Kontrola sensu”. Rolka z choć jednym pozostawionym zająknięciem nie przechodzi do Studia |
 | Cisza dłuższa niż ~0,7 s | skracamy, ale **zostaje oddech** (~0,2 s z każdej strony) — „zbyt mocno te pauzy wyciąłeś” |
 | **Pauza w środku zdania** (✅ 01.12) | dłuższa niż ~0,4 s → zostaje ~0,25 s (0,12 s z każdej strony) — „w trakcie zdania wygląda, jakbym się zaciął”. Na końcu zdania pauza zostaje naturalna (do ~0,5 s). Granice z sygnału, nie z czasów Whispera — ten rozciąga słowo na całą ciszę. Na sklejce liczy się cisza z obu stron razem |
 | Dubel (to samo zdanie 2–3 razy) | zostaje **ostatnie, najlepsze podejście**, w całości — nie sklejamy pół zdania z jednego dubla i pół z drugiego |
@@ -99,6 +99,48 @@ i z ryzykiem zgubienia słów; zostaje opcją przy cięciu w środku ciągłej m
 każdego cięcia i tak przechodzi bramkę `edge_check`. Ustalenie: Mateusz domawia słowa — wszystkie 10 końcówek
 jest w nagraniu.
 
+### Gdzie i dlaczego urywamy — baza błędów (✅ 08.12)
+
+Każdy błąd cięcia, który dotarł do Mateusza albo złapała kontrola, ma wpis w
+`projects/recording-library/qa/cut-errors.jsonl` (jeden błąd = jedna linia: id, wersja, gdzie — start / cięcie w środku /
+koniec, kategoria A–G, czas w rolce i w źródle, ucięte i pełne słowo, kontekst, **przyczyna ustalona na nagraniu**,
+poprawka, reguła, źródło — notatka MK albo detekcja). **Przed cięciem czytasz bazę; nowy błąd dopisujesz w tym samym
+commicie co jego poprawkę.** Baza jest też przykładami (few-shot) dla kontroli sensu.
+
+Przyczyny według częstości (stan 08.12, 26 wpisów):
+
+| # | Przyczyna | Ile | Reguła i próg | Przykłady |
+|---|---|---|---|---|
+| 1 | **Koniec ze znacznika Whispera — za wcześnie**, bez zapasu na wybrzmienie cichej końcówki | 9 | koniec = trwały spadek obwiedni do ciszy + 0,3–0,45 s nagrania; bramka: za końcem zakresu ≤ 130 ms dźwięku przed ciszą (R1) | a8 „przepyta(ć)”, vc3 „wycie(ku)”, a2 „dost(ęp)” |
+| 2 | **Zająknięcie wygładzone przez Whispera** (rozciągnięte słowo, przeciągnięte „eee” zapisane jako słowo) | 5 | `filler_scan`: słowo > 0,8 s i > 0,35 s + 0,09 s/znak z przerwą w środku; płaska obwiednia > 0,5 s; transkrypcja z podpowiedzią wypełniaczy („Yyy, eee…”) w oknach ciętych w przerwach | r2711-1 „jednym y… cy… kliknięciem”, vc3 „używa tego więcej niż… używa…”, j2 „a trzeci… eee… na” |
+| 3 | **Mowa szybka — następne słowo bez pauzy**: koniec liczony od znacznika następnego słowa (Whisper wpisuje je za wcześnie albo za późno) | 3 | gdy przerwa do następnego słowa < 0,25 s — cięcie w najgłębszym dołku między słowami, nie „następne − 0,03 s”; twardy koniec `end_at` | a7 „asystent A(I)”, z8 „zamówienia” + zbitka, vc3 „szkic sy(stem)” |
+| 4 | **Start ze znacznika końca poprzedniego słowa** — łapie jego ogon | 3 | start w ciszy przed nagłosem; bramka R3: start od urywka 100–200 ms + ≥ 150 ms ciszy = końcówka poprzedniego słowa | j2 „…cie | Po każdym”, a7 „…ście? | Dlaczego”, a8 „…ża | Nie pisz” |
+| 5 | **Kawałek bez mowy między dwiema sklejkami** (oddech, porzucone ciche „A”) — dwa skoki obrazu w 0,3 s (G) | 2 | `drop_breath_pieces`: kawałek < 0,6 s ze szczytem < −40 dB wypada w całości | vc3 836,38, r2711-1 „A” 178,14 |
+| 6 | Korekta przejęzyczenia zostawiła samo słowo-poprawkę (C) | 1 | przejęzyczenie z poprawką tniemy w całości („wyboru, wyrobu” → oba) albo zostawiamy pełne zdanie | z8 „Bill of Materials wyrobu.” |
+| 7 | Falstarty przed pełną próbą — start wypadł w porzuconej próbie (E/D) | 1 | start pełnej próby: obwiednia + transkrypcja od kandydata do końca zdania (bez i z podpowiedzią wypełniaczy) — p1 miał TRZY falstarty, każdą „poprawkę” łapał qa_review | p1 „Darmowe jest… ja… Dla… Darmowe jest jak przepis” |
+| 8 | Pojęcie bez wyjaśnienia (F) | 1 | etap z wyliczanki tłumaczy mowa albo plansza w tej samej scenie | j2 „pozycjonowanie” |
+| 9 | Start ucina nagłos (znacznik początku za późno) | 1 | bramka R1 start: dźwięk ≥ mowa − 10 dB przed startem, bez sąsiedniego słowa ≤ 0,3 s | vc3 „(N)ie mieszaj” |
+
+### Kontrola sensu A–G — bramka przed Studiem (✅ 08.12)
+
+Mateusz 08.12: „rolki mają przestać do mnie trafiać z błędami”. Po renderze **transkrybujesz GOTOWY plik** i sprawdzasz:
+
+| Kat. | Co | Kto sprawdza |
+|---|---|---|
+| A | urwane słowo na końcu albo na cięciu | `edge_check` — master + **każde cięcie na nagraniu źródłowym** (`segments.json`), deterministycznie |
+| B | urwany początek, start w środku słowa albo w ogonie poprzedniego | `edge_check` R1 start + R3 |
+| C | zdanie wyrwane z kontekstu, słowo-poprawka samo | przegląd modelem (`claude -p`, tylko tekst) |
+| D | zająknięcie, wypełniacz, powtórka | `filler_scan` (tropy) + transkrypcja z podpowiedzią wypełniaczy → model |
+| E | fragment niezrozumiały, zbitka po sklejce | model |
+| F | pojęcie bez wyjaśnienia (mowa + teksty plansz) | model |
+| G | widoczne cięcie bez przykrycia | skrypt: sklejka bez zmiany planu |
+
+`python3 tools/qa_review.py <id>` → `qa/<id>.json` (ocena i cytat miejsca dla każdego punktu). **`studio_publish.py`
+nie wypuści rolki bez `qa/<id>.json` w całości „ok”, nowszego niż plik.** Jedyny wyjątek: ręczny wpis z powodem
+(`qa_review.py <id> --override "powód"`). Test regresji na prawdziwych błędach: `python3 tools/qa_regression.py`
+(pozytywy — wersje odrzucone przez MK, negatywy — zaakceptowane: a2, k1, v1, i1). **Pętla zwrotna:** każda nowa
+notatka MK typu „Montaż” → wpis w `cut-errors.jsonl` + przypadek w `qa_regression.py`, w commicie z poprawką.
+
 **Przy dublu zostaje wersja, którą wybrał autor.** Jeśli w uwagach pada „zostaw drugie”
 albo „trzecie” — to jest decyzja, nie sugestia.
 
@@ -111,6 +153,11 @@ mu zabrano („mylący przeskok”).
   (punch-in). Wtedy skok wygląda jak praca kamery, nie jak dziura.
 - **Gdy przeskok jest duży** (zmiana tematu, inna pozycja ciała) — **przejście**: krótki
   błysk, wstawka graficzna albo przebitka na czas sklejki.
+- **Widoczne cięcie → zoom-cut albo przebitka** (✅ 08.12, MK). Najpierw zoom-cut (zmiana planu na cięciu). Gdy skok
+  jest mocny albo kilka cięć leży blisko siebie (< 0,6 s) — **przebitka graficzna 1–2 s**, głos leci dalej: ciemna
+  plansza marki z rysunkiem albo ikoną o tym, co Mateusz mówi (szablon `system-panel-dark-bg` z flowbiz-ads-studio),
+  albo B-roll. Przebitka zawsze na temat i **bez danych klientów**. Kontrola sensu (G) zgłasza każde cięcie bez
+  zmiany planu i bez planszy/przebitki.
 - **Zdania z dwóch różnych miejsc nagrania nie mogą się zlewać** („mieszanina słów”).
   Po sklejce musi być słychać naturalny początek nowego zdania.
 - Kilka krótkich cięć jedno po drugim czyta się jak usterka — wtedy lepiej zostawić

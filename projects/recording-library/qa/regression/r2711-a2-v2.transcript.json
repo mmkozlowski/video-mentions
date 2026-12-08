@@ -1,0 +1,619 @@
+{
+"words": [
+{
+"word": "Jadę",
+"start": 0.0,
+"end": 0.56
+},
+{
+"word": "autem,",
+"start": 0.56,
+"end": 0.9
+},
+{
+"word": "mówię",
+"start": 1.0,
+"end": 1.22
+},
+{
+"word": "do",
+"start": 1.22,
+"end": 1.34
+},
+{
+"word": "telefonu",
+"start": 1.34,
+"end": 1.88
+},
+{
+"word": "20",
+"start": 1.88,
+"end": 2.1
+},
+{
+"word": "sekund",
+"start": 2.1,
+"end": 2.62
+},
+{
+"word": "i",
+"start": 2.62,
+"end": 2.86
+},
+{
+"word": "zadanie",
+"start": 2.86,
+"end": 3.24
+},
+{
+"word": "jest",
+"start": 3.24,
+"end": 3.48
+},
+{
+"word": "w",
+"start": 3.48,
+"end": 3.64
+},
+{
+"word": "systemie,",
+"start": 3.64,
+"end": 4.06
+},
+{
+"word": "przypisane",
+"start": 4.3,
+"end": 4.84
+},
+{
+"word": "do",
+"start": 4.84,
+"end": 4.94
+},
+{
+"word": "klienta.",
+"start": 4.94,
+"end": 5.34
+},
+{
+"word": "Ludzie",
+"start": 5.88,
+"end": 6.1
+},
+{
+"word": "pytają",
+"start": 6.1,
+"end": 6.44
+},
+{
+"word": "mnie,",
+"start": 6.44,
+"end": 6.62
+},
+{
+"word": "co",
+"start": 6.72,
+"end": 6.96
+},
+{
+"word": "to",
+"start": 6.96,
+"end": 7.1
+},
+{
+"word": "właściwie",
+"start": 7.1,
+"end": 7.5
+},
+{
+"word": "jest",
+"start": 7.5,
+"end": 7.7
+},
+{
+"word": "ten",
+"start": 7.7,
+"end": 7.78
+},
+{
+"word": "twój",
+"start": 7.78,
+"end": 8.0
+},
+{
+"word": "asystent.",
+"start": 8.0,
+"end": 8.54
+},
+{
+"word": "Jakąś",
+"start": 9.02,
+"end": 9.36
+},
+{
+"word": "aplikacją?",
+"start": 9.36,
+"end": 9.96
+},
+{
+"word": "Nie.",
+"start": 10.14,
+"end": 10.22
+},
+{
+"word": "To",
+"start": 10.4,
+"end": 10.56
+},
+{
+"word": "trzy",
+"start": 10.56,
+"end": 10.78
+},
+{
+"word": "klocki,",
+"start": 10.78,
+"end": 11.24
+},
+{
+"word": "które",
+"start": 11.36,
+"end": 11.86
+},
+{
+"word": "razem",
+"start": 11.86,
+"end": 12.2
+},
+{
+"word": "robią",
+"start": 12.2,
+"end": 12.58
+},
+{
+"word": "robotę.",
+"start": 12.58,
+"end": 12.98
+},
+{
+"word": "Pierwszy",
+"start": 13.18,
+"end": 13.56
+},
+{
+"word": "to",
+"start": 13.56,
+"end": 13.7
+},
+{
+"word": "Telegram,",
+"start": 13.7,
+"end": 14.14
+},
+{
+"word": "czyli",
+"start": 14.22,
+"end": 14.38
+},
+{
+"word": "uszy",
+"start": 14.38,
+"end": 14.92
+},
+{
+"word": "i",
+"start": 14.92,
+"end": 15.08
+},
+{
+"word": "usta.",
+"start": 15.08,
+"end": 15.4
+},
+{
+"word": "Mówią",
+"start": 15.54,
+"end": 15.72
+},
+{
+"word": "albo",
+"start": 15.72,
+"end": 16.28
+},
+{
+"word": "piszą",
+"start": 16.28,
+"end": 16.64
+},
+{
+"word": "tam,",
+"start": 16.64,
+"end": 16.8
+},
+{
+"word": "gdzie",
+"start": 16.86,
+"end": 17.02
+},
+{
+"word": "i",
+"start": 17.02,
+"end": 17.12
+},
+{
+"word": "tak",
+"start": 17.12,
+"end": 17.3
+},
+{
+"word": "jestem",
+"start": 17.3,
+"end": 17.5
+},
+{
+"word": "cały",
+"start": 17.5,
+"end": 17.76
+},
+{
+"word": "dzień.",
+"start": 17.76,
+"end": 17.98
+},
+{
+"word": "Drugie",
+"start": 18.14,
+"end": 18.36
+},
+{
+"word": "to",
+"start": 18.36,
+"end": 18.5
+},
+{
+"word": "Hermes,",
+"start": 18.5,
+"end": 18.82
+},
+{
+"word": "czyli",
+"start": 18.9,
+"end": 19.04
+},
+{
+"word": "mózg",
+"start": 19.04,
+"end": 19.4
+},
+{
+"word": "i",
+"start": 19.4,
+"end": 19.52
+},
+{
+"word": "ręce.",
+"start": 19.52,
+"end": 19.82
+},
+{
+"word": "To",
+"start": 20.0,
+"end": 20.3
+},
+{
+"word": "agent",
+"start": 20.3,
+"end": 20.56
+},
+{
+"word": "na",
+"start": 20.56,
+"end": 20.76
+},
+{
+"word": "serwerze",
+"start": 20.76,
+"end": 21.22
+},
+{
+"word": "i",
+"start": 21.22,
+"end": 21.3
+},
+{
+"word": "działa",
+"start": 21.3,
+"end": 21.46
+},
+{
+"word": "całą",
+"start": 21.46,
+"end": 21.78
+},
+{
+"word": "dobę.",
+"start": 21.78,
+"end": 22.12
+},
+{
+"word": "Rozumie,",
+"start": 22.4,
+"end": 22.72
+},
+{
+"word": "co",
+"start": 22.76,
+"end": 22.88
+},
+{
+"word": "mówię",
+"start": 22.88,
+"end": 23.14
+},
+{
+"word": "i",
+"start": 23.14,
+"end": 23.32
+},
+{
+"word": "zapisuje.",
+"start": 23.32,
+"end": 23.74
+},
+{
+"word": "I",
+"start": 23.86,
+"end": 23.9
+},
+{
+"word": "trzeci",
+"start": 23.9,
+"end": 24.26
+},
+{
+"word": "to",
+"start": 24.26,
+"end": 24.86
+},
+{
+"word": "Obsidan,",
+"start": 24.86,
+"end": 25.18
+},
+{
+"word": "czyli",
+"start": 25.3,
+"end": 25.42
+},
+{
+"word": "pamięć",
+"start": 25.42,
+"end": 25.86
+},
+{
+"word": "firmy.",
+"start": 25.86,
+"end": 26.14
+},
+{
+"word": "Notatki,",
+"start": 26.26,
+"end": 26.6
+},
+{
+"word": "zadania,",
+"start": 26.7,
+"end": 26.96
+},
+{
+"word": "klienci,",
+"start": 27.12,
+"end": 27.42
+},
+{
+"word": "spotkania",
+"start": 27.54,
+"end": 27.9
+},
+{
+"word": "w",
+"start": 27.9,
+"end": 28.02
+},
+{
+"word": "jednym",
+"start": 28.02,
+"end": 28.2
+},
+{
+"word": "miejscu.",
+"start": 28.2,
+"end": 28.56
+},
+{
+"word": "A",
+"start": 28.56,
+"end": 29.24
+},
+{
+"word": "jak",
+"start": 29.24,
+"end": 29.52
+},
+{
+"word": "asystent",
+"start": 29.52,
+"end": 30.16
+},
+{
+"word": "nie",
+"start": 30.16,
+"end": 30.28
+},
+{
+"word": "wie,",
+"start": 30.28,
+"end": 30.44
+},
+{
+"word": "o",
+"start": 30.5,
+"end": 30.66
+},
+{
+"word": "którego",
+"start": 30.66,
+"end": 31.14
+},
+{
+"word": "klienta",
+"start": 31.14,
+"end": 31.52
+},
+{
+"word": "chodzi,",
+"start": 31.52,
+"end": 31.96
+},
+{
+"word": "to",
+"start": 32.12,
+"end": 32.22
+},
+{
+"word": "nie",
+"start": 32.22,
+"end": 32.34
+},
+{
+"word": "zgaduje.",
+"start": 32.34,
+"end": 32.74
+},
+{
+"word": "Oznacza",
+"start": 32.84,
+"end": 33.24
+},
+{
+"word": "do",
+"start": 33.24,
+"end": 33.38
+},
+{
+"word": "sprawdzenia",
+"start": 33.38,
+"end": 33.88
+},
+{
+"word": "i",
+"start": 33.88,
+"end": 34.32
+},
+{
+"word": "czeka",
+"start": 34.32,
+"end": 34.54
+},
+{
+"word": "na",
+"start": 34.54,
+"end": 34.68
+},
+{
+"word": "moją",
+"start": 34.68,
+"end": 34.96
+},
+{
+"word": "odpowiedź.",
+"start": 34.96,
+"end": 35.44
+},
+{
+"word": "Asystent",
+"start": 35.98,
+"end": 36.3
+},
+{
+"word": "jest",
+"start": 36.3,
+"end": 36.44
+},
+{
+"word": "tak",
+"start": 36.44,
+"end": 36.7
+},
+{
+"word": "dobry,",
+"start": 36.7,
+"end": 37.0
+},
+{
+"word": "jak",
+"start": 37.02,
+"end": 37.26
+},
+{
+"word": "pamięć,",
+"start": 37.26,
+"end": 37.68
+},
+{
+"word": "do",
+"start": 37.78,
+"end": 38.06
+},
+{
+"word": "której",
+"start": 38.06,
+"end": 38.3
+},
+{
+"word": "ma",
+"start": 38.3,
+"end": 38.46
+},
+{
+"word": "dostęp.",
+"start": 38.46,
+"end": 38.78
+}
+],
+"hints": [],
+"screens": [
+"🎤 Notatka głosowa · 0:20  „Dzwonił klient od mebli tapicerowanych, chce wycenę modułu reklamacji do piątku. Przypomnij mi w czwartek rano.” ",
+"✅  Zadanie dodane  Wycena modułu reklamacji 👤 klient: meble tapicerowane 📅 termin: pt 05.12 ⏰ przypomnienie: czw 8:00",
+"📎 Dopisane do karty klienta i notatki z rozmowy.",
+"Aplikacja? Nie.",
+"3 klocki asystenta",
+"Telegram",
+"uszy i usta",
+"głosówka z auta",
+"*tam, gdzie jestem cały dzień",
+"Hermes",
+"mózg i ręce",
+"agent na serwerze",
+"*działa całą dobę",
+"Obsidian",
+"pamięć firmy",
+"notatki · zadania",
+"klienci · spotkania",
+"🎤 Notatka głosowa · 0:12  „Oddzwonić do Marcina w sprawie oferty na CRM.” ",
+"⚠️  Mam dwóch Marcinów wśród klientów  · hurtownia pamiątek · produkcja mebli Nie zgaduję — zadanie czeka jako  do sprawdzenia .",
+"Meble",
+"✅ Przypisane:  produkcja mebli  · termin jutro 10:00",
+"Asystent AI",
+"ASYSTENT",
+"jest tak dobry jak",
+"PAMIĘĆ"
+],
+"splices": [
+5.32,
+11.37,
+15.99,
+30.82
+],
+"fillers": "[0.0s] Jadę autem, mówię do telefonu 20 sekund i zadanie jest w systemie, przypisane do klienta. [5.6s] Ludzie pytają mnie, co to właściwie jest ten twój asystent. Jakąś aplikacją mnie. To trzy klocki, które razem robią robotę. [13.1s] Pierwszy to telegram, czyli uszy i usta, mówią albo piszą tam, gdzie i tak jestem cały dzień. Drugie to hermes, czyli mózg i ręce. To agent na serwerze i działa całą dobę. [22.3s] Rozumie, co mówię i zapisuje. I trzeci, to obsidan, czyli pamięć firmy, notatki, zadania, klienci, spotkania w jednym miejscu. A jak asystent nie wie, o którego klienta chodzi, [32.0s] Nic to nie zgaduje, oznacza do sprawdzenia i czeka na moją odpowiedź. Asyden jest tak dobry, jak pamięć... [37.7s] Doktorej Madostep."
+}

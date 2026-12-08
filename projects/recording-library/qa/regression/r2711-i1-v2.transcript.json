@@ -1,0 +1,570 @@
+{
+"words": [
+{
+"word": "kiedyś",
+"start": 0.0,
+"end": 0.8
+},
+{
+"word": "system",
+"start": 0.8,
+"end": 1.44
+},
+{
+"word": "kupowaliśmy",
+"start": 1.44,
+"end": 2.06
+},
+{
+"word": "na",
+"start": 2.06,
+"end": 2.38
+},
+{
+"word": "dokumentacji",
+"start": 2.38,
+"end": 3.58
+},
+{
+"word": "40",
+"start": 3.58,
+"end": 4.38
+},
+{
+"word": "-tronnicowej,",
+"start": 4.38,
+"end": 5.14
+},
+{
+"word": "o",
+"start": 5.28,
+"end": 5.46
+},
+{
+"word": "ile",
+"start": 5.46,
+"end": 5.56
+},
+{
+"word": "dobrze",
+"start": 5.56,
+"end": 5.78
+},
+{
+"word": "poszło.",
+"start": 5.78,
+"end": 6.18
+},
+{
+"word": "Teraz",
+"start": 6.42,
+"end": 6.86
+},
+{
+"word": "mamy",
+"start": 6.86,
+"end": 7.18
+},
+{
+"word": "możliwość",
+"start": 7.18,
+"end": 7.76
+},
+{
+"word": "dzięki",
+"start": 7.76,
+"end": 8.0
+},
+{
+"word": "AI",
+"start": 8.0,
+"end": 8.5
+},
+{
+"word": "stworzenia",
+"start": 8.5,
+"end": 9.38
+},
+{
+"word": "pewnego",
+"start": 9.38,
+"end": 9.9
+},
+{
+"word": "prototypu,",
+"start": 9.9,
+"end": 10.74
+},
+{
+"word": "który",
+"start": 11.24,
+"end": 11.4
+},
+{
+"word": "już",
+"start": 11.4,
+"end": 12.02
+},
+{
+"word": "da",
+"start": 12.02,
+"end": 12.36
+},
+{
+"word": "nam",
+"start": 12.36,
+"end": 12.62
+},
+{
+"word": "naocznie",
+"start": 12.62,
+"end": 13.4
+},
+{
+"word": "ten",
+"start": 14.24,
+"end": 14.86
+},
+{
+"word": "system.",
+"start": 14.86,
+"end": 15.26
+},
+{
+"word": "Będziemy",
+"start": 15.42,
+"end": 15.66
+},
+{
+"word": "mogli",
+"start": 15.66,
+"end": 15.9
+},
+{
+"word": "go",
+"start": 15.9,
+"end": 16.04
+},
+{
+"word": "zobaczyć.",
+"start": 16.04,
+"end": 16.58
+},
+{
+"word": "To",
+"start": 16.78,
+"end": 16.86
+},
+{
+"word": "ja",
+"start": 16.86,
+"end": 16.96
+},
+{
+"word": "tak",
+"start": 16.96,
+"end": 17.06
+},
+{
+"word": "zawsze",
+"start": 17.06,
+"end": 17.32
+},
+{
+"word": "porównię",
+"start": 17.32,
+"end": 17.62
+},
+{
+"word": "do",
+"start": 17.62,
+"end": 17.78
+},
+{
+"word": "tego,",
+"start": 17.78,
+"end": 17.92
+},
+{
+"word": "jakbyśmy",
+"start": 17.98,
+"end": 18.4
+},
+{
+"word": "chcieli",
+"start": 18.4,
+"end": 19.16
+},
+{
+"word": "kupować",
+"start": 19.16,
+"end": 19.86
+},
+{
+"word": "samochód",
+"start": 19.86,
+"end": 20.84
+},
+{
+"word": "z",
+"start": 20.84,
+"end": 21.12
+},
+{
+"word": "salonu,",
+"start": 21.12,
+"end": 21.62
+},
+{
+"word": "gdzie",
+"start": 22.13,
+"end": 22.44
+},
+{
+"word": "mamy",
+"start": 22.44,
+"end": 23.04
+},
+{
+"word": "tylko",
+"start": 23.04,
+"end": 23.36
+},
+{
+"word": "kartkę",
+"start": 23.36,
+"end": 24.0
+},
+{
+"word": "papieru",
+"start": 24.0,
+"end": 24.46
+},
+{
+"word": "ze",
+"start": 24.46,
+"end": 24.58
+},
+{
+"word": "specyfikacją",
+"start": 24.58,
+"end": 25.36
+},
+{
+"word": "tego",
+"start": 25.36,
+"end": 25.54
+},
+{
+"word": "samochodu.",
+"start": 25.54,
+"end": 26.12
+},
+{
+"word": "Nie",
+"start": 26.32,
+"end": 26.62
+},
+{
+"word": "widzimy",
+"start": 26.62,
+"end": 27.02
+},
+{
+"word": "go,",
+"start": 27.02,
+"end": 27.16
+},
+{
+"word": "nie",
+"start": 27.24,
+"end": 27.32
+},
+{
+"word": "wiemy",
+"start": 27.32,
+"end": 27.52
+},
+{
+"word": "jaką",
+"start": 27.52,
+"end": 27.7
+},
+{
+"word": "wygląda,",
+"start": 27.7,
+"end": 28.06
+},
+{
+"word": "nie",
+"start": 28.14,
+"end": 28.24
+},
+{
+"word": "możemy",
+"start": 28.24,
+"end": 28.46
+},
+{
+"word": "do",
+"start": 28.46,
+"end": 28.58
+},
+{
+"word": "niego",
+"start": 28.58,
+"end": 28.72
+},
+{
+"word": "wsiąść,",
+"start": 28.72,
+"end": 29.2
+},
+{
+"word": "a",
+"start": 29.28,
+"end": 29.6
+},
+{
+"word": "A",
+"start": 29.6,
+"end": 29.84
+},
+{
+"word": "stworzenie,",
+"start": 29.84,
+"end": 30.22
+},
+{
+"word": "to",
+"start": 30.58,
+"end": 31.64
+},
+{
+"word": "jest",
+"start": 31.64,
+"end": 31.8
+},
+{
+"word": "takie",
+"start": 31.8,
+"end": 31.96
+},
+{
+"word": "właśnie",
+"start": 31.96,
+"end": 32.26
+},
+{
+"word": "wejście",
+"start": 32.26,
+"end": 32.88
+},
+{
+"word": "do",
+"start": 32.88,
+"end": 33.08
+},
+{
+"word": "salonu",
+"start": 33.08,
+"end": 33.58
+},
+{
+"word": "i",
+"start": 33.58,
+"end": 34.14
+},
+{
+"word": "możliwością",
+"start": 34.14,
+"end": 34.94
+},
+{
+"word": "wejścia",
+"start": 34.94,
+"end": 35.48
+},
+{
+"word": "do",
+"start": 35.48,
+"end": 35.72
+},
+{
+"word": "modelu",
+"start": 35.72,
+"end": 36.42
+},
+{
+"word": "A,",
+"start": 36.42,
+"end": 36.62
+},
+{
+"word": "do",
+"start": 36.8,
+"end": 36.8
+},
+{
+"word": "modelu",
+"start": 36.8,
+"end": 37.16
+},
+{
+"word": "B",
+"start": 37.16,
+"end": 37.32
+},
+{
+"word": "i",
+"start": 37.32,
+"end": 37.5
+},
+{
+"word": "do",
+"start": 37.5,
+"end": 37.62
+},
+{
+"word": "modelu",
+"start": 37.62,
+"end": 37.98
+},
+{
+"word": "C",
+"start": 37.98,
+"end": 38.14
+},
+{
+"word": "danego",
+"start": 38.14,
+"end": 38.5
+},
+{
+"word": "samochodu,",
+"start": 38.5,
+"end": 39.0
+},
+{
+"word": "danej",
+"start": 39.1,
+"end": 39.32
+},
+{
+"word": "marki.",
+"start": 39.32,
+"end": 39.68
+},
+{
+"word": "Możemy",
+"start": 39.86,
+"end": 40.34
+},
+{
+"word": "dotknąć",
+"start": 40.34,
+"end": 40.7
+},
+{
+"word": "każdy",
+"start": 40.7,
+"end": 40.92
+},
+{
+"word": "z",
+"start": 40.92,
+"end": 41.06
+},
+{
+"word": "tych",
+"start": 41.06,
+"end": 41.2
+},
+{
+"word": "modułów,",
+"start": 41.2,
+"end": 41.74
+},
+{
+"word": "które",
+"start": 41.86,
+"end": 42.04
+},
+{
+"word": "będziemy",
+"start": 42.04,
+"end": 42.52
+},
+{
+"word": "projektować.",
+"start": 42.52,
+"end": 44.24
+}
+],
+"hints": [
+{
+"czas_master": 3.74,
+"czas_rolka": 3.56,
+"rodzaj": "zająknięcie w słowie (przerwa w środku)",
+"cytat": "40 0.88 s, przerwa 3.90 s",
+"połówki": [
+"Czasami.",
+"40 tronicy."
+]
+},
+{
+"czas_master": 14.08,
+"czas_rolka": 13.41,
+"rodzaj": "zająknięcie w słowie (przerwa w środku)",
+"cytat": "ten 1.52 s, przerwa 14.50 s",
+"połówki": [
+"Znaczyć.",
+"Naocznie..."
+]
+},
+{
+"czas_master": 32.18,
+"czas_rolka": 30.65,
+"rodzaj": "zająknięcie w słowie (przerwa w środku)",
+"cytat": "to 1.02 s, przerwa 33.04 s",
+"połówki": [
+"to...",
+"To jest takie,"
+]
+}
+],
+"screens": [
+"Kiedyś",
+"Dziś, dzięki AI",
+"Prototyp:",
+"system, który *zobaczysz.",
+"Salon samochodowy",
+"Kupujesz auto",
+"z samej *kartki ze specyfikacją.",
+"Prototyp = wejście do salonu",
+"Wejście do salonu",
+"prototyp",
+"*klikasz zamiast czytać",
+"Model A · B · C",
+"wsiadasz do każdego",
+"model A",
+"model B",
+"*model C",
+"Prototyp",
+"DOTKNIJ",
+"każdego modułu, zanim",
+"ZAPŁACISZ"
+],
+"splices": [
+0.91,
+3.9,
+6.21,
+12.78,
+16.67,
+21.84,
+29.24,
+30.51,
+39.68
+],
+"fillers": "[0.0s] Kiedyś system kupowaliśmy na dokumentacji 40-tronnicowej, o ile dobrze poszło. Teraz mamy możliwość dzięki AI stworzenia pewnego prototypu. [11.0s] Który już da nam naocznie, naocznie ten system. Będziemy mogli go zobaczyć. To ja tak zawsze porównuję do tego, jakbyśmy chcieli kupować samochód z salonu. [21.9s] Gdzie mamy tylko kartkę papieru ze specyfikacją tego samochodu. Nie widzimy go, nie wiemy, jak on wygląda, nie możemy do niego wsiąść. A stworzenie... [30.4s] To, yyy, to jest takie właśnie wejście do salonu i możliwością wejścia do modelu A. [36.7s] Do modelu B i do modelu C danego samochodu, danej marki. Możemy dotknąć każdy z tych modułów, [41.8s] które możemy zaprojektować, będziemy projektować."
+}

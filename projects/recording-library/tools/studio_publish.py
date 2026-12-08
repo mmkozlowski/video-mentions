@@ -5,7 +5,8 @@
 renderów, kasuje karty innych sesji (.ai/memory/eksport-studia-z-sumy-wejsc.md). Ten skrypt robi tylko to,
 co trzeba przy poprawce kilku filmów:
 
-  1. kontrola krawędzi (edge_check) z data/edge-check.json — plik z FAIL nie wychodzi do Studia;
+  1. kontrola krawędzi (edge_check) z data/edge-check.json i kontrola sensu qa/<id>.json (A–G, qa_review.py,
+     nowsza niż plik; wyjątek tylko z ręcznie wpisanym powodem) — inaczej plik nie wychodzi do Studia;
   2. kopia spisu i indeksu (.bak-<data>-studio-publish);
   3. export_studio.publish(): poprzednia wersja pliku → versions/<film>/<data>.mp4, nowa w final/samples;
   4. podgląd i miniatura od nowa;
@@ -49,6 +50,19 @@ def main():
         clip = m["variant"].split("--")[0] if m else None
         if not m or not (edges.get(clip) or {}).get("ok"):
             raise SystemExit(f"✗ {video.name}: zła nazwa albo brak zaliczonej kontroli krawędzi — nic nie publikuję")
+        # 08.12 (MK: „rolki mają przestać trafiać do mnie z błędami”): kontrola sensu A–G gotowego pliku
+        qa_file = PROJECT / "qa" / f"{clip}.json"
+        qa = json.load(open(qa_file)) if qa_file.exists() else None
+        if qa is None:
+            raise SystemExit(f"✗ {clip}: brak qa/{clip}.json — najpierw python3 tools/qa_review.py {clip}; nic nie publikuję")
+        if not qa.get("override"):
+            if not qa.get("ok"):
+                bad = ", ".join(k for k, v in qa["items"].items() if not v["ok"])
+                raise SystemExit(f"✗ {clip}: kontrola sensu nie przeszła ({bad}) — popraw albo wyjątek z powodem: "
+                                 f"qa_review.py {clip} --override \"powód\"; nic nie publikuję")
+            checked = datetime.datetime.fromisoformat(qa["checked_at"]).timestamp()
+            if checked < video.stat().st_mtime:
+                raise SystemExit(f"✗ {clip}: qa/{clip}.json starszy niż plik — kontrola sensu od nowa; nic nie publikuję")
     stamp = datetime.datetime.now().strftime("%Y-%m-%d-%H%M")
     for f in (MANIFEST, ex.INDEX):
         shutil.copy2(f, f.with_name(f"{f.name}.bak-{stamp}-studio-publish"))

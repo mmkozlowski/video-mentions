@@ -34,6 +34,8 @@ jednego klienta/produktu leżą w `projects/<nazwa>/ai/`, nie tutaj.
 - [Eksport Studia z sumy wejść](memory/eksport-studia-z-sumy-wejsc.md) — spis v2 nadpisywany z LOKALNEGO worktree; niepełny worktree (też auto-eksport po renderze) kasuje karty; pełny eksport = suma wejść + próba na kopii
 - [Eksport Studia z worktree kasuje karty](memory/eksport-studia-z-worktree-kasuje-karty.md) — `export_studio` nadpisuje spis plikami jednego worktree; nowe filmy dopisuj skryptem scalającym
 - [Korekta znaczeniowa transkryptu](memory/korekta-znaczeniowa-transkryptu.md) — przed cięciem transkrypt + karta odcinka: „wyboru”→„wyrobu”, „architektura informacji”→„systemu”; autokorekty tnij sam, zamiany słów listą do MK przed renderem
+- [Baza błędów cięcia](memory/baza-bledow-ciecia.md) — `qa/cut-errors.jsonl`: czytaj przed cięciem, każdy nowy błąd w commicie z poprawką; `qa_review` A–G bramką w `studio_publish`; FAIL weryfikuj na nagraniu, nie luzuj progu
+- [Whisper na krótkim wycinku zmyśla](memory/whisper-krotki-wycinek-zmysla-slowa.md) — wycinek < 2 s / okno od środka słowa dopisuje słowa; granica z obwiedni, porównuj dwa dłuższe okna
 - [Znaczniki Whispera ucinają końcówki](memory/whisper-znaczniki-ucinaja-koncowki.md) — turbo kończy słowo przed „ć/p/m”; koniec cięcia z obwiedni RMS, bramka `edge_check.py` w `package.py --render`
 - [Historia zmian per film](memory/historia-zmian-per-film.md) — każda poprawka (też z kontroli i zmian stylu) → tools/history.py przed renderem; galeria pokazuje ją pod filmem
 - [Pion: jedno na raz](memory/pion-jedno-na-raz.md) — jedno zdanie = jedno tło, zdania po kolei, hook z grafiką i jako nagłówek, nic na głowie, tylko paleta A

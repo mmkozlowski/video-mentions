@@ -1,0 +1,721 @@
+{
+"words": [
+{
+"word": "Chat",
+"start": 0.0,
+"end": 0.54
+},
+{
+"word": "GPT",
+"start": 0.54,
+"end": 0.98
+},
+{
+"word": "i",
+"start": 0.98,
+"end": 1.16
+},
+{
+"word": "Cloud",
+"start": 1.16,
+"end": 1.4
+},
+{
+"word": "odpowiadają",
+"start": 1.4,
+"end": 2.22
+},
+{
+"word": "mi",
+"start": 2.22,
+"end": 2.38
+},
+{
+"word": "lepiej,",
+"start": 2.38,
+"end": 2.82
+},
+{
+"word": "odkąd",
+"start": 2.84,
+"end": 3.32
+},
+{
+"word": "przestałem",
+"start": 3.32,
+"end": 3.82
+},
+{
+"word": "do",
+"start": 3.82,
+"end": 3.94
+},
+{
+"word": "nich",
+"start": 3.94,
+"end": 4.06
+},
+{
+"word": "pisać.",
+"start": 4.06,
+"end": 4.4
+},
+{
+"word": "Długo",
+"start": 4.64,
+"end": 5.06
+},
+{
+"word": "pisałem",
+"start": 5.06,
+"end": 5.78
+},
+{
+"word": "do",
+"start": 5.78,
+"end": 5.92
+},
+{
+"word": "AI",
+"start": 5.92,
+"end": 6.22
+},
+{
+"word": "jak",
+"start": 6.22,
+"end": 6.66
+},
+{
+"word": "wszyscy.",
+"start": 6.66,
+"end": 6.98
+},
+{
+"word": "Krótko",
+"start": 7.4,
+"end": 7.88
+},
+{
+"word": "w",
+"start": 7.88,
+"end": 8.06
+},
+{
+"word": "skrócie",
+"start": 8.06,
+"end": 8.5
+},
+{
+"word": "kilka",
+"start": 8.5,
+"end": 8.88
+},
+{
+"word": "słów",
+"start": 8.88,
+"end": 9.24
+},
+{
+"word": "i",
+"start": 9.24,
+"end": 9.36
+},
+{
+"word": "enter.",
+"start": 9.36,
+"end": 9.58
+},
+{
+"word": "A",
+"start": 9.74,
+"end": 9.8
+},
+{
+"word": "potem",
+"start": 9.8,
+"end": 10.06
+},
+{
+"word": "się",
+"start": 10.06,
+"end": 10.24
+},
+{
+"word": "dziwiłem,",
+"start": 10.24,
+"end": 10.64
+},
+{
+"word": "że",
+"start": 10.7,
+"end": 10.82
+},
+{
+"word": "odpowiedzi",
+"start": 10.82,
+"end": 11.82
+},
+{
+"word": "są",
+"start": 11.82,
+"end": 11.98
+},
+{
+"word": "po",
+"start": 11.98,
+"end": 12.16
+},
+{
+"word": "prostu",
+"start": 12.16,
+"end": 12.4
+},
+{
+"word": "słabe.",
+"start": 12.4,
+"end": 12.86
+},
+{
+"word": "Dziś",
+"start": 13.26,
+"end": 13.6
+},
+{
+"word": "mówię",
+"start": 13.6,
+"end": 13.82
+},
+{
+"word": "do",
+"start": 13.82,
+"end": 13.94
+},
+{
+"word": "komputera",
+"start": 13.94,
+"end": 14.46
+},
+{
+"word": "i",
+"start": 14.46,
+"end": 14.7
+},
+{
+"word": "mam",
+"start": 14.7,
+"end": 14.88
+},
+{
+"word": "na",
+"start": 14.88,
+"end": 15.04
+},
+{
+"word": "to",
+"start": 15.04,
+"end": 15.2
+},
+{
+"word": "trzy",
+"start": 15.2,
+"end": 15.68
+},
+{
+"word": "sposoby.",
+"start": 15.68,
+"end": 16.46
+},
+{
+"word": "Po",
+"start": 16.58,
+"end": 16.74
+},
+{
+"word": "pierwsze,",
+"start": 16.74,
+"end": 17.06
+},
+{
+"word": "szybciej",
+"start": 17.28,
+"end": 17.98
+},
+{
+"word": "w",
+"start": 17.98,
+"end": 18.12
+},
+{
+"word": "tym",
+"start": 18.12,
+"end": 18.28
+},
+{
+"word": "samym",
+"start": 18.28,
+"end": 18.9
+},
+{
+"word": "czasie",
+"start": 18.9,
+"end": 19.18
+},
+{
+"word": "mówię",
+"start": 19.18,
+"end": 19.66
+},
+{
+"word": "więcej,",
+"start": 19.66,
+"end": 20.32
+},
+{
+"word": "trzy",
+"start": 20.46,
+"end": 20.64
+},
+{
+"word": "razy",
+"start": 20.64,
+"end": 21.04
+},
+{
+"word": "więcej",
+"start": 21.04,
+"end": 21.36
+},
+{
+"word": "słów",
+"start": 21.36,
+"end": 21.78
+},
+{
+"word": "niż",
+"start": 21.78,
+"end": 22.0
+},
+{
+"word": "napiszę.",
+"start": 22.0,
+"end": 22.46
+},
+{
+"word": "Po",
+"start": 22.6,
+"end": 22.78
+},
+{
+"word": "drugie,",
+"start": 22.78,
+"end": 23.04
+},
+{
+"word": "więcej",
+"start": 23.18,
+"end": 23.42
+},
+{
+"word": "kontekstu.",
+"start": 23.42,
+"end": 24.04
+},
+{
+"word": "Jak",
+"start": 24.14,
+"end": 24.26
+},
+{
+"word": "mówisz,",
+"start": 24.26,
+"end": 24.68
+},
+{
+"word": "odpowiadasz",
+"start": 24.96,
+"end": 25.5
+},
+{
+"word": "z",
+"start": 25.5,
+"end": 25.64
+},
+{
+"word": "przykładami.",
+"start": 25.64,
+"end": 26.14
+},
+{
+"word": "Jak",
+"start": 26.34,
+"end": 26.68
+},
+{
+"word": "piszesz,",
+"start": 26.68,
+"end": 27.06
+},
+{
+"word": "skracasz",
+"start": 27.18,
+"end": 27.62
+},
+{
+"word": "do",
+"start": 27.62,
+"end": 27.74
+},
+{
+"word": "trzech",
+"start": 27.74,
+"end": 27.98
+},
+{
+"word": "słów.",
+"start": 27.98,
+"end": 28.28
+},
+{
+"word": "I",
+"start": 28.28,
+"end": 28.72
+},
+{
+"word": "po",
+"start": 28.72,
+"end": 28.82
+},
+{
+"word": "trzecie,",
+"start": 28.82,
+"end": 29.2
+},
+{
+"word": "naturalnie",
+"start": 29.66,
+"end": 30.24
+},
+{
+"word": "mówię",
+"start": 30.24,
+"end": 30.9
+},
+{
+"word": "jak",
+"start": 30.9,
+"end": 31.14
+},
+{
+"word": "do",
+"start": 31.14,
+"end": 31.26
+},
+{
+"word": "pracownika,",
+"start": 31.26,
+"end": 31.82
+},
+{
+"word": "a",
+"start": 32.0,
+"end": 32.2
+},
+{
+"word": "AI",
+"start": 32.2,
+"end": 32.52
+},
+{
+"word": "dostaje",
+"start": 32.52,
+"end": 33.08
+},
+{
+"word": "dokładnie",
+"start": 33.08,
+"end": 33.64
+},
+{
+"word": "to,",
+"start": 33.64,
+"end": 33.84
+},
+{
+"word": "czego",
+"start": 33.86,
+"end": 34.1
+},
+{
+"word": "potrzebuje.",
+"start": 34.1,
+"end": 34.66
+},
+{
+"word": "Używam",
+"start": 34.92,
+"end": 35.48
+},
+{
+"word": "do",
+"start": 35.48,
+"end": 35.58
+},
+{
+"word": "tego",
+"start": 35.58,
+"end": 35.76
+},
+{
+"word": "narzędzia",
+"start": 35.76,
+"end": 36.34
+},
+{
+"word": "typu",
+"start": 36.34,
+"end": 36.66
+},
+{
+"word": "Whisper",
+"start": 36.66,
+"end": 37.04
+},
+{
+"word": "Flow,",
+"start": 37.04,
+"end": 37.28
+},
+{
+"word": "czyli",
+"start": 37.46,
+"end": 37.8
+},
+{
+"word": "dyktowania",
+"start": 37.8,
+"end": 38.3
+},
+{
+"word": "do",
+"start": 38.3,
+"end": 38.52
+},
+{
+"word": "dowolnego",
+"start": 38.52,
+"end": 38.98
+},
+{
+"word": "okna",
+"start": 38.98,
+"end": 39.36
+},
+{
+"word": "na",
+"start": 39.36,
+"end": 39.48
+},
+{
+"word": "komputerze.",
+"start": 39.48,
+"end": 40.02
+},
+{
+"word": "I",
+"start": 40.32,
+"end": 40.82
+},
+{
+"word": "uczciwie,",
+"start": 40.82,
+"end": 41.2
+},
+{
+"word": "jedni",
+"start": 41.36,
+"end": 41.68
+},
+{
+"word": "wolą",
+"start": 41.68,
+"end": 42.06
+},
+{
+"word": "pisać,",
+"start": 42.06,
+"end": 42.46
+},
+{
+"word": "drudzy",
+"start": 42.54,
+"end": 42.74
+},
+{
+"word": "mówić.",
+"start": 42.74,
+"end": 43.3
+},
+{
+"word": "Ja",
+"start": 43.44,
+"end": 43.58
+},
+{
+"word": "skłaniam",
+"start": 43.58,
+"end": 43.94
+},
+{
+"word": "się",
+"start": 43.94,
+"end": 44.14
+},
+{
+"word": "do",
+"start": 44.14,
+"end": 44.32
+},
+{
+"word": "mówienia,",
+"start": 44.32,
+"end": 44.68
+},
+{
+"word": "bo",
+"start": 44.82,
+"end": 44.94
+},
+{
+"word": "agent",
+"start": 44.94,
+"end": 45.26
+},
+{
+"word": "lepiej",
+"start": 45.26,
+"end": 45.82
+},
+{
+"word": "ze",
+"start": 45.82,
+"end": 46.26
+},
+{
+"word": "mną",
+"start": 46.26,
+"end": 46.46
+},
+{
+"word": "wtedy",
+"start": 46.46,
+"end": 46.68
+},
+{
+"word": "pracuje.",
+"start": 46.68,
+"end": 47.14
+},
+{
+"word": "AI",
+"start": 47.6,
+"end": 48.04
+},
+{
+"word": "nie",
+"start": 48.04,
+"end": 48.26
+},
+{
+"word": "potrzebuje",
+"start": 48.26,
+"end": 48.88
+},
+{
+"word": "ładnych",
+"start": 48.88,
+"end": 49.28
+},
+{
+"word": "zdań,",
+"start": 49.28,
+"end": 49.54
+},
+{
+"word": "potrzebuje",
+"start": 49.7,
+"end": 50.1
+},
+{
+"word": "dużo",
+"start": 50.1,
+"end": 50.44
+},
+{
+"word": "kontekstu,",
+"start": 50.44,
+"end": 51.14
+},
+{
+"word": "a",
+"start": 51.22,
+"end": 51.3
+},
+{
+"word": "mówienie",
+"start": 51.3,
+"end": 51.56
+},
+{
+"word": "daje",
+"start": 51.56,
+"end": 51.88
+},
+{
+"word": "go",
+"start": 51.88,
+"end": 52.02
+},
+{
+"word": "za",
+"start": 52.02,
+"end": 52.16
+},
+{
+"word": "darmo.",
+"start": 52.16,
+"end": 52.42
+}
+],
+"hints": [],
+"screens": [
+"ChatGPT",
+"Dlaczego mówię",
+"Szybciej",
+"Więcej kontekstu",
+"Naturalniej",
+"W tym samym czasie",
+"Mówisz: *przykłady.",
+"Piszesz: trzy słowa.",
+"Mówię jak",
+"do *pracownika.",
+"Wispr Flow · dyktowanie do każdego okna",
+"I uczciwie",
+"Jedni wolą pisać,",
+"drudzy *mówić.",
+"Mówienie daje kontekst za darmo",
+"NIE ZDANIA",
+"AI potrzebuje",
+"KONTEKSTU"
+],
+"splices": [
+0.29,
+4.36,
+7.14,
+17.38,
+22.59,
+30.46,
+37.39,
+45.99
+],
+"fillers": "[0.0s] Chat GPT i Cloud odpowiadają mi lepiej, odkąd przestałem do nich pisać. Długo pisałem do AI, jak wszyscy. [7.2s] Yyy, krótko, w skrócie kilka słów i enter, a potem się dziwiłem, że odpowiedzi są po prostu słabe. [13.1s] Dziś mówię do komputera i mam na to trzy sposoby. Po pierwsze, szybciej w tym samym czasie mówię więcej, [20.4s] 3 razy więcej słów niż napiszę. Po drugie, więcej kontekstu. Jak mówisz, odpowiadasz z przykładami. Jak piszesz, skracasz do 3 słów. I po trzecie, [29.4s] Naturalnie mówi jak do pracownika, a AI dostaje dokładnie to, czego potrzebuje. Używam do tego narzędzia typu Whisper Flow, czyli dyktowania do dowolnego okna na komputerze. [40.2s] I uczciwie, jedni wolą pisać, drudzy mówić. Ja skłaniam się do mówienia, bo agent lepiej ze mną wtedy pracuje. [47.4s] Ja nie potrzebuję ładnych zdań, potrzebuję dużo kontekstu, a mówienie daje go za darmo. [55.4s] Dziękuje za oglądanie."
+}

@@ -1,0 +1,42 @@
+[
+{
+"file": "/Users/mac/Youtube Projects/27-11/rolki/rolki-next1.mov",
+"start": 773.14,
+"end": 778.73,
+"next_word_start": 778.98,
+"prev_word_end": 772.52,
+"padded": false
+},
+{
+"file": "/Users/mac/Youtube Projects/27-11/rolki/rolki-next1.mov",
+"start": 785.34,
+"end": 791.69,
+"next_word_start": 791.72,
+"prev_word_end": 785.1,
+"padded": false
+},
+{
+"file": "/Users/mac/Youtube Projects/27-11/rolki/rolki-next1.mov",
+"start": 792.62,
+"end": 797.473,
+"next_word_start": 797.8,
+"prev_word_end": 792.38,
+"padded": false
+},
+{
+"file": "/Users/mac/Youtube Projects/27-11/rolki/rolki-next1.mov",
+"start": 797.687,
+"end": 813.258,
+"next_word_start": 813.58,
+"prev_word_end": 797.02,
+"padded": false
+},
+{
+"file": "/Users/mac/Youtube Projects/27-11/rolki/rolki-next1.mov",
+"start": 813.44,
+"end": 822.85,
+"next_word_start": 823.88,
+"prev_word_end": 812.9,
+"padded": true
+}
+]

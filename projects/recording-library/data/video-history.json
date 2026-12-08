@@ -1999,6 +1999,15 @@
     "0:05 — wycięte przejęzyczenie „wyboru,”: zostaje „bill of materials wyrobu”",
     "koniec — „kolorem.” było ucięte na ostatniej głosce; koniec po słowie + cisza (kontrola krawędzi)"
    ]
+  },
+  {
+   "date": "2026-12-08",
+   "by": "Mateusz (08.12 wieczór), wykonanie: Claude",
+   "changes": [
+    "0:04 — wycięte całe „wyboru, wyrobu” (słowo-poprawka bez zdania); zostaje „do Bill of Materials. Wyrób wie tylko…”",
+    "0:12 — „zamówienia” bez zbitki: koniec przed następnym słowem, nie od znacznika Whispera",
+    "cięcie zaczyna się po wybrzmieniu „Materials” (było 100 ms przed)"
+   ]
   }
  ],
  "r2711-a2": [
@@ -2036,6 +2045,14 @@
    "changes": [
     "Krawędzie wg dźwięku (MK 08.12): ostatnie słowo nie jest urwane, rolka kończy się 0,3–0,5 s ciszy; start w ciszy przed pierwszym słowem; kontrola edge_check zaliczona"
    ]
+  },
+  {
+   "date": "2026-12-08",
+   "by": "Mateusz (08.12 wieczór), wykonanie: Claude",
+   "changes": [
+    "koniec — „przepytać” pełne słowo + cisza (było urwane „przepyta”)",
+    "start — bez ogona „dłuższa” przed „Nie pisz AI”"
+   ]
   }
  ],
  "r2711-k1": [
@@ -2063,6 +2080,20 @@
    "changes": [
     "Krawędzie wg dźwięku (MK 08.12): ostatnie słowo nie jest urwane, rolka kończy się 0,3–0,5 s ciszy; start w ciszy przed pierwszym słowem; kontrola edge_check zaliczona"
    ]
+  },
+  {
+   "date": "2026-12-08",
+   "by": "Mateusz (08.12 wieczór), wykonanie: Claude",
+   "changes": [
+    "0:30 — start powtórki od początku słowa „Darmowy jest jak przepis…” (sklejka ucinała je w środku: „Presja darmowa”)"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "by": "kontrola sensu D (08.12), wykonanie: Claude",
+   "changes": [
+    "0:30 — start w ciszy po porzuconym „Darmowe jest…”: zostaje jedna próba „Darmowe jest jak przepis na obiad”"
+   ]
   }
  ],
  "r2711-vc3": [
@@ -2071,6 +2102,22 @@
    "by": "kontrola",
    "changes": [
     "Krawędzie wg dźwięku (MK 08.12): ostatnie słowo nie jest urwane, rolka kończy się 0,3–0,5 s ciszy; start w ciszy przed pierwszym słowem; kontrola edge_check zaliczona"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "by": "Mateusz (08.12 wieczór), wykonanie: Claude",
+   "changes": [
+    "0:16 — „wycieku” pełne słowo (było „wycie…”)",
+    "0:20 — wycięta pierwsza próba „używa tego więcej niż…” (powtórka)",
+    "0:51 — „szkic” bez początku „sy-” z następnego słowa; „Nie mieszaj” z pełnym nagłosem"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "by": "kontrola sensu G (08.12), wykonanie: Claude",
+   "changes": [
+    "start i 0:04 — wypadły kawałki bez mowy (oddech) między sklejkami: bez podwójnego skoku obrazu"
    ]
   }
  ],
@@ -2081,6 +2128,15 @@
    "changes": [
     "Krawędzie wg dźwięku (MK 08.12): ostatnie słowo nie jest urwane, rolka kończy się 0,3–0,5 s ciszy; start w ciszy przed pierwszym słowem; kontrola edge_check zaliczona"
    ]
+  },
+  {
+   "date": "2026-12-08",
+   "by": "Mateusz (08.12 wieczór), wykonanie: Claude",
+   "changes": [
+    "start — od początku zdania „Po każdym spotkaniu…” (było „…cie” z poprzedniego słowa)",
+    "0:31 — wycięte „eee” przed „na pozycjonowanie”; plansza: „Pozycjonowanie — czym moja oferta różni się od konkurencji”",
+    "„człowiekiem” z pełnym wybrzmieniem"
+   ]
   }
  ],
  "r2711-a7": [
@@ -2090,6 +2146,15 @@
    "changes": [
     "Krawędzie wg dźwięku (MK 08.12): ostatnie słowo nie jest urwane, rolka kończy się 0,3–0,5 s ciszy; start w ciszy przed pierwszym słowem; kontrola edge_check zaliczona"
    ]
+  },
+  {
+   "date": "2026-12-08",
+   "by": "Mateusz (08.12 wieczór), wykonanie: Claude",
+   "changes": [
+    "0:02 — „Mój asystent AI.” pełne (było „asystent A…”)",
+    "0:27 — „mówię ją asystentowi” do końca słowa, cięcie w dołku przed „jedno”",
+    "start — bez ogona „…ście?” przed „Dlaczego”"
+   ]
   }
  ],
  "r2711-1": [
@@ -2098,6 +2163,21 @@
    "by": "kontrola",
    "changes": [
     "Krawędzie wg dźwięku (MK 08.12): ostatnie słowo nie jest urwane, rolka kończy się 0,3–0,5 s ciszy; start w ciszy przed pierwszym słowem; kontrola edge_check zaliczona"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "by": "Mateusz (08.12 wieczór), wykonanie: Claude",
+   "changes": [
+    "0:30 — wycięte „y… cy…” w „jednym kliknięciem”",
+    "„sypie.” z pełnym wybrzmieniem"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "by": "kontrola sensu G (08.12), wykonanie: Claude",
+   "changes": [
+    "0:27 — wypadło porzucone ciche „A” przed „A do tego mieć funkcję” (podwójny skok obrazu)"
    ]
   }
  ],

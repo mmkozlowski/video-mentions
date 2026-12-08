@@ -1,0 +1,749 @@
+{
+ "id": "r2711-a8",
+ "file": "final/samples/r2711-a8__reels-F.mp4",
+ "checked_at": "2026-12-08T21:15:22",
+ "ok": true,
+ "items": {
+  "A": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "edge_check"
+  },
+  "B": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "edge_check"
+  },
+  "C": {
+   "ok": true,
+   "time": null,
+   "quote": "",
+   "note": "Brak zdania wyrwanego z kontekstu ani słowa-poprawki zostawionego samo."
+  },
+  "D": {
+   "ok": true,
+   "time": null,
+   "quote": "bo[8.8] to[9.8]",
+   "note": "Trop „bo” trwa 1,04 s, czyli poniżej progu 1,2 s. Druga transkrypcja czyta „Bo to dla nich” bez zająknięcia, a „Dziękuję” to halucynacja połówki. Brak yyy/eee i powtórzonych fraz."
+  },
+  "E": {
+   "ok": true,
+   "time": null,
+   "quote": "gdzie mamy problem z pozyskania jej",
+   "note": "Zdanie jest niezgrabne gramatycznie, ale zrozumiałe. Obie transkrypcje je zgodnie podają, więc to sposób mówienia, nie zbitka po sklejce. Żadna sklejka (2,21, 3,45, 5,59) nie wypada przy zbitce słów."
+  },
+  "F": {
+   "ok": true,
+   "time": null,
+   "quote": "",
+   "note": "Cztery etapy (działy, role, procesy, dziury) tłumaczy mowa i plansze na ekranie. Nie ma niewyjaśnionego pojęcia ani eliptycznego zdania."
+  },
+  "G": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "zoom-cut albo przebitka z rysunkiem (WYTYCZNE §2)"
+  }
+ },
+ "transcript": [
+  {
+   "word": "Nie",
+   "start": 0.0,
+   "end": 0.54
+  },
+  {
+   "word": "pisz",
+   "start": 0.54,
+   "end": 0.74
+  },
+  {
+   "word": "AI",
+   "start": 0.74,
+   "end": 0.94
+  },
+  {
+   "word": "o",
+   "start": 0.94,
+   "end": 1.14
+  },
+  {
+   "word": "swojej",
+   "start": 1.14,
+   "end": 1.48
+  },
+  {
+   "word": "firmie,",
+   "start": 1.48,
+   "end": 1.68
+  },
+  {
+   "word": "daj",
+   "start": 1.74,
+   "end": 1.9
+  },
+  {
+   "word": "mu",
+   "start": 1.9,
+   "end": 2.04
+  },
+  {
+   "word": "się",
+   "start": 2.04,
+   "end": 2.6
+  },
+  {
+   "word": "przepytać.",
+   "start": 2.6,
+   "end": 3.2
+  },
+  {
+   "word": "Większość",
+   "start": 3.46,
+   "end": 3.92
+  },
+  {
+   "word": "ludzi",
+   "start": 3.92,
+   "end": 4.14
+  },
+  {
+   "word": "próbuje",
+   "start": 4.14,
+   "end": 4.58
+  },
+  {
+   "word": "napisać",
+   "start": 4.58,
+   "end": 5.04
+  },
+  {
+   "word": "AI",
+   "start": 5.04,
+   "end": 5.32
+  },
+  {
+   "word": "wypracowanie",
+   "start": 5.32,
+   "end": 6.46
+  },
+  {
+   "word": "o",
+   "start": 6.46,
+   "end": 6.66
+  },
+  {
+   "word": "swojej",
+   "start": 6.66,
+   "end": 7.0
+  },
+  {
+   "word": "firmie",
+   "start": 7.0,
+   "end": 7.26
+  },
+  {
+   "word": "i",
+   "start": 7.26,
+   "end": 7.4
+  },
+  {
+   "word": "połowa",
+   "start": 7.4,
+   "end": 7.72
+  },
+  {
+   "word": "i",
+   "start": 7.72,
+   "end": 7.9
+  },
+  {
+   "word": "tak",
+   "start": 7.9,
+   "end": 8.08
+  },
+  {
+   "word": "pomija,",
+   "start": 8.08,
+   "end": 8.56
+  },
+  {
+   "word": "bo",
+   "start": 8.78,
+   "end": 9.76
+  },
+  {
+   "word": "to",
+   "start": 9.76,
+   "end": 9.88
+  },
+  {
+   "word": "dla",
+   "start": 9.88,
+   "end": 10.04
+  },
+  {
+   "word": "nich",
+   "start": 10.04,
+   "end": 10.28
+  },
+  {
+   "word": "są",
+   "start": 10.28,
+   "end": 10.82
+  },
+  {
+   "word": "pewne",
+   "start": 10.82,
+   "end": 11.16
+  },
+  {
+   "word": "rzeczy",
+   "start": 11.16,
+   "end": 11.38
+  },
+  {
+   "word": "oczywiste.",
+   "start": 11.38,
+   "end": 12.04
+  },
+  {
+   "word": "Ja",
+   "start": 12.28,
+   "end": 12.38
+  },
+  {
+   "word": "robię",
+   "start": 12.38,
+   "end": 12.56
+  },
+  {
+   "word": "odwrotnie.",
+   "start": 12.56,
+   "end": 13.02
+  },
+  {
+   "word": "Wklejam",
+   "start": 13.44,
+   "end": 13.96
+  },
+  {
+   "word": "jeden",
+   "start": 13.96,
+   "end": 14.24
+  },
+  {
+   "word": "prompt",
+   "start": 14.24,
+   "end": 14.56
+  },
+  {
+   "word": "i",
+   "start": 14.56,
+   "end": 14.98
+  },
+  {
+   "word": "daję",
+   "start": 14.98,
+   "end": 15.32
+  },
+  {
+   "word": "się",
+   "start": 15.32,
+   "end": 15.74
+  },
+  {
+   "word": "przepytać.",
+   "start": 15.74,
+   "end": 16.36
+  },
+  {
+   "word": "Jak",
+   "start": 16.64,
+   "end": 17.16
+  },
+  {
+   "word": "przez",
+   "start": 17.16,
+   "end": 17.48
+  },
+  {
+   "word": "konsultanta,",
+   "start": 17.48,
+   "end": 18.24
+  },
+  {
+   "word": "który",
+   "start": 18.42,
+   "end": 18.56
+  },
+  {
+   "word": "pomoże",
+   "start": 18.56,
+   "end": 19.06
+  },
+  {
+   "word": "mi",
+   "start": 19.06,
+   "end": 19.18
+  },
+  {
+   "word": "uporządkować",
+   "start": 19.18,
+   "end": 19.74
+  },
+  {
+   "word": "firmę.",
+   "start": 19.74,
+   "end": 20.06
+  },
+  {
+   "word": "Co",
+   "start": 20.18,
+   "end": 20.4
+  },
+  {
+   "word": "taki",
+   "start": 20.4,
+   "end": 20.64
+  },
+  {
+   "word": "prompt",
+   "start": 20.64,
+   "end": 20.92
+  },
+  {
+   "word": "z",
+   "start": 20.92,
+   "end": 21.04
+  },
+  {
+   "word": "Tobą",
+   "start": 21.04,
+   "end": 21.24
+  },
+  {
+   "word": "zbuduje?",
+   "start": 21.24,
+   "end": 21.66
+  },
+  {
+   "word": "Cztery",
+   "start": 21.8,
+   "end": 22.1
+  },
+  {
+   "word": "rzeczy.",
+   "start": 22.1,
+   "end": 22.4
+  },
+  {
+   "word": "Po",
+   "start": 22.66,
+   "end": 22.98
+  },
+  {
+   "word": "pierwsze",
+   "start": 22.98,
+   "end": 23.3
+  },
+  {
+   "word": "działy.",
+   "start": 23.3,
+   "end": 23.78
+  },
+  {
+   "word": "Kto",
+   "start": 23.98,
+   "end": 24.22
+  },
+  {
+   "word": "jest",
+   "start": 24.22,
+   "end": 24.46
+  },
+  {
+   "word": "w",
+   "start": 24.46,
+   "end": 24.58
+  },
+  {
+   "word": "firmie",
+   "start": 24.58,
+   "end": 24.84
+  },
+  {
+   "word": "i",
+   "start": 24.84,
+   "end": 25.04
+  },
+  {
+   "word": "za",
+   "start": 25.04,
+   "end": 25.18
+  },
+  {
+   "word": "co",
+   "start": 25.18,
+   "end": 25.3
+  },
+  {
+   "word": "odpowiada.",
+   "start": 25.3,
+   "end": 25.74
+  },
+  {
+   "word": "Po",
+   "start": 25.74,
+   "end": 26.18
+  },
+  {
+   "word": "drugie,",
+   "start": 26.18,
+   "end": 26.5
+  },
+  {
+   "word": "role",
+   "start": 26.66,
+   "end": 27.2
+  },
+  {
+   "word": "i",
+   "start": 27.2,
+   "end": 27.44
+  },
+  {
+   "word": "odpowiedzialności.",
+   "start": 27.44,
+   "end": 28.12
+  },
+  {
+   "word": "Kto",
+   "start": 28.28,
+   "end": 28.46
+  },
+  {
+   "word": "decyduje,",
+   "start": 28.46,
+   "end": 28.96
+  },
+  {
+   "word": "kto",
+   "start": 29.14,
+   "end": 29.24
+  },
+  {
+   "word": "robi,",
+   "start": 29.24,
+   "end": 29.56
+  },
+  {
+   "word": "a",
+   "start": 29.7,
+   "end": 29.88
+  },
+  {
+   "word": "kto",
+   "start": 29.88,
+   "end": 30.04
+  },
+  {
+   "word": "tylko",
+   "start": 30.04,
+   "end": 30.44
+  },
+  {
+   "word": "o",
+   "start": 30.44,
+   "end": 30.66
+  },
+  {
+   "word": "tym",
+   "start": 30.66,
+   "end": 30.74
+  },
+  {
+   "word": "wie.",
+   "start": 30.74,
+   "end": 30.96
+  },
+  {
+   "word": "Po",
+   "start": 31.58,
+   "end": 31.96
+  },
+  {
+   "word": "trzecie,",
+   "start": 31.96,
+   "end": 32.3
+  },
+  {
+   "word": "procesy.",
+   "start": 32.5,
+   "end": 32.9
+  },
+  {
+   "word": "Od",
+   "start": 33.04,
+   "end": 33.12
+  },
+  {
+   "word": "zapytania",
+   "start": 33.12,
+   "end": 33.56
+  },
+  {
+   "word": "do",
+   "start": 33.56,
+   "end": 33.68
+  },
+  {
+   "word": "faktury,",
+   "start": 33.68,
+   "end": 34.12
+  },
+  {
+   "word": "krok",
+   "start": 34.46,
+   "end": 34.66
+  },
+  {
+   "word": "po",
+   "start": 34.66,
+   "end": 34.9
+  },
+  {
+   "word": "kroku.",
+   "start": 34.9,
+   "end": 35.24
+  },
+  {
+   "word": "I",
+   "start": 35.42,
+   "end": 35.66
+  },
+  {
+   "word": "po",
+   "start": 35.66,
+   "end": 35.8
+  },
+  {
+   "word": "czwarte,",
+   "start": 35.8,
+   "end": 36.14
+  },
+  {
+   "word": "dziury.",
+   "start": 36.44,
+   "end": 36.7
+  },
+  {
+   "word": "Gdzie",
+   "start": 36.96,
+   "end": 37.28
+  },
+  {
+   "word": "wiedza",
+   "start": 37.28,
+   "end": 38.08
+  },
+  {
+   "word": "siedzi",
+   "start": 38.08,
+   "end": 38.36
+  },
+  {
+   "word": "w",
+   "start": 38.36,
+   "end": 38.48
+  },
+  {
+   "word": "jednej",
+   "start": 38.48,
+   "end": 38.68
+  },
+  {
+   "word": "głowie,",
+   "start": 38.68,
+   "end": 39.06
+  },
+  {
+   "word": "gdzie",
+   "start": 39.28,
+   "end": 39.9
+  },
+  {
+   "word": "mamy",
+   "start": 39.9,
+   "end": 40.3
+  },
+  {
+   "word": "problem",
+   "start": 40.3,
+   "end": 40.62
+  },
+  {
+   "word": "z",
+   "start": 40.62,
+   "end": 40.8
+  },
+  {
+   "word": "pozyskania",
+   "start": 40.8,
+   "end": 41.32
+  },
+  {
+   "word": "jej",
+   "start": 41.32,
+   "end": 41.58
+  },
+  {
+   "word": "i",
+   "start": 41.58,
+   "end": 42.04
+  },
+  {
+   "word": "dlaczego",
+   "start": 42.04,
+   "end": 42.56
+  },
+  {
+   "word": "to",
+   "start": 42.56,
+   "end": 42.72
+  },
+  {
+   "word": "jest",
+   "start": 42.72,
+   "end": 42.84
+  },
+  {
+   "word": "problem.",
+   "start": 42.84,
+   "end": 43.12
+  },
+  {
+   "word": "Jedna",
+   "start": 43.32,
+   "end": 43.54
+  },
+  {
+   "word": "zasada,",
+   "start": 43.54,
+   "end": 43.86
+  },
+  {
+   "word": "nie",
+   "start": 43.96,
+   "end": 44.04
+  },
+  {
+   "word": "wklejaj",
+   "start": 44.04,
+   "end": 44.34
+  },
+  {
+   "word": "danych",
+   "start": 44.34,
+   "end": 44.62
+  },
+  {
+   "word": "klientów",
+   "start": 44.62,
+   "end": 45.08
+  },
+  {
+   "word": "ani",
+   "start": 45.08,
+   "end": 45.28
+  },
+  {
+   "word": "pracowników",
+   "start": 45.28,
+   "end": 45.96
+  },
+  {
+   "word": "do",
+   "start": 45.96,
+   "end": 46.1
+  },
+  {
+   "word": "darmowego",
+   "start": 46.1,
+   "end": 46.48
+  },
+  {
+   "word": "czatu.",
+   "start": 46.48,
+   "end": 46.84
+  },
+  {
+   "word": "AI",
+   "start": 47.4,
+   "end": 47.6
+  },
+  {
+   "word": "nie",
+   "start": 47.6,
+   "end": 48.28
+  },
+  {
+   "word": "zna",
+   "start": 48.28,
+   "end": 48.56
+  },
+  {
+   "word": "Twojej",
+   "start": 48.56,
+   "end": 48.9
+  },
+  {
+   "word": "firmy,",
+   "start": 48.9,
+   "end": 49.2
+  },
+  {
+   "word": "ale",
+   "start": 49.4,
+   "end": 49.56
+  },
+  {
+   "word": "świetnie",
+   "start": 49.56,
+   "end": 50.06
+  },
+  {
+   "word": "umie",
+   "start": 50.06,
+   "end": 50.44
+  },
+  {
+   "word": "o",
+   "start": 50.44,
+   "end": 50.74
+  },
+  {
+   "word": "nią",
+   "start": 50.74,
+   "end": 50.86
+  },
+  {
+   "word": "pytać.",
+   "start": 50.86,
+   "end": 51.2
+  }
+ ],
+ "hints": [
+  {
+   "czas_master": 9.2,
+   "czas_rolka": 8.76,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "bo 1.04 s, przerwa 9.82 s",
+   "połówki": [
+    "Dziękuję.",
+    "Bo to dla nich..."
+   ]
+  }
+ ]
+}

@@ -12,6 +12,11 @@ nie z sygnału. Ta kontrola patrzy na DŹWIĘK, nie na znaczniki:
      (. ? ! …). Inaczej → FAIL („nie kończy zdania”);
   3. sklejki (splices.json): poziom 15–55 ms po obu stronach cięcia; mowa głośniej niż 15 dB pod poziomem
      mowy po którejś stronie → OSTRZEŻENIE (do odsłuchu, nie blokuje — dołki wewnątrz słów bywają płytkie).
+  4. KAŻDE cięcie względem NAGRANIA ŹRÓDŁOWEGO (segments.json z eksportu: plik, start, koniec, sąsiednie słowa),
+     progi w source_cuts(): R1 koniec (słowo brzmi dalej), R1 start (słowo zaczęło się przed startem),
+     R3 start od urywka (końcówka poprzedniego słowa, potem cisza). FAIL = kategoria A/B bazy qa/cut-errors.jsonl.
+     08.12 wieczór: v2 r2711-a8 („przepyta…” w haku) i r2711-vc3 („wycie…”) przeszły punkty 1–3 — urwanie było na
+     sklejce w środku rolki, a cięcie trafiło w cichy dołek wewnątrz słowa; master sam z siebie tego nie pokazuje.
 
 Wynik dopisywany do data/edge-check.json. `package.py --render` woła check() przed oddaniem pliku: FAIL = plik
 nie trafia do Studia (studio_publish.py też go odrzuca), dopóki krawędź nie zostanie poprawiona.
@@ -57,13 +62,14 @@ def envelope(samples):
     return out
 
 
-def transcribe(path, start, end):
+def transcribe(path, start, end, prompt=None):
     with tempfile.TemporaryDirectory() as tmp:
         wav = Path(tmp) / "slice.wav"
         subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-ss", f"{max(0, start):.3f}", "-to", f"{end:.3f}",
                         "-i", str(path), "-ac", "1", "-ar", str(SR), str(wav)], check=True)
         subprocess.run(["mlx_whisper", str(wav), "--model", "mlx-community/whisper-large-v3-turbo", "--language", "pl",
-                        "--output-format", "txt", "--output-dir", tmp], capture_output=True)
+                        "--output-format", "txt", "--output-dir", tmp] + (["--initial-prompt", prompt] if prompt else []),
+                       capture_output=True)
         txt = Path(tmp) / "slice.txt"
         return " ".join(txt.read_text().split()) if txt.exists() else ""
 
@@ -111,11 +117,83 @@ def check(path, splices=(), label=None, with_text=True):
             "head": head_text, "tail": tail_text}
 
 
+CUT_SILENCE_ABS, CUT_SILENCE_REL = -50.0, 35.0   # cisza w źródle: poniżej max(−50 dB, mowa − 35 dB) przez ≥ 80 ms
+CUT_TAIL_MS = 130          # R1: dźwięk ≥ 130 ms za cięciem (przed ciszą) = słowo trwa dalej
+CUT_LOUD_REL = 10.0        # R1: brak ciszy w 0,3 s i poziom w cięciu ≥ mowa − 10 dB = cięcie w brzmiącym słowie
+START_NEIGHBOUR = 0.3      # start: dźwięk przed startem dopuszczalny, gdy to poprzednie słowo z transkryptu (≤ 0,3 s)
+SCRAP_MS, SCRAP_REL, SCRAP_SILENCE_MS = (100, 200), 12.0, 150   # R3: urywek 100–200 ms, ≥ mowa − 12 dB, potem ≥ 150 ms ciszy
+
+
+def source_cuts(segments):
+    """FAIL-e dla cięć w środku słowa, sprawdzane na nagraniu źródłowym (nie na masterze).
+
+    Progi skalibrowane 08.12 na prawdziwych błędach z notatek MK (a7 ×2, a8, vc3, z8, p1, j2 — wszystkie łapane)
+    i na rolkach zaakceptowanych przez MK (a2, k1, v1, i1 — zero blokad). Zmiana progu = ponowny test:
+    python3 tools/qa_regression.py
+    """
+    fail = []
+    win, hold = 0.01, 8
+
+    def env(path, a, b):
+        samples = pcm(path, max(0.0, a), b)
+        n = int(SR * win)
+        return [20 * math.log10(math.sqrt(sum(x * x for x in samples[i:i + n]) / n) / 32768 + 1e-9)
+                for i in range(0, len(samples) - n + 1, n)]
+
+    def tail_ms(levels, quiet):
+        """ms dźwięku do pierwszej ciszy ≥ 80 ms; None = ciszy brak w oknie."""
+        for i in range(len(levels) - hold + 1):
+            if all(d < quiet for d in levels[i:i + hold]):
+                return i * 10
+        return None
+
+    for k, seg in enumerate(segments):
+        path, a, b = seg["file"], seg["start"], seg["end"]
+        body = env(path, a, min(b, a + 20))
+        speech = sorted(body)[int(len(body) * 0.75)] if body else -20.0
+        quiet = max(CUT_SILENCE_ABS, speech - CUT_SILENCE_REL)
+        tag = f"cięcie {k + 1}/{len(segments)}"
+        if not (k == len(segments) - 1 and seg.get("padded")):
+            w = env(path, b - 0.05, b + 0.3)
+            at, ms = w[5], tail_ms(w[5:], quiet)
+            if (ms is not None and ms >= CUT_TAIL_MS) or (ms is None and at >= speech - CUT_LOUD_REL):
+                fail.append(f"{tag} (źródło {b:.2f} s, A): słowo brzmi dalej za końcem zakresu "
+                            f"({'bez ciszy' if ms is None else f'{ms} ms'}, {at:.0f} dB) — urwane słowo")
+        w = env(path, a - 0.3, a + 0.05)
+        at, ms = w[-6], tail_ms(w[:-5][::-1], quiet)
+        prev = seg.get("prev_word_end")
+        if at >= speech - CUT_LOUD_REL and (ms is None or ms >= CUT_TAIL_MS) and not (prev is not None and a - prev <= START_NEIGHBOUR):
+            fail.append(f"{tag} (źródło {a:.2f} s, B): dźwięk słowa przed startem zakresu ({at:.0f} dB) — start w środku słowa")
+        head = env(path, a, a + 0.6)
+        sound, peak = 0, -200.0
+        for i in range(len(head) - hold + 1):
+            if all(d < quiet for d in head[i:i + hold]):
+                silence = hold
+                while i + silence < len(head) and head[i + silence] < quiet:
+                    silence += 1
+                if (SCRAP_MS[0] <= sound * 10 <= SCRAP_MS[1] and peak >= speech - SCRAP_REL
+                        and silence * 10 >= SCRAP_SILENCE_MS):
+                    fail.append(f"{tag} (źródło {a:.2f} s, B): zakres zaczyna się urywkiem {sound * 10} ms dźwięku, "
+                                f"potem {silence * 10} ms ciszy — końcówka poprzedniego słowa")
+                break
+            if head[i] >= quiet:
+                sound, peak = sound + 1, max(peak, head[i])
+    return fail
+
+
 def check_clip(clip_id, with_text=True):
     folder = LIBRARY / clip_id
     splices_file = folder / "splices.json"
     splices = json.load(open(splices_file)) if splices_file.exists() else []
-    return check(folder / "master.mp4", splices, clip_id, with_text)
+    result = check(folder / "master.mp4", splices, clip_id, with_text)
+    segments_file = folder / "segments.json"
+    if segments_file.exists():
+        cuts = source_cuts(json.load(open(segments_file)))
+        result["fail"] += cuts
+        result["ok"] = not result["fail"]
+    else:
+        result["warn"].append("brak segments.json — cięcia w środku rolki niesprawdzone względem źródła (stary eksport)")
+    return result
 
 
 def save(result):
