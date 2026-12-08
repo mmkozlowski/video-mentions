@@ -10,7 +10,7 @@ Ranking: `hook × 2 + delivery` (max 15). A ≥ 13, B ≥ 11. Oceny redakcyjne �
 |---|---|---|---|---|---|---|---|---|---|
 | A | 15 | `ad-19-ra1` | Prezes na lotnisku | flowbiz | 34 | none | 2 | meta-ads, reels-organic | Prezes firmy siedzi na lotnisku i wie co się dzieje na produkcji z telefonu, |
 | A | 14 | `ad-28-w1` | Szefie, Twoi ludzie już używają AI | aislupsk | 30 | aislupsk | 5 | aislupsk-listopad, reels-organic | Szefie, Twoi ludzie już używają AI. Wiesz do czego? Wklejają maile klientów, umowy, cenniki |
-| A | 14 | `ad-35-w9` | Umowa w ChatGPT | aislupsk | 35 | aislupsk | 6 | aislupsk-listopad, reels-organic | Twój pracownik właśnie wkleił umowę klienta do chat GPT. Czy zdawałeś sobie o tym |
+| A | 14 | `ad-35-w9` | Umowa w ChatGPT | aislupsk | 32 | aislupsk | 6 | aislupsk-listopad, reels-organic | Twój pracownik właśnie wkleił umowę klienta do chat GPT. Czy zdawałeś sobie o tym |
 | A | 14 | `ad-11-r1` | Zamówienie na 11 stron | flowbiz | 38 | none | 3 | meta-ads, reels-organic | 11 stron zamówienia w Excelu. |
 | A | 14 | `ad-25-e5` | 4 błędy przy wdrożeniu AI | flowbiz | 43 | comment | 9 | reels-organic | Wdrażasz AI w firmie i nie działa? Pewnie popełniasz jeden z tych czterech błędów. |
 | A | 14 | `ad-04-02-4` | AI skasuje mi pół bazy | flowbiz | 49 | youtube | 4 | reels-organic | A co, jak AI skasuje mi pół bazy? |
@@ -50,7 +50,7 @@ Ranking: `hook × 2 + delivery` (max 15). A ≥ 13, B ≥ 11. Oceny redakcyjne �
 | # | pkt | id | tytuł | s |
 |---|---|---|---|---|
 | A | 14 | `ad-28-w1` | Szefie, Twoi ludzie już używają AI | 30 |
-| A | 14 | `ad-35-w9` | Umowa w ChatGPT | 35 |
+| A | 14 | `ad-35-w9` | Umowa w ChatGPT | 32 |
 | B | 12 | `ad-27-w11` | Pizza i networking | 28 |
 | B | 12 | `ad-36-w7` | Przynieś swój problem | 31 |
 | B | 12 | `ad-24-e7` | Agent AI dla prezesa — co robi | 55 |
@@ -64,17 +64,17 @@ Ranking: `hook × 2 + delivery` (max 15). A ≥ 13, B ≥ 11. Oceny redakcyjne �
 |---|---|---|---|---|---|---|
 | A | 14 | `ch-doram-6-kody-od-generowania--15-minut` | Kody kreskowe (zajawka 8 wdrożeń: od „generowanie kodów”, koniec na „15 minut pracy”) | ep-doram | 28 | samych kodów kreskowych, no to tutaj |
 | A | 14 | `ch-doram-6-kody-od-generowania` | Kody kreskowe: z kilku dni do 15 minut (od „generowanie kodów”) | ep-doram | 28 | samych kodów kreskowych, no to tutaj |
-| A | 14 | `ch-module-9-wyjatki` | On zna wzorce, Ty znasz wyjątki | ep-module | 30 | I teraz uczciwie, gdzie to pasuje? Agent nie powie Ci, gdzie kończy się moduł. |
+| A | 14 | `ch-module-9-wyjatki` | On zna wzorce, Ty znasz wyjątki | ep-module | 31 | I teraz uczciwie, gdzie to pasuje? Agent nie powie Ci, gdzie kończy się moduł. |
 | A | 14 | `ch-module-1-kartka` | Zanim napiszę linię kodu, biorę kartkę | ep-module | 31 | napiszę jedną linię kodu, biorę kartkę, taką zwykłą kartkę papieru, która często funkcjonuje w |
 | A | 14 | `ch-doram-6-kody-15-minut--8w` | Kody kreskowe (do składanki, koniec na „15 minut pracy”) | ep-doram | 33 | Jeżeli chodzi o tą część taką jeszcze bardzo czasochłoną, czy generowanie samych kodów kreskowych, |
 | A | 14 | `ch-doram-6-kody-15-minut` | Kody kreskowe: z kilku dni do 15 minut | ep-doram | 33 | Jeżeli chodzi o tą część taką jeszcze bardzo czasochłoną, czy generowanie samych kodów kreskowych, |
-| A | 14 | `ch-vibe-6-puenta` | Bariera budowania spadła, projektowania nie | ep-vibecoding | 35 | AI obniżyło mocno barierę, jeżeli chodzi o wytwarzanie kodu. Bardzo mocno. ale nie obniżyło |
 | A | 14 | `ch-doram-6-kody-15-minut-full` | Kody kreskowe: z kilku dni do 15 minut (pełne zdanie) | ep-doram | 35 | Jeżeli chodzi o tą część taką jeszcze bardzo czasochłoną, czy generowanie samych kodów kreskowych, |
+| A | 14 | `ch-vibe-6-puenta` | Bariera budowania spadła, projektowania nie | ep-vibecoding | 36 | AI obniżyło mocno barierę, jeżeli chodzi o wytwarzanie kodu. Bardzo mocno. ale nie obniżyło |
 | A | 14 | `ch-om-1-co-tu-wow` | „Co tu jest takiego wow?” | ep-om-intro | 37 | Kolega z branży, człowiek techniczny powiedział mi ostatnio wprost Nie rozumiem co tu jest |
 | A | 14 | `ch-om-7-trzy-zarzuty` | Po co framework, skoro AI pisze kod? | ep-om-intro | 39 | Teraz trzy zarzuty, które często słyszę. Pierwsze, skoro AI umie budować software, to po |
-| A | 14 | `ch-vibe-1-baza-danych` | Wyczyści cache i system znika | ep-vibecoding | 39 | Kolega pokazał mi ostatnio system, który zrobił sam dla swojej firmy vibe kodując razem |
+| A | 14 | `ch-vibe-1-baza-danych` | Wyczyści cache i system znika | ep-vibecoding | 40 | Kolega pokazał mi ostatnio system, który zrobił sam dla swojej firmy vibe kodując razem |
 | A | 14 | `ch-om-10-excel-dziala` | Excel działa. Po co mi Open Mercato? | ep-om-intro | 46 | Excel działa, no -cody, low -cody działają, Sasy działają, a i też pisze już |
-| A | 14 | `ch-om-8-komu-odradzam` | Komu odradzam Open Mercato | ep-om-intro | 46 | Więc uczciwie, komu to odradzam? Jeśli nie masz w firmie osoby technicznej, to nie |
+| A | 14 | `ch-om-8-komu-odradzam` | Komu odradzam Open Mercato | ep-om-intro | 47 | Więc uczciwie, komu to odradzam? Jeśli nie masz w firmie osoby technicznej, to nie |
 | A | 14 | `ch-offers-1-oferta-5-minut` | Oferta w 5 minut zamiast kilkunastu godzin | ep-open-mercato-offers | 59 | A jak to działa w praktyce? U jednego producenta maszyn sportowych wdrożyliśmy asystenta AI, |
 | A | 14 | `ch-doram-3-przeklejala-drukowala` | Przeklejała, drukowała, przeklejała… | ep-doram | 75 | Dużo też czasu w tym wszystkim zajmowało przygotowanie dla osoby, która była w biurze, |
 | A | 13 | `ch-vibe-3-przyznaje-racje` | AI zawsze przyzna Ci rację | ep-vibecoding | 38 | Problem jest gdzie indziej. AI przyznaje Ci rację |
@@ -83,19 +83,20 @@ Ranking: `hook × 2 + delivery` (max 15). A ≥ 13, B ≥ 11. Oceny redakcyjne �
 | A | 13 | `ch-doram-5-70-94--8w` | Pamięć dla AI: 70% → 94% (do składanki, bez „już wracając znowu do brzegu”) | ep-doram | 79 | Klient dostawał od swoich kontrahentów niemieckich zamówienia w Excelu. |
 | A | 13 | `ch-doram-5-70-94--zajawka` | Pamięć dla AI: 70% → 94% (zajawka mebli 26.11) | ep-doram | 80 | Klient dostawał od swoich kontrahentów niemieckich zamówienia w Excelu. |
 | A | 13 | `ch-vacu-1-chatgpt-zapomina` | ChatGPT przestaje pamiętać Twoje wytyczne | ep-vacuactiv | 83 | Jaki był problem? Problem był taki, że właściciel tutaj korzystając z tych narzędzi najbardziej |
-| A | 13 | `ch-marpasz-2-100-godzin` | 100 godzin miesięcznie mniej | ep-marpasz | 93 | Teraz klient widzi, dostał system, w którym opiera się też o tutaj, o AI |
+| A | 13 | `ch-doram-5-70-94-with-context` | Pamięć dla AI: 70% → 94% w miesiąc (z kontekstem zamówień) | ep-doram | 84 | Klient dostawał od swoich kontrahentów niemieckich zamówienia w Excelu. |
+| A | 13 | `ch-marpasz-2-100-godzin` | 100 godzin miesięcznie mniej | ep-marpasz | 108 | Klient zamawiał cztery worki paszy po 25 kilo, więc nie mogliśmy wsadzić tego w |
 | A | 13 | `ch-marpasz-2-100-godzin--8w` | 100 godzin miesięcznie mniej (do składanki: z kontekstem 4 worków, domknięte „na to.”) | ep-marpasz | 109 | Klient zamawiał cztery worki paszy po 25 kilo, więc nie mogliśmy wsadzić tego w |
 | B | 12 | `ch-module-7-slownik` | Zamówienie u handlowca ≠ zamówienie na produkcji | ep-module | 25 | I słownik pojęć to jest rzecz, która bardzo często wspomniana, a która potrafi wywrócić |
 | B | 12 | `ch-om-4-nie-zapier` | To nie jest Make, n8n ani Zapier | ep-om-intro | 25 | z czym Open Mercato jest mylone, bo to jest ważne to nie jest Make, |
 | B | 12 | `ch-marpasz-4-srubki` | AI to dokręcanie śrubek | ep-marpasz | 38 | I teraz pytanie, czy to działa idealnie? No nie, pamiętajmy, że systemy oparte o |
 | B | 12 | `ch-vibe-5-gliniane-nogi` | System na glinianych nogach | ep-vibecoding | 40 | Jeśli nie znasz cyklu wytwarzania oprogramowania, to i tak na Open Mercatus budujesz system. |
 | B | 12 | `ch-doram-1-nazwy` | Ten sam produkt na kilkanaście sposobów | ep-doram | 43 | Klient dostawał od swoich kontrahentów niemieckich zamówienia w Excelu. Długoletni kontrahenci współpracowali już, jakieś |
-| B | 12 | `ch-module-2-druga-strona` | Warsztat: 70 pytań po rolach | ep-module | 47 | Mówię o tym, bo widzę, jak ludzie zaczynają od drugiej strony. Odpalają agenta, proszą |
+| B | 12 | `ch-module-2-druga-strona` | Warsztat: 70 pytań po rolach | ep-module | 48 | Mówię o tym, bo widzę, jak ludzie zaczynają od drugiej strony. Odpalają agenta, proszą |
 | B | 12 | `ch-module-10-powtarzalnosc` | Jedno słowo: powtarzalność | ep-module | 54 | Jest jedno słowo, które to wszystko spina. Powtarzalność. I nie chodzi o to, żeby |
 | B | 12 | `ch-module-4-droga-kartki` | Jedną kartkę dotyka kilkanaście osób | ep-module | 56 | Idziemy z tą kartką, zaczyna się od handlowca albo od razu od klienta. Zamówienie |
 | B | 12 | `ch-vibe-2-magiczne-sesje` | Dwie magiczne sesje z agentem | ep-vibecoding | 61 | Kiedy zaczynasz budować z agentem AI pierwsze dwie sesje wyglądają magiczne. Prosisz o ekran, |
 | B | 12 | `ch-vacu-3-mozg-firmy` | Mózg firmy ze 150 GB danych | ep-vacuactiv | 68 | I idąc tym tropem, no poszliśmy w tym kierunku, ok, tworzymy mózg firmy. Mózg |
-| B | 11 | `ch-om-6-najtrudniejsze` | Najtrudniejsze rzeczy w programowaniu już są | ep-om-intro | 33 | Każdy proces biznesowy potrzebuje mniej więcej tego samego. Potrzebuje pól, potrzebuje uprawnień, potrzebuje danych |
+| B | 11 | `ch-om-6-najtrudniejsze` | Najtrudniejsze rzeczy w programowaniu już są | ep-om-intro | 34 | Każdy proces biznesowy potrzebuje mniej więcej tego samego. Potrzebuje pól, potrzebuje uprawnień, potrzebuje danych |
 | B | 11 | `ch-vacu-7-narzedzie-to-nie-wdrozenie` | Licencja to nie wdrożenie | ep-vacuactiv | 34 | samo rozwiązanie techniczne często, jak widzimy po tych różnych wdrożeniach nieudanych, po prostu samo |
 | B | 11 | `ch-module-5-nagraj-rozmowe` | Nagraj rozmowę z programistą | ep-module | 37 | I teraz rzecz, którą polecam każdemu, kto ma w firmie programistę. Usiądźcie razem, ty |
 | B | 11 | `ch-vibe-7-nie-dla-kazdego` | Czego nie powie Ci sprzedawca oprogramowania | ep-vibecoding | 39 | I teraz rzecz, której nie powie Ci nikt, kto sprzedaje oprogramowanie. To nie jest |
@@ -104,8 +105,8 @@ Ranking: `hook × 2 + delivery` (max 15). A ≥ 13, B ≥ 11. Oceny redakcyjne �
 | B | 11 | `ch-module-3-wtorek-rano` | Co robisz rękami we wtorek rano? | ep-module | 53 | Bo jak zapytasz, jak wygląda proces, usłyszysz bardzo oficjalną wersję. A często jest tak, |
 | B | 11 | `ch-module-8-70-90` | Dobra specyfikacja = 70–90% trafności | ep-module | 53 | Kiedy specyfikacja jest gotowa i przeszła przez checklistę bezpieczeństwo, wydajność, ryzyka, przegląd tego, czego |
 | B | 11 | `ch-om-5-erp-lat-90` | ERP z lat 90. i jedno pole za duże pieniądze | ep-om-intro | 54 | drugą stroną były systemy klasy ERP i CRM które powiem szczerze często wyglądają jak |
-| B | 11 | `ch-om-11-spolecznosc` | WMS i kalendarz w dwa tygodnie | ep-om-intro | 54 | Społeczność rozwija Open Mercato na Open Mercato naprawdę szybko. Dwa tygodnie temu, kiedy nagrywałem |
 | B | 11 | `ch-rezon-2-ustka-rowy--hak` | Tysiące sztuk z napisem „Ustka” (hak z odcinka) | ep-rezon | 54 | nagle produkujemy tego dziesiątki tysięcy sztuk, a finalnie okazuje się, że one się nie |
+| B | 11 | `ch-om-11-spolecznosc` | WMS i kalendarz w dwa tygodnie | ep-om-intro | 55 | Społeczność rozwija Open Mercato na Open Mercato naprawdę szybko. Dwa tygodnie temu, kiedy nagrywałem |
 | B | 11 | `ch-doram-2-kilka-dni-10-minut` | Kilka dni klepania → 10 minut | ep-doram | 58 | Tutaj od klienta z Podsłupska, który miał ten problem, była dość duża frustracja i |
 | B | 11 | `ch-rezon-2-ustka-rowy` | Tysiące sztuk z napisem „Ustka” | ep-rezon | 60 | Ta braża też jest tutaj specyficzna, że dla każdej nadmorskiej miejscowości albo południowo tutaj, |
 | B | 11 | `ch-rezon-1-ksiegowosc-po-fakcie` | Dane z księgowości to dane po fakcie | ep-rezon | 68 | Kontrola była głównie od księgowych i od raportów miesięcznych, kwartalnych, rocznych do tego jak |
@@ -117,7 +118,7 @@ Ranking: `hook × 2 + delivery` (max 15). A ≥ 13, B ≥ 11. Oceny redakcyjne �
 | B | 11 | `ch-marpasz-3-katalog-ai--8w` | Katalog AI (do składanki, od „Katalog AI, jak to wygląda?”) | ep-marpasz | 129 | Katalog AI, jak to wygląda? Wcześniej klient musiał dane z faktury przekopiować ręcznie do |
 | B | 11 | `ch-marpasz-3-katalog-ai-full` | Katalog AI: z faktury do Allegro (pełne zdanie) | ep-marpasz | 132 | to też jest katalog AI. Katalog AI, jak to wygląda? Wcześniej klient musiał dane |
 | B | 11 | `ch-marpasz-1-cztery-worki` | Cztery worki paszy = cztery etykiety | ep-marpasz | 143 | Jednym z nich jest firma handlowa, która handluje paszą dla zwierząt i miała dosyć |
-| C | 10 | `ch-vibe-4-framework` | Framework we frameworku | ep-vibecoding | 48 | Open Mercato to jest w pewnym uproszczeniu framework we frameworku. Podłączasz swojego cloud 'a |
+| C | 10 | `ch-vibe-4-framework` | Framework we frameworku | ep-vibecoding | 49 | Open Mercato to jest w pewnym uproszczeniu framework we frameworku. Podłączasz swojego cloud 'a |
 | C | 10 | `ch-doram-4-fundamenty` | Bez fundamentów AI nie wie, jak pracujesz | ep-doram | 49 | I teraz jak to uprościliśmy, tak? No dzięki całej tutaj mocy AI, jakie nam |
 | C | 9 | `ch-om-9-cztery-branze` | Cztery branże, jeden fundament | ep-om-intro | 34 | jeszcze jedno co zobaczyłem dopiero po czwartym wdrożeniu, karta techniczna u klienta, producenta opakowanie, |
 | C | 9 | `ch-rezon-3-panel-klienta` | Klient sam składa zamówienie | ep-rezon | 102 | klient przestaje zamawiać mailowo przez jakieś formularze, które są bardzo nieczytelne, na jakichś karteczkach |
@@ -165,9 +166,9 @@ Ranking: `hook × 2 + delivery` (max 15). A ≥ 13, B ≥ 11. Oceny redakcyjne �
 | `ad-26-w10` | Doszły narzędzia: Claude, Grok-bot. Pizza i ludzie z regionu. |
 | `ad-28-w1` | Region w nagraniu: Słupsk, Lębork, Koszalin. |
 | `ad-29-w4` | Pierwszy start („osoby decyzyjne”, 2000,6–2004,4 s) wycięty po ciszy — Whisper go pominął. Format śniadaniowy, bezpłatne, ograniczona liczba miejsc. |
-| `ad-33-g1` | 16.10 (Agata, 0:30–0:34): wycięta powtórka „co można uzyskać po kilku tygodniach z nas z nami” — zostaje „…po kilku tygodniach pracy, daj znać”. Granice po ciszy w sygnale (Whisper dokleja „daj” do pauzy). |
+| `ad-33-g1` | 16.10 (Agata, 0:30–0:34): wycięta powtórka „co można uzyskać po kilku tygodniach z nas z nami” — zostaje „…po kilku tygodniach pracy, daj znać”. Granice po ciszy w sygnale (Whisper dokleja „daj” do pauzy). 02.11 (Mateusz, studio 0:21 „nagle się ucina”): „…kilka miesięcy pracy.” kończyło się 2249,62, a głos trwa do 2249,78 — koniec w ciszy 2249,92 (przed falstartem „Ja robię to…” od 2250,06). |
 | `ad-34-e4` | Jedno czyste ujęcie, pointa „AI przygotowuje, człowiek decyduje”. |
-| `ad-35-w9` | 16.10 (Agata, 0:17–0:23): „plus konkretne zastosowania, które oszczędzają” padało 3 razy — zostaje trzeci, pełny dubel (od 2351,7). Whisper zgubił dwa pierwsze w jednym słowie — czasy słów 2342–2356 w transkrypcji poprawione ponownym przebiegiem na krótkich odcinkach. |
+| `ad-35-w9` | 16.10 (Agata, 0:17–0:23): „plus konkretne zastosowania, które oszczędzają” padało 3 razy — zostaje trzeci, pełny dubel (od 2351,7). Whisper zgubił dwa pierwsze w jednym słowie — czasy słów 2342–2356 w transkrypcji poprawione ponownym przebiegiem na krótkich odcinkach. 02.11 (Mateusz, studio 0:26/0:27): „a skontaktuj się z osobami, którymi,” (2361,0–2363,2) wycięte, zostaje drugie „a skontaktuj się z Wami…” od 2364,2 — cięcie w ciszy po „listę,” (2360,97). Słowa 2360–2366 w transkrypcji z ponownego przebiegu (Whisper scalił oba podejścia). |
 | `ad-36-w7` | Region w nagraniu: Słupsk, Gdańsk i okolice. |
 | `ch-doram-3-przeklejala-drukowala` | Rytm „przeklejała, drukowała” ×3 to gotowy hook — można zacząć od niego (264 s). |
 | `ch-doram-6-kody-15-minut` | „Żadnej magii, żadnego AI” — wiarygodność. |

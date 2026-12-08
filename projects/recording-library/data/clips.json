@@ -4474,13 +4474,14 @@
    ],
    [
     67.15,
-    68.8
+    69.1
    ]
   ],
   "start": 27.21,
-  "end": 68.8,
-  "duration": 39.11,
+  "end": 69.1,
+  "duration": 39.68,
   "splices": 3,
+  "tail_pad": 0.27,
   "hook_line": "Kolega pokazał mi ostatnio system, który zrobił sam dla swojej firmy vibe kodując razem",
   "transcript": "Kolega pokazał mi ostatnio system, który zrobił sam dla swojej firmy vibe kodując razem z kodeksem. Zarządzanie pracownikami Europy i wszystko ładnie klikane. Zrobił to z agentem sam, bez programisty za pomocą kodeksa. Patrzył i mówię super, a ja mówię, a jak zrobiłeś tą bazę danych, która tam pod spodem działa? A on po chwili pyta, ale jaką danych. I tutaj się lekko uśmiecham, bo musiałem mu powiedzieć, że w momencie, kiedy wyczyści cash przeglądarki, cała jego praca po prostu pójdzie na marne, zniknie. Wszystkie dane pracowników, historia, po prostu wszystko. I będzie wielka frustracja.",
   "scores": {
@@ -4513,12 +4514,12 @@
    ],
    [
     161.5,
-    174.34
+    174.74
    ]
   ],
   "start": 108.79,
-  "end": 174.34,
-  "duration": 60.53,
+  "end": 174.74,
+  "duration": 60.93,
   "splices": 1,
   "hook_line": "Kiedy zaczynasz budować z agentem AI pierwsze dwie sesje wyglądają magiczne. Prosisz o ekran,",
   "transcript": "Kiedy zaczynasz budować z agentem AI pierwsze dwie sesje wyglądają magiczne. Prosisz o ekran, dostajesz ekran. Prosisz o formularz, jest formularz. I pojawia się ekscytacja. Widzę to bardzo często u osób nietechnicznych. Jeszcze bym chciał to, jeszcze bym chciał kolejny moduł i jeszcze kolejny moduł. I nagle się okazuje, że zainstalowały się paczki i moduły, które ze sobą po prostu nie grają, nie gadają. Nie gadają ze sobą i nie są w stanie współpracować. Powstaje coś, co działa i wygląda jak system, ale to jest rozwiązanie do jednorazowego użytku, potocznie mówiąc vibe coding. Na lokalnym komputerze to wszystko działa pięknie. Produkcyjnie już nie, którą zrobisz, może wywalić całą resztę. Najgorsze jest to, że sam się o tym nie dowiesz. Nie masz jak, nie wiesz czego szukać.",
@@ -4548,7 +4549,7 @@
   "brand": "flowbiz",
   "ranges": [
    [
-    210.05,
+    210.08,
     210.47
    ],
    [
@@ -4573,13 +4574,14 @@
    ],
    [
     258.99,
-    265.32
+    265.52
    ]
   ],
-  "start": 210.05,
-  "end": 265.32,
-  "duration": 37.91,
+  "start": 210.08,
+  "end": 265.52,
+  "duration": 38.23,
   "splices": 6,
+  "tail_pad": 0.15,
   "hook_line": "Problem jest gdzie indziej. AI przyznaje Ci rację",
   "transcript": "Problem jest gdzie indziej. AI przyznaje Ci rację cokolwiek go poprosisz w 90 -90 % to zrobi i jeszcze Ci powie, że to jest super pomysł że na pewno tym razem to będzie świetnie działało i że jesteś niespaniałszym programistą na świecie i to jest bardzo miłe jest dokładnie ten problem, bo przy pustym projekcie agent musi podjąć setki decyzji architektonicznych, żeby zbudować fundamenty, zbudować infrastrukturę. A skoro nikt mu nie powiedział jak, to podejmuje je za każdym razem inaczej.",
   "scores": {
@@ -4608,13 +4610,14 @@
   "ranges": [
    [
     279.62,
-    327.54
+    327.87
    ]
   ],
   "start": 279.62,
-  "end": 327.54,
-  "duration": 47.92,
+  "end": 327.87,
+  "duration": 48.51,
   "splices": 0,
+  "tail_pad": 0.26,
   "hook_line": "Open Mercato to jest w pewnym uproszczeniu framework we frameworku. Podłączasz swojego cloud 'a",
   "transcript": "Open Mercato to jest w pewnym uproszczeniu framework we frameworku. Podłączasz swojego cloud 'a albo kodeksa i on nie zaczyna od pustej kartki. On wpada w pewną strukturę, już przygotowane fundamenty i architekturę. I ta struktura mu mówi, hej, w tym, co chcesz zrobić, brakuje tego i jeszcze innej rzeczy. Tego nie możesz zrobić. Jeśli to zrobisz, to na własne ryzyko i coś się może zepsuć. A jeśli chcesz zrobić, żeby to było zrobione dobrze, to zrób w ten sposób, jak my to Ci zalecamy. I teraz wróćmy do mojego kolegi. Czy on popełni ten sam błąd tutaj przy Open Mercato? No właśnie nie, bo pod spodem odpalają się mechanizmy, które wiedzą, co mają robić.",
   "scores": {
@@ -4642,17 +4645,17 @@
   "brand": "flowbiz",
   "ranges": [
    [
-    415.14,
+    415.28,
     442.55
    ],
    [
     450.36,
-    463.16
+    463.56
    ]
   ],
-  "start": 415.14,
-  "end": 463.16,
-  "duration": 40.21,
+  "start": 415.28,
+  "end": 463.56,
+  "duration": 40.47,
   "splices": 1,
   "hook_line": "Jeśli nie znasz cyklu wytwarzania oprogramowania, to i tak na Open Mercatus budujesz system.",
   "transcript": "Jeśli nie znasz cyklu wytwarzania oprogramowania, to i tak na Open Mercatus budujesz system. W przypadku tworzenia od postaw systemu i bez wiedzy na temat cyklu wytwarzania oprogramowania Twój soft wywali się na pierwszym zakręcie, którym jest produkcja. Taki system stoi na glinianych nogach. Dopóki bawisz się lokalnie, wszystko w porządku. Zabawa zaczyna się, kiedy ma działać na produkcji. W przypadku budowania za pomocą Open Mercato te fundamenty nie są gliniane i ale są to mocne fundamenty, które pilnują tego, jak to robić zgodnie ze sztuką. Ma być stabilne, bez błędów, a jak będą błędy, to musisz wiedzieć, gdzie te błędy są.",
@@ -4686,12 +4689,12 @@
    ],
    [
     558.85,
-    575.2
+    575.6
    ]
   ],
   "start": 539.51,
-  "end": 575.2,
-  "duration": 35.31,
+  "end": 575.6,
+  "duration": 35.71,
   "splices": 1,
   "hook_line": "AI obniżyło mocno barierę, jeżeli chodzi o wytwarzanie kodu. Bardzo mocno. ale nie obniżyło",
   "transcript": "AI obniżyło mocno barierę, jeżeli chodzi o wytwarzanie kodu. Bardzo mocno. ale nie obniżyło bariery projektowania i decyzji architektonicznych. Agent nie gubi się dlatego, że jest słaby. Gubi się dlatego, że przy pustym projekcie musi wymyślać wszystko od nowa. Za każdym razem inaczej. Framework nie robi go mądrzejszym. Framework zabiera mu wybór, narzuca mu pewne granice. I to jest różnica między czymś, co działa u Ciebie na laptopie lokalnie, a czymś, co można oddać w firmie.",
@@ -4741,12 +4744,12 @@
    ],
    [
     502.36,
-    513.46
+    513.86
    ]
   ],
   "start": 366.13,
-  "end": 513.46,
-  "duration": 38.53,
+  "end": 513.86,
+  "duration": 38.93,
   "splices": 5,
   "hook_line": "I teraz rzecz, której nie powie Ci nikt, kto sprzedaje oprogramowanie. To nie jest",
   "transcript": "I teraz rzecz, której nie powie Ci nikt, kto sprzedaje oprogramowanie. To nie jest narzędzie dla każdego. to zrobić bez zespołu deweloperskiego, to Ci od razu powiem, że raczej nie. To jest narzędzie dla programistów, to jest narzędzie dla osób technicznych. I teraz kolejna rzecz, najbardziej uczciwa. Utrzymanie masz na własnych barkach. aktualizacje, serwer, błędy na tym serwerze, to wszystko jest po Twojej stronie, w gotowym sasie oczywiście płacisz za to, żeby ktoś inny się tym martwił",
@@ -4780,12 +4783,12 @@
    ],
    [
     103.9,
-    109.1
+    109.5
    ]
   ],
   "start": 66.9,
-  "end": 109.1,
-  "duration": 30.72,
+  "end": 109.5,
+  "duration": 31.12,
   "splices": 1,
   "hook_line": "napiszę jedną linię kodu, biorę kartkę, taką zwykłą kartkę papieru, która często funkcjonuje w",
   "transcript": "napiszę jedną linię kodu, biorę kartkę, taką zwykłą kartkę papieru, która często funkcjonuje w firmach. I 6 godzin chodzę z tą kartką po firmach albo kartkami, śledząc drogę tego na przykład zamówienia. Od momentu, w którym wpada, do momentu, w którym ktoś wystawia fakturę i wyjeżdża z danym zamówieniem. I to jest najważniejsza część mojej roboty. Nie kod, nie ekran, nie wybór technologii. Ta kartka.",
@@ -4845,12 +4848,12 @@
    ],
    [
     189.24,
-    220.64
+    221.09
    ]
   ],
   "start": 144.69,
-  "end": 220.64,
-  "duration": 47.13,
+  "end": 221.09,
+  "duration": 47.58,
   "splices": 3,
   "hook_line": "Mówię o tym, bo widzę, jak ludzie zaczynają od drugiej strony. Odpalają agenta, proszą",
   "transcript": "Mówię o tym, bo widzę, jak ludzie zaczynają od drugiej strony. Odpalają agenta, proszą o system, dostają system. I po miesiącu okazuje się, że to nie opisuje ich firmy, to nie opisuje ich procesu. Zaczynam od warsztatu. 6 godzin, 1 dzień i przychodzę na niego z gotową listą. Około 70 nieraz pytań nawet w różnych koncepcjach. Nie są ułożone tematycznie, są ułożone często po ludziach. Osobno pytania dla właściciela, osobno pytania dla handlowca, Osobno dla produkcji i dla działów technicznych. Dla biur inny zestaw i dla obsługi zamówienia też inny zestaw pytań. Na końcu osobna sekcja otwartych decyzji do zamknięcia.",
@@ -4879,7 +4882,7 @@
   "brand": "flowbiz",
   "ranges": [
    [
-    220.46,
+    220.35,
     249.95
    ],
    [
@@ -4900,13 +4903,14 @@
    ],
    [
     301.18,
-    304.52
+    304.79
    ]
   ],
-  "start": 220.46,
-  "end": 304.52,
-  "duration": 52.81,
+  "start": 220.35,
+  "end": 304.79,
+  "duration": 53.32,
   "splices": 5,
+  "tail_pad": 0.13,
   "hook_line": "Bo jak zapytasz, jak wygląda proces, usłyszysz bardzo oficjalną wersję. A często jest tak,",
   "transcript": "Bo jak zapytasz, jak wygląda proces, usłyszysz bardzo oficjalną wersję. A często jest tak, że właściciel mówi, ja wszystko wiem, jak wygląda na każdym szczeblu. A niestety też mam takie poczucie i takie doświadczenie w tym wszystkim, że dopiero chodząc po tych konkretnych osobach dowiadujemy się bardzo dużo szczegółów na temat procesu, jak on faktycznie wygląda, a nie jak wygląda w głowie właściciela. bo często właściciel jest już na kompletnie innym etapie i jeszcze dwa lata temu ten proces mógł wyglądać tak, jak on go pamięta. Teraz to wygląda zupełnie inaczej. A jak zapytasz konkretną osobę, co robi rękami we wtorek rano, przychodząc do pracy, usłyszysz tak naprawdę 100 % tego, jak ten proces faktycznie wygląda.",
   "scores": {
@@ -4934,17 +4938,17 @@
   "brand": "flowbiz",
   "ranges": [
    [
-    306.2,
+    306.15,
     319.78
    ],
    [
     320.1,
-    362.42
+    362.82
    ]
   ],
-  "start": 306.2,
-  "end": 362.42,
-  "duration": 55.9,
+  "start": 306.15,
+  "end": 362.82,
+  "duration": 56.35,
   "splices": 1,
   "hook_line": "Idziemy z tą kartką, zaczyna się od handlowca albo od razu od klienta. Zamówienie",
   "transcript": "Idziemy z tą kartką, zaczyna się od handlowca albo od razu od klienta. Zamówienie ląduje w administracji, z administracji trafia w zależności od oddziału na konkretną produkcję. Produkcja przerabia je w swoim tempie, potem jest kolejna osoba, która zbiera, pakuje, wysyła i zmienia status zamówienia. Jeszcze jedna, która to wszystko podsumowuje, wystawia dokumenty, rachunki, faktury i komunikuje się z klientem. I teraz policz. Tej jednej kartki dotyka kilka, czasem kilkadziesiąt osób w zależności od tego, jak duża jest firma. Każdy robi z nią coś innego, każdy widzi co innego, każdy może zepsuć co innego, każda osoba popełnia inne błędy. I to jest moment, w którym przestaje być jasne, czego ludzie potrzebują, a zaczyna być jasne, jak ten moduł ma wyglądać.",
@@ -4978,12 +4982,12 @@
    ],
    [
     384.72,
-    406.14
+    406.54
    ]
   ],
   "start": 365.13,
-  "end": 406.14,
-  "duration": 37.03,
+  "end": 406.54,
+  "duration": 37.43,
   "splices": 1,
   "hook_line": "I teraz rzecz, którą polecam każdemu, kto ma w firmie programistę. Usiądźcie razem, ty",
   "transcript": "I teraz rzecz, którą polecam każdemu, kto ma w firmie programistę. Usiądźcie razem, ty od biznesu, on od technologii, bo on nie do końca rozumie Waszą firmę i nie ma w tym nic złego tak naprawdę. Poświęćcie na to kilka godzin i nagrajcie tę rozmowę najlepiej, zwyczajnie dyktafonem, potem oczywiście wrzućcie to transkrypcję do systemu, a on pomoże ją poukładać w specyfikacje, jeżeli wykorzystacie gotowe narzędzia, które są w Open Mercato do budowania tych specyfikacji.",
@@ -5094,7 +5098,7 @@
   "brand": "flowbiz",
   "ranges": [
    [
-    256.04,
+    256.03,
     261.48
    ],
    [
@@ -5115,12 +5119,12 @@
    ],
    [
     300.58,
-    314.36
+    314.71
    ]
   ],
-  "start": 256.04,
-  "end": 314.36,
-  "duration": 53.02,
+  "start": 256.03,
+  "end": 314.71,
+  "duration": 53.38,
   "splices": 5,
   "hook_line": "Kiedy specyfikacja jest gotowa i przeszła przez checklistę bezpieczeństwo, wydajność, ryzyka, przegląd tego, czego",
   "transcript": "Kiedy specyfikacja jest gotowa i przeszła przez checklistę bezpieczeństwo, wydajność, ryzyka, przegląd tego, czego nie wzięliśmy pod uwagę i Open Mercato pomaga nam w tą checklistę przejść. I kiedy się jako Programista musieliśmy na tym wszystkim czuwać, pamiętać. Przechodzi w głowie, a co jest klient zrobi, a kto ma mieć, jakie uprawnienia, a dlaczego. Teraz to jest zebrane do kupy, doświadczeniem ludzi, którzy zbudowali już niejeden duży system. I moje doświadczenie jest takie, że przy dobrej specyfikacji trafność tego, co wychodzi, jest na poziomie 70 -90%. Przy złej specyfikacji już tak nie jest. I to jest ta cała tajemnica, czyli warto się skupić na tej specyfikacji, żeby ona była zrobiona bardzo dobrze.",
@@ -5149,17 +5153,17 @@
   "brand": "flowbiz",
   "ranges": [
    [
-    314.1,
+    314.06,
     330.16
    ],
    [
     331.92,
-    345.86
+    346.56
    ]
   ],
-  "start": 314.1,
-  "end": 345.86,
-  "duration": 30.0,
+  "start": 314.06,
+  "end": 346.56,
+  "duration": 30.74,
   "splices": 1,
   "hook_line": "I teraz uczciwie, gdzie to pasuje? Agent nie powie Ci, gdzie kończy się moduł.",
   "transcript": "I teraz uczciwie, gdzie to pasuje? Agent nie powie Ci, gdzie kończy się moduł. Jak nie postawisz granicy, to moduł zacznie się rozlewać. Zaczynasz od kart technicznych, a po miesiącu budujesz wielkiego ERPA. I druga rzecz. Agent nie wie, co jest w Twojej firmie wyjątkowe. On zna wzorce, a Ty znasz wyjątki. Wyjątki są dokładnie tym, za co Twój klient płaci.",
@@ -5188,7 +5192,7 @@
   "brand": "flowbiz",
   "ranges": [
    [
-    346.11,
+    346.19,
     351.89
    ],
    [
@@ -5201,12 +5205,12 @@
    ],
    [
     390.35,
-    402.2
+    402.6
    ]
   ],
-  "start": 346.11,
-  "end": 402.2,
-  "duration": 53.51,
+  "start": 346.19,
+  "end": 402.6,
+  "duration": 53.83,
   "splices": 3,
   "hook_line": "Jest jedno słowo, które to wszystko spina. Powtarzalność. I nie chodzi o to, żeby",
   "transcript": "Jest jedno słowo, które to wszystko spina. Powtarzalność. I nie chodzi o to, żeby raz zbudować coś ładnego. Chodzi o to, żeby drugi moduł powstał tak samo jak pierwszy i trzeci tak samo jak drugi. Bo wtedy przestajesz robić projekty, które muszą się jakoś połączyć i zaczynasz mieć system, który ze sobą współgra. Jeśli masz proces, który dziś żyje w Excelu i w mailach, weź kartkę, przejdź go od początku do końca, zanim zadzwonisz do kogokolwiek i będziesz chciał, żeby zbudował dla Ciebie jakieś rozwiązanie. Sam zobaczysz, ile osób tej kartki dotyka. A zapraszam Cię do tego, aby w komentarzu napisać, przez ile rąk przechodzi u Ciebie ta przysłowiowa kartka. To jedno zamówienie. Ciekawy jestem, czy to będzie więcej niż myślisz.",
@@ -5278,7 +5282,7 @@
   "brand": "flowbiz",
   "ranges": [
    [
-    167.94,
+    167.89,
     181.32
    ],
    [
@@ -5299,13 +5303,14 @@
    ],
    [
     235.48,
-    258.52
+    258.47
    ]
   ],
-  "start": 167.94,
-  "end": 258.52,
-  "duration": 65.08,
+  "start": 167.89,
+  "end": 258.47,
+  "duration": 65.48,
   "splices": 5,
+  "tail_pad": 0.4,
   "hook_line": "Zacznijmy od tego, co widzę u klientów. Wchodzę do firm i widzę Excela. Nie",
   "transcript": "Zacznijmy od tego, co widzę u klientów. Wchodzę do firm i widzę Excela. Nie jeden, ale kilka, kilkanaście. I teraz uwaga, bo to jest ciekawe. Często to jest ten sam plik w kilku różnych wersjach. Wszystko zależy dla kogo. Dlaczego? Bo chcemy, żeby jedna osoba widziała kolumnę tą, druga jeszcze inną, a kolejna jeszcze inną. A nie chcemy, żeby widział ktokolwiek innych naszych wyliczeń. Ile na tym zarabiamy, jaką mamy marżę, za ile to kupiliśmy. to są dane, które są dla wąskiej grupy osób. Potem pytam, a kto wprowadza te dane? I się okazuje, że jeszcze jest inny proces na to, jeszcze inna osoba. rzadko kiedy widać Excela, który jest odporny na błędy ludzkie, który ma blokady, sensowne funkcje zabezpieczenia przed pomyłką. Dlatego przy rosnącej liczbie wierszy zaczynają się problemy z wydajnością takiego Excela i to nie jest wina ludzi, to jest wina tego, że proces nie ma gdzie mieszkać,",
   "scores": {
@@ -5343,12 +5348,12 @@
    ],
    [
     313.02,
-    315.8
+    316.5
    ]
   ],
   "start": 260.65,
-  "end": 315.8,
-  "duration": 40.77,
+  "end": 316.5,
+  "duration": 41.47,
   "splices": 2,
   "hook_line": "Więc co mówię Takiemu właścicielowi Stojąc nad takim Excelem Nie mówię mu o frameworku",
   "transcript": "Więc co mówię Takiemu właścicielowi Stojąc nad takim Excelem Nie mówię mu o frameworku I mówię te Dane trzeba Scentralizować i trzeba ustalić kto ma dostęp. To są dwa zdania i one wystarczą, żeby zacząć dyskusję na temat procesu i jak powinno to działać. A teraz najważniejsza rzecz w tym odcinku. Ludzie myślą, że kupują gotowy system, myślą, że kupują platformę, a tak naprawdę kupują narzędzie, które przyspiesza budowanie systemu dla ich firmy, skrójonego pod ich firmę. Kupują własność kodu i niezależność.",
@@ -5377,7 +5382,7 @@
   "brand": "flowbiz",
   "ranges": [
    [
-    325.52,
+    325.47,
     328.0
    ],
    [
@@ -5390,13 +5395,14 @@
    ],
    [
     364.16,
-    372.24
+    372.31
    ]
   ],
-  "start": 325.52,
-  "end": 372.24,
-  "duration": 24.74,
+  "start": 325.47,
+  "end": 372.31,
+  "duration": 25.14,
   "splices": 3,
+  "tail_pad": 0.28,
   "hook_line": "z czym Open Mercato jest mylone, bo to jest ważne to nie jest Make,",
   "transcript": "z czym Open Mercato jest mylone, bo to jest ważne to nie jest Make, to nie jest N8N to nie jest Zapier to nie jest ta klasa narzędzi to nie jest też platforma no -code, low -code, gdzie nie masz dostępu do kodu i masz ograniczone możliwości Uczciwie brak dostępu do infrastruktury bywa zaletą. Ktoś inny się nią martwi, płacisz i masz to z głowy.",
   "scores": {
@@ -5433,12 +5439,12 @@
    ],
    [
     519.94,
-    533.76
+    534.16
    ]
   ],
   "start": 469.06,
-  "end": 533.76,
-  "duration": 53.58,
+  "end": 534.16,
+  "duration": 53.98,
   "splices": 2,
   "hook_line": "drugą stroną były systemy klasy ERP i CRM które powiem szczerze często wyglądają jak",
   "transcript": "drugą stroną były systemy klasy ERP i CRM które powiem szczerze często wyglądają jak z lat 90 i w których dodanie jednego pola bo akurat tego pola potrzebujesz wymaga napisania customowego rozwiązania przez tą firmę, za duże pieniądze i tak, a na finalnie i tak coś dalej nie gra, nie działa tak jak powinno. Miałem kiedyś projekt z Symfonią, gdzie było kilkanaście wersji API napisaną pod tą jedną firmę. W jednym miejscu musieliśmy używać jednej wersji, w innym miejscu drugiej wersji, po prostu koszmar. No ciężko to nazwać inaczej niż koszmar dla programisty, bo to było po prostu udręka. więc kiedy zobaczyłem Open Mercato, pomyślałem, no w końcu, w końcu rynek jest w tym miejscu i dostał te zasoby dzięki AI, żeby właśnie zmienić te zasady gry na tym zastałym już rynku.",
@@ -5502,13 +5508,14 @@
    ],
    [
     589.64,
-    594.4
+    594.68
    ]
   ],
   "start": 550.27,
-  "end": 594.4,
-  "duration": 33.45,
+  "end": 594.68,
+  "duration": 33.88,
   "splices": 4,
+  "tail_pad": 0.15,
   "hook_line": "Każdy proces biznesowy potrzebuje mniej więcej tego samego. Potrzebuje pól, potrzebuje uprawnień, potrzebuje danych",
   "transcript": "Każdy proces biznesowy potrzebuje mniej więcej tego samego. Potrzebuje pól, potrzebuje uprawnień, potrzebuje danych ograniczonych do roli. Masz w procesie konkretnego człowieka i on może robić jedną rzecz, a inny nie może tego robić. I teraz z punktu widzenia programisty. są najtrudniejsze rzeczy w całym rzemiośle programistycznym. Uprawnienia, role, mechanika logów, zapisywanie każdej encji, historia zmian. To wszystko w Open Mercato już jest i to naprawdę robi robotę.",
   "scores": {
@@ -5536,7 +5543,7 @@
   "brand": "flowbiz",
   "ranges": [
    [
-    626.38,
+    626.44,
     648.48
    ],
    [
@@ -5545,12 +5552,12 @@
    ],
    [
     666.44,
-    667.88
+    668.28
    ]
   ],
-  "start": 626.38,
-  "end": 667.88,
-  "duration": 39.08,
+  "start": 626.44,
+  "end": 668.28,
+  "duration": 39.42,
   "splices": 2,
   "hook_line": "Teraz trzy zarzuty, które często słyszę. Pierwsze, skoro AI umie budować software, to po",
   "transcript": "Teraz trzy zarzuty, które często słyszę. Pierwsze, skoro AI umie budować software, to po co mi jakikolwiek framework? Odpowiedź jest taka, że mechanika, o której przed chwilą mówiłem, jest już napisana i działa tak samo w każdym module, który dopisujesz. Bez tego agent wymyśla ją od nowa. Za każdym razem inaczej. Drugi to kolejny boilerplate. Boller Plate kopiujesz i rozjeżdża się z oryginałem po pierwszym aktualizacji. Tutaj rdzeń zostaje rdzeniem, a Ty dokładasz obok swoje biznesowe moduły.",
@@ -5592,13 +5599,14 @@
    ],
    [
     734.7,
-    746.62
+    746.83
    ]
   ],
   "start": 696.85,
-  "end": 746.62,
-  "duration": 45.94,
+  "end": 746.83,
+  "duration": 46.55,
   "splices": 3,
+  "tail_pad": 0.4,
   "hook_line": "Więc uczciwie, komu to odradzam? Jeśli nie masz w firmie osoby technicznej, to nie",
   "transcript": "Więc uczciwie, komu to odradzam? Jeśli nie masz w firmie osoby technicznej, to nie jest dla Ciebie. Nie potrzebujesz też wielkiego zespołu. Wystarczy jeden programista, ale zero programistów to zero. Tutaj tego nie oszukasz. Druga rzecz, utrzymanie jest po Twojej stronie. Aktualizacja, infrastruktura to, czego nie wolno ruszać. W gotowym sasie płacisz za to, żeby martwił się za to ktoś inny. Tutaj płacisz mniej i martwisz się sam. I trzecia, to jest młody projekt, wersja przed wersją 1 .0. Nie ukrywam tego, bo i tak to sprawdzisz. Dla mnie to znaczy, że jest wcześnie, a nie, że jest ryzykowne,",
   "scores": {
@@ -5643,12 +5651,12 @@
    ],
    [
     887.58,
-    907.12
+    907.52
    ]
   ],
   "start": 850.14,
-  "end": 907.12,
-  "duration": 33.66,
+  "end": 907.52,
+  "duration": 34.06,
   "splices": 4,
   "hook_line": "jeszcze jedno co zobaczyłem dopiero po czwartym wdrożeniu, karta techniczna u klienta, producenta opakowanie,",
   "transcript": "jeszcze jedno co zobaczyłem dopiero po czwartym wdrożeniu, karta techniczna u klienta, producenta opakowanie, wizyta w gabinecie, zamówienia produkcji na Oferta w produkcji przetwarzana na zamówienie. To wygląda na trzy różne światy, a pod spodem jest ten sam kształt. Jeden rekord, który przechodzi przez ręce kilku osób. Zmiana statusu zostawia dokument. Cztery branże, jeden fundament.",
@@ -5678,12 +5686,12 @@
   "ranges": [
    [
     313.85,
-    359.4
+    359.8
    ]
   ],
   "start": 313.85,
-  "end": 359.4,
-  "duration": 45.55,
+  "end": 359.8,
+  "duration": 45.95,
   "splices": 0,
   "hook_line": "Excel działa, no -cody, low -cody działają, Sasy działają, a i też pisze już",
   "transcript": "Excel działa, no -cody, low -cody działają, Sasy działają, a i też pisze już aplikację, więc po co mi jest Open Mercato? Bo w pewnym momencie firma nie potrzebuje kolejnego narzędzia, potrzebuje własnego systemu. Systemu dopasowanego do niej, a nie takiego, który firma musi się dopasować, bo tak wymyślił dostawca zamkniętego rozwiązania. Open Mercato jest dla mnie takim fundamentem, gdzie są role, historie zmian, dostęp do kodu, możliwość dopisania tego, co naprawdę jest specyficzne dla Twojej firmy. Po 80 % już masz rzeczy gotowych od Open Mercato. I właśnie o tym jest ten odcinek, więc zapraszam Cię do oglądania.",
@@ -5712,7 +5720,7 @@
   "brand": "flowbiz",
   "ranges": [
    [
-    447.76,
+    447.77,
     481.44
    ],
    [
@@ -5721,13 +5729,14 @@
    ],
    [
     532.58,
-    543.36
+    543.54
    ]
   ],
-  "start": 447.76,
-  "end": 543.36,
-  "duration": 54.14,
+  "start": 447.77,
+  "end": 543.54,
+  "duration": 54.63,
   "splices": 2,
+  "tail_pad": 0.32,
   "hook_line": "Społeczność rozwija Open Mercato na Open Mercato naprawdę szybko. Dwa tygodnie temu, kiedy nagrywałem",
   "transcript": "Społeczność rozwija Open Mercato na Open Mercato naprawdę szybko. Dwa tygodnie temu, kiedy nagrywałem ten odcinek, nie mówiłem jeszcze o module WMS, a teraz jest nowa wersja i WMS już jest częścią tej układanki. Podobnie z kalendarzem. Planowałem dopisać moduł dla recepcjonistki, żeby mogła ogarniać wizyty, terminy w bardzo prosty i przecież ten sposób. A nagle robi się to dużo prostsze, bo nie muszę tego robić sam, bo społeczność wydała moduł kalendarza. I to jest bardzo ważna różnica. W zamkniętym SAS czekasz, aż dostawca uzna, że Twoja potrzeba jest na roadmapie. A w Open Mercato społeczność dokłada kolejne klocki w niewyobrażalnym tempie a Ty możesz z nich szybciej zbudować system dopasowany do konkretnej firmy.",
   "scores": {

@@ -63,5 +63,469 @@
   "tail_db": -50.2,
   "head": "Każdego ranka AI mówi mi",
   "tail": "mówi czego nie ruszać."
+ },
+ "r2711-s4": {
+  "label": "r2711-s4",
+  "file": "/Users/mac/orca/workspaces/video-mentions/rolki-odcinek14/projects/recording-library/build/library/r2711-s4/master.mp4",
+  "ok": true,
+  "fail": [],
+  "warn": [
+   "sklejka 4.81 s: mowa przed cięciem (-24.5 dB) — odsłuchaj"
+  ],
+  "speech_db": -14.8,
+  "head_db": -46.7,
+  "tail_db": -180.0,
+  "head": "Sprzedawca mówi, agencja.",
+  "tail": "I myśli, że jest już na czwartym."
+ },
+ "r2711-z1": {
+  "label": "r2711-z1",
+  "file": "/Users/mac/orca/workspaces/video-mentions/rolki-odcinek14/projects/recording-library/build/library/r2711-z1/master.mp4",
+  "ok": true,
+  "fail": [],
+  "warn": [
+   "sklejka 5.20 s: mowa przed cięciem (-24.4 dB) — odsłuchaj"
+  ],
+  "speech_db": -14.5,
+  "head_db": -75.0,
+  "tail_db": -180.0,
+  "head": "Płacić dostawcy za każde nowe pole w środku.",
+  "tail": "Kiedy potrzebujesz."
+ },
+ "r2711-a8": {
+  "label": "r2711-a8",
+  "file": "/Users/mac/orca/workspaces/video-mentions/rolki-odcinek14/projects/recording-library/build/library/r2711-a8/master.mp4",
+  "ok": true,
+  "fail": [],
+  "warn": [
+   "sklejka 3.43 s: mowa przed cięciem (-19.1 dB) — odsłuchaj"
+  ],
+  "speech_db": -14.5,
+  "head_db": -24.5,
+  "tail_db": -180.0,
+  "head": "Nie pisz AI o swojej firmie",
+  "tail": "umie o nią pytać."
+ },
+ "r2711-k1": {
+  "label": "r2711-k1",
+  "file": "/Users/mac/orca/workspaces/video-mentions/rolki-odcinek14/projects/recording-library/build/library/r2711-k1/master.mp4",
+  "ok": true,
+  "fail": [],
+  "warn": [
+   "sklejka 5.20 s: mowa przed cięciem (-14.2 dB) — odsłuchaj",
+   "sklejka 8.88 s: mowa przed cięciem (-26.5 dB) — odsłuchaj",
+   "sklejka 8.88 s: mowa po cięciem (-18.9 dB) — odsłuchaj"
+  ],
+  "speech_db": -14.4,
+  "head_db": -79.3,
+  "tail_db": -180.0,
+  "head": "Masz trzy wersje teraz.",
+  "tail": "u różnych osób."
+ },
+ "r2711-v1": {
+  "label": "r2711-v1",
+  "file": "/Users/mac/orca/workspaces/video-mentions/rolki-odcinek14/projects/recording-library/build/library/r2711-v1/master.mp4",
+  "ok": true,
+  "fail": [],
+  "warn": [
+   "sklejka 4.58 s: mowa przed cięciem (-21.1 dB) — odsłuchaj",
+   "sklejka 39.26 s: mowa przed cięciem (-14.2 dB) — odsłuchaj"
+  ],
+  "speech_db": -14.5,
+  "head_db": -64.1,
+  "tail_db": -78.4,
+  "head": "Czat GPT i Cloud odpoważają.",
+  "tail": "Omówienie daje go za darmo."
+ },
+ "r2711-p1": {
+  "label": "r2711-p1",
+  "file": "/Users/mac/orca/workspaces/video-mentions/rolki-odcinek14/projects/recording-library/build/library/r2711-p1/master.mp4",
+  "ok": true,
+  "fail": [],
+  "warn": [
+   "sklejka 3.53 s: mowa przed cięciem (-19.2 dB) — odsłuchaj",
+   "sklejka 12.57 s: mowa przed cięciem (-21.6 dB) — odsłuchaj",
+   "sklejka 25.59 s: mowa przed cięciem (-20.7 dB) — odsłuchaj",
+   "sklejka 25.59 s: mowa po cięciem (-14.2 dB) — odsłuchaj",
+   "sklejka 32.68 s: mowa po cięciem (-19.7 dB) — odsłuchaj"
+  ],
+  "speech_db": -14.3,
+  "head_db": -54.1,
+  "tail_db": -180.0,
+  "head": "WordPress jest darmowy.",
+  "tail": "Już nie i składniki tak samo."
+ },
+ "r2711-vc3": {
+  "label": "r2711-vc3",
+  "file": "/Users/mac/orca/workspaces/video-mentions/rolki-odcinek14/projects/recording-library/build/library/r2711-vc3/master.mp4",
+  "ok": true,
+  "fail": [],
+  "warn": [
+   "sklejka 4.19 s: mowa przed cięciem (-16.2 dB) — odsłuchaj",
+   "sklejka 44.33 s: mowa przed cięciem (-18.5 dB) — odsłuchaj",
+   "sklejka 52.11 s: mowa przed cięciem (-15.3 dB) — odsłuchaj",
+   "sklejka 52.11 s: mowa po cięciem (-16.7 dB) — odsłuchaj"
+  ],
+  "speech_db": -14.7,
+  "head_db": -69.4,
+  "tail_db": -180.0,
+  "head": "Prototyp i system wyglądają tak samo.",
+  "tail": "Nie mieszaj tych dwóch pojęć."
+ },
+ "r2711-j2": {
+  "label": "r2711-j2",
+  "file": "/Users/mac/orca/workspaces/video-mentions/rolki-odcinek14/projects/recording-library/build/library/r2711-j2/master.mp4",
+  "ok": true,
+  "fail": [],
+  "warn": [],
+  "speech_db": -14.5,
+  "head_db": -35.4,
+  "tail_db": -75.8,
+  "head": "Po każdym spotkaniu mam analizę.",
+  "tail": "a ja wysyłam."
+ },
+ "r2711-a7": {
+  "label": "r2711-a7",
+  "file": "/Users/mac/orca/workspaces/video-mentions/rolki-odcinek14/projects/recording-library/build/library/r2711-a7/master.mp4",
+  "ok": true,
+  "fail": [],
+  "warn": [
+   "sklejka 5.53 s: mowa przed cięciem (-18.7 dB) — odsłuchaj",
+   "sklejka 28.36 s: mowa przed cięciem (-14.2 dB) — odsłuchaj"
+  ],
+  "speech_db": -14.6,
+  "head_db": -30.7,
+  "tail_db": -78.0,
+  "head": "Dlaczego pół roku temu podjęcie",
+  "tail": "którego szef mówi."
+ },
+ "ch-vibe-1-baza-danych": {
+  "label": "ch-vibe-1-baza-danych",
+  "file": "/Users/mac/orca/workspaces/video-mentions/rolki-odcinek14/projects/recording-library/build/library/ch-vibe-1-baza-danych/master.mp4",
+  "ok": true,
+  "fail": [],
+  "warn": [],
+  "speech_db": -20.0,
+  "head_db": -74.7,
+  "tail_db": -180.0,
+  "head": "Kolega pokazał mi ostatni razie.",
+  "tail": "bęże wielka frustracja."
+ },
+ "ch-vibe-4-framework": {
+  "label": "ch-vibe-4-framework",
+  "file": "/Users/mac/orca/workspaces/video-mentions/rolki-odcinek14/projects/recording-library/build/library/ch-vibe-4-framework/master.mp4",
+  "ok": true,
+  "fail": [],
+  "warn": [],
+  "speech_db": -17.3,
+  "head_db": -78.0,
+  "tail_db": -180.0,
+  "head": "Open Mercato, to jest w Perni...",
+  "tail": "które wiedzą, co mają robić."
+ },
+ "ch-vibe-5-gliniane-nogi": {
+  "label": "ch-vibe-5-gliniane-nogi",
+  "file": "/Users/mac/orca/workspaces/video-mentions/rolki-odcinek14/projects/recording-library/build/library/ch-vibe-5-gliniane-nogi/master.mp4",
+  "ok": true,
+  "fail": [],
+  "warn": [
+   "sklejka 27.27 s: mowa przed cięciem (-22.3 dB) — odsłuchaj",
+   "sklejka 27.27 s: mowa po cięciem (-30.4 dB) — odsłuchaj"
+  ],
+  "speech_db": -17.5,
+  "head_db": -48.7,
+  "tail_db": -64.3,
+  "head": "Jeśli nie znasz cyklu wytwarzania",
+  "tail": "gdzie te błędy są."
+ },
+ "ch-module-2-druga-strona": {
+  "label": "ch-module-2-druga-strona",
+  "file": "/Users/mac/orca/workspaces/video-mentions/rolki-odcinek14/projects/recording-library/build/library/ch-module-2-druga-strona/master.mp4",
+  "ok": true,
+  "fail": [],
+  "warn": [
+   "sklejka 3.34 s: mowa przed cięciem (-26.7 dB) — odsłuchaj",
+   "sklejka 3.34 s: mowa po cięciem (-13.9 dB) — odsłuchaj",
+   "sklejka 15.73 s: mowa przed cięciem (-31.8 dB) — odsłuchaj"
+  ],
+  "speech_db": -19.1,
+  "head_db": -68.1,
+  "tail_db": -50.2,
+  "head": "Mówię o tym, bo",
+  "tail": "do zamknięcia."
+ },
+ "ch-module-3-wtorek-rano": {
+  "label": "ch-module-3-wtorek-rano",
+  "file": "/Users/mac/orca/workspaces/video-mentions/rolki-odcinek14/projects/recording-library/build/library/ch-module-3-wtorek-rano/master.mp4",
+  "ok": true,
+  "fail": [],
+  "warn": [
+   "sklejka 29.60 s: mowa przed cięciem (-20.1 dB) — odsłuchaj",
+   "sklejka 29.60 s: mowa po cięciem (-15.7 dB) — odsłuchaj",
+   "sklejka 42.70 s: mowa po cięciem (-22.4 dB) — odsłuchaj"
+  ],
+  "speech_db": -18.6,
+  "head_db": -46.3,
+  "tail_db": -180.0,
+  "head": "Bo jak zaproszę, że to jest w tym miejscu.",
+  "tail": "ten proces faktycznie wygląda."
+ },
+ "ch-module-9-wyjatki": {
+  "label": "ch-module-9-wyjatki",
+  "file": "/Users/mac/orca/workspaces/video-mentions/rolki-odcinek14/projects/recording-library/build/library/ch-module-9-wyjatki/master.mp4",
+  "ok": true,
+  "fail": [],
+  "warn": [],
+  "speech_db": -16.7,
+  "head_db": -29.4,
+  "tail_db": -77.8,
+  "head": "Dobrze. I teraz uczciwie.",
+  "tail": "Płaci, płaci."
+ },
+ "ch-module-10-powtarzalnosc": {
+  "label": "ch-module-10-powtarzalnosc",
+  "file": "/Users/mac/orca/workspaces/video-mentions/rolki-odcinek14/projects/recording-library/build/library/ch-module-10-powtarzalnosc/master.mp4",
+  "ok": true,
+  "fail": [],
+  "warn": [
+   "sklejka 8.00 s: mowa przed cięciem (-23.5 dB) — odsłuchaj",
+   "sklejka 8.00 s: mowa po cięciem (-13.3 dB) — odsłuchaj"
+  ],
+  "speech_db": -16.8,
+  "head_db": -53.0,
+  "tail_db": -78.7,
+  "head": "Jest jedno słuchawie.",
+  "tail": "myślisz."
+ },
+ "ch-om-3-dwa-zdania": {
+  "label": "ch-om-3-dwa-zdania",
+  "file": "/Users/mac/orca/workspaces/video-mentions/rolki-odcinek14/projects/recording-library/build/library/ch-om-3-dwa-zdania/master.mp4",
+  "ok": true,
+  "fail": [],
+  "warn": [
+   "sklejka 7.81 s: mowa przed cięciem (-13.0 dB) — odsłuchaj"
+  ],
+  "speech_db": -17.0,
+  "head_db": -80.4,
+  "tail_db": -53.3,
+  "head": "Więc...",
+  "tail": "własność kodu i niezależność."
+ },
+ "r2711-i1": {
+  "label": "r2711-i1",
+  "file": "/Users/mac/orca/workspaces/video-mentions/rolki-odcinek14/projects/recording-library/build/library/r2711-i1/master.mp4",
+  "ok": true,
+  "fail": [],
+  "warn": [
+   "sklejka 6.52 s: mowa przed cięciem (-27.6 dB) — odsłuchaj",
+   "sklejka 6.52 s: mowa po cięciem (-26.8 dB) — odsłuchaj",
+   "sklejka 17.50 s: mowa po cięciem (-14.9 dB) — odsłuchaj",
+   "sklejka 32.04 s: mowa przed cięciem (-16.5 dB) — odsłuchaj",
+   "sklejka 41.67 s: mowa przed cięciem (-24.7 dB) — odsłuchaj"
+  ],
+  "speech_db": -14.5,
+  "head_db": -40.6,
+  "tail_db": -41.1,
+  "head": "kiedyś system kupowali",
+  "tail": "będziemy projektować."
+ },
+ "ch-om-6-najtrudniejsze": {
+  "label": "ch-om-6-najtrudniejsze",
+  "file": "/Users/mac/orca/workspaces/video-mentions/rolki-odcinek14/projects/recording-library/build/library/ch-om-6-najtrudniejsze/master.mp4",
+  "ok": true,
+  "fail": [],
+  "warn": [
+   "sklejka 28.23 s: mowa przed cięciem (-19.7 dB) — odsłuchaj"
+  ],
+  "speech_db": -16.2,
+  "head_db": -79.6,
+  "tail_db": -180.0,
+  "head": "Każdy proces",
+  "tail": "Naprawdę robi robotę."
+ },
+ "r2711-1": {
+  "label": "r2711-1",
+  "file": "/Users/mac/orca/workspaces/video-mentions/rolki-odcinek14/projects/recording-library/build/library/r2711-1/master.mp4",
+  "ok": true,
+  "fail": [],
+  "warn": [
+   "sklejka 5.73 s: mowa przed cięciem (-28.2 dB) — odsłuchaj",
+   "sklejka 20.01 s: mowa przed cięciem (-16.3 dB) — odsłuchaj",
+   "sklejka 21.98 s: mowa przed cięciem (-16.7 dB) — odsłuchaj",
+   "sklejka 21.98 s: mowa po cięciem (-21.4 dB) — odsłuchaj",
+   "sklejka 28.92 s: mowa przed cięciem (-19.5 dB) — odsłuchaj",
+   "sklejka 33.83 s: mowa przed cięciem (-18.1 dB) — odsłuchaj"
+  ],
+  "speech_db": -14.5,
+  "head_db": -54.4,
+  "tail_db": -180.0,
+  "head": "Kto do cholery zmienił",
+  "tail": "kto co zrobił."
+ },
+ "ch-om-7-trzy-zarzuty": {
+  "label": "ch-om-7-trzy-zarzuty",
+  "file": "/Users/mac/orca/workspaces/video-mentions/rolki-odcinek14/projects/recording-library/build/library/ch-om-7-trzy-zarzuty/master.mp4",
+  "ok": true,
+  "fail": [],
+  "warn": [],
+  "speech_db": -15.2,
+  "head_db": -44.5,
+  "tail_db": -55.5,
+  "head": "Teraz trzy zarzucy.",
+  "tail": "biznesowe moduły."
+ },
+ "ch-om-8-komu-odradzam": {
+  "label": "ch-om-8-komu-odradzam",
+  "file": "/Users/mac/orca/workspaces/video-mentions/rolki-odcinek14/projects/recording-library/build/library/ch-om-8-komu-odradzam/master.mp4",
+  "ok": true,
+  "fail": [],
+  "warn": [],
+  "speech_db": -16.0,
+  "head_db": -81.2,
+  "tail_db": -180.0,
+  "head": "Więc uczciwie.",
+  "tail": "że jest ryzykowy."
+ },
+ "ch-om-11-spolecznosc": {
+  "label": "ch-om-11-spolecznosc",
+  "file": "/Users/mac/orca/workspaces/video-mentions/rolki-odcinek14/projects/recording-library/build/library/ch-om-11-spolecznosc/master.mp4",
+  "ok": true,
+  "fail": [],
+  "warn": [
+   "sklejka 33.67 s: mowa przed cięciem (-20.5 dB) — odsłuchaj",
+   "sklejka 33.67 s: mowa po cięciem (-26.3 dB) — odsłuchaj",
+   "sklejka 43.35 s: mowa przed cięciem (-23.8 dB) — odsłuchaj"
+  ],
+  "speech_db": -16.4,
+  "head_db": -42.4,
+  "tail_db": -180.0,
+  "head": "Społeczność rozwija...",
+  "tail": "wypasowanej do konkretnej firmy."
+ },
+ "r2711-vc2": {
+  "label": "r2711-vc2",
+  "file": "/Users/mac/orca/workspaces/video-mentions/rolki-odcinek14/projects/recording-library/build/library/r2711-vc2/master.mp4",
+  "ok": true,
+  "fail": [],
+  "warn": [
+   "sklejka 6.04 s: mowa przed cięciem (-15.2 dB) — odsłuchaj",
+   "sklejka 10.84 s: mowa przed cięciem (-14.5 dB) — odsłuchaj",
+   "sklejka 10.84 s: mowa po cięciem (-14.9 dB) — odsłuchaj"
+  ],
+  "speech_db": -14.7,
+  "head_db": -78.0,
+  "tail_db": -79.4,
+  "head": "Kiedyś na prototyp czekałeś miesiąc.",
+  "tail": "niż spisać wymagania."
+ },
+ "r2711-e6": {
+  "label": "r2711-e6",
+  "file": "/Users/mac/orca/workspaces/video-mentions/rolki-odcinek14/projects/recording-library/build/library/r2711-e6/master.mp4",
+  "ok": true,
+  "fail": [],
+  "warn": [
+   "sklejka 5.57 s: mowa przed cięciem (-26.7 dB) — odsłuchaj",
+   "sklejka 11.25 s: mowa przed cięciem (-28.7 dB) — odsłuchaj",
+   "sklejka 18.04 s: mowa przed cięciem (-24.3 dB) — odsłuchaj",
+   "sklejka 43.51 s: mowa przed cięciem (-14.7 dB) — odsłuchaj"
+  ],
+  "speech_db": -15.0,
+  "head_db": -41.8,
+  "tail_db": -80.1,
+  "head": "Twój Excel ma kilka",
+  "tail": "faktycznie realnie działało."
+ },
+ "r2711-p2": {
+  "label": "r2711-p2",
+  "file": "/Users/mac/orca/workspaces/video-mentions/rolki-odcinek14/projects/recording-library/build/library/r2711-p2/master.mp4",
+  "ok": true,
+  "fail": [],
+  "warn": [],
+  "speech_db": -14.4,
+  "head_db": -86.8,
+  "tail_db": -180.0,
+  "head": "Kupujesz dom, ale nie dostajesz",
+  "tail": "i gdzie on ma leżeć."
+ },
+ "r2711-r1": {
+  "label": "r2711-r1",
+  "file": "/Users/mac/orca/workspaces/video-mentions/rolki-odcinek14/projects/recording-library/build/library/r2711-r1/master.mp4",
+  "ok": true,
+  "fail": [],
+  "warn": [
+   "sklejka 15.89 s: mowa przed cięciem (-21.4 dB) — odsłuchaj",
+   "sklejka 34.12 s: mowa przed cięciem (-20.2 dB) — odsłuchaj"
+  ],
+  "speech_db": -14.7,
+  "head_db": -52.4,
+  "tail_db": -180.0,
+  "head": "Nienawidzę paneli.",
+  "tail": "bo on nie będzie wiedział, co ma zrobić."
+ },
+ "r2711-i5": {
+  "label": "r2711-i5",
+  "file": "/Users/mac/orca/workspaces/video-mentions/rolki-odcinek14/projects/recording-library/build/library/r2711-i5/master.mp4",
+  "ok": true,
+  "fail": [],
+  "warn": [
+   "sklejka 6.78 s: mowa przed cięciem (-15.9 dB) — odsłuchaj",
+   "sklejka 6.78 s: mowa po cięciem (-19.1 dB) — odsłuchaj",
+   "sklejka 11.82 s: mowa po cięciem (-13.1 dB) — odsłuchaj",
+   "sklejka 16.90 s: mowa po cięciem (-23.0 dB) — odsłuchaj",
+   "sklejka 33.71 s: mowa przed cięciem (-16.6 dB) — odsłuchaj",
+   "sklejka 33.71 s: mowa po cięciem (-17.1 dB) — odsłuchaj",
+   "sklejka 40.55 s: mowa przed cięciem (-19.6 dB) — odsłuchaj",
+   "sklejka 40.55 s: mowa po cięciem (-11.5 dB) — odsłuchaj",
+   "sklejka 55.15 s: mowa przed cięciem (-19.8 dB) — odsłuchaj"
+  ],
+  "speech_db": -14.3,
+  "head_db": -27.0,
+  "tail_db": -80.2,
+  "head": "Czyli posiadamy w naszym",
+  "tail": "a nie za ciebie decydować."
+ },
+ "o14-b1": {
+  "label": "o14-b1",
+  "file": "/Users/mac/orca/workspaces/video-mentions/rolki-odcinek14/projects/recording-library/build/library/o14-b1/master.mp4",
+  "ok": true,
+  "fail": [],
+  "warn": [
+   "sklejka 2.87 s: mowa przed cięciem (-15.8 dB) — odsłuchaj",
+   "sklejka 13.33 s: mowa przed cięciem (-21.7 dB) — odsłuchaj",
+   "sklejka 13.33 s: mowa po cięciem (-26.4 dB) — odsłuchaj",
+   "sklejka 31.27 s: mowa przed cięciem (-22.4 dB) — odsłuchaj",
+   "sklejka 31.27 s: mowa po cięciem (-12.2 dB) — odsłuchaj",
+   "sklejka 38.08 s: mowa przed cięciem (-11.7 dB) — odsłuchaj",
+   "sklejka 38.08 s: mowa po cięciem (-12.3 dB) — odsłuchaj",
+   "sklejka 39.08 s: mowa przed cięciem (-13.7 dB) — odsłuchaj",
+   "sklejka 40.52 s: mowa przed cięciem (-24.4 dB) — odsłuchaj",
+   "sklejka 40.52 s: mowa po cięciem (-20.7 dB) — odsłuchaj",
+   "sklejka 41.86 s: mowa przed cięciem (-16.6 dB) — odsłuchaj"
+  ],
+  "speech_db": -14.3,
+  "head_db": -43.9,
+  "tail_db": -180.0,
+  "head": "Tkanina nie wchodzi do bilo.",
+  "tail": "ile to będzie finalnie kosztować."
+ },
+ "o14-b2": {
+  "label": "o14-b2",
+  "file": "/Users/mac/orca/workspaces/video-mentions/rolki-odcinek14/projects/recording-library/build/library/o14-b2/master.mp4",
+  "ok": true,
+  "fail": [],
+  "warn": [
+   "sklejka 8.16 s: mowa przed cięciem (-15.0 dB) — odsłuchaj",
+   "sklejka 8.16 s: mowa po cięciem (-14.8 dB) — odsłuchaj",
+   "sklejka 9.33 s: mowa przed cięciem (-15.3 dB) — odsłuchaj",
+   "sklejka 21.32 s: mowa przed cięciem (-16.4 dB) — odsłuchaj",
+   "sklejka 21.32 s: mowa po cięciem (-12.5 dB) — odsłuchaj",
+   "sklejka 31.02 s: mowa przed cięciem (-24.6 dB) — odsłuchaj",
+   "sklejka 38.14 s: mowa przed cięciem (-11.4 dB) — odsłuchaj"
+  ],
+  "speech_db": -14.5,
+  "head_db": -75.7,
+  "tail_db": -180.0,
+  "head": "Klient przysłała Excel z zamówieniem",
+  "tail": "i zostawia decyzje człowiekowi."
  }
 }
