@@ -742,7 +742,7 @@ def questions(comp, ev, start, end):
 OM_MODULES = ["Zamówienia", "Oferty", "Pipeline", "Kontrahenci", "Użytkownicy i role", "Portal klienta", "Historia zmian", "Katalog"]
 
 
-def modules(comp, ev, start, end):
+def om_modules(comp, ev, start, end):
     from package import logo
     fresh = ev.get("fresh", [])
     tiles = "".join(f'<div class="om-tile" data-i="{i}">{esc(n)}</div>' for i, n in enumerate(OM_MODULES))
@@ -774,7 +774,7 @@ def repo(comp, ev, start, end):
 
 
 MOCKUPS.update({"storage": storage, "deps": deps, "layers": layers, "route": route, "spec": spec, "glossary": glossary,
-                "checklist": checklist, "copies": copies, "history": history, "questions": questions, "modules": modules, "repo": repo})
+                "checklist": checklist, "copies": copies, "history": history, "questions": questions, "modules": om_modules, "om_modules": om_modules, "repo": repo})
 
 MOCKUP_STYLE += """
 .st-list{{position:relative;min-height:520px}} .st-empty{{position:absolute;left:0;right:0;top:45%;text-align:center;font-size:54px;font-weight:800;color:{danger}}}
@@ -1218,6 +1218,8 @@ def module_markup(headlines):
 
 
 def modules(comp, ev, start, end):
+    if "headlines" not in ev:   # 08.12: ekran modułów Open Mercato (ch-om-10, ch-om-11, zaj-om) — nadpisany przez intro 05.11
+        return om_modules(comp, ev, start, end)
     at = lambda v, base: base + float(v[1:]) if isinstance(v, str) and v.startswith("+") else comp.clock.at(v, floor=start)
     heads = ev["headlines"]
     head_at = [max(start, at(h["at"], start)) for h in heads]

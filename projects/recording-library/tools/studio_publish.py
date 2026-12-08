@@ -41,6 +41,14 @@ def main():
     if not files:
         raise SystemExit(__doc__)
     edges = json.load(open(EDGE_REPORT)) if EDGE_REPORT.exists() else {}
+    # 08.12: najpierw walidacja WSZYSTKICH plików — przerwanie w połowie zostawiało skopiowane pliki bez wpisu w spisie
+    for video in files:
+        if not video.exists():
+            raise SystemExit(f"✗ brak pliku {video} — nic nie publikuję")
+        m = ex.FILE_RE.match(video.name)
+        clip = m["variant"].split("--")[0] if m else None
+        if not m or not (edges.get(clip) or {}).get("ok"):
+            raise SystemExit(f"✗ {video.name}: zła nazwa albo brak zaliczonej kontroli krawędzi — nic nie publikuję")
     stamp = datetime.datetime.now().strftime("%Y-%m-%d-%H%M")
     for f in (MANIFEST, ex.INDEX):
         shutil.copy2(f, f.with_name(f"{f.name}.bak-{stamp}-studio-publish"))
