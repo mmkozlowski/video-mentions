@@ -1142,7 +1142,10 @@ class Composition:
         marks.sort()
         bounds = [(0.0, "start")]
         for t, kind in marks:
-            if t - bounds[-1][0] < 0.9:
+            # 08.12 (o14-b3): dwie sklejki 0,73 s od siebie — łączenie zabierało zmianę planu pierwszej i zostawał
+            # widoczny skok głowy. Każda sklejka musi być zakryta, więc sklejka po sklejce łączy się dopiero < 0,6 s.
+            gap = 0.6 if kind == "cut" and bounds[-1][1] == "cut" else 0.9
+            if t - bounds[-1][0] < gap:
                 if kind in ("cut", "hook"):        # sklejka i koniec hooka mają pierwszeństwo
                     bounds[-1] = (max(t, bounds[-1][0]), kind) if bounds[-1][1] != "start" else bounds[-1]
                 continue
@@ -1732,6 +1735,15 @@ def main():
         clip = next((c for c in clips if c["id"] == a.clip), None) or next(c for c in clips if c["id"].startswith(a.clip))
         board = json.load(open(PACK / "storyboards" / f"{clip['id']}.json"))
     name = output_name(clip, board)
+    if (a.render or a.finalize_only) and (LIBRARY / clip["id"] / "master.mp4").exists():
+        # 08.12 (MK: „nie możemy tak urywać słów”): początek, koniec i sklejki na granicy słowa — kontrola po DŹWIĘKU
+        # (obwiednia RMS + transkrypcja pierwszych/ostatnich 2 s). FAIL = render nie powstaje i nie idzie do Studia.
+        import edge_check
+        result = edge_check.check_clip(clip["id"])
+        edge_check.save(result)
+        edge_check.show(result)
+        if not result["ok"]:
+            raise SystemExit(f"✗ {clip['id']}: kontrola krawędzi nie przeszła — popraw zakres (WYTYCZNE-MONTAZU §2), render wstrzymany")
     for fmt in a.format or board.get("formats", ["reels", "ad", "youtube"]):
         for pal in a.palette or palettes_for(board, clip, fmt):
             folder = OUT / name / f"{fmt}-{pal}"

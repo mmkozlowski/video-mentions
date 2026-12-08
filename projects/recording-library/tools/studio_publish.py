@@ -1,0 +1,98 @@
+#!/usr/bin/env python3
+"""Nowa wersja wskazanych filmów w Studiu BEZ przebudowy spisu (scalenie, nie nadpisanie).
+
+`export_studio.main()` buduje spis od zera z final/samples jednego worktree — z worktree, który ma tylko część
+renderów, kasuje karty innych sesji (.ai/memory/eksport-studia-z-sumy-wejsc.md). Ten skrypt robi tylko to,
+co trzeba przy poprawce kilku filmów:
+
+  1. kontrola krawędzi (edge_check) z data/edge-check.json — plik z FAIL nie wychodzi do Studia;
+  2. kopia spisu i indeksu (.bak-<data>-studio-publish);
+  3. export_studio.publish(): poprzednia wersja pliku → versions/<film>/<data>.mp4, nowa w final/samples;
+  4. podgląd i miniatura od nowa;
+  5. w studio-manifest-v2.json podmieniony TYLKO format tego wariantu (czas, wersje, ścieżki) i dopisana historia;
+     `updated` w studio-index.json, żeby Studio przeładowało miniatury.
+
+  STUDIO_AUTO_EXPORT=0 python3 tools/package.py <klip> --render
+  python3 tools/studio_publish.py final/samples/o14-b3__reels-F.mp4 [kolejne…]
+"""
+import datetime
+import json
+import shutil
+import subprocess
+import sys
+from pathlib import Path
+
+import export_studio as ex
+from sources import DATA, PROJECT
+
+MANIFEST = ex.OUT / "exports" / "studio-manifest-v2.json"
+LEDGER = ex.OUT / "exports" / "versions.json"
+EDGE_REPORT = DATA / "edge-check.json"
+
+
+def duration(path):
+    out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(path)],
+                         capture_output=True, text=True).stdout
+    return round(float(out), 1)
+
+
+def main():
+    files = [Path(f).resolve() for f in sys.argv[1:]]
+    if not files:
+        raise SystemExit(__doc__)
+    edges = json.load(open(EDGE_REPORT)) if EDGE_REPORT.exists() else {}
+    stamp = datetime.datetime.now().strftime("%Y-%m-%d-%H%M")
+    for f in (MANIFEST, ex.INDEX):
+        shutil.copy2(f, f.with_name(f"{f.name}.bak-{stamp}-studio-publish"))
+    manifest = json.load(open(MANIFEST))
+    ledger = json.load(open(LEDGER)) if LEDGER.exists() else {}
+    history = json.load(open(DATA / "video-history.json")) if (DATA / "video-history.json").exists() else {}
+    origin = ex.git_origin()
+    cards = {c["id"]: c for c in manifest["cards"]}
+    for video in files:
+        m = ex.FILE_RE.match(video.name)
+        if not m:
+            raise SystemExit(f"{video.name}: nazwa nie pasuje do wzorca <wariant>__<format>-<paleta>.mp4")
+        variant, fmt = m["variant"], m["fmt"]
+        clip = variant.split("--")[0]
+        edge = edges.get(clip)
+        if edge is None or not edge.get("ok"):
+            raise SystemExit(f"✗ {clip}: brak zaliczonej kontroli krawędzi (python3 tools/edge_check.py {clip}) — nie publikuję")
+        card = cards.get(ex.CARD_ALIASES.get(variant, clip))
+        target_variant = next((v for v in (card or {}).get("variants", []) if v["id"] == variant), None)
+        if target_variant is None:
+            raise SystemExit(f"✗ {variant}: brak karty w spisie Studia — nowa karta wymaga pełnego eksportu (pamięć eksport-studia-z-sumy-wejsc)")
+        entry = ex.publish(video, origin)
+        if entry:
+            ledger.setdefault(video.stem, []).insert(0, entry)
+        sample = ex.SAMPLES / video.name
+        preview = ex.PREVIEWS / f"{video.stem}.mp4"
+        preview.unlink(missing_ok=True)
+        ex.build_preview(sample, preview)
+        thumb = ex.THUMBS / f"{video.stem}.jpg"
+        thumb.unlink(missing_ok=True)
+        ex.thumbnail(sample, {"duration": duration(sample)}, thumb)
+        fmt_entry = next((x for x in target_variant["formats"] if x["format"] == fmt), None)
+        if fmt_entry is None:
+            fmt_entry = {"format": fmt, "label": ex.FORMAT_LABEL.get(fmt, fmt)}
+            target_variant["formats"].append(fmt_entry)
+        fmt_entry.update({"file": f"final/samples/{video.name}", "preview": f"final/previews/{video.stem}.mp4",
+                          "thumb": f"final/thumbs/{video.stem}.jpg", "duration": duration(sample),
+                          "versions": ledger.get(video.stem, [])})
+        target_variant["history"] = history.get(variant) or history.get(clip) or target_variant.get("history", [])
+        print(f"✓ {variant} {fmt}: {fmt_entry['duration']} s, wersji {len(fmt_entry['versions'])}"
+              f"{' (poprzednia w versions/)' if entry else ' (bez zmian pliku)'}")
+    now = datetime.datetime.now().isoformat(timespec="seconds")
+    manifest["generatedAt"] = now
+    ex.write_json(MANIFEST, manifest)
+    ex.write_json(LEDGER, ledger)
+    index = json.load(open(ex.INDEX))
+    for project in index.get("projects", []):
+        if project.get("id") == PROJECT.name:
+            project["updated"] = now
+    ex.write_json(ex.INDEX, index)
+    print(f"spis: {len(manifest['cards'])} kart (bez zmian liczby), {MANIFEST}")
+
+
+if __name__ == "__main__":
+    main()
