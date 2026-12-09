@@ -2094,6 +2094,13 @@
    "changes": [
     "0:30 — start w ciszy po porzuconym „Darmowe jest…”: zostaje jedna próba „Darmowe jest jak przepis na obiad”"
    ]
+  },
+  {
+   "date": "2026-12-09",
+   "by": "Mateusz (09.12), wykonanie: Claude",
+   "changes": [
+    "koniec — usunięty napis „Enterprise (2FA, SSO) jest płatna” (2FA już nie jest płatne); plansza 0 zł i temat: „Enterprise (SSO) jest płatna”"
+   ]
   }
  ],
  "r2711-vc3": [

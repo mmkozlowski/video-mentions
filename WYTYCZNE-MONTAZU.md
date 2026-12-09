@@ -107,7 +107,7 @@ koniec, kategoria A–G, czas w rolce i w źródle, ucięte i pełne słowo, kon
 poprawka, reguła, źródło — notatka MK albo detekcja). **Przed cięciem czytasz bazę; nowy błąd dopisujesz w tym samym
 commicie co jego poprawkę.** Baza jest też przykładami (few-shot) dla kontroli sensu.
 
-Przyczyny według częstości (stan 08.12, 26 wpisów):
+Przyczyny według częstości (stan 09.12, 27 wpisów):
 
 | # | Przyczyna | Ile | Reguła i próg | Przykłady |
 |---|---|---|---|---|
@@ -120,6 +120,7 @@ Przyczyny według częstości (stan 08.12, 26 wpisów):
 | 7 | Falstarty przed pełną próbą — start wypadł w porzuconej próbie (E/D) | 1 | start pełnej próby: obwiednia + transkrypcja od kandydata do końca zdania (bez i z podpowiedzią wypełniaczy) — p1 miał TRZY falstarty, każdą „poprawkę” łapał qa_review | p1 „Darmowe jest… ja… Dla… Darmowe jest jak przepis” |
 | 8 | Pojęcie bez wyjaśnienia (F) | 1 | etap z wyliczanki tłumaczy mowa albo plansza w tej samej scenie | j2 „pozycjonowanie” |
 | 9 | Start ucina nagłos (znacznik początku za późno) | 1 | bramka R1 start: dźwięk ≥ mowa − 10 dB przed startem, bez sąsiedniego słowa ≤ 0,3 s | vc3 „(N)ie mieszaj” |
+| 10 | **Nieaktualny fakt na planszy** (H) — fakt o produkcie bez daty weryfikacji | 1 | fakt o cenie, licencji, funkcji na planszy ma datę weryfikacji; przy renderze nowej wersji fakty starsze niż 14 dni idą do potwierdzenia | p1 „Enterprise (2FA, SSO) jest płatna” — 2FA już nie jest płatne (MK 09.12) |
 
 ### Kontrola sensu A–G — bramka przed Studiem (✅ 08.12)
 

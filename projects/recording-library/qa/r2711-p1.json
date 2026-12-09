@@ -1,7 +1,7 @@
 {
  "id": "r2711-p1",
  "file": "final/samples/r2711-p1__reels-F.mp4",
- "checked_at": "2026-12-08T21:29:16",
+ "checked_at": "2026-12-09T08:24:06",
  "ok": true,
  "items": {
   "A": {
@@ -25,20 +25,20 @@
   "D": {
    "ok": true,
    "time": null,
-   "quote": "tak samo",
-   "note": "Trop z 5,12 s wskazuje „tak” trwające 0,94 s. To poniżej progu 1,2 s, a połówki z detektora („to jest jak...”) wyglądają na zmyślone przez Whispera. Transkrypt z podpowiedzią wypełniaczy nie pokazuje yyy/eee ani powtórzonych fraz."
+   "quote": "Z Open Mercato jest tak samo.",
+   "note": "Trop 'tak' (0,94 s) to za słaby dowód. Transkrypt z podpowiedzią wypełniaczy nie pokazuje yyy/eee ani powtórki, a słowo nie przekracza 1,2 s."
   },
   "E": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Sklejki (3,36 / 6,46 / 11,97 / 24,38 / 31,13) wypadają na granicach zdań i nie zostawiają zbitek."
+   "note": "Żadna ze sklejek (3,36, 6,46, 11,97, 24,38, 31,13) nie zostawiła zbitki. Zdania są zrozumiałe."
   },
   "F": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Wyliczanka Licencja, Serwer, Wdrożenie, Rozwój jest objaśniona mową i planszami („chmura albo u Ciebie”, „dopasowanie do firmy”, „sam albo z partnerem”). Enterprise (2FA, SSO) rozwija plansza."
+   "note": "Etapy z wyliczanki (licencja, serwer, wdrożenie, rozwój) wyjaśniają mowa i plansze na ekranie."
   },
   "G": {
    "ok": true,

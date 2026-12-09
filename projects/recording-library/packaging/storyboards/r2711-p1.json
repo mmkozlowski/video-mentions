@@ -20,7 +20,7 @@
  "topic": {
   "kicker": "Open Mercato: za co płacisz",
   "text": "Licencja 0 zł. *Reszta to praca",
-  "sub": "Wersja Enterprise (2FA, SSO) jest płatna"
+  "sub": "Wersja Enterprise (SSO) jest płatna"
  },
  "events": [
   {
@@ -46,7 +46,7 @@
    "until": "+2.4",
    "label": "Licencja Open Mercato",
    "num": "0 zł",
-   "bottom": "Enterprise (2FA, SSO) jest płatna"
+   "bottom": "Enterprise (SSO) jest płatna"
   },
   {
    "type": "title",
@@ -92,8 +92,7 @@
    "lines": [
     "Darmowy jak *przepis.",
     "Gotowanie już nie."
-   ],
-   "kicker": "Enterprise (2FA, SSO) jest płatna"
+   ]
   }
  ],
  "cta": {
