@@ -27,6 +27,7 @@ nie trafia do Studia (studio_publish.py też go odrzuca), dopóki krawędź nie 
 import array
 import json
 import math
+import re
 import subprocess
 import sys
 import tempfile
@@ -124,6 +125,9 @@ START_NEIGHBOUR = 0.3      # start: dźwięk przed startem dopuszczalny, gdy to 
 SCRAP_MS, SCRAP_REL, SCRAP_SILENCE_MS = (100, 200), 12.0, 150   # R3: urywek 100–200 ms, ≥ mowa − 12 dB, potem ≥ 150 ms ciszy
 
 
+CONTIGUOUS = 0.2        # s — krótsza przerwa między ujęciami z jednego pliku to ciągłość, nie cięcie
+
+
 def source_cuts(segments):
     """FAIL-e dla cięć w środku słowa, sprawdzane na nagraniu źródłowym (nie na masterze).
 
@@ -147,18 +151,27 @@ def source_cuts(segments):
                 return i * 10
         return None
 
+    def joined(x, y):
+        """09.12 (odcinek): koniec ujęcia = start następnego w tym samym pliku — to nie jest cięcie (podział na bloki)."""
+        # wstawka/łącznik między nimi (after_insert) = widz słyszy przerwę → to cięcie, sprawdzamy obie krawędzie
+        return x["file"] == y["file"] and 0 <= y["start"] - x["end"] < CONTIGUOUS and not y.get("after_insert")
+
     for k, seg in enumerate(segments):
         path, a, b = seg["file"], seg["start"], seg["end"]
+        nxt = segments[k + 1] if k + 1 < len(segments) else None
+        prv = segments[k - 1] if k else None
         body = env(path, a, min(b, a + 20))
         speech = sorted(body)[int(len(body) * 0.75)] if body else -20.0
         quiet = max(CUT_SILENCE_ABS, speech - CUT_SILENCE_REL)
         tag = f"cięcie {k + 1}/{len(segments)}"
-        if not (k == len(segments) - 1 and seg.get("padded")):
+        if not (k == len(segments) - 1 and seg.get("padded")) and not (nxt and joined(seg, nxt)):
             w = env(path, b - 0.05, b + 0.3)
             at, ms = w[5], tail_ms(w[5:], quiet)
             if (ms is not None and ms >= CUT_TAIL_MS) or (ms is None and at >= speech - CUT_LOUD_REL):
                 fail.append(f"{tag} (źródło {b:.2f} s, A): słowo brzmi dalej za końcem zakresu "
                             f"({'bez ciszy' if ms is None else f'{ms} ms'}, {at:.0f} dB) — urwane słowo")
+        if prv and joined(prv, seg):
+            continue
         w = env(path, a - 0.3, a + 0.05)
         at, ms = w[-6], tail_ms(w[:-5][::-1], quiet)
         prev = seg.get("prev_word_end")
@@ -181,6 +194,64 @@ def source_cuts(segments):
     return fail
 
 
+def verified_split(fails, segments):
+    """09.12: krawędź potwierdzona testem sklejki (transkrypcja złączonego audio + obwiednia) ma w segmencie
+    `verified_start` / `verified_end` z powodem → FAIL tej krawędzi schodzi do uwag z powodem. Tylko z dowodem."""
+    keep, notes, marks = [], [], {}
+    for seg in segments:
+        if seg.get("verified_start"):
+            marks[("B", round(seg["start"], 2))] = seg["verified_start"]
+        if seg.get("verified_end"):
+            marks[("A", round(seg["end"], 2))] = seg["verified_end"]
+    for f in fails:
+        m = re.search(r"źródło ([\d.]+) s, (A|B)\)", f)
+        why = m and marks.get((m.group(2), round(float(m.group(1)), 2)))
+        (notes if why else keep).append(f"{f} → zweryfikowane: {why}" if why else f)
+    return keep, notes
+
+
+THUMP_REL = 15.0         # dB nad tłem
+THUMP_ZCR = 5            # przejść przez zero na 10 ms (≈ < 250 Hz) — bas bez głosek
+THUMP_MS = (20, 300)
+
+
+def thumps(path, start, end, words=None, edge=0.3):
+    """Stuk w mikrofon/blat na krawędzi ujęcia (MK 09.12, ep-bom 2:15,87): w ±300 ms od startu i końca, w części, która
+    wchodzi do montażu. Kryterium: ≥ 20 ms i ≤ 300 ms ramek 10 ms z ZCR < 5 i poziomem ≥ tło + 15 dB, poza słowami
+    (words = [{start,end}] w czasie źródła — WYMAGANE w praktyce: bez nich początek samogłoski po ciszy też spełnia
+    kryterium). Dodatkowo stuk musi wyrastać z ciszy (50–150 ms wcześniej ramka bliska tłu). Normalizacja
+    głośności potrafi podbić taki stuk o kilkanaście dB, więc w źródle bywa cichy, a w gotowym pliku już nie."""
+    out = []
+    for a, b, side in ((start, min(end, start + edge), "start"), (max(start, end - edge), end, "koniec")):
+        ctx = pcm(path, max(0.0, a - 1.0), b + 1.0)
+        n = int(SR * 0.01)
+        frames = [ctx[i:i + n] for i in range(0, len(ctx) - n + 1, n)]
+        levels = [20 * math.log10(math.sqrt(sum(x * x for x in f) / n) / 32768 + 1e-9) for f in frames]
+        zcr = [sum(1 for x, y in zip(f, f[1:]) if (x < 0) != (y < 0)) for f in frames]
+        floor = sorted(levels)[len(levels) // 10]
+        base = max(0.0, a - 1.0)
+        run = []
+        for i, (lv, z) in enumerate(zip(levels, zcr)):
+            t = base + i * 0.01
+            inside = a <= t < b
+            spoken = any(w["start"] - 0.05 <= t <= w["end"] + 0.05 for w in (words or []))
+            if inside and lv >= floor + THUMP_REL and z < THUMP_ZCR and not spoken:
+                run.append((t, lv, z))
+                continue
+            if run:
+                ms = len(run) * 10
+                first = int(round((run[0][0] - base) / 0.01))
+                before = levels[max(0, first - 15):max(0, first - 5)]
+                # stuk wyrasta z ciszy (ep-bom 132,7: −71 dB, 100 ms przed szczytem); ogon samogłoski po słowie ma przed
+                # sobą głośną mowę — w oknie 50–150 ms wcześniej nie ma ramki bliskiej tłu
+                from_silence = bool(before) and min(before) < floor + 10
+                if THUMP_MS[0] <= ms <= THUMP_MS[1] and from_silence:
+                    out.append({"time": round(run[0][0], 2), "side": side, "ms": ms, "peak": round(max(r[1] for r in run), 1),
+                                "floor": round(floor, 1), "zcr": max(r[2] for r in run)})
+                run = []
+    return out
+
+
 def check_clip(clip_id, with_text=True):
     folder = LIBRARY / clip_id
     splices_file = folder / "splices.json"
@@ -188,7 +259,21 @@ def check_clip(clip_id, with_text=True):
     result = check(folder / "master.mp4", splices, clip_id, with_text)
     segments_file = folder / "segments.json"
     if segments_file.exists():
-        cuts = source_cuts(json.load(open(segments_file)))
+        segments = json.load(open(segments_file))
+        cuts, checked = verified_split(source_cuts(segments), segments)
+        result["warn"] += checked
+        # 09.12 (ep-bom 2:15): stuk w mikrofon/blat na krawędzi ujęcia, podbity normalizacją
+        # tylko z czasami słów (seg["words"]) — bez nich początek samogłoski po ciszy wygląda jak stuk
+        # (sprawdzone 09.12 na v1, a2, k1, i1: same fałszywe trafienia)
+        for k, seg in enumerate(segments):
+            if not seg.get("words"):
+                continue
+            for h in thumps(seg["file"], seg["start"], seg["end"], seg["words"]):
+                if seg.get("verified_thump"):
+                    result["warn"].append(f"stuk {h['time']:.2f} s → zweryfikowane: {seg['verified_thump']}")
+                    continue
+                cuts.append(f"cięcie {k + 1}/{len(segments)} (źródło {h['time']:.2f} s, A): stuk {h['ms']} ms "
+                            f"({h['peak']:.0f} dB, tło {h['floor']:.0f} dB, {h['side']}) — przesuń krawędź za stuk")
         result["fail"] += cuts
         result["ok"] = not result["fail"]
     else:

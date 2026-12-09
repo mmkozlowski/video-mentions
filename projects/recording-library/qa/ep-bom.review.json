@@ -1,0 +1,83 @@
+{
+ "id": "ep-bom",
+ "file": "/Users/mac/Youtube Projects/27-11/_robocze/out/odcinek14-AB.mp4",
+ "model": "opus",
+ "checked_at": "2026-12-09T17:04:39",
+ "ok": false,
+ "items": {
+  "A": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "B": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "C": {
+   "ok": false,
+   "quote": "W następnym odcinku pytanie, które pada w każdej filmie. Klientce na piątek damy radę?",
+   "time": 1271.8,
+   "note": "Przejęzyczenie „filmie” zamiast „firmie” i niezrozumiałe „Klientce na piątek damy radę?” w zapowiedzi następnego odcinka. Podobnie „Bom of materials to norma” (1235.6) zamiast „Bill of materials”."
+  },
+  "D": {
+   "ok": false,
+   "quote": "byśmy uczyli… eee… nasz system tego, że ta tkanina się nazywa inaczej",
+   "time": 696.2,
+   "note": "Kilka wypełniaczy i powtórzeń zostało w środku zdań: „uczyli… eee… nasz” (cięcie 36), „zrobić… yyy, o, tak” (~508), „ma właśnie swoje, swoje ceny” (~420), „na, po, na podstawie” (~637), „eee, jakby poszczególne kroki” (~721), „całe, całe tutaj jakby paczka” (~880), „i… mmm… możemy” (~892), „yyy, żeby pokazać” (~859), „moduł yyy dodać… po prostu yyy programować” (~1090–1094), „Yyy, bierze tak zwane… yyy” (cięcie 57, ~1128)."
+  },
+  "E": {
+   "ok": false,
+   "quote": "…siedziała w zeszycie jednej osoby i 16 na 16 rozpoznał, znalazł 100% dopasowania.",
+   "time": 11.2,
+   "note": "W hooku sklejka dwóch scen przez „i”: wychodzi jedno zdanie, w którym to ta osoba „rozpoznała 16 na 16”. Podmiot jest niejasny, a hook ma mieć domknięte zdania."
+  },
+  "F": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "G": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Przejrzane klatki (cięcia 15, 36) są przykryte przebitką albo planszą rozdziału, skoku nie widać. Uwaga: przy 370–372 s są trzy cięcia w 1,5 s — sprawdzić w kontroli deterministycznej."
+  },
+  "H": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "I": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "J": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "K": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "L": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  }
+ },
+ "notatka_mk": "Hook: rozdziel „…jednej osoby.” i „16 na 16 rozpoznał” albo zmień łącznik, bo teraz brzmi, jakby to ta osoba rozpoznała pozycje. Wytnij wypełniacze i powtórki w części ekranowej (eee przy 696, yyy przy 508/859/1090–1094/1128, „swoje, swoje”, „całe, całe”, „na, po, na podstawie”). Zapowiedź na końcu („w każdej filmie. Klientce na piątek…”) i „Bom of materials” przy 1235 nagraj ponownie albo zakryj napisem.",
+ "uwagi": []
+}

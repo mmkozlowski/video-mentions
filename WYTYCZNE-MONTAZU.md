@@ -12,31 +12,11 @@ Każda nowa poprawka, która mówi coś ogólnego, trafia tutaj.
 
 ---
 
-## Bramki rolki — bez kompletu rolka nie wychodzi (MK 09.12)
+## Bramki — bez kompletu plik nie wychodzi (MK 09.12)
 
-Każda rolka, każda wersja, także poprawka jednego słowa. Narzędzia w `projects/recording-library/tools/`, szczegóły w §2.
-
-- **B0 — przed cięciem:** korekta znaczeniowa transkryptu z kartą odcinka (przejęzyczenia, zamiany słów listą do
-  Mateusza przed renderem) i przeczytana baza `qa/cut-errors.jsonl` (WYTYCZNE §2 „Gdzie i dlaczego urywamy”).
-- **B1 — edge_check:** początek, koniec i KAŻDE cięcie, sprawdzane na źródle wg obwiedni RMS, nie znacznika
-  Whispera (`tools/edge_check.py`).
-- **B2 — qa_review A–H** (`tools/qa_review.py <id>` → `qa/<id>.json`): A urwane słowo, B start z ogona, C sens,
-  D zająknięcie/wypełniacz, E porzucone zdanie, F niewyjaśnione pojęcie, G widoczne cięcie, **H nieaktualny fakt na
-  planszy** — cena, licencja, płatna funkcja ma w storyboardzie wpis `facts` z datą weryfikacji ≤ 14 dni.
-- **B3 — niezależny przegląd świeżym kontekstem** (`tools/qa_independent.py <id>` → `qa/<id>.review.json`): osobny
-  model, który nie widział montażu, dostaje tylko plik końcowy (transkrypcja z czasami, zapis ze słuchu, klatki przy
-  cięciach, plansze, checklista A–H, przykłady z bazy błędów) i ocenia rolkę jak Mateusz.
-- **B4 — `tools/studio_publish.py`** przepuszcza tylko z kompletem B1–B3 nowszym niż plik; wyjątek wyłącznie
-  `qa_review.py <id> --override "powód"`, zapisany w `qa/<id>.json`.
-
-Lekcje 08–09.12 (dlaczego te bramki):
-1. Whisper stawia koniec słowa za wcześnie — cięcia po jego znaczniku urwały „przepyta”, „wycie…”, „asyst…” (9 z 27 błędów w bazie).
-2. Whisper wygładza zająknięcia — „y cy eee” i „jednym, jednym” znikały z transkryptu, więc nikt ich nie wycinał.
-3. Sprawdzaliśmy tylko krawędzie pliku — urwania przy cięciach w środku rolki przechodziły bez kontroli.
-4. Plansza z ceną bez daty weryfikacji się zestarzała („2FA płatne” w p1) — nikt nie wiedział, kiedy fakt był prawdą.
-5. Falstarty wokół zdania z oceną (p1 „darmo… darmowe… darmowy”) — trzy kolejne starty zostawiały porzuconą próbę, bo start ustawiałem przed ostatnią próbą, nie po niej.
-6. Krótki wycinek (< 2 s) albo okno zaczęte w środku słowa — Whisper dopisuje słowa z domysłu i daje fałszywe tropy; rozstrzyga dłuższy kontekst i obwiednia.
-7. Kontrola, która widziała montaż, sprawdza własne założenia — dlatego B3 dostaje tylko gotowy plik.
+**Proces i tabela bramek B0–B5 dla rolki i odcinka: skill `montaz-wideo`** (`~/.claude/skills/montaz-wideo/SKILL.md`,
+repo ai-memory) — ładujesz go przed pierwszym cięciem. Tu zostają reguły w szczegółach; narzędzia w
+`projects/recording-library/tools/` (edge_check, qa_review, qa_independent, qa_regression, studio_publish).
 
 ---
 
@@ -70,6 +50,36 @@ traci to, co ma najcenniejsze.
 
 **Nigdy nie tniemy w środku słowa.** Każde cięcie siedzi w ciszy między słowami. Urwane
 „nie” albo „rację” na końcu zdania to błąd, nawet jeśli trwa ułamek sekundy.
+
+### Lekcje 08–09.12 — dlaczego bramki są takie, jakie są
+
+1. Whisper stawia koniec słowa za wcześnie — cięcia po jego znaczniku urwały „przepyta”, „wycie…”, „asyst…” (9 z 27 błędów w bazie).
+2. Whisper wygładza zająknięcia — „y cy eee” i „jednym, jednym” znikały z transkryptu, więc nikt ich nie wycinał.
+3. Sprawdzaliśmy tylko krawędzie pliku — urwania przy cięciach w środku rolki przechodziły bez kontroli.
+4. Plansza z ceną bez daty weryfikacji się zestarzała („2FA płatne” w p1) — nikt nie wiedział, kiedy fakt był prawdą.
+5. Falstarty wokół zdania z oceną (p1 „darmo… darmowe… darmowy”) — trzy kolejne starty zostawiały porzuconą próbę, bo start ustawiałem przed ostatnią próbą, nie po niej.
+6. Krótki wycinek (< 2 s) albo okno zaczęte w środku słowa — Whisper dopisuje słowa z domysłu i daje fałszywe tropy; rozstrzyga dłuższy kontekst i obwiednia.
+7. Kontrola, która widziała montaż, sprawdza własne założenia — dlatego B3 dostaje tylko gotowy plik.
+8. Bramki obejmowały tylko rolki — odcinek 14 (ep-bom, 30.11) złożył osobny skrypt `render_episode.py` spoza standardu
+   i wyszedł bez łączników rozdziałów, z urwanym startem „-mu”, „człowie…”, „czę…”, stukiem w 2:15 i czerwonym
+   znacznikiem „DO SPRAWDZENIA” w kadrze (MK 09.12). Bramki B1–B3 działają teraz także dla odcinka.
+9. Dołek obwiedni bywa szczeliną W ŚRODKU słowa (zwarcie przed „t”, „k”, „p”) — poprawka „do dołka” ucięła
+   „procentach” i „potrzebne” (ep-bom v2, 09.12). Koniec bloku potwierdzasz transkrypcją okna ≥ 5 s kończącego się na
+   krawędzi; „…” na końcu bloku = FAIL. Ciągłość w źródle nie zwalnia z kontroli, jeśli między ujęciami stoi wstawka
+   albo łącznik — widz słyszy wtedy urwanie.
+10. Bramka J sprawdza, czy przybliżenie jest w planie, a nie gdzie trafiło w obrazie. W ep-bom v2d (09.12) wszystkie
+   przybliżenia szły w lewy górny róg (ffmpeg crop trzyma iw/ih z konfiguracji). Po każdej zmianie w filtrach obrazu
+   oglądasz klatkę ze środka trzymania co najmniej trzech przybliżeń.
+11. Wypełniacz w obwiedni to garb o stałym poziomie (±2 dB) przez 0,4–0,8 s między dwoma dołkami — słowo ma poziom
+   zmienny. ep-bom 09.12: 15 takich „eee/yyy” przeszło przez transkrypt (Whisper przypisuje je do sąsiedniego słowa,
+   które „trwa” wtedy 1–1,5 s). Odcinek puszczasz przez B2+B3 tyle razy, aż nie zgłoszą D; każdy trop sprawdzasz
+   sklejką, bo modele zgłaszają też fałszywe („najciekawsza, yyy”, „zapisywać zapisywać”, „swoje, swoje” — w nagraniu
+   ich nie ma).
+12. Plik w `final/samples/` nigdy nie jest twardym linkiem do wyniku renderu. ep-bom 09.12: `ep-bom__youtube-AB.mp4`
+   był linkiem do `out/odcinek14-AB.mp4`, `ffmpeg -y` nadpisał go w miejscu — Studio dostało nowy render przed
+   B1–B3, a poprzednia wersja nie trafiła do `versions/` (przepadła). Render zapisuje przez plik tymczasowy
+   i `os.replace`, do Studia plik wchodzi wyłącznie przez `studio_publish.py` (kopia + archiwum). Sprawdzenie:
+   `stat -f %l final/samples/<plik>` = 1.
 
 ### Korekta znaczeniowa transkryptu — PRZED cięciem (✅ 08.12)
 
@@ -214,6 +224,10 @@ mu zabrano („mylący przeskok”).
   „Cześć, nazywam się Mateusz Kozłowski…”, branże, moduły ze strony) i powrót do tematu. Gdy początek
   nagrania nie jest hakiem — bierzemy fragment ze środka; nie zawsze się da, wtedy decyzja per odcinek.
 
+- **Cold open / teaser odcinka = hook z DOMKNIĘTYCH zdań (✅ 09.12).** MK o ep-bom: start od „-mu”, w 0:05
+  „na to, żeby na to zamówienie…” i urwane „człowie…”. Teaser składamy z 2–3 pełnych zdań (10–20 s): pytanie albo
+  napięcie, które film spłaca; każde zdanie od początku do kropki, granice w dołku RMS, pierwsze 20 ms cisza.
+  Ocenia to bramka B2 (qa_review — hook) i B1 na każdym kawałku teasera.
 - **Hook to ból odbiorcy, nie opis produktu.** „Kolega zrobił system z AI. Działał do
   pierwszego czyszczenia przeglądarki” bije „Open Mercato to framework”.
 - **Ruch od pierwszej sekundy.** Twarz w ruchu, tekst wjeżdża — żadnej statycznej planszy.
@@ -257,7 +271,7 @@ mu zabrano („mylący przeskok”).
 | Rolka (Reels, Shorts, TikTok) | 9:16 | 20–50 s | twarz u góry, grafika w dolnym panelu; strefy zakazane niżej |
 | Reklama | 9:16 / 4:5 | 15–40 s | hook do 3 s, plansza z wezwaniem na końcu |
 | Zajawka (LinkedIn, Facebook) | 4:5 | 60–100 s | link do odcinka w pierwszym komentarzu |
-| Odcinek YouTube | 16:9 | 5–20 min | rozdziały, plansza między częściami, pożegnanie |
+| Odcinek YouTube | 16:9 | 5–20 min | wzorzec `ep-8-wdrozen` — łącznik przed każdym rozdziałem, wstawki, pożegnanie (§6a) |
 
 **Pion — jedno na raz.** Oglądający ma jedną rzecz do przeczytania naraz:
 
@@ -271,6 +285,37 @@ kolumna ~130 px od połowy wysokości. Tam nie kładziemy tekstu ani wezwania.
 
 **Kadru nie rozciągamy nigdy.** Gdy materiał nie pasuje do proporcji — przycinamy albo
 dopełniamy rozmytą kopią. Spłaszczona twarz dyskwalifikuje film.
+
+## 6a. Odcinek = wzorzec ep-8-wdrozen (✅ 09.12)
+
+MK 09.12: „tutaj są rozdziały i wstawki i to tak zawsze ma wyglądać” (link do `ep-8-wdrozen` w Studiu) oraz
+„nie widzę znowu tego podziału na te wstawki, na rozdziały, to, co już wcześniej mieliśmy. Dlaczego to przestałeś robić?”
+
+Wzorzec: `final/samples/ep-8-wdrozen__youtube-F--with-inserts.mp4`, storyboard `packaging/storyboards/ep-8-wdrozen.json`.
+
+1. **Kolejność:** teaser „w tym odcinku” z hookiem → jingle-sting → przedstawienie → powrót („Dobra, wracamy do tematu”)
+   → treść z **łącznikiem przed KAŻDYM rozdziałem** → wstawka w środku (konsultacja) → wezwanie → Subskrybuj →
+   pożegnanie → plansza końcowa.
+2. **Łącznik** (3–7 s, pełny ekran) w jednej z dwóch form jak `ins-case-6…12`:
+   (a) plansza „forest” — tło #071B15, bursztynowa pigułka „AI W PRAKTYCE · W FIRMIE”, miętowy nadtytuł Space Mono,
+   jedno wielkie słowo z poświatą i podtytuł (package.py `beat`/`burst`);
+   (b) scena — ujęcie AI z plakietką „Ujęcie wygenerowane przez AI”, tag Space Mono „PRZYKŁAD/ROZDZIAŁ N · BRANŻA”
+   i duży tytuł z miętowym akcentem (package.py `broll` z `kicker`/`title`). Sceny bez danych klienta.
+   Tytuł łącznika = tytuł rozdziału w opisie YouTube. Bez dogrywki głosowej łącznik ma podkład i efekt (uderzenie/whoosh).
+3. **Rozdział w opisie startuje NA łączniku**, nie po nim. Pierwsze dwa („W tym odcinku”, „Wstęp”) bez łącznika.
+4. **Spis Studia** (`studio-manifest`, `data/episodes/<id>.json`): pola `chapters` i `inserts` — Studio pokazuje podział.
+5. **Rytm** jak „Oferty w 5 minut” (`ep-open-mercato-offers`): co 15–30 s inna forma (wstawka, schemat, przebitka,
+   przybliżenie, plansza); dziura > 30 s bez zmiany formy = ostrzeżenie bramki. Wyjątek: przedstawienie kanału przed
+   pierwszym łącznikiem (stała wstawka, jak ins-intro w ep-8-wdrozen). Długi ekran wypełniasz przybliżeniami na to, o czym
+   MK właśnie mówi (ep-bom v2: 23 przybliżenia dołożone do 15 dziur, 09.12).
+6. **Bramka (qa_review, odcinek):** liczba łączników = liczba rozdziałów poza wstępem, brak łącznika albo brak
+   `chapters`/`inserts` w spisie = FAIL; dziura w rytmie > 30 s = OSTRZEŻENIE.
+
+**Dlaczego to wypadło w odcinku 14:** odcinek składał osobny skrypt `render_episode.py` (szkic poza repo), a nie
+standard odcinka (`assemble_episode.py` + storyboard), więc łączniki z `PLAN`/`TRANSITION_CARDS` w ogóle się nie
+uruchomiły; zostało 8 małych napisów w rogu na 3,5 s. Żadna bramka nie porównywała plansz z listą rozdziałów —
+rozdziały w opisie były, więc nic nie wyglądało na brak. Od 09.12 skrypty odcinka leżą w repo
+(`projects/recording-library/episodes/odcinek14/`), docelowo odcinek powstaje ze storyboardu `packaging/storyboards/ep-bom.json`.
 
 ## 7. Wstawki, grafiki, przebitki
 
@@ -333,6 +378,23 @@ Wszystkie układy z klatkami i podpowiedzią, kiedy którego użyć: [`KATALOG-U
 - **Systemy i moduły pokazujemy tak jak na stronie** — klocki modułów (panel B2B, produkcja, wyceny,
   magazyn, zgodność, katalog, marża) i okno systemu z kursorem. Przy przedstawieniu się i przy Open Mercato.
 
+### Ekran w odcinku i rolce — reguły z 09.12
+
+- **Punkt listy pojawia się, gdy o nim mówię (✅ 09.12).** MK (uwaga 457f6f3702): „tutaj niech każdy punkt pojawia
+  się dopiero jak o nim mówię — resztę zamazuj”. Lista na planszy odsłaniana po kolei: punkt wyostrza się na słowie,
+  od którego MK zaczyna o nim mówić, pozostałe rozmyte (blur ~9 px, krycie ~0,3). Kolejność punktów = kolejność
+  w mowie. Bramka B2 „I”: lista widoczna w całości przed omówieniem = FAIL.
+- **Pokazuję coś w systemie → przybliżenie na element, o którym mówię (✅ 09.12).** MK: „brakuje mi trochę
+  przybliżeń, jak pokazuję coś w systemie”. Przybliżenie 1,5–2,5× na element nazwany słowem albo klikiem (wjazd
+  ~0,4 s, trzymanie, wyjazd ~0,4 s), tekst w kadrze ≥ ~24 px przy 1080p. Bramka B2 „J”: ekran systemu > 4 s bez
+  przybliżenia, a narracja nazywa konkretny element = OSTRZEŻENIE.
+- **Odcinek ma co najmniej efekty rolki z tego samego fragmentu (✅ 09.12).** MK o ep-bom [3:43–3:56] „100 kopii
+  poduszki”: w rolce B1 była animacja stosu, w odcinku goła twarz. Przed renderem odcinka przechodzisz rolki z tego
+  nagrania i przenosisz ich plansze, przebitki i odsłanianie list.
+- **Zero znaczników roboczych w gotowym pliku (✅ 09.12).** MK o ep-bom 3:35: czerwony „DO SPRAWDZENIA” w kadrze.
+  „DO SPRAWDZENIA”, „TODO”, czerwone ramki, placeholdery są tylko w szkicu; sporne zdanie przygotowujesz jako
+  przełącznik w planie (wytnij / zostaw), znacznik nie wchodzi do żadnej wersji. Bramka B2 „H” = FAIL.
+
 ## 8. Napisy
 
 - Napisy z tego, co **faktycznie pada**, poprawione ręcznie tam, gdzie transkrypcja się
@@ -340,6 +402,11 @@ Wszystkie układy z klatkami i podpowiedzią, kiedy którego użyć: [`KATALOG-U
 - Gdy karta graficzna powtarza wypowiedź — napisy na ten czas znikają.
 
 ## 9. Dźwięk, obraz, tempo
+
+- **Stuk w mikrofon/blat na krawędzi segmentu (✅ 09.12).** MK o ep-bom 2:15,87: głuche „puk” na początku ujęcia —
+  w źródle cichy, po normalizacji głośny. Krawędź przesuwasz za stuk; na całym głosie filtr górnoprzepustowy ~80 Hz
+  przed normalizacją. Bramka B1 (`edge_check.thumps`): w ±300 ms od krawędzi impuls o niskim ZCR (< 5 na 10 ms),
+  > 15 dB nad tłem, wyrastający z ciszy i poza słowem = FAIL z [mm:ss].
 
 - **Dźwięk:** wyrównana głośność (−14 LUFS na platformy), lekkie uwydatnienie mowy,
   bez trzasków na sklejkach.

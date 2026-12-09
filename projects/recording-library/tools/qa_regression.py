@@ -38,10 +38,12 @@ POSITIVE = [
     ("r2711-j2", "v2", [{"B"}, {"F"}]),              # „…cie zaczyna się film”; pozycjonowanie bez wyjaśnienia
     ("r2711-a7", "v2", [{"A"}]),                     # „asystent A…”, „asyst…” — oba miejsca: REQUIRED_CUTS
     ("r2711-1", "v2", [{"D"}]),                      # „y cy eee jąknięcie”
+    ("ep-bom", "v1", [{"A"}, {"B"}]),                # odcinek 14 (MK 09.12): „czę…” 8:39, „człowie…”, start w „Przejdźmy”, w „Logi”
 ]
 # a7 ma dwa urwania — oba muszą być oflagowane (cięcie 2 i 6 w źródle 49,15 i 78,59)
 REQUIRED_CUTS = {("r2711-a7", "v2"): [49.15, 78.59], ("r2711-a8", "v2"): [147.49], ("r2711-vc3", "v2"): [834.37],
-                 ("r2711-z8", "v2"): [461.45], ("r2711-p1", "v2"): [569.82], ("r2711-j2", "v2"): [1118.69]}
+                 ("r2711-z8", "v2"): [461.45], ("r2711-p1", "v2"): [569.82], ("r2711-j2", "v2"): [1118.69],
+                 ("ep-bom", "v1"): [1430.35, 1764.03, 819.90, 1585.0]}
 # Miejsce błędu w rolce (s, z qa/cut-errors.jsonl t_reel). Zgłoszenie w tym miejscu w INNEJ kategorii też się liczy —
 # notatka MK mówi, gdzie coś jest nie tak; etykieta bywa sporna (j2: MK „pozycjonowanie bez wyjaśnienia” = F, a w tym
 # samym miejscu jest „trzeci, eee, na pozycjonowanie” = D). Wynik podajemy osobno: kategorią i miejscem.

@@ -113,6 +113,13 @@ def main():
         fmt_entry.update({"file": f"final/samples/{video.name}", "preview": f"final/previews/{video.stem}.mp4",
                           "thumb": f"final/thumbs/{video.stem}.jpg", "duration": duration(sample),
                           "versions": ledger.get(video.stem, [])})
+        # 09.12 odcinek jak ep-8-wdrozen: rozdziały i wstawki w spisie (Studio pokazuje podział); źródło: eksport odcinka
+        ep_file = PROJECT / "build" / "library" / clip / "episode.json"
+        if ep_file and ep_file.exists():
+            ep = json.load(open(ep_file))
+            if not ep.get("chapters") or not ep.get("inserts"):
+                raise SystemExit(f"✗ {clip}: odcinek bez chapters/inserts w episode.json — nie publikuję")
+            fmt_entry["chapters"], fmt_entry["inserts"] = ep["chapters"], ep["inserts"]
         target_variant["history"] = history.get(variant) or history.get(clip) or target_variant.get("history", [])
         print(f"✓ {variant} {fmt}: {fmt_entry['duration']} s, wersji {len(fmt_entry['versions'])}"
               f"{' (poprzednia w versions/)' if entry else ' (bez zmian pliku)'}")

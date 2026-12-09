@@ -46,8 +46,63 @@ CATEGORIES = {
     "E": "fragment niezrozumiały albo bez sensu (np. zbitka po sklejce dwóch ujęć)",
     "F": "pojęcie albo etap bez wyjaśnienia dla widza (ani w mowie, ani na ekranie w tej samej scenie)",
     "G": "widoczne cięcie bez przykrycia (brak zoom-cut i brak planszy/przebitki)",
-    "H": "nieaktualny fakt na planszy (cena, licencja, płatna funkcja, liczba) bez weryfikacji z ostatnich 14 dni",
+    "H": "nieaktualny fakt na planszy (cena, licencja, płatna funkcja, liczba) bez weryfikacji z ostatnich 14 dni "
+         "albo znacznik roboczy w renderze („DO SPRAWDZENIA”, „TODO”, czerwona ramka)",
+    "I": "lista punktów widoczna w całości, zanim padnie mowa o punktach (punkt pojawia się, gdy o nim mówię)",
+    "J": "OSTRZEŻENIE: ekran systemu > 4 s bez przybliżenia, gdy narracja mówi o konkretnym elemencie",
+    "K": "odcinek: brak łącznika (wzorzec ep-8-wdrozen) przed rozdziałem albo brak chapters/inserts dla spisu Studia",
+    "L": "OSTRZEŻENIE (odcinek): dziura > 30 s bez zmiany formy (wstawka, plansza, przebitka, przybliżenie, kamera↔ekran)",
 }
+RHYTHM_GAP = 30.0
+CONCRETE = re.compile(r"^(\d+[\d,%/]*|klik\w*|przycisk\w*|pol[ea]|pól|kolumn\w*|zakładk\w*|filtr\w*|cen\w*|status\w*|"
+                      r"ikon\w*|etykiet\w*|eksport\w*|import\w*|perspektyw\w*)$", re.I)
+
+
+def episode(clip):
+    """Odcinek (09.12): build/library/<id>/episode.json z eksportu odcinka — rozdziały, wstawki, teksty plansz, listy,
+    zmiany formy. Bez tego pliku klip jest rolką."""
+    path = LIBRARY / clip / "episode.json"
+    return json.load(open(path)) if path.exists() else None
+
+
+def tempo(clip):
+    return 1.0 if episode(clip) else TEMPO
+
+
+def chapter_connectors(clip):
+    """K (MK 09.12 „tutaj są rozdziały i wstawki i to tak zawsze ma wyglądać” — ep-8-wdrozen): każdy rozdział poza
+    „W tym odcinku” i „Wstęp” zaczyna się łącznikiem; spis ma chapters i inserts."""
+    ep = episode(clip)
+    if not ep:
+        return []
+    if not ep.get("chapters") or not ep.get("inserts"):
+        return ["brak chapters albo inserts — Studio nie pokaże podziału odcinka"]
+    out = []
+    links = [i for i in ep["inserts"] if str(i.get("id", "")).startswith(("lacznik", "ins-case"))]
+    for ch in ep["chapters"][2:]:
+        hit = [i for i in links if abs(i["t"] - ch["t"]) <= 0.5]
+        if not hit:
+            out.append(f"[{int(ch['t'] // 60)}:{int(ch['t'] % 60):02d}] „{ch['title']}” bez łącznika")
+    return out
+
+
+def rhythm_gaps(clip):
+    """L: co 15–30 s inna forma (WYTYCZNE §6a/§7, wzorzec „Oferty w 5 minut”) — dziury > 30 s jako ostrzeżenie."""
+    ep = episode(clip)
+    if not ep:
+        return []
+    marks, last_kind = [], None
+    for f in ep.get("forms", []):
+        if f["kind"] in ("ekran", "kamera") and f["kind"] == last_kind:
+            continue   # kolejne ujęcie tego samego planu (zoom-cut) to nie zmiana formy
+        marks.append(f["t"])
+        last_kind = f["kind"]
+    marks = sorted(set(marks + [ep.get("total", 0)]))
+    # przedstawienie kanału przed pierwszym łącznikiem to stała wstawka (jak ins-intro w ep-8-wdrozen) — poza regułą rytmu
+    first_conn = min([f["t"] for f in ep.get("forms", []) if f["kind"] == "łącznik"] or [0])
+    return [f"[{int(a // 60)}:{int(a % 60):02d}–{int(b // 60)}:{int(b % 60):02d}] {b - a:.0f} s bez zmiany formy"
+            for a, b in zip(marks, marks[1:]) if b - a > RHYTHM_GAP and b > first_conn + 0.5]
+WORK_MARKER = re.compile(r"(do sprawdzenia|\btodo\b|\bfixme\b|\bzdecyduj\b|\?\?\?|⚠|\bplaceholder\b|\blorem\b)", re.I)
 FACT_WORDS = re.compile(r"(płatn|licencj|enterprise|cennik|abonament|subskrypc|kosztuje|\d[\d\s]*zł\s*/\s*(mies|rok|użytk)|"
                         r"\bbezpłatn)", re.I)
 FACT_FIELDS = ("text", "sub", "poster", "poster_sub", "kicker", "bottom", "num", "label", "desc", "title")
@@ -128,6 +183,8 @@ def half_texts(path, start, end):
 
 
 def screen_texts(clip):
+    if episode(clip):
+        return episode(clip).get("screen_texts", [])
     board = STORYBOARDS / f"{clip}.json"
     if not board.exists():
         return []
@@ -157,7 +214,7 @@ def visible_cuts(clip):
     out = []
     for prev, cur in zip(splices, splices[1:]):
         if cur - prev < ZOOM_GAP:
-            out.append({"time": round(cur / TEMPO, 2), "quote": f"sklejki {prev:.2f} i {cur:.2f} s (master) — druga bez zmiany planu"})
+            out.append({"time": round(cur / tempo(clip), 2), "quote": f"sklejki {prev:.2f} i {cur:.2f} s (master) — druga bez zmiany planu"})
     return out
 
 
@@ -187,6 +244,67 @@ def stale_facts(clip, today=None):
     return out
 
 
+def work_markers(clip):
+    """H (MK 09.12, ep-bom 3:35 „czerwony komunikat”): znacznik roboczy na planszy = FAIL."""
+    return [f"„{t}” — znacznik roboczy" for t in sorted(set(screen_texts(clip))) if WORK_MARKER.search(t)]
+
+
+def list_reveal(clip):
+    """I (MK 09.12, uwaga 457f6f3702): lista/kroki/pozycje na planszy odsłaniane punkt po punkcie — każdy punkt ma
+    własne `at` (słowo, przy którym się pojawia); lista bez tego pokazuje wszystko naraz = FAIL."""
+    if episode(clip):
+        return [f"lista „{li['name']}”: punkty bez odsłaniania: " + ", ".join(i["text"] for i in li["items"] if not i.get("at"))
+                for li in episode(clip).get("lists", []) if not all(i.get("at") for i in li["items"])]
+    board = STORYBOARDS / f"{clip}.json"
+    if not board.exists():
+        return []
+    out = []
+    for ev in json.load(open(board)).get("events", []):
+        items = ev.get("items") or []
+        if ev.get("type") in ("logos", "chips", "tools"):
+            continue   # loga narzędzi to nie punkty omawiane po kolei
+        if len(items) >= 2 and not all(isinstance(i, dict) and i.get("at") for i in items):
+            out.append(f"{ev.get('type')} od „{ev.get('at')}”: {len(items)} punktów bez `at` przy każdym")
+    return out
+
+
+def screens_without_zoom(clip, words):
+    """J (MK 09.12 „brakuje przybliżeń, jak pokazuję coś w systemie”): ekran systemu (broll) > 4 s bez `zoom`,
+    a w narracji pada konkretny element (liczba, przycisk, pole, kolumna, zakładka) → ostrzeżenie.
+    Odcinek: ciągi ujęć ekranu z episode.json (forms) do najbliższej zmiany formy (przybliżenie, plansza, kamera…)."""
+    ep = episode(clip)
+    if ep:
+        out, runs, start = [], [], None
+        for f in ep.get("forms", []) + [{"t": ep.get("total", 0), "kind": "koniec"}]:
+            if f["kind"] == "ekran":
+                start = f["t"] if start is None else start
+            elif start is not None:
+                runs.append((start, f["t"]))
+                start = None
+        for a, b in runs:
+            hits = [w["word"].strip(" ,.?!").lower() for w in words if a <= w["start"] < b and CONCRETE.match(w["word"].strip(" ,.?!"))]
+            if b - a > 4 and hits:
+                out.append(f"[{int(a // 60)}:{int(a % 60):02d}] ekran {b - a:.0f} s bez przybliżenia, pada: {', '.join(hits[:4])}")
+        return out
+    board = STORYBOARDS / f"{clip}.json"
+    if not board.exists():
+        return []
+    concrete = re.compile(r"^(\d+[\d,%]*|klik\w*|przycisk\w*|pol[ea]|kolumn\w*|zakładk\w*|filtr\w*|cen\w*|status\w*)$", re.I)
+    text = [(w["start"], w["word"].strip(" ,.?!").lower()) for w in words]
+    out = []
+    for ev in json.load(open(board)).get("events", []):
+        if ev.get("type") != "broll" or ev.get("zoom"):
+            continue
+        start = next((t for t, w in text if w == str(ev.get("at", "")).lower().strip(" ,.?!")), None)
+        end = next((t for t, w in text if start is not None and t > start and w == str(ev.get("until", "")).lower().strip(" ,.?!")), None)
+        if start is None or end is None or end - start <= 4:
+            continue
+        hits = [w for t, w in text if start <= t < end and concrete.match(w)]
+        if hits:
+            out.append(f"ekran od „{ev['at']}” ({end - start:.1f} s) bez przybliżenia, a pada: {', '.join(hits[:4])}")
+    return out
+
+
 def ask_model(prompt):
     run = subprocess.run(["claude", "-p", "--model", "sonnet", "--output-format", "json", prompt],
                          capture_output=True, text=True, timeout=600)
@@ -212,6 +330,7 @@ Zasady oceny:
 - F: pojęcie branżowe albo etap z wyliczanki, którego nie tłumaczy ani mowa, ani TEKST NA EKRANIE (lista niżej) — w tym
   urwane, eliptyczne zdania typu „a trzeci na pozycjonowanie”. Skrót, który plansza rozwija, jest OK.
 - E: zbitka, której widz nie zrozumie (np. sklejka zostawiła „Presja darmowa” zamiast „Darmowe”); zwykła literówka Whispera to nie E.
+- Hook / cold open na początku: każde zdanie domknięte, hook to pytanie albo napięcie spłacane później; urwane zdanie w hooku = E (MK 09.12).
 - Wątpliwość bez dowodu = ok: true (lepiej przepuścić niż zablokować rolkę zaakceptowaną przez MK).
 
 Kategorie do oceny:
@@ -243,7 +362,9 @@ Odpowiedz WYŁĄCZNIE obiektem JSON:
 
 
 def build(clip, final_file=None):
-    final_file = Path(final_file) if final_file else FINAL / f"{clip}__reels-F.mp4"
+    ep = episode(clip)
+    final_file = Path(final_file) if final_file else (Path(ep["file"]) if ep else FINAL / f"{clip}__reels-F.mp4")
+    TEMPO = tempo(clip)
     edge = edge_check.check_clip(clip, with_text=False)
     words = transcribe_words(final_file)
     master = LIBRARY / clip / "master.mp4"
@@ -260,8 +381,17 @@ def build(clip, final_file=None):
              **sense["items"],
              "G": {"ok": not g, "quote": "; ".join(x["quote"] for x in g), "time": g[0]["time"] if g else None,
                    "note": "zoom-cut albo przebitka z rysunkiem (WYTYCZNE §2)"},
-             "H": {"ok": not (h := stale_facts(clip)), "quote": "; ".join(h), "time": None,
-                   "note": "fakt na planszy → storyboard „facts” z datą weryfikacji ≤ 14 dni (MK 09.12)"}}
+             "H": {"ok": not (h := stale_facts(clip) + work_markers(clip)), "quote": "; ".join(h), "time": None,
+                   "note": "fakt na planszy → storyboard „facts” z datą weryfikacji ≤ 14 dni; zero znaczników roboczych (MK 09.12)"},
+             "I": {"ok": not (li := list_reveal(clip)), "quote": "; ".join(li), "time": None,
+                   "note": "punkt listy pojawia się, gdy o nim mówię; reszta rozmyta (MK 09.12)"},
+             # J to ostrzeżenie: nie blokuje, ale idzie do raportu
+             "J": {"ok": True, "warn": (j := screens_without_zoom(clip, words)), "quote": "; ".join(j), "time": None,
+                   "note": "ostrzeżenie — przybliżenie na element, o którym mówię (MK 09.12)"},
+             **({"K": {"ok": not (k := chapter_connectors(clip)), "quote": "; ".join(k), "time": None,
+                       "note": "łącznik przed każdym rozdziałem jak ep-8-wdrozen, chapters+inserts w spisie (MK 09.12)"},
+                 "L": {"ok": True, "warn": (r := rhythm_gaps(clip)), "quote": "; ".join(r), "time": None,
+                       "note": "ostrzeżenie — rytm co 15–30 s (WYTYCZNE §6a)"}} if ep else {})}
     return {"id": clip, "file": str(final_file.relative_to(PROJECT)) if final_file.is_relative_to(PROJECT) else str(final_file),
             "checked_at": datetime.datetime.now().isoformat(timespec="seconds"),
             "ok": all(i["ok"] for i in items.values()), "items": items, "transcript": words, "hints": hints}
@@ -277,6 +407,8 @@ def show(result):
     for key, item in result["items"].items():
         if not item["ok"]:
             print(f"   {key} {CATEGORIES[key]}: {item.get('time')} s — {item['quote']} {item.get('note', '')}")
+        elif item.get("warn"):
+            print(f"   uwaga {key}: " + "; ".join(item["warn"]))
 
 
 def main():

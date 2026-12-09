@@ -104,6 +104,7 @@ Zasady oceny:
   G zapisujesz jako uwagę — nie blokuje (blokuje go osobna, deterministyczna kontrola).
 - H = na planszy fakt, który szybko się zmienia (cena, licencja, płatna funkcja, limit) — oflaguj, jeśli wygląda na
   coś, co trzeba sprawdzić na dziś.
+- Hook / cold open na początku: każde zdanie domknięte, hook to pytanie albo napięcie spłacane później; urwane zdanie w hooku = E (MK 09.12).
 - Oflagowujesz tylko to, co faktycznie byś usłyszał/zobaczył i kazał poprawić. Wątpliwość = ok:true.
 
 Odpowiedz WYŁĄCZNIE JSON-em:
@@ -136,12 +137,14 @@ def review(clip, path, words=None, cuts=None, screens=None):
     path = Path(path)
     words = words if words is not None else qa_review.transcribe_words(path)
     if cuts is None:
-        cuts = [round(t / qa_review.TEMPO, 2) for t in json.load(open(LIBRARY / clip / "splices.json"))]
+        cuts = [round(t / qa_review.tempo(clip), 2) for t in json.load(open(LIBRARY / clip / "splices.json"))]
     screens = screens if screens is not None else sorted(set(qa_review.screen_texts(clip)))
     heard = qa_review.filler_text(path, words)
     with tempfile.TemporaryDirectory(prefix=f"b3-{clip}-") as tmp:
         folder = Path(tmp)
-        shots = frames(path, cuts, folder)
+        # odcinek (09.12): ~100 cięć — klatki z równomiernej próbki 60 cięć, czasy wszystkich w tekście
+        sample = cuts if len(cuts) <= 60 else [cuts[round(i * (len(cuts) - 1) / 59)] for i in range(60)]
+        shots = frames(path, sample, folder)
         text = prompt(clip, words, heard, cuts, around_cuts(path, cuts), shots, screens, example_lines(clip))
         data = ask(text, folder)
     return {"id": clip, "file": str(path), "model": MODEL,
@@ -157,7 +160,8 @@ def main():
     args = ap.parse_args()
     bad = 0
     for clip in args.clips:
-        path = Path(args.file) if args.file else qa_review.FINAL / f"{clip}__reels-F.mp4"
+        ep = qa_review.episode(clip)
+        path = Path(args.file) if args.file else (Path(ep["file"]) if ep else qa_review.FINAL / f"{clip}__reels-F.mp4")
         result = review(clip, path)
         QA.mkdir(exist_ok=True)
         (QA / f"{clip}.review.json").write_text(json.dumps(result, ensure_ascii=False, indent=1) + "\n")
