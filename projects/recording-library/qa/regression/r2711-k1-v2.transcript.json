@@ -1,582 +1,582 @@
 {
-"words": [
-{
-"word": "Masz",
-"start": 0.0,
-"end": 0.9
-},
-{
-"word": "trzy",
-"start": 0.9,
-"end": 1.2
-},
-{
-"word": "wersje",
-"start": 1.2,
-"end": 1.7
-},
-{
-"word": "tego",
-"start": 1.7,
-"end": 2.0
-},
-{
-"word": "samego",
-"start": 2.0,
-"end": 2.46
-},
-{
-"word": "Excela.",
-"start": 2.46,
-"end": 2.82
-},
-{
-"word": "To,",
-"start": 3.14,
-"end": 3.26
-},
-{
-"word": "którą",
-"start": 3.4,
-"end": 3.56
-},
-{
-"word": "ma",
-"start": 3.56,
-"end": 3.9
-},
-{
-"word": "przeczytać",
-"start": 3.9,
-"end": 4.58
-},
-{
-"word": "AI?",
-"start": 4.58,
-"end": 4.84
-},
-{
-"word": "AI",
-"start": 5.28,
-"end": 5.86
-},
-{
-"word": "potrzebuje",
-"start": 5.86,
-"end": 6.38
-},
-{
-"word": "kontekstu.",
-"start": 6.38,
-"end": 7.02
-},
-{
-"word": "Pomoże",
-"start": 7.34,
-"end": 7.62
-},
-{
-"word": "Ci",
-"start": 7.62,
-"end": 7.74
-},
-{
-"word": "go",
-"start": 7.74,
-"end": 7.92
-},
-{
-"word": "ułożyć,",
-"start": 7.92,
-"end": 8.4
-},
-{
-"word": "ale",
-"start": 8.44,
-"end": 8.64
-},
-{
-"word": "w",
-"start": 8.64,
-"end": 9.36
-},
-{
-"word": "bałaganie",
-"start": 9.36,
-"end": 9.9
-},
-{
-"word": "i",
-"start": 9.9,
-"end": 10.32
-},
-{
-"word": "w",
-"start": 10.32,
-"end": 10.42
-},
-{
-"word": "głowach",
-"start": 10.42,
-"end": 10.74
-},
-{
-"word": "ludzi",
-"start": 10.74,
-"end": 10.98
-},
-{
-"word": "nie",
-"start": 10.98,
-"end": 11.14
-},
-{
-"word": "umie",
-"start": 11.14,
-"end": 11.38
-},
-{
-"word": "czytać.",
-"start": 11.38,
-"end": 11.76
-},
-{
-"word": "Jeszcze.",
-"start": 12.12,
-"end": 12.6
-},
-{
-"word": "Więc",
-"start": 12.76,
-"end": 13.14
-},
-{
-"word": "podam",
-"start": 13.14,
-"end": 13.4
-},
-{
-"word": "Ci",
-"start": 13.4,
-"end": 13.5
-},
-{
-"word": "cztery",
-"start": 13.5,
-"end": 13.78
-},
-{
-"word": "rzeczy,",
-"start": 13.78,
-"end": 14.06
-},
-{
-"word": "których",
-"start": 14.18,
-"end": 14.44
-},
-{
-"word": "AI",
-"start": 14.44,
-"end": 14.72
-},
-{
-"word": "potrzebuje,",
-"start": 14.72,
-"end": 15.28
-},
-{
-"word": "żeby",
-"start": 15.34,
-"end": 15.48
-},
-{
-"word": "sensownie",
-"start": 15.48,
-"end": 16.16
-},
-{
-"word": "odpowiadać.",
-"start": 16.16,
-"end": 16.78
-},
-{
-"word": "Jedno",
-"start": 17.04,
-"end": 17.52
-},
-{
-"word": "źródło",
-"start": 17.52,
-"end": 17.78
-},
-{
-"word": "prawdy,",
-"start": 17.78,
-"end": 18.14
-},
-{
-"word": "jedna",
-"start": 18.32,
-"end": 18.62
-},
-{
-"word": "cena,",
-"start": 18.62,
-"end": 18.82
-},
-{
-"word": "jeden",
-"start": 19.06,
-"end": 19.18
-},
-{
-"word": "klient,",
-"start": 19.18,
-"end": 19.66
-},
-{
-"word": "jeden",
-"start": 19.9,
-"end": 20.02
-},
-{
-"word": "stan.",
-"start": 20.02,
-"end": 20.36
-},
-{
-"word": "Słownik",
-"start": 20.74,
-"end": 21.28
-},
-{
-"word": "firmy,",
-"start": 21.28,
-"end": 21.66
-},
-{
-"word": "co",
-"start": 21.78,
-"end": 21.92
-},
-{
-"word": "u",
-"start": 21.92,
-"end": 22.04
-},
-{
-"word": "Was",
-"start": 22.04,
-"end": 22.14
-},
-{
-"word": "znaczy",
-"start": 22.14,
-"end": 22.42
-},
-{
-"word": "pilne,",
-"start": 22.42,
-"end": 22.84
-},
-{
-"word": "zestawy,",
-"start": 22.96,
-"end": 23.4
-},
-{
-"word": "klient",
-"start": 23.74,
-"end": 24.04
-},
-{
-"word": "hurtowy.",
-"start": 24.04,
-"end": 24.52
-},
-{
-"word": "Historia,",
-"start": 25.02,
-"end": 25.62
-},
-{
-"word": "zamówienia,",
-"start": 25.84,
-"end": 26.32
-},
-{
-"word": "decyzje,",
-"start": 26.48,
-"end": 26.84
-},
-{
-"word": "poprawki",
-"start": 26.94,
-"end": 27.34
-},
-{
-"word": "i",
-"start": 27.34,
-"end": 27.46
-},
-{
-"word": "dlaczego.",
-"start": 27.46,
-"end": 27.84
-},
-{
-"word": "A",
-"start": 27.84,
-"end": 28.7
-},
-{
-"word": "kolejną,",
-"start": 28.7,
-"end": 29.06
-},
-{
-"word": "ostatnią",
-"start": 29.06,
-"end": 29.42
-},
-{
-"word": "rzeczą",
-"start": 29.42,
-"end": 29.64
-},
-{
-"word": "są",
-"start": 29.64,
-"end": 29.74
-},
-{
-"word": "granice.",
-"start": 29.74,
-"end": 30.18
-},
-{
-"word": "Co",
-"start": 30.28,
-"end": 30.4
-},
-{
-"word": "może",
-"start": 30.4,
-"end": 30.68
-},
-{
-"word": "AI",
-"start": 30.68,
-"end": 31.02
-},
-{
-"word": "zobaczyć,",
-"start": 31.02,
-"end": 31.6
-},
-{
-"word": "a",
-"start": 31.66,
-"end": 31.78
-},
-{
-"word": "czego",
-"start": 31.78,
-"end": 32.02
-},
-{
-"word": "nie?",
-"start": 32.02,
-"end": 32.24
-},
-{
-"word": "AI",
-"start": 32.86,
-"end": 33.28
-},
-{
-"word": "nie",
-"start": 33.28,
-"end": 33.48
-},
-{
-"word": "jest",
-"start": 33.48,
-"end": 33.64
-},
-{
-"word": "problemem.",
-"start": 33.64,
-"end": 34.1
-},
-{
-"word": "Problemem",
-"start": 34.2,
-"end": 34.44
-},
-{
-"word": "jest",
-"start": 34.44,
-"end": 34.58
-},
-{
-"word": "to,",
-"start": 34.58,
-"end": 34.76
-},
-{
-"word": "że",
-"start": 34.82,
-"end": 34.94
-},
-{
-"word": "Twoja",
-"start": 34.94,
-"end": 35.26
-},
-{
-"word": "firma",
-"start": 35.26,
-"end": 35.62
-},
-{
-"word": "jest",
-"start": 35.62,
-"end": 36.22
-},
-{
-"word": "zapisana",
-"start": 36.22,
-"end": 36.76
-},
-{
-"word": "w",
-"start": 36.76,
-"end": 36.98
-},
-{
-"word": "głowach,",
-"start": 36.98,
-"end": 37.48
-},
-{
-"word": "albo",
-"start": 37.56,
-"end": 37.9
-},
-{
-"word": "na",
-"start": 37.9,
-"end": 38.04
-},
-{
-"word": "kartkach,",
-"start": 38.04,
-"end": 38.52
-},
-{
-"word": "albo",
-"start": 38.68,
-"end": 38.88
-},
-{
-"word": "na",
-"start": 38.88,
-"end": 39.1
-},
-{
-"word": "setki",
-"start": 39.1,
-"end": 39.6
-},
-{
-"word": "Excelach",
-"start": 39.6,
-"end": 40.28
-},
-{
-"word": "w",
-"start": 40.28,
-"end": 40.68
-},
-{
-"word": "różnych",
-"start": 40.68,
-"end": 40.9
-},
-{
-"word": "wersjach",
-"start": 40.9,
-"end": 41.34
-},
-{
-"word": "u",
-"start": 41.34,
-"end": 41.94
-},
-{
-"word": "różnych",
-"start": 41.94,
-"end": 42.2
-},
-{
-"word": "osób.",
-"start": 42.2,
-"end": 42.54
-}
-],
-"hints": [
-{
-"czas_master": 0.0,
-"czas_rolka": 0.0,
-"rodzaj": "zająknięcie w słowie (przerwa w środku)",
-"cytat": "Masz 0.98 s, przerwa 0.44 s",
-"połówki": [
-"Mój",
-"Masz trzy węgów."
-]
-},
-{
-"czas_master": 29.22,
-"czas_rolka": 27.83,
-"rodzaj": "zająknięcie w słowie (przerwa w środku)",
-"cytat": "A 0.90 s, przerwa 29.34 s",
-"połówki": [
-"Dlaczego?",
-"A kolejno mu"
-]
-}
-],
-"screens": [
-"4 rzeczy,",
-"których AI *potrzebuje",
-"1 · jedno źródło prawdy",
-"Jedna cena",
-"nie trzy w trzech plikach",
-"cennik.xlsx",
-"cennik_v2.xlsx",
-"*cennik_FINAL.xlsx",
-"Jeden klient",
-"jedna karta",
-"CRM",
-"mail",
-"*jedna karta klienta",
-"Jeden stan",
-"magazyn bez zgadywania",
-"*stan: 14 szt.",
-"4 · granice",
-"Co AI może zobaczyć,",
-"*a czego nie."
-],
-"splices": [
-4.13,
-4.95,
-7.19,
-8.46,
-12.63,
-35.86,
-41.71
-],
-"fillers": "[0.0s] Masz trzy wersje tego samego Excela. To, którą ma przyczytać AI? [5.1s] AI potrzebuje kontekstu, pomoże Ci go ułożyć, ale w bałaganie i w głowach ludzi nie umie czytać. [11.9s] Jeszcze. Więc podam Ci cztery rzeczy, których AI potrzebuje, żeby sensownie odpowiadać. Jedno źródło prawdy, jedna cena, jeden klient, jeden stan. [20.5s] Słownik firmy, co u Was znaczy pilne zestawy klient hurtowy. Historia. [25.7s] Zamówienia, decyzje, poprawki i dlaczego. A kolejną ostatnią rzeczą są granice. Co może AI zobaczyć, a czego nie? [32.5s] Eee, nie jest problemem. Problemem jest to, że Twoja firma jest zapisana w głowach albo na kartkach. [38.6s] Albo na setki Excelach w różnych wersjach u różnych osób."
+ "words": [
+  {
+   "word": "Masz",
+   "start": 0.0,
+   "end": 0.9
+  },
+  {
+   "word": "trzy",
+   "start": 0.9,
+   "end": 1.2
+  },
+  {
+   "word": "wersje",
+   "start": 1.2,
+   "end": 1.7
+  },
+  {
+   "word": "tego",
+   "start": 1.7,
+   "end": 2.0
+  },
+  {
+   "word": "samego",
+   "start": 2.0,
+   "end": 2.46
+  },
+  {
+   "word": "Excela.",
+   "start": 2.46,
+   "end": 2.82
+  },
+  {
+   "word": "To,",
+   "start": 3.14,
+   "end": 3.26
+  },
+  {
+   "word": "którą",
+   "start": 3.4,
+   "end": 3.56
+  },
+  {
+   "word": "ma",
+   "start": 3.56,
+   "end": 3.9
+  },
+  {
+   "word": "przeczytać",
+   "start": 3.9,
+   "end": 4.58
+  },
+  {
+   "word": "AI?",
+   "start": 4.58,
+   "end": 4.84
+  },
+  {
+   "word": "AI",
+   "start": 5.28,
+   "end": 5.86
+  },
+  {
+   "word": "potrzebuje",
+   "start": 5.86,
+   "end": 6.38
+  },
+  {
+   "word": "kontekstu.",
+   "start": 6.38,
+   "end": 7.02
+  },
+  {
+   "word": "Pomoże",
+   "start": 7.34,
+   "end": 7.62
+  },
+  {
+   "word": "Ci",
+   "start": 7.62,
+   "end": 7.74
+  },
+  {
+   "word": "go",
+   "start": 7.74,
+   "end": 7.92
+  },
+  {
+   "word": "ułożyć,",
+   "start": 7.92,
+   "end": 8.4
+  },
+  {
+   "word": "ale",
+   "start": 8.44,
+   "end": 8.64
+  },
+  {
+   "word": "w",
+   "start": 8.64,
+   "end": 9.36
+  },
+  {
+   "word": "bałaganie",
+   "start": 9.36,
+   "end": 9.9
+  },
+  {
+   "word": "i",
+   "start": 9.9,
+   "end": 10.32
+  },
+  {
+   "word": "w",
+   "start": 10.32,
+   "end": 10.42
+  },
+  {
+   "word": "głowach",
+   "start": 10.42,
+   "end": 10.74
+  },
+  {
+   "word": "ludzi",
+   "start": 10.74,
+   "end": 10.98
+  },
+  {
+   "word": "nie",
+   "start": 10.98,
+   "end": 11.14
+  },
+  {
+   "word": "umie",
+   "start": 11.14,
+   "end": 11.38
+  },
+  {
+   "word": "czytać.",
+   "start": 11.38,
+   "end": 11.76
+  },
+  {
+   "word": "Jeszcze.",
+   "start": 12.12,
+   "end": 12.6
+  },
+  {
+   "word": "Więc",
+   "start": 12.76,
+   "end": 13.14
+  },
+  {
+   "word": "podam",
+   "start": 13.14,
+   "end": 13.4
+  },
+  {
+   "word": "Ci",
+   "start": 13.4,
+   "end": 13.5
+  },
+  {
+   "word": "cztery",
+   "start": 13.5,
+   "end": 13.78
+  },
+  {
+   "word": "rzeczy,",
+   "start": 13.78,
+   "end": 14.06
+  },
+  {
+   "word": "których",
+   "start": 14.18,
+   "end": 14.44
+  },
+  {
+   "word": "AI",
+   "start": 14.44,
+   "end": 14.72
+  },
+  {
+   "word": "potrzebuje,",
+   "start": 14.72,
+   "end": 15.28
+  },
+  {
+   "word": "żeby",
+   "start": 15.34,
+   "end": 15.48
+  },
+  {
+   "word": "sensownie",
+   "start": 15.48,
+   "end": 16.16
+  },
+  {
+   "word": "odpowiadać.",
+   "start": 16.16,
+   "end": 16.78
+  },
+  {
+   "word": "Jedno",
+   "start": 17.04,
+   "end": 17.52
+  },
+  {
+   "word": "źródło",
+   "start": 17.52,
+   "end": 17.78
+  },
+  {
+   "word": "prawdy,",
+   "start": 17.78,
+   "end": 18.14
+  },
+  {
+   "word": "jedna",
+   "start": 18.32,
+   "end": 18.62
+  },
+  {
+   "word": "cena,",
+   "start": 18.62,
+   "end": 18.82
+  },
+  {
+   "word": "jeden",
+   "start": 19.06,
+   "end": 19.18
+  },
+  {
+   "word": "klient,",
+   "start": 19.18,
+   "end": 19.66
+  },
+  {
+   "word": "jeden",
+   "start": 19.9,
+   "end": 20.02
+  },
+  {
+   "word": "stan.",
+   "start": 20.02,
+   "end": 20.36
+  },
+  {
+   "word": "Słownik",
+   "start": 20.74,
+   "end": 21.28
+  },
+  {
+   "word": "firmy,",
+   "start": 21.28,
+   "end": 21.66
+  },
+  {
+   "word": "co",
+   "start": 21.78,
+   "end": 21.92
+  },
+  {
+   "word": "u",
+   "start": 21.92,
+   "end": 22.04
+  },
+  {
+   "word": "Was",
+   "start": 22.04,
+   "end": 22.14
+  },
+  {
+   "word": "znaczy",
+   "start": 22.14,
+   "end": 22.42
+  },
+  {
+   "word": "pilne,",
+   "start": 22.42,
+   "end": 22.84
+  },
+  {
+   "word": "zestawy,",
+   "start": 22.96,
+   "end": 23.4
+  },
+  {
+   "word": "klient",
+   "start": 23.74,
+   "end": 24.04
+  },
+  {
+   "word": "hurtowy.",
+   "start": 24.04,
+   "end": 24.52
+  },
+  {
+   "word": "Historia,",
+   "start": 25.02,
+   "end": 25.62
+  },
+  {
+   "word": "zamówienia,",
+   "start": 25.84,
+   "end": 26.32
+  },
+  {
+   "word": "decyzje,",
+   "start": 26.48,
+   "end": 26.84
+  },
+  {
+   "word": "poprawki",
+   "start": 26.94,
+   "end": 27.34
+  },
+  {
+   "word": "i",
+   "start": 27.34,
+   "end": 27.46
+  },
+  {
+   "word": "dlaczego.",
+   "start": 27.46,
+   "end": 27.84
+  },
+  {
+   "word": "A",
+   "start": 27.84,
+   "end": 28.7
+  },
+  {
+   "word": "kolejną,",
+   "start": 28.7,
+   "end": 29.06
+  },
+  {
+   "word": "ostatnią",
+   "start": 29.06,
+   "end": 29.42
+  },
+  {
+   "word": "rzeczą",
+   "start": 29.42,
+   "end": 29.64
+  },
+  {
+   "word": "są",
+   "start": 29.64,
+   "end": 29.74
+  },
+  {
+   "word": "granice.",
+   "start": 29.74,
+   "end": 30.18
+  },
+  {
+   "word": "Co",
+   "start": 30.28,
+   "end": 30.4
+  },
+  {
+   "word": "może",
+   "start": 30.4,
+   "end": 30.68
+  },
+  {
+   "word": "AI",
+   "start": 30.68,
+   "end": 31.02
+  },
+  {
+   "word": "zobaczyć,",
+   "start": 31.02,
+   "end": 31.6
+  },
+  {
+   "word": "a",
+   "start": 31.66,
+   "end": 31.78
+  },
+  {
+   "word": "czego",
+   "start": 31.78,
+   "end": 32.02
+  },
+  {
+   "word": "nie?",
+   "start": 32.02,
+   "end": 32.24
+  },
+  {
+   "word": "AI",
+   "start": 32.86,
+   "end": 33.28
+  },
+  {
+   "word": "nie",
+   "start": 33.28,
+   "end": 33.48
+  },
+  {
+   "word": "jest",
+   "start": 33.48,
+   "end": 33.64
+  },
+  {
+   "word": "problemem.",
+   "start": 33.64,
+   "end": 34.1
+  },
+  {
+   "word": "Problemem",
+   "start": 34.2,
+   "end": 34.44
+  },
+  {
+   "word": "jest",
+   "start": 34.44,
+   "end": 34.58
+  },
+  {
+   "word": "to,",
+   "start": 34.58,
+   "end": 34.76
+  },
+  {
+   "word": "że",
+   "start": 34.82,
+   "end": 34.94
+  },
+  {
+   "word": "Twoja",
+   "start": 34.94,
+   "end": 35.26
+  },
+  {
+   "word": "firma",
+   "start": 35.26,
+   "end": 35.62
+  },
+  {
+   "word": "jest",
+   "start": 35.62,
+   "end": 36.22
+  },
+  {
+   "word": "zapisana",
+   "start": 36.22,
+   "end": 36.76
+  },
+  {
+   "word": "w",
+   "start": 36.76,
+   "end": 36.98
+  },
+  {
+   "word": "głowach,",
+   "start": 36.98,
+   "end": 37.48
+  },
+  {
+   "word": "albo",
+   "start": 37.56,
+   "end": 37.9
+  },
+  {
+   "word": "na",
+   "start": 37.9,
+   "end": 38.04
+  },
+  {
+   "word": "kartkach,",
+   "start": 38.04,
+   "end": 38.52
+  },
+  {
+   "word": "albo",
+   "start": 38.68,
+   "end": 38.88
+  },
+  {
+   "word": "na",
+   "start": 38.88,
+   "end": 39.1
+  },
+  {
+   "word": "setki",
+   "start": 39.1,
+   "end": 39.6
+  },
+  {
+   "word": "Excelach",
+   "start": 39.6,
+   "end": 40.28
+  },
+  {
+   "word": "w",
+   "start": 40.28,
+   "end": 40.68
+  },
+  {
+   "word": "różnych",
+   "start": 40.68,
+   "end": 40.9
+  },
+  {
+   "word": "wersjach",
+   "start": 40.9,
+   "end": 41.34
+  },
+  {
+   "word": "u",
+   "start": 41.34,
+   "end": 41.94
+  },
+  {
+   "word": "różnych",
+   "start": 41.94,
+   "end": 42.2
+  },
+  {
+   "word": "osób.",
+   "start": 42.2,
+   "end": 42.54
+  }
+ ],
+ "hints": [
+  {
+   "czas_master": 0.0,
+   "czas_rolka": 0.0,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "Masz 0.98 s, przerwa 0.44 s",
+   "połówki": [
+    "Mój",
+    "Masz trzy węgów."
+   ]
+  },
+  {
+   "czas_master": 29.22,
+   "czas_rolka": 27.83,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "A 0.90 s, przerwa 29.34 s",
+   "połówki": [
+    "Dlaczego?",
+    "A kolejno mu"
+   ]
+  }
+ ],
+ "screens": [
+  "4 rzeczy,",
+  "których AI *potrzebuje",
+  "1 · jedno źródło prawdy",
+  "Jedna cena",
+  "nie trzy w trzech plikach",
+  "cennik.xlsx",
+  "cennik_v2.xlsx",
+  "*cennik_FINAL.xlsx",
+  "Jeden klient",
+  "jedna karta",
+  "CRM",
+  "mail",
+  "*jedna karta klienta",
+  "Jeden stan",
+  "magazyn bez zgadywania",
+  "*stan: 14 szt.",
+  "4 · granice",
+  "Co AI może zobaczyć,",
+  "*a czego nie."
+ ],
+ "splices": [
+  4.13,
+  4.95,
+  7.19,
+  8.46,
+  12.63,
+  35.86,
+  41.71
+ ],
+ "fillers": "[0.0s] Masz trzy wersje tego samego Excela. To, którą ma przyczytać AI? [5.0s] AI potrzebuje kontekstu, pomoże Ci go ułożyć, ale w bałaganie i w głowach ludzi nie umie czytać. [11.8s] Jeszcze. Więc podam Ci cztery rzeczy, których AI potrzebuje, żeby sensownie odpowiadać. Jedno źródło prawdy, jedna cena, jeden klient, jeden stan. [20.5s] Słownik firmy, co u Was znaczy pilne zestawy klient hurtowy. Historia. [25.8s] Zamówienia, decyzje, poprawki i dlaczego. A kolejną, ostatnią rzeczą są granice. Co może AI zobaczyć, a czego nie? [32.4s] nie jest problemem. Problemem jest to, że Twoja firma jest zapisana w głowach albo na kartkach. [wypełniacz na granicy okna niepotwierdzony — pominięty] [38.7s] Albo na setki Excelach w różnych wersjach u różnych osób."
 }

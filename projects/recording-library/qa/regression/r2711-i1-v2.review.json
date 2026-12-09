@@ -1,0 +1,68 @@
+{
+ "id": "r2711-i1",
+ "file": "/Users/mac/Media/flowbiz-wideo/projects/recording-library/qa-regression/r2711-i1-v2.mp4",
+ "model": "opus",
+ "checked_at": "2026-12-09T08:53:02",
+ "ok": false,
+ "items": {
+  "A": {
+   "ok": false,
+   "quote": "a stworzenie prototy… | to jest takie właśnie wejście do salonu",
+   "time": 30.51,
+   "note": "Na sklejce 29,24–30,51 urwane albo wycięte „prototypu”. W transkrypcji rolki zostało samo „A stworzenie, … to jest”, czyli nie wiadomo, stworzenie czego. Zapis ze słuchu przy cięciu 7 kończy się na „prototy…”."
+  },
+  "B": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "C": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "„nie wiemy, jaką wygląda” i „możliwością wejścia” to moje przejęzyczenia w mowie ciągłej. Słychać je, ale nie da się ich wyciąć, więc zostawiam."
+  },
+  "D": {
+   "ok": false,
+   "quote": "da nam naocznie, naocznie ten system | a… A stworzenie, yyy, to jest | 40-tronnicowej | które możemy zaprojektować, będziemy projektować",
+   "time": 12.78,
+   "note": "Cięcie 4 (12,78) wypada w środku „naocznie” i zostawia powtórkę „naocznie, naocznie”. Na 29,3–29,8 jest podwójne „a A”. „To” na 30,6–31,6 trwa 1 s, a w zapisie ze słuchu przed nim jest „yyy”. Na cięciu 2 (3,90) „40-stronicowej” brzmi jak zbitka „40-tronnicowej”. Na końcu prawdopodobna poprawka „możemy zaprojektować, będziemy projektować”, ukryta w rozciągniętym „projektować”."
+  },
+  "E": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "F": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Plansza „Prototyp: system, który zobaczysz” wyjaśnia pojęcie w tej samej scenie."
+  },
+  "G": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "uwaga w „uwagi” (G blokuje B2)"
+  },
+  "H": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  }
+ },
+ "notatka_mk": "Do wyczyszczenia: „naocznie, naocznie” (12,8 s), „a… A stworzenie, yyy, to” z urwanym „prototypu” (29–31 s) i zbitka „40-tronnicowej” na cięciu 3,9 s. Sprawdź też, czy na końcu nie zostało „możemy zaprojektować, będziemy projektować”. Zostaw samo „które będziemy projektować”.",
+ "uwagi": [
+  {
+   "G": {
+    "ok": false,
+    "quote": "Kiedyś | system kupowaliśmy… ; …dokumentacji | 40-…",
+    "time": 0.91,
+    "note": "Cięcia 0,91 i 3,90 mają tę samą pozę, głowa przeskakuje, a nie ma zoomu ani planszy (napis tytułowy stoi bez zmian). To uwaga, nie blokuje."
+   }
+  }
+ ]
+}

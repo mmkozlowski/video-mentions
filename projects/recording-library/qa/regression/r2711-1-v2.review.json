@@ -1,0 +1,68 @@
+{
+ "id": "r2711-1",
+ "file": "/Users/mac/Media/flowbiz-wideo/projects/recording-library/qa-regression/r2711-1-v2.mp4",
+ "model": "opus",
+ "checked_at": "2026-12-09T08:52:08",
+ "ok": false,
+ "items": {
+  "A": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "B": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "C": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "D": {
+   "ok": false,
+   "quote": "która cofnie jednym kliknięcie… akcję",
+   "time": 30.5,
+   "note": "„kliknięcie” jest przeciągnięte (1,3 s) i ma złą końcówkę: mianownik zamiast „kliknięciem”. Zapis ze słuchu też ma „kliknięcie”, więc to nie jest błąd Whispera."
+  },
+  "E": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "F": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "G": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "uwaga w „uwagi” (G blokuje B2)"
+  },
+  "H": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Kwoty 120 zł → 98 zł i data wt 02.12 to przykład w makiecie, a nie fakt o produkcie."
+  }
+ },
+ "notatka_mk": "Przy 27,5 s zostaje błysk mojej twarzy na 0,3 s między dwiema planszami, pewnie z porzuconym „A”. Wytnij go, żeby plansza „Przed i po” przeszła prosto w historię zmian. „Jednym kliknięcie” z przeciągnięciem brzmi jak przejęzyczenie: weź inny dubel albo przykryj to miejsce i utnij przeciągnięcie. Cięcia przy 16,2 i 19,1 s pod planszą „Dziennik pokładowy” dają skok głowy: dodaj zoom-cut.",
+ "uwagi": [
+  {
+   "G": {
+    "ok": false,
+    "quote": "…co było po. | A | do tego mieć funkcję",
+    "time": 27.54,
+    "note": "Między cięciami 27,54 i 27,87 jest 0,33 s gadającej głowy wciśnięte między planszę „Przed i po” a planszę historii zmian. W obrazie to dwa skoki w 0,3 s, a w tym kawałku najpewniej siedzi porzucone „A”, ten sam wzorzec co we wcześniejszej notatce do r2711-1. Do tego cięcia 3 (16,21) i 4 (19,06) pod tą samą planszą „Dziennik pokładowy” mają ten sam kadr, a głowa przeskakuje bez zbliżenia."
+   }
+  }
+ ]
+}

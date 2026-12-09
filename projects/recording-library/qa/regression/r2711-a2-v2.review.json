@@ -1,0 +1,68 @@
+{
+ "id": "r2711-a2",
+ "file": "/Users/mac/Media/flowbiz-wideo/projects/recording-library/qa-regression/r2711-a2-v2.mp4",
+ "model": "opus",
+ "checked_at": "2026-12-09T08:52:46",
+ "ok": true,
+ "items": {
+  "A": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Słowa przy cięciach i ostatnie słowo „dostęp” brzmią w całości."
+  },
+  "B": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Rolka zaczyna się od „Jadę autem” i ma pełny nagłos."
+  },
+  "C": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "D": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "W zapisie ze słuchu nie ma zająknięć ani powtórek. Potoczne „Jakąś aplikacją?” wynika z nagrania, a nie z montażu."
+  },
+  "E": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "F": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Każdy z trzech klocków ma wyjaśnienie w mowie i na planszy w tej samej scenie: Telegram to uszy i usta, Hermes to agent na serwerze, a Obsidian to pamięć firmy."
+  },
+  "G": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "uwaga w „uwagi” (G blokuje B2)"
+  },
+  "H": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Na planszach nie ma cen, licencji ani płatnych funkcji."
+  }
+ },
+ "notatka_mk": "Merytorycznie i dźwiękowo rolka jest ok. Na cięciu w 11,4 s („klocki, | które”) widać przeskok w tym samym planie, więc trzeba dać zoom-cut. W napisie w tym miejscu jest podwójny przecinek („klocki, , które”) do poprawienia.",
+ "uwagi": [
+  {
+   "G": {
+    "ok": false,
+    "quote": "To trzy klocki, | które razem robią robotę",
+    "time": 11.37,
+    "note": "Cięcie 2 to ten sam plan i ta sama poza, bez zoom-cut. Głowa i ręka wyraźnie przeskakują, a dolna plansza „Trzy klocki, jedna robota” nie przykrywa ujęcia. Na tych samych klatkach napis ma podwójny przecinek: „To trzy klocki, , które”."
+   }
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "id": "r2711-j2",
+ "file": "/Users/mac/Media/flowbiz-wideo/projects/recording-library/qa-regression/r2711-j2-v2.mp4",
+ "model": "opus",
+ "checked_at": "2026-12-09T08:52:02",
+ "ok": false,
+ "items": {
+  "A": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "B": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "C": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "D": {
+   "ok": false,
+   "quote": "…a trzeci, yyy, na pozycjonowanie…",
+   "time": 32.2,
+   "note": "Między cięciami 3 (31,60) i 4 (32,39) zostało „yyy/eee”. Słychać je w oknie obu cięć („a trzeci, eee, na po…” i „A trzeci, yyy, na pozycjonowanie”). Whisper wchłonął wypełniacz w rozciągnięte „na” (32,2–33,3, 1,1 s). Do sprawdzenia przy okazji: rozciągnięte „zamykający” (38,0–39,3) z „jak… jaki” w zapisie ze słuchu oraz „dostarczamy… dostaję” na 43–44 s. To może być falstart."
+  },
+  "E": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "F": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "G": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "uwaga w „uwagi” (G blokuje B2)"
+  },
+  "H": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  }
+ },
+ "notatka_mk": "Na ~32 s zostało „a trzeci, yyy, na pozycjonowanie”. Wytnij wypełniacz między cięciami 3 i 4, bo teraz słychać je w obu oknach. Przy okazji przesłuchaj „czwarty… zamykający, mówi, jak… jaki” (38–40 s) i „na końcu dosta… dostaję” (43–44 s). Na 49,6 s („a | ja wysyłam”) daj zoom-cut, bo bez niego głowa skacze.",
+ "uwagi": [
+  {
+   "G": {
+    "ok": false,
+    "quote": "Draft maila, pisze AI, a | ja wysyłam.",
+    "time": 49.6,
+    "note": "Cięcie 6 wypada w środku frazy „a | ja”. Na obu klatkach jest ten sam plan, poza i kadr, bez zbliżenia ani planszy, więc widać skok głowy. To uwaga, nie blokuje."
+   }
+  }
+ ]
+}

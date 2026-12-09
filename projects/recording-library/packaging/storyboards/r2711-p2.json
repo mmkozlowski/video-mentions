@@ -113,5 +113,12 @@
     "OTWARTY MASZ"
    ]
   }
+ ],
+ "facts": [
+  {
+   "text": "licencja bez końca",
+   "verified": "2026-12-09",
+   "source": "https://github.com/open-mercato/open-mercato/blob/main/LICENSE (MIT, sprawdzone gh api 09.12)"
+  }
  ]
 }

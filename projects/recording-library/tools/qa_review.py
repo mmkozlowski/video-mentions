@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Kontrola sensu GOTOWEJ rolki przed publikacją → qa/<id>.json (punkty A–G, każdy z oceną i cytatem miejsca).
+"""Kontrola sensu GOTOWEJ rolki przed publikacją → qa/<id>.json (punkty A–H, każdy z oceną i cytatem miejsca).
 
 MK 08.12: „rolki mają przestać do mnie trafiać z błędami”. Katalog błędów i przyczyny: qa/cut-errors.jsonl,
 WYTYCZNE-MONTAZU §2 „Gdzie i dlaczego urywamy”.
@@ -11,6 +11,8 @@ WYTYCZNE-MONTAZU §2 „Gdzie i dlaczego urywamy”.
   E fragment niezrozumiały                    — przegląd przez model (transkrypt gotowego pliku)
   F pojęcie bez wyjaśnienia dla widza        — przegląd przez model (mowa + teksty z ekranów storyboardu)
   G widoczne cięcie bez przykrycia           — skrypt: sklejka bez zmiany planu (zoom-cut) i bez planszy/przebitki
+  H nieaktualny fakt na planszy              — skrypt: tekst planszy z ceną/licencją/płatną funkcją bez wpisu „facts”
+                                                z datą weryfikacji ≤ 14 dni
 
 Transkrypcja lokalna (mlx whisper turbo, gotowy plik z final/samples). Przegląd: `claude -p` — idzie sam TEKST
 transkryptu i tekstów z ekranów, nigdy nagranie. Przykłady (few-shot) z qa/cut-errors.jsonl.
@@ -44,7 +46,12 @@ CATEGORIES = {
     "E": "fragment niezrozumiały albo bez sensu (np. zbitka po sklejce dwóch ujęć)",
     "F": "pojęcie albo etap bez wyjaśnienia dla widza (ani w mowie, ani na ekranie w tej samej scenie)",
     "G": "widoczne cięcie bez przykrycia (brak zoom-cut i brak planszy/przebitki)",
+    "H": "nieaktualny fakt na planszy (cena, licencja, płatna funkcja, liczba) bez weryfikacji z ostatnich 14 dni",
 }
+FACT_WORDS = re.compile(r"(płatn|licencj|enterprise|cennik|abonament|subskrypc|kosztuje|\d[\d\s]*zł\s*/\s*(mies|rok|użytk)|"
+                        r"\bbezpłatn)", re.I)
+FACT_FIELDS = ("text", "sub", "poster", "poster_sub", "kicker", "bottom", "num", "label", "desc", "title")
+FACT_MAX_AGE_DAYS = 14
 
 
 def load_examples(exclude=None):
@@ -78,14 +85,41 @@ def filler_text(path, words, window=8.0):
     while t + window < duration:
         near = [g for g in gaps if t + window * 0.6 < g[0] < t + window * 1.4]
         t = max(near, key=lambda g: g[1])[0] if near else t + window
-        bounds.append(t)
+        bounds.append(quietest(path, t))
     bounds.append(duration)
     out = []
     for a, b in zip(bounds, bounds[1:]):
-        text = edge_check.transcribe(path, a, b, prompt=filler_scan.PROMPT)
-        text = re.sub(r"\b(\w+)(?:[,.!?]?\s+\1\b){3,}[,.!?]?", "[pętla]", text, flags=re.I)
+        text = loopless(edge_check.transcribe(path, a, b, prompt=filler_scan.PROMPT))
+        head = text.split()[:3]
+        if a > 0 and any(FILLER_TOKEN.match(t) for t in head):
+            # 09.12: wypełniacz na POCZĄTKU okna to najczęściej halucynacja wywołana podpowiedzią („Yyy, …” w prompcie)
+            # — fałszywe alarmy v1 „wszyscy, yyy, krótko” i i1 „To, yyy, to jest”: w nagraniu nic tam nie ma.
+            # Potwierdzenie: okno zaczęte 3 s wcześniej; wypełniacz musi się pojawić w środku tekstu.
+            wider = loopless(edge_check.transcribe(path, max(0.0, a - 3.0), b, prompt=filler_scan.PROMPT))
+            if not any(FILLER_TOKEN.match(t) for t in wider.split()[3:]):
+                text = " ".join(t for i, t in enumerate(text.split()) if i >= 3 or not FILLER_TOKEN.match(t))
+                text += " [wypełniacz na granicy okna niepotwierdzony — pominięty]"
         out.append(f"[{a:.1f}s] {text}")
     return " ".join(out)
+
+
+FILLER_TOKEN = re.compile(r"^\W*(y+|e{2,}|m{2,}|u{2,}|ehm|yhm|cy)\W*$", re.I)
+
+
+def quietest(path, t, before=0.3, after=0.5):
+    """Granica okna w najcichszym miejscu obwiedni RMS koło przerwy Whispera, nie w samej przerwie: Whisper kończy
+    słowo za wcześnie (baza błędów, przyczyna nr 1), więc „przerwa” bywa w środku końcówki słowa. v1 09.12: okno od
+    7,2 s zaczynało się na „-scy” z „wszyscy” (szelest, nie głos) i Whisper z podpowiedzią zapisał to jako „Yyy”."""
+    start = max(0.0, t - before)
+    env = edge_check.envelope(edge_check.pcm(path, start, t + after))
+    if not env:
+        return t
+    i = min(range(len(env)), key=lambda k: env[k])
+    return start + (i + 0.5) * edge_check.WIN
+
+
+def loopless(text):
+    return re.sub(r"\b(\w+)(?:[,.!?]?\s+\1\b){3,}[,.!?]?", "[pętla]", text, flags=re.I)
 
 
 def half_texts(path, start, end):
@@ -124,6 +158,32 @@ def visible_cuts(clip):
     for prev, cur in zip(splices, splices[1:]):
         if cur - prev < ZOOM_GAP:
             out.append({"time": round(cur / TEMPO, 2), "quote": f"sklejki {prev:.2f} i {cur:.2f} s (master) — druga bez zmiany planu"})
+    return out
+
+
+def stale_facts(clip, today=None):
+    """H (MK 09.12, p1 „2FA płatne”): każdy tekst planszy z faktem o cenie/licencji/płatnej funkcji musi mieć wpis
+    w storyboardzie `"facts": [{"text": "<fragment planszy>", "verified": "YYYY-MM-DD", "source": "…"}]`
+    z datą nie starszą niż 14 dni. Brak wpisu albo starszy = FAIL (do potwierdzenia przez MK)."""
+    board = STORYBOARDS / f"{clip}.json"
+    if not board.exists():
+        return []
+    data = json.load(open(board))
+    facts = data.get("facts", [])
+    today = today or datetime.date.today()
+    texts = []
+    for node in [data.get("hook", {}), data.get("cover", {}), data.get("topic", {})] + data.get("events", []):
+        # plansze i podpisy, nie wnętrze makiet (przykładowe kwoty w udawanym systemie to nie fakt o produkcie)
+        texts += [re.sub("<[^>]+>|\\*", "", str(node[k])).replace("\n", " ") for k in FACT_FIELDS if isinstance(node.get(k), str)]
+    out = []
+    for text in sorted(set(texts)):
+        if not FACT_WORDS.search(text):
+            continue
+        match = [f for f in facts if f.get("text", "").lower() in text.lower() or text.lower() in f.get("text", "").lower()]
+        fresh = [f for f in match if (today - datetime.date.fromisoformat(f["verified"])).days <= FACT_MAX_AGE_DAYS]
+        if not fresh:
+            when = max((f["verified"] for f in match), default=None)
+            out.append(f"„{text}” — {'weryfikacja ' + when + ' (starsza niż 14 dni)' if when else 'bez daty weryfikacji'}")
     return out
 
 
@@ -199,7 +259,9 @@ def build(clip, final_file=None):
              "B": {"ok": not b_fails, "quote": "; ".join(b_fails), "time": None, "note": "edge_check"},
              **sense["items"],
              "G": {"ok": not g, "quote": "; ".join(x["quote"] for x in g), "time": g[0]["time"] if g else None,
-                   "note": "zoom-cut albo przebitka z rysunkiem (WYTYCZNE §2)"}}
+                   "note": "zoom-cut albo przebitka z rysunkiem (WYTYCZNE §2)"},
+             "H": {"ok": not (h := stale_facts(clip)), "quote": "; ".join(h), "time": None,
+                   "note": "fakt na planszy → storyboard „facts” z datą weryfikacji ≤ 14 dni (MK 09.12)"}}
     return {"id": clip, "file": str(final_file.relative_to(PROJECT)) if final_file.is_relative_to(PROJECT) else str(final_file),
             "checked_at": datetime.datetime.now().isoformat(timespec="seconds"),
             "ok": all(i["ok"] for i in items.values()), "items": items, "transcript": words, "hints": hints}

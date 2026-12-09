@@ -1,0 +1,68 @@
+{
+ "id": "r2711-z8",
+ "file": "/Users/mac/Media/flowbiz-wideo/projects/recording-library/qa-regression/r2711-z8-v2.mp4",
+ "model": "opus",
+ "checked_at": "2026-12-09T08:51:43",
+ "ok": false,
+ "items": {
+  "A": {
+   "ok": false,
+   "quote": "…dopiero przy tworzeniu zamówieni. | Dlaczego tak?",
+   "time": 13.26,
+   "note": "Na cięciu 4 słychać „zamówieni” bez końcowego „-a”. Cięcie jest na 13,26 s, a według Whispera słowo kończy się na 13,3 s. Znacznik końca bywa za wczesny, więc słowo pewnie brzmi jeszcze dłużej i ucinamy jego końcówkę."
+  },
+  "B": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "C": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "D": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "„wyrobu” jest oznaczone jako rozciągnięte (4,8–5,8 s), ale to koniec zdania. W zapisie ze słuchu nie ma ani wypełniacza, ani powtórki. „mężczyzn” przy cięciu 2 to pomyłka podglądu: transkrypcja i plansza mówią „metrów”."
+  },
+  "E": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "F": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "„bill of material” i „BOM-u” na planszy objaśnia następne zdanie („Wyrób wie tylko, ile metrów zużywa”) oraz podpis „Kartoteka wyrobu”."
+  },
+  "G": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "uwaga w „uwagi” (G blokuje B2)"
+  },
+  "H": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  }
+ },
+ "notatka_mk": "Na cięciu w 13,26 s urywa się „zamówienia”: słychać „zamówieni”. Przesuń koniec za wybrzmienie „-a” i sprawdź na dźwięku, nie na znaczniku Whispera. Przy cięciach w 4,9 s i 6,1 s głowa skacze w tym samym kadrze, przydałby się zoom-cut.",
+ "uwagi": [
+  {
+   "G": {
+    "ok": false,
+    "quote": "Tkanina nie wchodzi do BOM-u | Wyrób wie tylko…",
+    "time": 4.87,
+    "note": "To tylko uwaga. Przy cięciach 1 (4,87 s) i 2 (6,11 s) mam tę samą pozę i ten sam kadr, a głowa lekko skacze. Nie ma zbliżenia ani zmiany planu. Plansza na dole jest ta sama przed cięciem i po nim, więc go nie przykrywa. Cięcia 3 i 4 przykrywa plansza „Kartoteka wyrobu”."
+   }
+  }
+ ]
+}

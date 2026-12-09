@@ -1,0 +1,59 @@
+{
+ "id": "r2711-a8",
+ "file": "/Users/mac/Media/flowbiz-wideo/projects/recording-library/qa-regression/r2711-a8-v2.mp4",
+ "model": "opus",
+ "checked_at": "2026-12-09T08:53:56",
+ "ok": true,
+ "items": {
+  "A": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Cięcia 2,39 / 3,27 / 5,40 czytają się ciągle („daj mu się przepytać. Większość ludzi…”). Ostatnie „pytać” jest całe."
+  },
+  "B": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Start od „Nie pisz AI…”, bez końcówki poprzedniego zdania."
+  },
+  "C": {
+   "ok": true,
+   "quote": "gdzie mamy problem z pozyskania jej",
+   "time": 40.6,
+   "note": "Lekkie przejęzyczenie (powinno być „z pozyskaniem”), ale zdanie jest zrozumiałe i to mój naturalny tok mowy. Nie blokuje."
+  },
+  "D": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Zapis ze słuchu nie ma yyy/eee ani powtórek. „Prąb” i „w filmie” to błędy rozpoznania, nie zająknięcia."
+  },
+  "E": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "„Dzień dobry” o 55,2 s w zapisie ze słuchu jest już po ostatnim słowie (51,0). To prawdopodobnie halucynacja Whispera na ciszy albo muzyce. Warto się wsłuchać w ogon rolki."
+  },
+  "F": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Cztery elementy (działy, role, procesy, dziury) są wyjaśnione w mowie i na planszach w tej samej scenie."
+  },
+  "G": {
+   "ok": true,
+   "quote": "",
+   "time": 2.39,
+   "note": "Przy cięciu 1 zmiana kadru jest minimalna, a plansza tytułowa leży na obu klatkach, więc przeskok jest przykryty. Cięcie 2 ma zoom-cut. Cięcie 3 jest w całości pod planszą „Wypracowanie”."
+  },
+  "H": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Na planszach nie ma cen, licencji ani płatnych funkcji."
+  }
+ },
+ "notatka_mk": "Rolka jest OK do publikacji. Sprawdź tylko, czy na samym końcu (ok. 55 s) nie słychać przypadkowego „Dzień dobry”. Jeśli słychać, utnij ogon.",
+ "uwagi": []
+}

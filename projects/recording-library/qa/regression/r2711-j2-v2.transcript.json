@@ -1,696 +1,696 @@
 {
-"words": [
-{
-"word": "Po",
-"start": 0.0,
-"end": 0.66
-},
-{
-"word": "każdym",
-"start": 0.66,
-"end": 0.96
-},
-{
-"word": "spotkaniu",
-"start": 0.96,
-"end": 1.36
-},
-{
-"word": "mam",
-"start": 1.36,
-"end": 1.54
-},
-{
-"word": "analizę",
-"start": 1.54,
-"end": 2.06
-},
-{
-"word": "od",
-"start": 2.06,
-"end": 2.3
-},
-{
-"word": "pięciu",
-"start": 2.3,
-"end": 2.74
-},
-{
-"word": "ekspertów.",
-"start": 2.74,
-"end": 3.42
-},
-{
-"word": "Żaden",
-"start": 3.58,
-"end": 3.86
-},
-{
-"word": "nie",
-"start": 3.86,
-"end": 4.1
-},
-{
-"word": "jest",
-"start": 4.1,
-"end": 4.3
-},
-{
-"word": "człowiekiem.",
-"start": 4.3,
-"end": 4.7
-},
-{
-"word": "Każdy,",
-"start": 5.56,
-"end": 5.88
-},
-{
-"word": "kto",
-"start": 5.92,
-"end": 6.0
-},
-{
-"word": "prowadzi",
-"start": 6.0,
-"end": 6.42
-},
-{
-"word": "rozmowy",
-"start": 6.42,
-"end": 6.82
-},
-{
-"word": "sprzedażowe,",
-"start": 6.82,
-"end": 7.54
-},
-{
-"word": "zna",
-"start": 8.0,
-"end": 8.14
-},
-{
-"word": "ten",
-"start": 8.14,
-"end": 8.3
-},
-{
-"word": "problem.",
-"start": 8.3,
-"end": 8.64
-},
-{
-"word": "Po",
-"start": 9.08,
-"end": 9.46
-},
-{
-"word": "godzinie",
-"start": 9.46,
-"end": 9.96
-},
-{
-"word": "gadania",
-"start": 9.96,
-"end": 10.34
-},
-{
-"word": "pamiętasz",
-"start": 10.34,
-"end": 11.1
-},
-{
-"word": "początek,",
-"start": 11.1,
-"end": 12.1
-},
-{
-"word": "koniec,",
-"start": 12.28,
-"end": 12.92
-},
-{
-"word": "a",
-"start": 13.16,
-"end": 13.38
-},
-{
-"word": "środek",
-"start": 13.38,
-"end": 14.0
-},
-{
-"word": "gdzieś",
-"start": 14.0,
-"end": 14.14
-},
-{
-"word": "się",
-"start": 14.14,
-"end": 14.28
-},
-{
-"word": "rozmywa,",
-"start": 14.28,
-"end": 14.64
-},
-{
-"word": "bo",
-"start": 14.72,
-"end": 14.82
-},
-{
-"word": "skupiasz",
-"start": 14.82,
-"end": 15.32
-},
-{
-"word": "się",
-"start": 15.32,
-"end": 15.42
-},
-{
-"word": "na",
-"start": 15.42,
-"end": 15.54
-},
-{
-"word": "notatkach",
-"start": 15.54,
-"end": 16.08
-},
-{
-"word": "i",
-"start": 16.08,
-"end": 16.54
-},
-{
-"word": "trochę",
-"start": 16.54,
-"end": 16.74
-},
-{
-"word": "gubisz",
-"start": 16.74,
-"end": 17.04
-},
-{
-"word": "kontekst.",
-"start": 17.04,
-"end": 17.46
-},
-{
-"word": "U",
-"start": 17.66,
-"end": 17.94
-},
-{
-"word": "mnie",
-"start": 17.94,
-"end": 18.06
-},
-{
-"word": "nagrywanie",
-"start": 18.06,
-"end": 18.56
-},
-{
-"word": "rozmowy",
-"start": 18.56,
-"end": 18.92
-},
-{
-"word": "trafia",
-"start": 18.92,
-"end": 19.26
-},
-{
-"word": "do",
-"start": 19.26,
-"end": 19.78
-},
-{
-"word": "systemu",
-"start": 19.78,
-"end": 20.18
-},
-{
-"word": "samo.",
-"start": 20.18,
-"end": 20.54
-},
-{
-"word": "Jedną",
-"start": 20.76,
-"end": 21.28
-},
-{
-"word": "komendą",
-"start": 21.28,
-"end": 21.64
-},
-{
-"word": "przechodzi",
-"start": 21.64,
-"end": 22.02
-},
-{
-"word": "przez",
-"start": 22.02,
-"end": 22.26
-},
-{
-"word": "pięciu",
-"start": 22.26,
-"end": 22.74
-},
-{
-"word": "ekspertów.",
-"start": 22.74,
-"end": 23.3
-},
-{
-"word": "Każdy",
-"start": 23.42,
-"end": 23.68
-},
-{
-"word": "z",
-"start": 23.68,
-"end": 23.82
-},
-{
-"word": "nich",
-"start": 23.82,
-"end": 23.98
-},
-{
-"word": "to",
-"start": 23.98,
-"end": 24.14
-},
-{
-"word": "AI.",
-"start": 24.14,
-"end": 24.38
-},
-{
-"word": "Pierwszy",
-"start": 24.72,
-"end": 25.14
-},
-{
-"word": "to",
-"start": 25.14,
-"end": 25.3
-},
-{
-"word": "kwalifikator,",
-"start": 25.3,
-"end": 26.14
-},
-{
-"word": "sprawdza",
-"start": 26.24,
-"end": 26.56
-},
-{
-"word": "czy",
-"start": 26.56,
-"end": 26.68
-},
-{
-"word": "w",
-"start": 26.68,
-"end": 26.88
-},
-{
-"word": "ogóle",
-"start": 26.88,
-"end": 27.14
-},
-{
-"word": "klient",
-"start": 27.14,
-"end": 27.68
-},
-{
-"word": "dla",
-"start": 27.68,
-"end": 27.86
-},
-{
-"word": "mnie.",
-"start": 27.86,
-"end": 28.04
-},
-{
-"word": "drugi",
-"start": 28.04,
-"end": 28.78
-},
-{
-"word": "to",
-"start": 28.78,
-"end": 28.96
-},
-{
-"word": "Discovery,",
-"start": 28.96,
-"end": 29.56
-},
-{
-"word": "pokazuje",
-"start": 29.66,
-"end": 30.18
-},
-{
-"word": "czego",
-"start": 30.18,
-"end": 30.74
-},
-{
-"word": "jeszcze",
-"start": 30.74,
-"end": 31.08
-},
-{
-"word": "nie",
-"start": 31.08,
-"end": 31.24
-},
-{
-"word": "wiem",
-"start": 31.24,
-"end": 31.46
-},
-{
-"word": "a",
-"start": 31.46,
-"end": 31.8
-},
-{
-"word": "trzeci",
-"start": 31.8,
-"end": 32.24
-},
-{
-"word": "na",
-"start": 32.24,
-"end": 33.28
-},
-{
-"word": "pozycjonowanie",
-"start": 33.28,
-"end": 34.16
-},
-{
-"word": "czyli",
-"start": 34.16,
-"end": 34.34
-},
-{
-"word": "na",
-"start": 34.34,
-"end": 34.56
-},
-{
-"word": "to",
-"start": 34.56,
-"end": 34.7
-},
-{
-"word": "jak",
-"start": 34.7,
-"end": 34.98
-},
-{
-"word": "się",
-"start": 34.98,
-"end": 35.46
-},
-{
-"word": "różni",
-"start": 35.46,
-"end": 35.8
-},
-{
-"word": "od",
-"start": 35.8,
-"end": 36.06
-},
-{
-"word": "konkurencji",
-"start": 36.06,
-"end": 36.78
-},
-{
-"word": "czwarty",
-"start": 36.78,
-"end": 37.72
-},
-{
-"word": "to",
-"start": 37.72,
-"end": 37.98
-},
-{
-"word": "zamykający",
-"start": 37.98,
-"end": 39.3
-},
-{
-"word": "mówi",
-"start": 39.3,
-"end": 39.56
-},
-{
-"word": "jaki",
-"start": 39.56,
-"end": 39.94
-},
-{
-"word": "jest",
-"start": 39.94,
-"end": 40.14
-},
-{
-"word": "następny",
-"start": 40.14,
-"end": 40.52
-},
-{
-"word": "krok",
-"start": 40.52,
-"end": 40.8
-},
-{
-"word": "i",
-"start": 40.8,
-"end": 41.2
-},
-{
-"word": "piąty",
-"start": 41.2,
-"end": 41.52
-},
-{
-"word": "to",
-"start": 41.52,
-"end": 41.68
-},
-{
-"word": "ryzyko",
-"start": 41.68,
-"end": 42.04
-},
-{
-"word": "co",
-"start": 42.04,
-"end": 42.26
-},
-{
-"word": "może",
-"start": 42.26,
-"end": 42.52
-},
-{
-"word": "pójść",
-"start": 42.52,
-"end": 42.86
-},
-{
-"word": "nie",
-"start": 42.86,
-"end": 43.0
-},
-{
-"word": "tak",
-"start": 43.0,
-"end": 43.24
-},
-{
-"word": "na",
-"start": 43.24,
-"end": 44.0
-},
-{
-"word": "końcu",
-"start": 44.0,
-"end": 44.38
-},
-{
-"word": "dostaję",
-"start": 44.38,
-"end": 44.84
-},
-{
-"word": "gotowy",
-"start": 44.84,
-"end": 45.22
-},
-{
-"word": "szkic",
-"start": 45.22,
-"end": 45.64
-},
-{
-"word": "z",
-"start": 45.64,
-"end": 46.18
-},
-{
-"word": "maila",
-"start": 46.18,
-"end": 46.4
-},
-{
-"word": "po",
-"start": 46.4,
-"end": 46.76
-},
-{
-"word": "spotkaniu",
-"start": 46.76,
-"end": 47.3
-},
-{
-"word": "traf",
-"start": 47.3,
-"end": 48.3
-},
-{
-"word": "maila",
-"start": 48.3,
-"end": 48.6
-},
-{
-"word": "pisze",
-"start": 48.6,
-"end": 49.02
-},
-{
-"word": "AI",
-"start": 49.02,
-"end": 49.28
-},
-{
-"word": "a",
-"start": 49.28,
-"end": 49.9
-},
-{
-"word": "ja",
-"start": 49.9,
-"end": 50.02
-},
-{
-"word": "wysyłam",
-"start": 50.02,
-"end": 50.46
-}
-],
-"hints": [
-{
-"czas_master": 13.56,
-"czas_rolka": 12.91,
-"rodzaj": "dźwięk bez słowa",
-"cytat": "120 ms mowy w luce 13.56–13.82 s",
-"połówki": [
-"Aż",
-"środek, gdzie się"
-]
-},
-{
-"czas_master": 33.84,
-"czas_rolka": 32.23,
-"rodzaj": "zająknięcie w słowie (przerwa w środku)",
-"cytat": "na 1.08 s, przerwa 33.94 s",
-"połówki": [
-"czy",
-"Naprawdę?"
-]
-},
-{
-"czas_master": 38.6,
-"czas_rolka": 36.76,
-"rodzaj": "zająknięcie w słowie (przerwa w środku)",
-"cytat": "czwarty 1.00 s, przerwa 39.02 s",
-"połówki": [
-"Cześć!",
-"Czwartyk to"
-]
-},
-{
-"czas_master": 49.64,
-"czas_rolka": 47.28,
-"rodzaj": "zająknięcie w słowie (przerwa w środku)",
-"cytat": "traf 1.06 s, przerwa 50.00 s",
-"połówki": [
-"Daniel.",
-"Traf meila"
-]
-}
-],
-"screens": [
-"Po godzinie rozmowy",
-"Początek pamiętasz.",
-"Koniec pamiętasz.",
-"*Środek się rozmywa.",
-"Nagranie",
-"trafia do systemu samo",
-"Komenda",
-"jedna",
-"5 ekspertów",
-"każdy to AI",
-"5 ekspertów AI",
-"Kwalifikator",
-"czy to klient dla mnie?",
-"budżet · potrzeba · decydent",
-"Discovery",
-"czego jeszcze nie wiem",
-"*3 pytania na następną rozmowę",
-"Pozycjonowanie",
-"czym różnię się od konkurencji",
-"*co mnie wyróżnia",
-"Zamykający",
-"jaki jest następny krok",
-"*termin i kto co robi",
-"Ryzyko",
-"co może pójść nie tak",
-"*czerwone flagi",
-"Szkic maila po spotkaniu",
-" Temat:  Podsumowanie rozmowy i następny krok  Dzień dobry, dziękuję za dzisiejszą rozmowę. Zgodnie z ustaleniami: 1) przygotuję zakres pilotażu dla działu zamówień, 2) w czwartek pokażę prototyp. Czy pasuje Panu termin 10:00?",
-"Wysłane ✓"
-],
-"splices": [
-4.69,
-9.2,
-31.6,
-32.39,
-45.79,
-49.6
-],
-"fillers": "[0.0s] Po każdym spotkaniu mam analizę od pięciu ekspertów. Żaden nie jest człowiekiem. [5.1s] Każdy, kto prowadzi rozmowy sprzedażowe zna ten problem. Po godzinie gadania pamiętasz początek, koniec, [13.0s] A środek gdzieś się rozmywa, bo skupiasz się na notatkach i trochę gubisz kontekst. U mnie nagrywanie rozmowy trafia do systemu samo. [20.6s] Jedną komendą przechodzi przez pięciu ekspertów. Każdy z nich to AI. Pierwszy to kwalifikator, sprawdzać czy w ogóle klient dla mnie. Drugi to Discovery. [29.6s] Pokazuje, czego jeszcze nie wiem. A trzeci, eee, na pozycjonowanie, czyli na... [34.6s] Znaczyna to i jak się różni od konkurencji. Czwarty, kto zamykający mówi, [39.6s] Jaki jest następny krok i piąty to ryzyko, co może pójść nie tak. Na końcu... [44.4s] Dostaję gotowy szkic z maila po spotkaniu. Traf maila pisze ja. [49.3s] A ja wysyłam."
+ "words": [
+  {
+   "word": "Po",
+   "start": 0.0,
+   "end": 0.66
+  },
+  {
+   "word": "każdym",
+   "start": 0.66,
+   "end": 0.96
+  },
+  {
+   "word": "spotkaniu",
+   "start": 0.96,
+   "end": 1.36
+  },
+  {
+   "word": "mam",
+   "start": 1.36,
+   "end": 1.54
+  },
+  {
+   "word": "analizę",
+   "start": 1.54,
+   "end": 2.06
+  },
+  {
+   "word": "od",
+   "start": 2.06,
+   "end": 2.3
+  },
+  {
+   "word": "pięciu",
+   "start": 2.3,
+   "end": 2.74
+  },
+  {
+   "word": "ekspertów.",
+   "start": 2.74,
+   "end": 3.42
+  },
+  {
+   "word": "Żaden",
+   "start": 3.58,
+   "end": 3.86
+  },
+  {
+   "word": "nie",
+   "start": 3.86,
+   "end": 4.1
+  },
+  {
+   "word": "jest",
+   "start": 4.1,
+   "end": 4.3
+  },
+  {
+   "word": "człowiekiem.",
+   "start": 4.3,
+   "end": 4.7
+  },
+  {
+   "word": "Każdy,",
+   "start": 5.56,
+   "end": 5.88
+  },
+  {
+   "word": "kto",
+   "start": 5.92,
+   "end": 6.0
+  },
+  {
+   "word": "prowadzi",
+   "start": 6.0,
+   "end": 6.42
+  },
+  {
+   "word": "rozmowy",
+   "start": 6.42,
+   "end": 6.82
+  },
+  {
+   "word": "sprzedażowe,",
+   "start": 6.82,
+   "end": 7.54
+  },
+  {
+   "word": "zna",
+   "start": 8.0,
+   "end": 8.14
+  },
+  {
+   "word": "ten",
+   "start": 8.14,
+   "end": 8.3
+  },
+  {
+   "word": "problem.",
+   "start": 8.3,
+   "end": 8.64
+  },
+  {
+   "word": "Po",
+   "start": 9.08,
+   "end": 9.46
+  },
+  {
+   "word": "godzinie",
+   "start": 9.46,
+   "end": 9.96
+  },
+  {
+   "word": "gadania",
+   "start": 9.96,
+   "end": 10.34
+  },
+  {
+   "word": "pamiętasz",
+   "start": 10.34,
+   "end": 11.1
+  },
+  {
+   "word": "początek,",
+   "start": 11.1,
+   "end": 12.1
+  },
+  {
+   "word": "koniec,",
+   "start": 12.28,
+   "end": 12.92
+  },
+  {
+   "word": "a",
+   "start": 13.16,
+   "end": 13.38
+  },
+  {
+   "word": "środek",
+   "start": 13.38,
+   "end": 14.0
+  },
+  {
+   "word": "gdzieś",
+   "start": 14.0,
+   "end": 14.14
+  },
+  {
+   "word": "się",
+   "start": 14.14,
+   "end": 14.28
+  },
+  {
+   "word": "rozmywa,",
+   "start": 14.28,
+   "end": 14.64
+  },
+  {
+   "word": "bo",
+   "start": 14.72,
+   "end": 14.82
+  },
+  {
+   "word": "skupiasz",
+   "start": 14.82,
+   "end": 15.32
+  },
+  {
+   "word": "się",
+   "start": 15.32,
+   "end": 15.42
+  },
+  {
+   "word": "na",
+   "start": 15.42,
+   "end": 15.54
+  },
+  {
+   "word": "notatkach",
+   "start": 15.54,
+   "end": 16.08
+  },
+  {
+   "word": "i",
+   "start": 16.08,
+   "end": 16.54
+  },
+  {
+   "word": "trochę",
+   "start": 16.54,
+   "end": 16.74
+  },
+  {
+   "word": "gubisz",
+   "start": 16.74,
+   "end": 17.04
+  },
+  {
+   "word": "kontekst.",
+   "start": 17.04,
+   "end": 17.46
+  },
+  {
+   "word": "U",
+   "start": 17.66,
+   "end": 17.94
+  },
+  {
+   "word": "mnie",
+   "start": 17.94,
+   "end": 18.06
+  },
+  {
+   "word": "nagrywanie",
+   "start": 18.06,
+   "end": 18.56
+  },
+  {
+   "word": "rozmowy",
+   "start": 18.56,
+   "end": 18.92
+  },
+  {
+   "word": "trafia",
+   "start": 18.92,
+   "end": 19.26
+  },
+  {
+   "word": "do",
+   "start": 19.26,
+   "end": 19.78
+  },
+  {
+   "word": "systemu",
+   "start": 19.78,
+   "end": 20.18
+  },
+  {
+   "word": "samo.",
+   "start": 20.18,
+   "end": 20.54
+  },
+  {
+   "word": "Jedną",
+   "start": 20.76,
+   "end": 21.28
+  },
+  {
+   "word": "komendą",
+   "start": 21.28,
+   "end": 21.64
+  },
+  {
+   "word": "przechodzi",
+   "start": 21.64,
+   "end": 22.02
+  },
+  {
+   "word": "przez",
+   "start": 22.02,
+   "end": 22.26
+  },
+  {
+   "word": "pięciu",
+   "start": 22.26,
+   "end": 22.74
+  },
+  {
+   "word": "ekspertów.",
+   "start": 22.74,
+   "end": 23.3
+  },
+  {
+   "word": "Każdy",
+   "start": 23.42,
+   "end": 23.68
+  },
+  {
+   "word": "z",
+   "start": 23.68,
+   "end": 23.82
+  },
+  {
+   "word": "nich",
+   "start": 23.82,
+   "end": 23.98
+  },
+  {
+   "word": "to",
+   "start": 23.98,
+   "end": 24.14
+  },
+  {
+   "word": "AI.",
+   "start": 24.14,
+   "end": 24.38
+  },
+  {
+   "word": "Pierwszy",
+   "start": 24.72,
+   "end": 25.14
+  },
+  {
+   "word": "to",
+   "start": 25.14,
+   "end": 25.3
+  },
+  {
+   "word": "kwalifikator,",
+   "start": 25.3,
+   "end": 26.14
+  },
+  {
+   "word": "sprawdza",
+   "start": 26.24,
+   "end": 26.56
+  },
+  {
+   "word": "czy",
+   "start": 26.56,
+   "end": 26.68
+  },
+  {
+   "word": "w",
+   "start": 26.68,
+   "end": 26.88
+  },
+  {
+   "word": "ogóle",
+   "start": 26.88,
+   "end": 27.14
+  },
+  {
+   "word": "klient",
+   "start": 27.14,
+   "end": 27.68
+  },
+  {
+   "word": "dla",
+   "start": 27.68,
+   "end": 27.86
+  },
+  {
+   "word": "mnie.",
+   "start": 27.86,
+   "end": 28.04
+  },
+  {
+   "word": "drugi",
+   "start": 28.04,
+   "end": 28.78
+  },
+  {
+   "word": "to",
+   "start": 28.78,
+   "end": 28.96
+  },
+  {
+   "word": "Discovery,",
+   "start": 28.96,
+   "end": 29.56
+  },
+  {
+   "word": "pokazuje",
+   "start": 29.66,
+   "end": 30.18
+  },
+  {
+   "word": "czego",
+   "start": 30.18,
+   "end": 30.74
+  },
+  {
+   "word": "jeszcze",
+   "start": 30.74,
+   "end": 31.08
+  },
+  {
+   "word": "nie",
+   "start": 31.08,
+   "end": 31.24
+  },
+  {
+   "word": "wiem",
+   "start": 31.24,
+   "end": 31.46
+  },
+  {
+   "word": "a",
+   "start": 31.46,
+   "end": 31.8
+  },
+  {
+   "word": "trzeci",
+   "start": 31.8,
+   "end": 32.24
+  },
+  {
+   "word": "na",
+   "start": 32.24,
+   "end": 33.28
+  },
+  {
+   "word": "pozycjonowanie",
+   "start": 33.28,
+   "end": 34.16
+  },
+  {
+   "word": "czyli",
+   "start": 34.16,
+   "end": 34.34
+  },
+  {
+   "word": "na",
+   "start": 34.34,
+   "end": 34.56
+  },
+  {
+   "word": "to",
+   "start": 34.56,
+   "end": 34.7
+  },
+  {
+   "word": "jak",
+   "start": 34.7,
+   "end": 34.98
+  },
+  {
+   "word": "się",
+   "start": 34.98,
+   "end": 35.46
+  },
+  {
+   "word": "różni",
+   "start": 35.46,
+   "end": 35.8
+  },
+  {
+   "word": "od",
+   "start": 35.8,
+   "end": 36.06
+  },
+  {
+   "word": "konkurencji",
+   "start": 36.06,
+   "end": 36.78
+  },
+  {
+   "word": "czwarty",
+   "start": 36.78,
+   "end": 37.72
+  },
+  {
+   "word": "to",
+   "start": 37.72,
+   "end": 37.98
+  },
+  {
+   "word": "zamykający",
+   "start": 37.98,
+   "end": 39.3
+  },
+  {
+   "word": "mówi",
+   "start": 39.3,
+   "end": 39.56
+  },
+  {
+   "word": "jaki",
+   "start": 39.56,
+   "end": 39.94
+  },
+  {
+   "word": "jest",
+   "start": 39.94,
+   "end": 40.14
+  },
+  {
+   "word": "następny",
+   "start": 40.14,
+   "end": 40.52
+  },
+  {
+   "word": "krok",
+   "start": 40.52,
+   "end": 40.8
+  },
+  {
+   "word": "i",
+   "start": 40.8,
+   "end": 41.2
+  },
+  {
+   "word": "piąty",
+   "start": 41.2,
+   "end": 41.52
+  },
+  {
+   "word": "to",
+   "start": 41.52,
+   "end": 41.68
+  },
+  {
+   "word": "ryzyko",
+   "start": 41.68,
+   "end": 42.04
+  },
+  {
+   "word": "co",
+   "start": 42.04,
+   "end": 42.26
+  },
+  {
+   "word": "może",
+   "start": 42.26,
+   "end": 42.52
+  },
+  {
+   "word": "pójść",
+   "start": 42.52,
+   "end": 42.86
+  },
+  {
+   "word": "nie",
+   "start": 42.86,
+   "end": 43.0
+  },
+  {
+   "word": "tak",
+   "start": 43.0,
+   "end": 43.24
+  },
+  {
+   "word": "na",
+   "start": 43.24,
+   "end": 44.0
+  },
+  {
+   "word": "końcu",
+   "start": 44.0,
+   "end": 44.38
+  },
+  {
+   "word": "dostaję",
+   "start": 44.38,
+   "end": 44.84
+  },
+  {
+   "word": "gotowy",
+   "start": 44.84,
+   "end": 45.22
+  },
+  {
+   "word": "szkic",
+   "start": 45.22,
+   "end": 45.64
+  },
+  {
+   "word": "z",
+   "start": 45.64,
+   "end": 46.18
+  },
+  {
+   "word": "maila",
+   "start": 46.18,
+   "end": 46.4
+  },
+  {
+   "word": "po",
+   "start": 46.4,
+   "end": 46.76
+  },
+  {
+   "word": "spotkaniu",
+   "start": 46.76,
+   "end": 47.3
+  },
+  {
+   "word": "traf",
+   "start": 47.3,
+   "end": 48.3
+  },
+  {
+   "word": "maila",
+   "start": 48.3,
+   "end": 48.6
+  },
+  {
+   "word": "pisze",
+   "start": 48.6,
+   "end": 49.02
+  },
+  {
+   "word": "AI",
+   "start": 49.02,
+   "end": 49.28
+  },
+  {
+   "word": "a",
+   "start": 49.28,
+   "end": 49.9
+  },
+  {
+   "word": "ja",
+   "start": 49.9,
+   "end": 50.02
+  },
+  {
+   "word": "wysyłam",
+   "start": 50.02,
+   "end": 50.46
+  }
+ ],
+ "hints": [
+  {
+   "czas_master": 13.56,
+   "czas_rolka": 12.91,
+   "rodzaj": "dźwięk bez słowa",
+   "cytat": "120 ms mowy w luce 13.56–13.82 s",
+   "połówki": [
+    "Aż",
+    "środek, gdzie się"
+   ]
+  },
+  {
+   "czas_master": 33.84,
+   "czas_rolka": 32.23,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "na 1.08 s, przerwa 33.94 s",
+   "połówki": [
+    "czy",
+    "Naprawdę?"
+   ]
+  },
+  {
+   "czas_master": 38.6,
+   "czas_rolka": 36.76,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "czwarty 1.00 s, przerwa 39.02 s",
+   "połówki": [
+    "Cześć!",
+    "Czwartyk to"
+   ]
+  },
+  {
+   "czas_master": 49.64,
+   "czas_rolka": 47.28,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "traf 1.06 s, przerwa 50.00 s",
+   "połówki": [
+    "Daniel.",
+    "Traf meila"
+   ]
+  }
+ ],
+ "screens": [
+  "Po godzinie rozmowy",
+  "Początek pamiętasz.",
+  "Koniec pamiętasz.",
+  "*Środek się rozmywa.",
+  "Nagranie",
+  "trafia do systemu samo",
+  "Komenda",
+  "jedna",
+  "5 ekspertów",
+  "każdy to AI",
+  "5 ekspertów AI",
+  "Kwalifikator",
+  "czy to klient dla mnie?",
+  "budżet · potrzeba · decydent",
+  "Discovery",
+  "czego jeszcze nie wiem",
+  "*3 pytania na następną rozmowę",
+  "Pozycjonowanie",
+  "czym różnię się od konkurencji",
+  "*co mnie wyróżnia",
+  "Zamykający",
+  "jaki jest następny krok",
+  "*termin i kto co robi",
+  "Ryzyko",
+  "co może pójść nie tak",
+  "*czerwone flagi",
+  "Szkic maila po spotkaniu",
+  " Temat:  Podsumowanie rozmowy i następny krok  Dzień dobry, dziękuję za dzisiejszą rozmowę. Zgodnie z ustaleniami: 1) przygotuję zakres pilotażu dla działu zamówień, 2) w czwartek pokażę prototyp. Czy pasuje Panu termin 10:00?",
+  "Wysłane ✓"
+ ],
+ "splices": [
+  4.69,
+  9.2,
+  31.6,
+  32.39,
+  45.79,
+  49.6
+ ],
+ "fillers": "[0.0s] Po każdym spotkaniu mam analizę od pięciu ekspertów. Żaden nie jest człowiekiem. [5.0s] Każdy, kto prowadzi rozmowy sprzedażowe, zna ten problem. Po godzinie gadania pamiętasz początek, koniec. [12.9s] A środek gdzieś się rozmywa, bo skupiasz się na notatkach i trochę gubisz kontekst. U mnie nagrywanie rozmowy trafia do systemu samo. [20.9s] Jedną komendą przechodzi przez pięciu ekspertów. Każdy z nich to AI. Pierwszy to kwalifikator, sprawdzać, czy w ogóle klient dla mnie. Drugi to Discovery. [29.8s] Pokazuje, czego jeszcze nie wiem. A trzeci, yyy, na pozycjonowanie, czyli na... [34.6s] To jak się różni od konkurencji. Czwarty, kto zamykający, mówi, jak... [39.9s] Jaki jest następny krok i piąty to ryzyko, co może pójść nie tak. Na końcu dostarczamy... [44.6s] Dostaję gotowy szkic z maila po spotkaniu. Traf maila, piszę AI. [49.6s] A ja, wiesz oom."
 }

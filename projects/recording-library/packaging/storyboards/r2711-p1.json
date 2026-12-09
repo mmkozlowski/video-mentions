@@ -98,5 +98,22 @@
  "cta": {
   "youtube": "Więcej na kanale YouTube"
  },
- "captions_over_topic": true
+ "captions_over_topic": true,
+ "facts": [
+  {
+   "text": "Licencja 0 zł",
+   "verified": "2026-12-09",
+   "source": "https://github.com/open-mercato/open-mercato/blob/main/LICENSE (MIT, sprawdzone gh api 09.12)"
+  },
+  {
+   "text": "Licencja [0 zł]",
+   "verified": "2026-12-09",
+   "source": "https://github.com/open-mercato/open-mercato/blob/main/LICENSE (MIT, sprawdzone gh api 09.12)"
+  },
+  {
+   "text": "Licencja Open Mercato",
+   "verified": "2026-12-09",
+   "source": "https://github.com/open-mercato/open-mercato/blob/main/LICENSE (MIT, sprawdzone gh api 09.12)"
+  }
+ ]
 }

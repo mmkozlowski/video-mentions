@@ -1,0 +1,59 @@
+{
+ "id": "r2711-k1",
+ "file": "/Users/mac/Media/flowbiz-wideo/projects/recording-library/qa-regression/r2711-k1-v2.mp4",
+ "model": "opus",
+ "checked_at": "2026-12-09T08:53:12",
+ "ok": false,
+ "items": {
+  "A": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "B": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "C": {
+   "ok": true,
+   "quote": "albo na setki Excelach",
+   "time": 39.1,
+   "note": "Gramatycznie krzywe („na setki Excelach”), ale brzmi jak mowa potoczna, a nie słowo wyrwane z kontekstu. Nie blokuje."
+  },
+  "D": {
+   "ok": false,
+   "quote": "ale nie… ale w bałaganie i w głowach ludzi",
+   "time": 8.5,
+   "note": "Falstart „ale nie, ale w”: słychać go w zapisie wokół cięć 3 i 4 i widać w napisie „ale nie w bałaganie i w”. Whisper wchłonął go w rozciągnięte „w” (8,6–9,4, 0,8 s). Do sprawdzenia przy okazji: rozciągnięte „A…” przed „kolejną” (27,8–28,7, 0,9 s) brzmi jak wypełniacz „aaa”."
+  },
+  "E": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "F": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "G": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Cięcie 3 (7,19 s): kadr przed i po prawie ten sam, różnica w zbliżeniu jest niewielka. Możliwy lekki przeskok, uwaga."
+  },
+  "H": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Pliki cennik_*.xlsx i „stan: 14 szt.” to przykłady, a nie fakty o produkcie."
+  }
+ },
+ "notatka_mk": "Około 8,5 s zostało „ale nie… ale w bałaganie”. Wytnij „ale nie” i zostaw samo „ale w bałaganie i w głowach ludzi”. Przy okazji posłuchaj przeciągniętego „Aaa kolejną” (~28 s) i skróć je, jeśli to wypełniacz.",
+ "uwagi": []
+}

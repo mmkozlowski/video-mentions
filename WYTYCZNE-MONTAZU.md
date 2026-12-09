@@ -12,6 +12,34 @@ Każda nowa poprawka, która mówi coś ogólnego, trafia tutaj.
 
 ---
 
+## Bramki rolki — bez kompletu rolka nie wychodzi (MK 09.12)
+
+Każda rolka, każda wersja, także poprawka jednego słowa. Narzędzia w `projects/recording-library/tools/`, szczegóły w §2.
+
+- **B0 — przed cięciem:** korekta znaczeniowa transkryptu z kartą odcinka (przejęzyczenia, zamiany słów listą do
+  Mateusza przed renderem) i przeczytana baza `qa/cut-errors.jsonl` (WYTYCZNE §2 „Gdzie i dlaczego urywamy”).
+- **B1 — edge_check:** początek, koniec i KAŻDE cięcie, sprawdzane na źródle wg obwiedni RMS, nie znacznika
+  Whispera (`tools/edge_check.py`).
+- **B2 — qa_review A–H** (`tools/qa_review.py <id>` → `qa/<id>.json`): A urwane słowo, B start z ogona, C sens,
+  D zająknięcie/wypełniacz, E porzucone zdanie, F niewyjaśnione pojęcie, G widoczne cięcie, **H nieaktualny fakt na
+  planszy** — cena, licencja, płatna funkcja ma w storyboardzie wpis `facts` z datą weryfikacji ≤ 14 dni.
+- **B3 — niezależny przegląd świeżym kontekstem** (`tools/qa_independent.py <id>` → `qa/<id>.review.json`): osobny
+  model, który nie widział montażu, dostaje tylko plik końcowy (transkrypcja z czasami, zapis ze słuchu, klatki przy
+  cięciach, plansze, checklista A–H, przykłady z bazy błędów) i ocenia rolkę jak Mateusz.
+- **B4 — `tools/studio_publish.py`** przepuszcza tylko z kompletem B1–B3 nowszym niż plik; wyjątek wyłącznie
+  `qa_review.py <id> --override "powód"`, zapisany w `qa/<id>.json`.
+
+Lekcje 08–09.12 (dlaczego te bramki):
+1. Whisper stawia koniec słowa za wcześnie — cięcia po jego znaczniku urwały „przepyta”, „wycie…”, „asyst…” (9 z 27 błędów w bazie).
+2. Whisper wygładza zająknięcia — „y cy eee” i „jednym, jednym” znikały z transkryptu, więc nikt ich nie wycinał.
+3. Sprawdzaliśmy tylko krawędzie pliku — urwania przy cięciach w środku rolki przechodziły bez kontroli.
+4. Plansza z ceną bez daty weryfikacji się zestarzała („2FA płatne” w p1) — nikt nie wiedział, kiedy fakt był prawdą.
+5. Falstarty wokół zdania z oceną (p1 „darmo… darmowe… darmowy”) — trzy kolejne starty zostawiały porzuconą próbę, bo start ustawiałem przed ostatnią próbą, nie po niej.
+6. Krótki wycinek (< 2 s) albo okno zaczęte w środku słowa — Whisper dopisuje słowa z domysłu i daje fałszywe tropy; rozstrzyga dłuższy kontekst i obwiednia.
+7. Kontrola, która widziała montaż, sprawdza własne założenia — dlatego B3 dostaje tylko gotowy plik.
+
+---
+
 # Część I — jak montujemy
 
 ## 1. Najważniejsza zasada: autentyczność bije gładkość
@@ -122,7 +150,7 @@ Przyczyny według częstości (stan 09.12, 27 wpisów):
 | 9 | Start ucina nagłos (znacznik początku za późno) | 1 | bramka R1 start: dźwięk ≥ mowa − 10 dB przed startem, bez sąsiedniego słowa ≤ 0,3 s | vc3 „(N)ie mieszaj” |
 | 10 | **Nieaktualny fakt na planszy** (H) — fakt o produkcie bez daty weryfikacji | 1 | fakt o cenie, licencji, funkcji na planszy ma datę weryfikacji; przy renderze nowej wersji fakty starsze niż 14 dni idą do potwierdzenia | p1 „Enterprise (2FA, SSO) jest płatna” — 2FA już nie jest płatne (MK 09.12) |
 
-### Kontrola sensu A–G — bramka przed Studiem (✅ 08.12)
+### Kontrola sensu A–H — bramka przed Studiem (✅ 08.12, H 09.12)
 
 Mateusz 08.12: „rolki mają przestać do mnie trafiać z błędami”. Po renderze **transkrybujesz GOTOWY plik** i sprawdzasz:
 
@@ -135,9 +163,24 @@ Mateusz 08.12: „rolki mają przestać do mnie trafiać z błędami”. Po rend
 | E | fragment niezrozumiały, zbitka po sklejce | model |
 | F | pojęcie bez wyjaśnienia (mowa + teksty plansz) | model |
 | G | widoczne cięcie bez przykrycia | skrypt: sklejka bez zmiany planu |
+| H | nieaktualny fakt na planszy (cena, licencja, płatna funkcja) | skrypt: tekst planszy z faktem bez wpisu `facts` w storyboardzie z datą weryfikacji ≤ 14 dni |
+
+Wpis faktu w storyboardzie: `"facts": [{"text": "<fragment planszy>", "verified": "YYYY-MM-DD", "source": "<skąd>"}]`.
+Datę wpisujesz dopiero po sprawdzeniu u źródła (strona producenta, repo, cennik) albo po potwierdzeniu Mateusza.
+
+**Wyjątek D — zatwierdzone rolki (09.12):** krótki wypełniacz w rolce, którą Mateusz już zatwierdził, nie blokuje jej
+wstecz — rolka zostaje bez zmian. W nowych rolkach i każdej nowej wersji D blokuje jak dotąd. Znane przypadki
+(v1 „wszyscy, yyy, krótko” — 0,26 s; i1 „tooo, to jest”) są w `qa_regression.py` jako `ACCEPTED`, nie jako
+fałszywe alarmy. Tak, w obu jest prawdziwe zawahanie — potwierdzone obwiednią i analizą głosu (równy dźwięczny
+dźwięk bez spółgłoski), a nie tylko podpowiedzią Whispera.
+
+**Niezależny przegląd B3** (`python3 tools/qa_independent.py <id>` → `qa/<id>.review.json`): świeży przebieg innego
+modelu (opus), który nie widział montażu ani wyników B1/B2. Dostaje transkrypcję pliku końcowego z czasami, zapis
+ze słuchu z podpowiedzią wypełniaczy, 2 s audio wokół każdego cięcia i klatki tuż przed i po nim, teksty plansz,
+checklistę A–H i przykłady z `cut-errors.jsonl`; odpowiada jak Mateusz oglądający rolkę („notatka_mk”).
 
 `python3 tools/qa_review.py <id>` → `qa/<id>.json` (ocena i cytat miejsca dla każdego punktu). **`studio_publish.py`
-nie wypuści rolki bez `qa/<id>.json` w całości „ok”, nowszego niż plik.** Jedyny wyjątek: ręczny wpis z powodem
+nie wypuści rolki bez `qa/<id>.json` i `qa/<id>.review.json` w całości „ok”, nowszych niż plik.** Jedyny wyjątek: ręczny wpis z powodem
 (`qa_review.py <id> --override "powód"`). Test regresji na prawdziwych błędach: `python3 tools/qa_regression.py`
 (pozytywy — wersje odrzucone przez MK, negatywy — zaakceptowane: a2, k1, v1, i1). **Pętla zwrotna:** każda nowa
 notatka MK typu „Montaż” → wpis w `cut-errors.jsonl` + przypadek w `qa_regression.py`, w commicie z poprawką.

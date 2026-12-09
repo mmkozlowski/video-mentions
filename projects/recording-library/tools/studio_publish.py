@@ -5,8 +5,9 @@
 renderów, kasuje karty innych sesji (.ai/memory/eksport-studia-z-sumy-wejsc.md). Ten skrypt robi tylko to,
 co trzeba przy poprawce kilku filmów:
 
-  1. kontrola krawędzi (edge_check) z data/edge-check.json i kontrola sensu qa/<id>.json (A–G, qa_review.py,
-     nowsza niż plik; wyjątek tylko z ręcznie wpisanym powodem) — inaczej plik nie wychodzi do Studia;
+  1. bramki rolki (WYTYCZNE „Bramki rolki”): B1 edge_check z data/edge-check.json, B2 kontrola sensu qa/<id>.json
+     (A–H, qa_review.py) i B3 niezależny przegląd qa/<id>.review.json (qa_independent.py) — obie nowsze niż plik;
+     wyjątek tylko z ręcznie wpisanym powodem — inaczej plik nie wychodzi do Studia;
   2. kopia spisu i indeksu (.bak-<data>-studio-publish);
   3. export_studio.publish(): poprzednia wersja pliku → versions/<film>/<data>.mp4, nowa w final/samples;
   4. podgląd i miniatura od nowa;
@@ -50,7 +51,7 @@ def main():
         clip = m["variant"].split("--")[0] if m else None
         if not m or not (edges.get(clip) or {}).get("ok"):
             raise SystemExit(f"✗ {video.name}: zła nazwa albo brak zaliczonej kontroli krawędzi — nic nie publikuję")
-        # 08.12 (MK: „rolki mają przestać trafiać do mnie z błędami”): kontrola sensu A–G gotowego pliku
+        # 08.12 (MK: „rolki mają przestać trafiać do mnie z błędami”): kontrola sensu A–H gotowego pliku (B2)
         qa_file = PROJECT / "qa" / f"{clip}.json"
         qa = json.load(open(qa_file)) if qa_file.exists() else None
         if qa is None:
@@ -63,6 +64,17 @@ def main():
             checked = datetime.datetime.fromisoformat(qa["checked_at"]).timestamp()
             if checked < video.stat().st_mtime:
                 raise SystemExit(f"✗ {clip}: qa/{clip}.json starszy niż plik — kontrola sensu od nowa; nic nie publikuję")
+            # B3 (MK 09.12): niezależny przegląd świeżym kontekstem — bez niego rolka nie wychodzi (B4 = komplet B1–B3)
+            b3_file = PROJECT / "qa" / f"{clip}.review.json"
+            b3 = json.load(open(b3_file)) if b3_file.exists() else None
+            if b3 is None:
+                raise SystemExit(f"✗ {clip}: brak qa/{clip}.review.json — najpierw python3 tools/qa_independent.py {clip}; nic nie publikuję")
+            if not b3.get("ok"):
+                bad = ", ".join(k for k, v in b3["items"].items() if not v["ok"])
+                raise SystemExit(f"✗ {clip}: niezależny przegląd (B3) oflagował {bad}: {b3.get('notatka_mk', '')} — popraw albo "
+                                 f"wyjątek z powodem w qa_review.py {clip} --override \"powód\"; nic nie publikuję")
+            if datetime.datetime.fromisoformat(b3["checked_at"]).timestamp() < video.stat().st_mtime:
+                raise SystemExit(f"✗ {clip}: qa/{clip}.review.json starszy niż plik — B3 od nowa; nic nie publikuję")
     stamp = datetime.datetime.now().strftime("%Y-%m-%d-%H%M")
     for f in (MANIFEST, ex.INDEX):
         shutil.copy2(f, f.with_name(f"{f.name}.bak-{stamp}-studio-publish"))

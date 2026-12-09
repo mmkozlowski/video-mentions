@@ -5,14 +5,19 @@ Pozytywy: wersje, które MK odrzucił — kontrola MUSI je oflagować we właśc
 Negatywy: wersje, które MK zaakceptował — kontrola NIE MOŻE ich zablokować.
 
   A/B (krawędzie, cięcia) — edge_check.source_cuts() na qa/regression/<id>-<wersja>.segments.json
-  C–G (sens, zająknięcia, widoczne cięcie) — qa_review na qa/regression/<id>-<wersja>.transcript.json
+  C–H (sens, zająknięcia, widoczne cięcie, fakt) — qa_review (B2) na qa/regression/<id>-<wersja>.transcript.json
+  A–H niezależnie — qa_independent (B3, świeży kontekst) na zamrożonym pliku v2; wynik qa/regression/<id>-<wersja>.review.json
+  Wynik łączny = B1 ∪ B2 ∪ B3 — tak samo, jak bramka studio_publish.
 
 Nowa notatka MK typu „Montaż” = nowy wpis w qa/cut-errors.jsonl + przypadek tutaj, w tym samym commicie co poprawka.
 
   python3 tools/qa_regression.py            # całość (z przeglądem sensu — wolniej)
   python3 tools/qa_regression.py --edges    # tylko A/B
+  python3 tools/qa_regression.py --b2       # bez B3 (B1+B2)
+  python3 tools/qa_regression.py --fresh-b3 # B3 od nowa zamiast z zapisanego review.json
 """
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -37,7 +42,21 @@ POSITIVE = [
 # a7 ma dwa urwania — oba muszą być oflagowane (cięcie 2 i 6 w źródle 49,15 i 78,59)
 REQUIRED_CUTS = {("r2711-a7", "v2"): [49.15, 78.59], ("r2711-a8", "v2"): [147.49], ("r2711-vc3", "v2"): [834.37],
                  ("r2711-z8", "v2"): [461.45], ("r2711-p1", "v2"): [569.82], ("r2711-j2", "v2"): [1118.69]}
+# Miejsce błędu w rolce (s, z qa/cut-errors.jsonl t_reel). Zgłoszenie w tym miejscu w INNEJ kategorii też się liczy —
+# notatka MK mówi, gdzie coś jest nie tak; etykieta bywa sporna (j2: MK „pozycjonowanie bez wyjaśnienia” = F, a w tym
+# samym miejscu jest „trzeci, eee, na pozycjonowanie” = D). Wynik podajemy osobno: kategorią i miejscem.
+LOCATIONS = {("r2711-z8", "v2", "CD"): (4.5, 5.5), ("r2711-j2", "v2", "F"): (31.4, 33.4),
+             ("r2711-1", "v2", "D"): (30.2, 32.2), ("r2711-p1", "v2", "DE"): (27.0, 33.0)}
 NEGATIVE = [("r2711-a2", "v2"), ("r2711-k1", "v2"), ("r2711-v1", "v2"), ("r2711-i1", "v2")]
+# Prawdziwe trafienia w rolkach, które MK zatwierdził — reguła D, wyjątek „nie blokuje wstecz” (WYTYCZNE §2, 09.12).
+# Zweryfikowane obwiednią i analizą głosu, nie domysłem: liczą się jako zgodne, nie jako fałszywy alarm.
+ACCEPTED = {
+    ("r2711-v1", "v2"): {"D"},   # „wszyscy, yyy, krótko” — yyy 7,18–7,44 s rolki (równy głos f0≈124 Hz, bez zwarcia „k”)
+    ("r2711-i1", "v2"): {"A", "D"},  # „A stworzenie pro…” — cięcie 30,51 s zostawia ~0,12 s „pro” (A);
+                                     # „tooo, to jest” — przeciągnięte „to” 0,4 s + powtórka (D)
+    ("r2711-k1", "v2"): {"D"},   # „ale nie… ale w bałaganie” — porzucona próba 8,50–9,02 s: po jej wycięciu
+                                 # nadal słychać całe „ale w bałaganie” (test wycięcia 09.12)
+}
 
 
 def edge_categories(clip, version):
@@ -58,35 +77,81 @@ def sense_categories(clip, version):
     return {c for c, item in review["items"].items() if not item["ok"]}, review
 
 
+def times_of(items):
+    out = []
+    for cat, item in items.items():
+        if item.get("ok"):
+            continue
+        for found in re.findall(r"\d+(?:[.,]\d+)?", str(item.get("time") or "")):
+            out.append((cat, float(found.replace(",", "."))))
+    return out
+
+
+def independent_categories(clip, version, fresh=False):
+    import qa_independent
+    saved = REG / f"{clip}-{version}.review.json"
+    if fresh or not saved.exists():
+        snap = json.load(open(REG / f"{clip}-{version}.transcript.json"))
+        media = Path("/Users/mac/Media/flowbiz-wideo/projects/recording-library/qa-regression") / f"{clip}-{version}.mp4"
+        result = qa_independent.review(clip, media, words=snap["words"], cuts=snap["splices"], screens=snap["screens"])
+        saved.write_text(json.dumps(result, ensure_ascii=False, indent=1) + "\n")
+    result = json.load(open(saved))
+    return {c for c, item in result["items"].items() if not item["ok"]}, times_of(result["items"])
+
+
+def flagged(clip, version, only_edges, with_b3, fresh):
+    cats, fails = edge_categories(clip, version)
+    where = []
+    if not only_edges:
+        sense, review = sense_categories(clip, version)
+        cats |= sense or set()
+        where += times_of(review["items"]) if review else []
+        if with_b3:
+            b3, b3_where = independent_categories(clip, version, fresh)
+            cats |= b3
+            where += b3_where
+    return cats, fails, where
+
+
+def hit(clip, version, group, cats, where):
+    if group & cats:
+        return "kategoria"
+    span = LOCATIONS.get((clip, version, "".join(sorted(group))))
+    if span and any(span[0] <= t <= span[1] for _, t in where):
+        return "miejsce"
+    return None
+
+
 def main():
     only_edges = "--edges" in sys.argv
-    caught = missed = false_alarms = 0
+    with_b3 = "--b2" not in sys.argv
+    fresh = "--fresh-b3" in sys.argv
+    caught = missed = false_alarms = by_place = 0
     for clip, version, expected in POSITIVE:
-        cats, fails = edge_categories(clip, version)
-        need = REQUIRED_CUTS.get((clip, version), [])
-        for t in need:
+        cats, fails, where = flagged(clip, version, only_edges, with_b3, fresh)
+        for t in REQUIRED_CUTS.get((clip, version), []):
             if not any(f"{t:.2f} s" in f for f in fails):
                 cats.discard("A"); cats.discard("B")
                 print(f"   ✗ {clip}: cięcie {t:.2f} s nie oflagowane")
-        if not only_edges:
-            sense, _ = sense_categories(clip, version)
-            cats |= sense or set()
         groups = [g for g in expected if not only_edges or g & {"A", "B"}]
-        want = [sorted(g) for g in groups]
-        ok = all(g & cats for g in groups)
+        hits = [hit(clip, version, g, cats, where) for g in groups]
+        ok = all(hits)
+        by_place += ok and "miejsce" in hits
         caught += ok
         missed += not ok
-        print(f"{'✓' if ok else '✗'} {clip} {version}: oczekiwane {sorted(want)}, zgłoszone {sorted(cats)}")
+        print(f"{'✓' if ok else '✗'} {clip} {version}: oczekiwane {[sorted(g) for g in groups]}, zgłoszone {sorted(cats)}"
+              + (f" — trafienie {hits}" if "miejsce" in hits else ""))
     for clip, version in NEGATIVE:
-        cats, fails = edge_categories(clip, version)
-        if not only_edges:
-            sense, _ = sense_categories(clip, version)
-            cats |= sense or set()
-        false_alarms += bool(cats)
-        print(f"{'✗ FAŁSZYWY ALARM' if cats else '✓'} {clip} {version} (MK: ok): {sorted(cats) or 'bez blokady'}")
+        cats, fails, _ = flagged(clip, version, only_edges, with_b3, fresh)
+        known = ACCEPTED.get((clip, version), set())
+        alarm = cats - known
+        false_alarms += bool(alarm)
+        note = f" (znane i zaakceptowane przez MK: {sorted(cats & known)})" if cats & known else ""
+        print(f"{'✗ FAŁSZYWY ALARM' if alarm else '✓'} {clip} {version} (MK: ok): {sorted(alarm) or 'bez blokady'}{note}")
         for f in fails:
             print("     ", f)
-    print(f"\nwynik: złapane {caught}/{len(POSITIVE)}, fałszywe alarmy {false_alarms}/{len(NEGATIVE)}")
+    label = "B1" if only_edges else ("B1+B2+B3" if with_b3 else "B1+B2")
+    print(f"\nwynik {label}: złapane {caught}/{len(POSITIVE)} (w tym {by_place} miejscem, inną kategorią), fałszywe alarmy {false_alarms}/{len(NEGATIVE)}")
     sys.exit(0 if not missed and not false_alarms else 1)
 
 

@@ -1,0 +1,68 @@
+{
+ "id": "r2711-vc3",
+ "file": "/Users/mac/Media/flowbiz-wideo/projects/recording-library/qa-regression/r2711-vc3-v2.mp4",
+ "model": "opus",
+ "checked_at": "2026-12-09T08:55:17",
+ "ok": false,
+ "items": {
+  "A": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "B": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "C": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "D": {
+   "ok": false,
+   "quote": "Po trzecie firma zaczyna od tego zale… zależeć.",
+   "time": 28.3,
+   "note": "W zapisie ze słuchu słychać falstart „zale… zależeć”. Whisper ma tu dziurę 28,1–28,7 między „tego” a „zależeć”, a w tym miejscu nie ma cięcia, więc porzucone „zale…” zostało w ujęciu. Drugie podejrzane miejsce: „więcej” rozciągnięte do 1,8 s (20,5–22,3). Zapis przy cięciu 7 słyszy tam „Nie, niż używa tego więcej niż…”, co pasuje do ukrytego zająknięcia albo powtórzonego „niż”."
+  },
+  "E": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "F": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "G": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "uwaga w „uwagi” (G blokuje B2)"
+  },
+  "H": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  }
+ },
+ "notatka_mk": "Do wycięcia falstart „zale… zależeć” około 28,3 s. Odsłuchaj też rozciągnięte „więcej” (20,5–22,3), bo pewnie siedzi tam zająknięcie przed „niż”. Na drobno: skok głowy na cięciu w 0,24 s bez zoomu i napis „system stawiasz na fundamencie” w dolnym panelu w 12. sekundzie, który jest tam nie na miejscu.",
+ "uwagi": [
+  {
+   "G": {
+    "ok": false,
+    "quote": "Prototyp i system wyglądają tak samo.",
+    "time": 0.24,
+    "note": "Cięcie 1 w 0,24 s: ten sam plan i ta sama plansza tytułowa, a głowa przeskakuje w bok. Nie ma zoomu ani przebitki. Na cięciu 5 (12,13 s) w dolnym panelu widać napis „system stawiasz na fundamencie”, który pasuje do 38. sekundy, nie do tego miejsca."
+   }
+  }
+ ]
+}

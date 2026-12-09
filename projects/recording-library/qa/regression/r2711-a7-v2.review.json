@@ -1,0 +1,68 @@
+{
+ "id": "r2711-a7",
+ "file": "/Users/mac/Media/flowbiz-wideo/projects/recording-library/qa-regression/r2711-a7-v2.mp4",
+ "model": "opus",
+ "checked_at": "2026-12-09T08:54:59",
+ "ok": false,
+ "items": {
+  "A": {
+   "ok": false,
+   "quote": "Po drugie zapada decyzja, mówię ją asystent… | Jedno zdanie, co i dlaczego.",
+   "time": 27.01,
+   "note": "Cięcie 6 ucina końcówkę „asystentowi”: oba zapisy ze słuchu kończą się na „asystent”, choć według Whispera słowo trwa do 27,2 s. Trzeba przesunąć koniec za „-owi” i zostawić zapas na wybrzmienie."
+  },
+  "B": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Przy cięciach 2 i 3 „Siedzicie” słychać jako „W sieci” albo „Szylicie”. Wygląda to na niewyraźną wymowę, nie na ucięty początek. Warto odsłuchać, ale nie oznaczam błędu."
+  },
+  "C": {
+   "ok": false,
+   "quote": "U mnie transkrypcje spotkań wpadają do pamięci filmy automatycznie",
+   "time": 38.3,
+   "note": "Przejęzyczenie „pamięci filmy” zamiast „pamięci firmy”. Oba zapisy niezależnie mają „filmy”, a wszędzie indziej w rolce jest „firmy”. Fraza „pamięć firmy” to hasło całej rolki, więc taki błąd od razu słychać."
+  },
+  "D": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "„Mówi” na końcu jest rozciągnięte, ale to ostatnie słowo rolki, więc to nie jest błąd D. Powtórzone „że to jest” przy cięciu 1 to halucynacja Whispera, nie mowa w rolce."
+  },
+  "E": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "F": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Transkrypcja jest wyjaśniona w mowie („czyli spisanie tekstu rozmowy”)."
+  },
+  "G": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "uwaga w „uwagi” (G blokuje B2)"
+  },
+  "H": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Na planszach jest tylko przykładowa decyzja („koszt leada ×2”), a nie fakt o produkcie, który mógłby się zdezaktualizować."
+  }
+ },
+ "notatka_mk": "Na 27 s „mówię ją asystentowi” jest ucięte do „asystent”, trzeba przedłużyć koniec za „-owi”. Na 38 s mówię „do pamięci filmy” zamiast „firmy”: przejęzyczenie w kluczowym haśle, więc wytnij to albo podmień na inne ujęcie. Przy 3,4 s głowa skacze w tym samym kadrze, przydałby się zoom-cut.",
+ "uwagi": [
+  {
+   "G": {
+    "ok": false,
+    "quote": "Nikt nie pamięta. | U mnie pamięta.",
+    "time": 3.41,
+    "note": "Uwaga, nie blokuje: przy cięciu 1 kadr i plansza są te same, a głowa lekko przeskakuje. Nie ma zoom-cutu ani przebitki. Pozostałe cięcia przykrywa zmiana planszy albo podpisu."
+   }
+  }
+ ]
+}

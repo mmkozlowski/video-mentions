@@ -1,0 +1,68 @@
+{
+ "id": "r2711-v1",
+ "file": "/Users/mac/Media/flowbiz-wideo/projects/recording-library/qa-regression/r2711-v1-v2.mp4",
+ "model": "opus",
+ "checked_at": "2026-12-09T08:54:04",
+ "ok": false,
+ "items": {
+  "A": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Na cięciu 2 (4,36 s) końcówka „pisać” jest blisko krawędzi (Whisper kończy słowo na 4,4 s), ale w zapisie ze słuchu brzmi całe — zostawiam jako ok."
+  },
+  "B": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "C": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "D": {
+   "ok": false,
+   "quote": "…jak wszyscy. | yyy… | Krótko, w skrócie, kilka słów i enter.",
+   "time": 7.14,
+   "note": "Przy cięciu 3 słychać „yyy”: jest w środku fragmentu ze słuchu wokół cięcia („jak wszyscy, yyy, krótko”), a nie tylko na początku kawałka. W transkrypcji słów między „wszyscy” (do 7,0) a „Krótko” (od 7,4) jest przerwa, a cięcie wypada na 7,14, więc wypełniacz najpewniej został w zakresie przed „Krótko”."
+  },
+  "E": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "F": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Whisper Flow jest wyjaśniony w mowie („czyli dyktowania do dowolnego okna”) i na planszy w tej samej scenie."
+  },
+  "G": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "uwaga w „uwagi” (G blokuje B2)"
+  },
+  "H": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Na planszach nie ma cen, licencji ani płatnych funkcji. Wispr Flow występuje tylko z nazwy i jako zrzut strony."
+  }
+ },
+ "notatka_mk": "Na 7,1 s po „jak wszyscy” zostało „yyy” przed „Krótko” — wytnij, start od samego „Krótko”. Cięcie na 0,29 s to skok w tym samym kadrze: daj zoom-cut albo przesuń je za pierwsze zdanie.",
+ "uwagi": [
+  {
+   "G": {
+    "ok": false,
+    "quote": "Chat GPT i Cloud odpowiadają mi…",
+    "time": 0.29,
+    "note": "Cięcie 1 (0,29 s) to ten sam kadr i ta sama poza, bez zbliżenia. Głowa lekko przeskakuje, a dolna belka tytułowa się nie zmienia. Pozostałe cięcia mają przykrycie: zoom (2, 4, 8) albo planszę (3, 5, 6, 7)."
+   }
+  }
+ ]
+}

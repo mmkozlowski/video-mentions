@@ -98,3 +98,4 @@ jednego klienta/produktu leżą w `projects/<nazwa>/ai/`, nie tutaj.
 - [Lista 4 punktów i karta tematu w pionie](memory/lista-4-punkty-i-karta-tematu-w-pionie.md) — panel 500 px ucinał 4. punkt (`dense`); karta tematu chowała napisy (`captions_over_topic`)
 - [Pauza w zdaniu = zacięcie](memory/pauza-w-zdaniu-to-zaciecie.md) — > 0,4 s w środku zdania skracaj do ~0,25 s z sygnału; koniec zdania zostaje; słowa ze startem w ciszy do następnego kawałka
 - [Whisper skleja zająknięcia](memory/whisper-skleja-zajakniecia.md) — powtórki i falstarty znikają w jednym długim słowie; łap po długości i wycinku
+- [Wypełniacz rozstrzyga analiza głosu](memory/wypelniacz-rozstrzyga-analiza-glosu.md) — „yyy” z podpowiedzią Whispera sprawdzaj f0/ZCR i testem wycięcia; prawdziwe w zatwierdzonej rolce = wyjątek D, nie zmiana progu

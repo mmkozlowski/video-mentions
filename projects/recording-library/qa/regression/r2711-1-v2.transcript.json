@@ -1,686 +1,686 @@
 {
-"words": [
-{
-"word": "Kto",
-"start": 0.0,
-"end": 0.86
-},
-{
-"word": "do",
-"start": 0.86,
-"end": 1.02
-},
-{
-"word": "cholery",
-"start": 1.02,
-"end": 1.42
-},
-{
-"word": "zmienił",
-"start": 1.42,
-"end": 1.94
-},
-{
-"word": "cenę",
-"start": 1.94,
-"end": 2.38
-},
-{
-"word": "tego",
-"start": 2.38,
-"end": 2.68
-},
-{
-"word": "produktu?",
-"start": 2.68,
-"end": 3.22
-},
-{
-"word": "Nikt",
-"start": 3.78,
-"end": 4.22
-},
-{
-"word": "nic",
-"start": 4.22,
-"end": 4.5
-},
-{
-"word": "nie",
-"start": 4.5,
-"end": 4.66
-},
-{
-"word": "wie,",
-"start": 4.66,
-"end": 4.84
-},
-{
-"word": "jak",
-"start": 4.94,
-"end": 5.14
-},
-{
-"word": "zawsze.",
-"start": 5.14,
-"end": 5.42
-},
-{
-"word": "Excel",
-"start": 5.66,
-"end": 5.96
-},
-{
-"word": "ma",
-"start": 5.96,
-"end": 6.12
-},
-{
-"word": "historię",
-"start": 6.12,
-"end": 6.52
-},
-{
-"word": "wersji,",
-"start": 6.52,
-"end": 6.94
-},
-{
-"word": "tylko",
-"start": 7.16,
-"end": 7.38
-},
-{
-"word": "spróbuj",
-"start": 7.38,
-"end": 7.86
-},
-{
-"word": "w",
-"start": 7.86,
-"end": 7.98
-},
-{
-"word": "niej",
-"start": 7.98,
-"end": 8.14
-},
-{
-"word": "znaleźć,",
-"start": 8.14,
-"end": 8.76
-},
-{
-"word": "kto",
-"start": 8.76,
-"end": 9.16
-},
-{
-"word": "zmienił",
-"start": 9.16,
-"end": 9.84
-},
-{
-"word": "tą",
-"start": 9.84,
-"end": 10.3
-},
-{
-"word": "cenę.",
-"start": 10.3,
-"end": 10.76
-},
-{
-"word": "Czy",
-"start": 11.04,
-"end": 11.48
-},
-{
-"word": "to",
-"start": 11.48,
-"end": 11.56
-},
-{
-"word": "był",
-"start": 11.56,
-"end": 11.72
-},
-{
-"word": "handlowiec,",
-"start": 11.72,
-"end": 12.3
-},
-{
-"word": "czy",
-"start": 12.36,
-"end": 12.46
-},
-{
-"word": "to",
-"start": 12.46,
-"end": 12.56
-},
-{
-"word": "szef,",
-"start": 12.56,
-"end": 12.98
-},
-{
-"word": "czy",
-"start": 13.06,
-"end": 13.14
-},
-{
-"word": "to",
-"start": 13.14,
-"end": 13.28
-},
-{
-"word": "jeszcze",
-"start": 13.28,
-"end": 13.5
-},
-{
-"word": "pani",
-"start": 13.5,
-"end": 13.78
-},
-{
-"word": "z",
-"start": 13.78,
-"end": 13.92
-},
-{
-"word": "biura.",
-"start": 13.92,
-"end": 14.14
-},
-{
-"word": "Logi",
-"start": 14.84,
-"end": 15.22
-},
-{
-"word": "to",
-"start": 15.22,
-"end": 15.46
-},
-{
-"word": "dziennik",
-"start": 15.46,
-"end": 16.06
-},
-{
-"word": "pokładowy",
-"start": 16.06,
-"end": 16.94
-},
-{
-"word": "systemu.",
-"start": 16.94,
-"end": 17.4
-},
-{
-"word": "Na",
-"start": 17.5,
-"end": 17.58
-},
-{
-"word": "co",
-"start": 17.58,
-"end": 17.7
-},
-{
-"word": "dzień",
-"start": 17.7,
-"end": 17.86
-},
-{
-"word": "nikt",
-"start": 17.86,
-"end": 18.14
-},
-{
-"word": "tam",
-"start": 18.14,
-"end": 18.32
-},
-{
-"word": "nie",
-"start": 18.32,
-"end": 18.5
-},
-{
-"word": "zagląda.",
-"start": 18.5,
-"end": 19.0
-},
-{
-"word": "Zaglądasz",
-"start": 19.44,
-"end": 19.82
-},
-{
-"word": "tam,",
-"start": 19.82,
-"end": 19.96
-},
-{
-"word": "kiedy",
-"start": 20.04,
-"end": 20.16
-},
-{
-"word": "coś",
-"start": 20.16,
-"end": 20.42
-},
-{
-"word": "się",
-"start": 20.42,
-"end": 20.58
-},
-{
-"word": "sypie.",
-"start": 20.58,
-"end": 20.88
-},
-{
-"word": "Trzy",
-"start": 20.98,
-"end": 21.16
-},
-{
-"word": "rzeczy",
-"start": 21.16,
-"end": 21.48
-},
-{
-"word": "porządnie",
-"start": 21.48,
-"end": 22.24
-},
-{
-"word": "w",
-"start": 22.24,
-"end": 22.32
-},
-{
-"word": "logach.",
-"start": 22.32,
-"end": 22.62
-},
-{
-"word": "Kto",
-"start": 22.76,
-"end": 22.9
-},
-{
-"word": "co",
-"start": 22.9,
-"end": 23.04
-},
-{
-"word": "zrobił?",
-"start": 23.04,
-"end": 23.46
-},
-{
-"word": "Na",
-"start": 23.58,
-"end": 23.74
-},
-{
-"word": "pewno",
-"start": 23.74,
-"end": 23.88
-},
-{
-"word": "nie",
-"start": 23.88,
-"end": 24.04
-},
-{
-"word": "admin.",
-"start": 24.04,
-"end": 24.32
-},
-{
-"word": "Kiedy?",
-"start": 24.68,
-"end": 25.0
-},
-{
-"word": "Dziennik",
-"start": 25.1,
-"end": 25.4
-},
-{
-"word": "godzina.",
-"start": 25.4,
-"end": 25.76
-},
-{
-"word": "Co",
-"start": 25.96,
-"end": 26.22
-},
-{
-"word": "było",
-"start": 26.22,
-"end": 26.42
-},
-{
-"word": "przed",
-"start": 26.42,
-"end": 26.74
-},
-{
-"word": "i",
-"start": 26.74,
-"end": 26.92
-},
-{
-"word": "co",
-"start": 26.92,
-"end": 27.06
-},
-{
-"word": "było",
-"start": 27.06,
-"end": 27.26
-},
-{
-"word": "po?",
-"start": 27.26,
-"end": 27.48
-},
-{
-"word": "A",
-"start": 27.48,
-"end": 28.06
-},
-{
-"word": "do",
-"start": 28.06,
-"end": 28.16
-},
-{
-"word": "tego",
-"start": 28.16,
-"end": 28.34
-},
-{
-"word": "mieć",
-"start": 28.34,
-"end": 28.58
-},
-{
-"word": "funkcję,",
-"start": 28.58,
-"end": 29.14
-},
-{
-"word": "która",
-"start": 29.32,
-"end": 29.72
-},
-{
-"word": "cofnie",
-"start": 29.72,
-"end": 30.16
-},
-{
-"word": "jednym",
-"start": 30.16,
-"end": 30.46
-},
-{
-"word": "kliknięcie",
-"start": 30.46,
-"end": 31.82
-},
-{
-"word": "akcję.",
-"start": 31.82,
-"end": 32.18
-},
-{
-"word": "A",
-"start": 32.62,
-"end": 33.04
-},
-{
-"word": "teraz",
-"start": 33.04,
-"end": 33.36
-},
-{
-"word": "chcesz,",
-"start": 33.36,
-"end": 33.88
-},
-{
-"word": "żeby",
-"start": 33.9,
-"end": 34.18
-},
-{
-"word": "dane",
-"start": 34.18,
-"end": 34.7
-},
-{
-"word": "zmieniało",
-"start": 34.7,
-"end": 35.32
-},
-{
-"word": "jeszcze",
-"start": 35.32,
-"end": 35.54
-},
-{
-"word": "AI?",
-"start": 35.54,
-"end": 35.82
-},
-{
-"word": "Jak",
-"start": 36.46,
-"end": 37.02
-},
-{
-"word": "nie",
-"start": 37.02,
-"end": 37.2
-},
-{
-"word": "wiesz",
-"start": 37.2,
-"end": 37.44
-},
-{
-"word": "tego",
-"start": 37.44,
-"end": 37.7
-},
-{
-"word": "o",
-"start": 37.7,
-"end": 37.94
-},
-{
-"word": "ludziach,",
-"start": 37.94,
-"end": 38.44
-},
-{
-"word": "nie",
-"start": 38.6,
-"end": 38.84
-},
-{
-"word": "będziesz",
-"start": 38.84,
-"end": 39.14
-},
-{
-"word": "wiedział",
-"start": 39.14,
-"end": 39.4
-},
-{
-"word": "o",
-"start": 39.4,
-"end": 39.62
-},
-{
-"word": "AI.",
-"start": 39.62,
-"end": 39.88
-},
-{
-"word": "Będą",
-"start": 40.54,
-"end": 41.1
-},
-{
-"word": "takie",
-"start": 41.1,
-"end": 41.32
-},
-{
-"word": "zmiany,",
-"start": 41.32,
-"end": 41.7
-},
-{
-"word": "których",
-"start": 41.7,
-"end": 41.98
-},
-{
-"word": "nie",
-"start": 41.98,
-"end": 42.14
-},
-{
-"word": "przewidzisz.",
-"start": 42.14,
-"end": 42.6
-},
-{
-"word": "Logi",
-"start": 42.82,
-"end": 43.06
-},
-{
-"word": "to",
-"start": 43.06,
-"end": 43.16
-},
-{
-"word": "nie",
-"start": 43.16,
-"end": 43.3
-},
-{
-"word": "jest",
-"start": 43.3,
-"end": 43.52
-},
-{
-"word": "funkcja",
-"start": 43.52,
-"end": 43.98
-},
-{
-"word": "dla",
-"start": 43.98,
-"end": 44.12
-},
-{
-"word": "informatyka.",
-"start": 44.12,
-"end": 44.86
-},
-{
-"word": "To",
-"start": 45.0,
-"end": 45.26
-},
-{
-"word": "jest",
-"start": 45.26,
-"end": 45.36
-},
-{
-"word": "odpowiedź",
-"start": 45.36,
-"end": 45.76
-},
-{
-"word": "na",
-"start": 45.76,
-"end": 46.0
-},
-{
-"word": "pytanie,",
-"start": 46.0,
-"end": 46.36
-},
-{
-"word": "kto",
-"start": 46.52,
-"end": 46.82
-},
-{
-"word": "co",
-"start": 46.82,
-"end": 47.18
-},
-{
-"word": "zrobił.",
-"start": 47.18,
-"end": 47.68
-}
-],
-"hints": [],
-"screens": [
-"Excel: historia wersji",
-"Handlowiec?",
-"Szef?",
-"*Pani z biura?",
-"Logi",
-"Dziennik pokładowy *systemu",
-"3 rzeczy w logu",
-"Kto",
-"konkretna osoba",
-"*na pewno nie „admin”",
-"Kiedy",
-"dzień i godzina",
-"wt 02.12 · 09:14",
-"Przed i po",
-"co się zmieniło",
-"120 zł",
-"98 zł",
-"A teraz dane",
-"zmienia też *AI?",
-"Logi",
-"LOGI",
-"to odpowiedź na pytanie",
-"KTO CO ZROBIŁ"
-],
-"splices": [
-3.26,
-5.46,
-16.21,
-19.06,
-20.93,
-27.54,
-27.87,
-32.22
-],
-"fillers": "[0.0s] Kto do cholery zmienił cenę tego produktu? Nikt nic nie wie, jak zawsze. Excel ma historię wersji, tylko spróbuj w niej znaleźć, kto zmienił tą cenę. [10.9s] Czy to był handlowiec, czy to szef, czy to jeszcze pani z biura. Logi to dziennik pokładowy systemu. Na co dzień nikt tam nie zagląda. [19.2s] Zaglądasz tam, kiedy coś się sypie. Trzy rzeczy porządnie w logach. Kto co zrobił? Na pewno nie admin. [24.5s] Kiedy, dzień i godzina. Co było przed i co było po. A do tego mieć funkcję, która cofnie jednym kliknięcie akcję. [32.4s] A teraz chcesz, żeby dane zmieniało jeszcze AI? Jak nie wiesz tego o ludziach, nie będziesz wiedział o AI. [40.2s] Będą takie zmiany, których nie przewidzisz. Logi to nie jest funkcja dla informatyka. To jest odpowiedź na pytanie, [46.4s] Kto co zrobił."
+ "words": [
+  {
+   "word": "Kto",
+   "start": 0.0,
+   "end": 0.86
+  },
+  {
+   "word": "do",
+   "start": 0.86,
+   "end": 1.02
+  },
+  {
+   "word": "cholery",
+   "start": 1.02,
+   "end": 1.42
+  },
+  {
+   "word": "zmienił",
+   "start": 1.42,
+   "end": 1.94
+  },
+  {
+   "word": "cenę",
+   "start": 1.94,
+   "end": 2.38
+  },
+  {
+   "word": "tego",
+   "start": 2.38,
+   "end": 2.68
+  },
+  {
+   "word": "produktu?",
+   "start": 2.68,
+   "end": 3.22
+  },
+  {
+   "word": "Nikt",
+   "start": 3.78,
+   "end": 4.22
+  },
+  {
+   "word": "nic",
+   "start": 4.22,
+   "end": 4.5
+  },
+  {
+   "word": "nie",
+   "start": 4.5,
+   "end": 4.66
+  },
+  {
+   "word": "wie,",
+   "start": 4.66,
+   "end": 4.84
+  },
+  {
+   "word": "jak",
+   "start": 4.94,
+   "end": 5.14
+  },
+  {
+   "word": "zawsze.",
+   "start": 5.14,
+   "end": 5.42
+  },
+  {
+   "word": "Excel",
+   "start": 5.66,
+   "end": 5.96
+  },
+  {
+   "word": "ma",
+   "start": 5.96,
+   "end": 6.12
+  },
+  {
+   "word": "historię",
+   "start": 6.12,
+   "end": 6.52
+  },
+  {
+   "word": "wersji,",
+   "start": 6.52,
+   "end": 6.94
+  },
+  {
+   "word": "tylko",
+   "start": 7.16,
+   "end": 7.38
+  },
+  {
+   "word": "spróbuj",
+   "start": 7.38,
+   "end": 7.86
+  },
+  {
+   "word": "w",
+   "start": 7.86,
+   "end": 7.98
+  },
+  {
+   "word": "niej",
+   "start": 7.98,
+   "end": 8.14
+  },
+  {
+   "word": "znaleźć,",
+   "start": 8.14,
+   "end": 8.76
+  },
+  {
+   "word": "kto",
+   "start": 8.76,
+   "end": 9.16
+  },
+  {
+   "word": "zmienił",
+   "start": 9.16,
+   "end": 9.84
+  },
+  {
+   "word": "tą",
+   "start": 9.84,
+   "end": 10.3
+  },
+  {
+   "word": "cenę.",
+   "start": 10.3,
+   "end": 10.76
+  },
+  {
+   "word": "Czy",
+   "start": 11.04,
+   "end": 11.48
+  },
+  {
+   "word": "to",
+   "start": 11.48,
+   "end": 11.56
+  },
+  {
+   "word": "był",
+   "start": 11.56,
+   "end": 11.72
+  },
+  {
+   "word": "handlowiec,",
+   "start": 11.72,
+   "end": 12.3
+  },
+  {
+   "word": "czy",
+   "start": 12.36,
+   "end": 12.46
+  },
+  {
+   "word": "to",
+   "start": 12.46,
+   "end": 12.56
+  },
+  {
+   "word": "szef,",
+   "start": 12.56,
+   "end": 12.98
+  },
+  {
+   "word": "czy",
+   "start": 13.06,
+   "end": 13.14
+  },
+  {
+   "word": "to",
+   "start": 13.14,
+   "end": 13.28
+  },
+  {
+   "word": "jeszcze",
+   "start": 13.28,
+   "end": 13.5
+  },
+  {
+   "word": "pani",
+   "start": 13.5,
+   "end": 13.78
+  },
+  {
+   "word": "z",
+   "start": 13.78,
+   "end": 13.92
+  },
+  {
+   "word": "biura.",
+   "start": 13.92,
+   "end": 14.14
+  },
+  {
+   "word": "Logi",
+   "start": 14.84,
+   "end": 15.22
+  },
+  {
+   "word": "to",
+   "start": 15.22,
+   "end": 15.46
+  },
+  {
+   "word": "dziennik",
+   "start": 15.46,
+   "end": 16.06
+  },
+  {
+   "word": "pokładowy",
+   "start": 16.06,
+   "end": 16.94
+  },
+  {
+   "word": "systemu.",
+   "start": 16.94,
+   "end": 17.4
+  },
+  {
+   "word": "Na",
+   "start": 17.5,
+   "end": 17.58
+  },
+  {
+   "word": "co",
+   "start": 17.58,
+   "end": 17.7
+  },
+  {
+   "word": "dzień",
+   "start": 17.7,
+   "end": 17.86
+  },
+  {
+   "word": "nikt",
+   "start": 17.86,
+   "end": 18.14
+  },
+  {
+   "word": "tam",
+   "start": 18.14,
+   "end": 18.32
+  },
+  {
+   "word": "nie",
+   "start": 18.32,
+   "end": 18.5
+  },
+  {
+   "word": "zagląda.",
+   "start": 18.5,
+   "end": 19.0
+  },
+  {
+   "word": "Zaglądasz",
+   "start": 19.44,
+   "end": 19.82
+  },
+  {
+   "word": "tam,",
+   "start": 19.82,
+   "end": 19.96
+  },
+  {
+   "word": "kiedy",
+   "start": 20.04,
+   "end": 20.16
+  },
+  {
+   "word": "coś",
+   "start": 20.16,
+   "end": 20.42
+  },
+  {
+   "word": "się",
+   "start": 20.42,
+   "end": 20.58
+  },
+  {
+   "word": "sypie.",
+   "start": 20.58,
+   "end": 20.88
+  },
+  {
+   "word": "Trzy",
+   "start": 20.98,
+   "end": 21.16
+  },
+  {
+   "word": "rzeczy",
+   "start": 21.16,
+   "end": 21.48
+  },
+  {
+   "word": "porządnie",
+   "start": 21.48,
+   "end": 22.24
+  },
+  {
+   "word": "w",
+   "start": 22.24,
+   "end": 22.32
+  },
+  {
+   "word": "logach.",
+   "start": 22.32,
+   "end": 22.62
+  },
+  {
+   "word": "Kto",
+   "start": 22.76,
+   "end": 22.9
+  },
+  {
+   "word": "co",
+   "start": 22.9,
+   "end": 23.04
+  },
+  {
+   "word": "zrobił?",
+   "start": 23.04,
+   "end": 23.46
+  },
+  {
+   "word": "Na",
+   "start": 23.58,
+   "end": 23.74
+  },
+  {
+   "word": "pewno",
+   "start": 23.74,
+   "end": 23.88
+  },
+  {
+   "word": "nie",
+   "start": 23.88,
+   "end": 24.04
+  },
+  {
+   "word": "admin.",
+   "start": 24.04,
+   "end": 24.32
+  },
+  {
+   "word": "Kiedy?",
+   "start": 24.68,
+   "end": 25.0
+  },
+  {
+   "word": "Dziennik",
+   "start": 25.1,
+   "end": 25.4
+  },
+  {
+   "word": "godzina.",
+   "start": 25.4,
+   "end": 25.76
+  },
+  {
+   "word": "Co",
+   "start": 25.96,
+   "end": 26.22
+  },
+  {
+   "word": "było",
+   "start": 26.22,
+   "end": 26.42
+  },
+  {
+   "word": "przed",
+   "start": 26.42,
+   "end": 26.74
+  },
+  {
+   "word": "i",
+   "start": 26.74,
+   "end": 26.92
+  },
+  {
+   "word": "co",
+   "start": 26.92,
+   "end": 27.06
+  },
+  {
+   "word": "było",
+   "start": 27.06,
+   "end": 27.26
+  },
+  {
+   "word": "po?",
+   "start": 27.26,
+   "end": 27.48
+  },
+  {
+   "word": "A",
+   "start": 27.48,
+   "end": 28.06
+  },
+  {
+   "word": "do",
+   "start": 28.06,
+   "end": 28.16
+  },
+  {
+   "word": "tego",
+   "start": 28.16,
+   "end": 28.34
+  },
+  {
+   "word": "mieć",
+   "start": 28.34,
+   "end": 28.58
+  },
+  {
+   "word": "funkcję,",
+   "start": 28.58,
+   "end": 29.14
+  },
+  {
+   "word": "która",
+   "start": 29.32,
+   "end": 29.72
+  },
+  {
+   "word": "cofnie",
+   "start": 29.72,
+   "end": 30.16
+  },
+  {
+   "word": "jednym",
+   "start": 30.16,
+   "end": 30.46
+  },
+  {
+   "word": "kliknięcie",
+   "start": 30.46,
+   "end": 31.82
+  },
+  {
+   "word": "akcję.",
+   "start": 31.82,
+   "end": 32.18
+  },
+  {
+   "word": "A",
+   "start": 32.62,
+   "end": 33.04
+  },
+  {
+   "word": "teraz",
+   "start": 33.04,
+   "end": 33.36
+  },
+  {
+   "word": "chcesz,",
+   "start": 33.36,
+   "end": 33.88
+  },
+  {
+   "word": "żeby",
+   "start": 33.9,
+   "end": 34.18
+  },
+  {
+   "word": "dane",
+   "start": 34.18,
+   "end": 34.7
+  },
+  {
+   "word": "zmieniało",
+   "start": 34.7,
+   "end": 35.32
+  },
+  {
+   "word": "jeszcze",
+   "start": 35.32,
+   "end": 35.54
+  },
+  {
+   "word": "AI?",
+   "start": 35.54,
+   "end": 35.82
+  },
+  {
+   "word": "Jak",
+   "start": 36.46,
+   "end": 37.02
+  },
+  {
+   "word": "nie",
+   "start": 37.02,
+   "end": 37.2
+  },
+  {
+   "word": "wiesz",
+   "start": 37.2,
+   "end": 37.44
+  },
+  {
+   "word": "tego",
+   "start": 37.44,
+   "end": 37.7
+  },
+  {
+   "word": "o",
+   "start": 37.7,
+   "end": 37.94
+  },
+  {
+   "word": "ludziach,",
+   "start": 37.94,
+   "end": 38.44
+  },
+  {
+   "word": "nie",
+   "start": 38.6,
+   "end": 38.84
+  },
+  {
+   "word": "będziesz",
+   "start": 38.84,
+   "end": 39.14
+  },
+  {
+   "word": "wiedział",
+   "start": 39.14,
+   "end": 39.4
+  },
+  {
+   "word": "o",
+   "start": 39.4,
+   "end": 39.62
+  },
+  {
+   "word": "AI.",
+   "start": 39.62,
+   "end": 39.88
+  },
+  {
+   "word": "Będą",
+   "start": 40.54,
+   "end": 41.1
+  },
+  {
+   "word": "takie",
+   "start": 41.1,
+   "end": 41.32
+  },
+  {
+   "word": "zmiany,",
+   "start": 41.32,
+   "end": 41.7
+  },
+  {
+   "word": "których",
+   "start": 41.7,
+   "end": 41.98
+  },
+  {
+   "word": "nie",
+   "start": 41.98,
+   "end": 42.14
+  },
+  {
+   "word": "przewidzisz.",
+   "start": 42.14,
+   "end": 42.6
+  },
+  {
+   "word": "Logi",
+   "start": 42.82,
+   "end": 43.06
+  },
+  {
+   "word": "to",
+   "start": 43.06,
+   "end": 43.16
+  },
+  {
+   "word": "nie",
+   "start": 43.16,
+   "end": 43.3
+  },
+  {
+   "word": "jest",
+   "start": 43.3,
+   "end": 43.52
+  },
+  {
+   "word": "funkcja",
+   "start": 43.52,
+   "end": 43.98
+  },
+  {
+   "word": "dla",
+   "start": 43.98,
+   "end": 44.12
+  },
+  {
+   "word": "informatyka.",
+   "start": 44.12,
+   "end": 44.86
+  },
+  {
+   "word": "To",
+   "start": 45.0,
+   "end": 45.26
+  },
+  {
+   "word": "jest",
+   "start": 45.26,
+   "end": 45.36
+  },
+  {
+   "word": "odpowiedź",
+   "start": 45.36,
+   "end": 45.76
+  },
+  {
+   "word": "na",
+   "start": 45.76,
+   "end": 46.0
+  },
+  {
+   "word": "pytanie,",
+   "start": 46.0,
+   "end": 46.36
+  },
+  {
+   "word": "kto",
+   "start": 46.52,
+   "end": 46.82
+  },
+  {
+   "word": "co",
+   "start": 46.82,
+   "end": 47.18
+  },
+  {
+   "word": "zrobił.",
+   "start": 47.18,
+   "end": 47.68
+  }
+ ],
+ "hints": [],
+ "screens": [
+  "Excel: historia wersji",
+  "Handlowiec?",
+  "Szef?",
+  "*Pani z biura?",
+  "Logi",
+  "Dziennik pokładowy *systemu",
+  "3 rzeczy w logu",
+  "Kto",
+  "konkretna osoba",
+  "*na pewno nie „admin”",
+  "Kiedy",
+  "dzień i godzina",
+  "wt 02.12 · 09:14",
+  "Przed i po",
+  "co się zmieniło",
+  "120 zł",
+  "98 zł",
+  "A teraz dane",
+  "zmienia też *AI?",
+  "Logi",
+  "LOGI",
+  "to odpowiedź na pytanie",
+  "KTO CO ZROBIŁ"
+ ],
+ "splices": [
+  3.26,
+  5.46,
+  16.21,
+  19.06,
+  20.93,
+  27.54,
+  27.87,
+  32.22
+ ],
+ "fillers": "[0.0s] Kto do cholery zmienił cenę tego produktu? Nikt nic nie wie, jak zawsze. Excel ma historię wersji, tylko spróbuj w niej znaleźć, kto zmienił tą cenę. [10.8s] Czy to był handlowiec, czy to szef, czy to jeszcze pani z biura. Logi to dziennik pokładowy systemu. Na co dzień nikt tam nie zagląda. [19.2s] Zagłonasz tam, kiedy coś się sypie. I trzy rzeczy porządnie w logach. Kto co zrobił? Na pewno nie admin. [24.4s] Kiedy, dzień i godzina. Co było przed i co było po. A do tego mieć funkcję, która cofnie jednym kliknięcie akcję. [32.2s] A teraz chcesz, żeby dane zmieniało jeszcze AI? Jak nie wiesz tego o ludziach, nie będziesz wiedział o AI. [40.1s] Będą takie zmiany, których nie przewidzisz. Logi to nie jest funkcja dla informatyka. To jest odpowiedź na pytanie... [46.5s] Kto co zrobił."
 }
