@@ -1790,6 +1790,7 @@ def main():
     ap.add_argument("--check", action="store_true")
     ap.add_argument("--snapshot", nargs="*", type=float)
     ap.add_argument("--finalize-only", action="store_true", help="tylko wykończ istniejące render.mp4")
+    ap.add_argument("--export-studio", action="store_true", help="po renderze scal filmy tego worktree ze spisem Studia")
     a = ap.parse_args()
     clips = load_clips()
     variant_file = PACK / "storyboards" / f"{a.clip}.json"
@@ -1844,14 +1845,21 @@ def main():
                 print("  →", finalize(raw, out, music=music_plan(board, comp.clip_len), sfx=save_sfx(folder, comp)), flush=True)
 
 
-def auto_export():
-    """21.11: każdy render od razu w Studiu (wspólny folder). STUDIO_AUTO_EXPORT=0 wyłącza (np. w pętlach testowych)."""
+def auto_export(requested=False):
+    """Eksport do Studia po renderze — od 10.12 TYLKO na jawne życzenie (--export-studio albo STUDIO_AUTO_EXPORT=1).
+    Wcześniej szedł sam i z worktree szkiców zbił spis z 81 kart do 36. Teraz eksport scala, ale render szkicu
+    i tak nie powinien trafiać do Studia bez decyzji."""
     import os as _os
-    if _os.environ.get("STUDIO_AUTO_EXPORT", "1") == "0":
+    if not (requested or _os.environ.get("STUDIO_AUTO_EXPORT", "0") == "1"):
+        print("  Studio: bez eksportu (domyślnie). Do Studia: python3 tools/studio_publish.py final/samples/<plik>.mp4 "
+              "(wskazane filmy, z bramkami) albo python3 tools/export_studio.py (scalenie renderów tego worktree); "
+              "jednorazowo: package.py --export-studio, a w każdym narzędziu (też assemble_*) STUDIO_AUTO_EXPORT=1.")
         return
     try:
         import export_studio
-        export_studio.main()
+        code = export_studio.main([])
+        if code:
+            print(f"  ⚠ eksport do Studia odmówił zapisu (kod {code}) — spis bez zmian")
     except Exception as error:   # eksport nie może zatrzymać montażu
         print(f"  ⚠ eksport do Studia: {error}")
 
@@ -1859,4 +1867,4 @@ def auto_export():
 if __name__ == "__main__":
     main()
     if any(a in sys.argv for a in ("--render", "--finalize-only")):
-        auto_export()
+        auto_export("--export-studio" in sys.argv)

@@ -30,9 +30,9 @@ jednego klienta/produktu leżą w `projects/<nazwa>/ai/`, nie tutaj.
 - [Veo i Nano Banana przez Gemini API](memory/veo-gemini-api.md) — kadr → ożywienie; klucz `GEMINI_API=`, JPEG zamiast PNG, „jeden kadr” bywa tryptykiem, image-to-video 4–5 min
 - [Pion: strefy zakazane Reels](memory/pion-strefy-zakazane-reels.md) — góra ~230, prawa ~130, dół ~260 px; wszystko u góry wchodzi po hooku
 - [Miniatury bez obcych skilli](memory/miniatury-bez-obcych-skilli.md) — żadnych skilli „noname”; dane z sieci + własne wytyczne (§13) + wzory Mateusza; od kanałów tylko konstrukcja
-- [Studio czyta spis po eksporcie](memory/studio-czyta-spis-po-eksporcie.md) — po renderze `export_studio.py`, inaczej panel nie widzi zmian; uwagi agencji w `flowbiz-ads-studio/data/videos/`
-- [Eksport Studia z sumy wejść](memory/eksport-studia-z-sumy-wejsc.md) — spis v2 nadpisywany z LOKALNEGO worktree; niepełny worktree (też auto-eksport po renderze) kasuje karty; pełny eksport = suma wejść + próba na kopii
-- [Eksport Studia z worktree kasuje karty](memory/eksport-studia-z-worktree-kasuje-karty.md) — `export_studio` nadpisuje spis plikami jednego worktree; nowe filmy dopisuj skryptem scalającym
+- [Studio czyta spis po eksporcie](memory/studio-czyta-spis-po-eksporcie.md) — od 10.12 render NIE eksportuje sam (`STUDIO_AUTO_EXPORT=0`); do Studia jawnie: `studio_publish.py` / `export_studio.py` / `--export-studio`
+- [Eksport Studia z sumy wejść](memory/eksport-studia-z-sumy-wejsc.md) — od 10.12 eksport scala; przebudowa od zera (`--prune`) nadal = suma wejść + próba na kopii
+- [Eksport Studia z worktree kasuje karty](memory/eksport-studia-z-worktree-kasuje-karty.md) — do 10.12 nadpisywał; teraz scala, bezpiecznik >10% (kod 3), `.bak`, odrzucony wariant bazowy nie usuwa karty
 - [Korekta znaczeniowa transkryptu](memory/korekta-znaczeniowa-transkryptu.md) — przed cięciem transkrypt + karta odcinka: „wyboru”→„wyrobu”, „architektura informacji”→„systemu”; autokorekty tnij sam, zamiany słów listą do MK przed renderem
 - [Baza błędów cięcia](memory/baza-bledow-ciecia.md) — `qa/cut-errors.jsonl`: czytaj przed cięciem, każdy nowy błąd w commicie z poprawką; `qa_review` A–G bramką w `studio_publish`; FAIL weryfikuj na nagraniu, nie luzuj progu
 - [Whisper na krótkim wycinku zmyśla](memory/whisper-krotki-wycinek-zmysla-slowa.md) — wycinek < 2 s / okno od środka słowa dopisuje słowa; granica z obwiedni, porównuj dwa dłuższe okna

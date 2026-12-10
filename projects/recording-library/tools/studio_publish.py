@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
 """Nowa wersja wskazanych filmów w Studiu BEZ przebudowy spisu (scalenie, nie nadpisanie).
 
-`export_studio.main()` buduje spis od zera z final/samples jednego worktree — z worktree, który ma tylko część
-renderów, kasuje karty innych sesji (.ai/memory/eksport-studia-z-sumy-wejsc.md). Ten skrypt robi tylko to,
-co trzeba przy poprawce kilku filmów:
+`export_studio.main()` od 10.12 scala renderów worktree z obecnym spisem (wcześniej budował go od zera i z niepełnego
+worktree kasował karty innych sesji). Ten skrypt robi tylko to, co trzeba przy poprawce kilku filmów — z bramkami:
 
   1. bramki rolki (WYTYCZNE „Bramki rolki”): B1 edge_check z data/edge-check.json, B2 kontrola sensu qa/<id>.json
      (A–H, qa_review.py) i B3 niezależny przegląd qa/<id>.review.json (qa_independent.py) — obie nowsze niż plik;
@@ -14,7 +13,7 @@ co trzeba przy poprawce kilku filmów:
   5. w studio-manifest-v2.json podmieniony TYLKO format tego wariantu (czas, wersje, ścieżki) i dopisana historia;
      `updated` w studio-index.json, żeby Studio przeładowało miniatury.
 
-  STUDIO_AUTO_EXPORT=0 python3 tools/package.py <klip> --render
+  python3 tools/package.py <klip> --render        # od 10.12 bez eksportu do Studia (domyślnie)
   python3 tools/studio_publish.py final/samples/o14-b3__reels-F.mp4 [kolejne…]
 """
 import datetime

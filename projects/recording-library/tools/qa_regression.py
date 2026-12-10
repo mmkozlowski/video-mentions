@@ -26,6 +26,7 @@ from sources import PROJECT
 
 QA = PROJECT / "qa"
 REG = QA / "regression"
+SKIPPED = []   # (klip, wersja, bramka) pominięte z braku transkrypcji — pokazane w podsumowaniu
 
 # (klip, wersja, błędy z notatek MK) — każdy błąd = zbiór kategorii, z których DOWOLNA się liczy (notatka MK bywa
 # dwuznaczna: „wyrobu wyrwane z kontekstu” to C, ale słowo-poprawka po przejęzyczeniu to też D); wszystkie błędy
@@ -68,10 +69,19 @@ def edge_categories(clip, version):
     return cats, fails
 
 
+def missing_transcript(clip, version, gate):
+    """Przypadek bez zamrożonej transkrypcji (np. ep-bom-v1: w repo tylko segments.json, od 7562d70) — B2/B3 nie mają
+    na czym pracować. Transkrypcji NIE odtwarzamy z pamięci: pomijamy tę bramkę z ostrzeżeniem, przypadek liczy się
+    z tego, co jest (ep-bom-v1 oczekuje tylko A/B, czyli B1 z segments.json)."""
+    print(f"   ⚠ {clip} {version}: brak {clip}-{version}.transcript.json — {gate} pominięta")
+    SKIPPED.append((clip, version, gate))
+
+
 def sense_categories(clip, version):
     import qa_review
     transcript = REG / f"{clip}-{version}.transcript.json"
     if not transcript.exists():
+        missing_transcript(clip, version, "B2")
         return None, []
     snap = json.load(open(transcript))
     review = qa_review.review(clip, snap["words"], qa_review.load_examples(exclude=clip), snap["hints"],
@@ -92,6 +102,13 @@ def times_of(items):
 def independent_categories(clip, version, fresh=False):
     import qa_independent
     saved = REG / f"{clip}-{version}.review.json"
+    transcript = REG / f"{clip}-{version}.transcript.json"
+    if (fresh or not saved.exists()) and not transcript.exists():
+        if not saved.exists():
+            missing_transcript(clip, version, "B3")
+            return set(), []
+        print(f"   ⚠ {clip} {version}: --fresh-b3 bez transkrypcji — B3 z zapisanego {saved.name}")
+        fresh = False
     if fresh or not saved.exists():
         snap = json.load(open(REG / f"{clip}-{version}.transcript.json"))
         media = Path("/Users/mac/Media/flowbiz-wideo/projects/recording-library/qa-regression") / f"{clip}-{version}.mp4"
@@ -154,6 +171,8 @@ def main():
             print("     ", f)
     label = "B1" if only_edges else ("B1+B2+B3" if with_b3 else "B1+B2")
     print(f"\nwynik {label}: złapane {caught}/{len(POSITIVE)} (w tym {by_place} miejscem, inną kategorią), fałszywe alarmy {false_alarms}/{len(NEGATIVE)}")
+    if SKIPPED:
+        print(f"pominięte bramki (brak transkrypcji, wynik bez nich): {', '.join(f'{c} {v} {g}' for c, v, g in SKIPPED)}")
     sys.exit(0 if not missed and not false_alarms else 1)
 
 
