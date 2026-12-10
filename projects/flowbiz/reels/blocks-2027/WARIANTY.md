@@ -3,6 +3,7 @@
 **Data:** 2026-11-06 · **Status:** szkice do wyboru (rolki tekstowe), animacja i nagranie później
 **Pełny scenariusz z gadaną głową (wariant A):** [`SCENARIUSZ.md`](SCENARIUSZ.md)
 **Nowa scenka do filmu:** [`../../screens/block-tower/SPEC.md`](../../screens/block-tower/SPEC.md)
+**Wersja „wow" z Higgsfield (pomysł, czeka na kredyty):** [`POMYSL-WOW-HIGGSFIELD.md`](POMYSL-WOW-HIGGSFIELD.md)
 
 Na razie każdy wariant istnieje jako **rolka tekstowa 9:16** (~22 s): grafika z GPT na pełny kadr,
 jedno zdanie naraz, plansza końcowa z dużym logo i jednym pytaniem. Służy do wyboru kierunku.

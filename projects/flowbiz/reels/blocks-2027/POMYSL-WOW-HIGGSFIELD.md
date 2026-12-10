@@ -1,0 +1,76 @@
+# „System z klocków" — wersja wow (pomysł, Higgsfield)
+
+**Data:** 2026-12-10 · **Status:** pomysł do decyzji. Nic nie wygenerowane, 0 kredytów wydanych.
+**Skąd:** Mateusz po obejrzeniu wieży z HTML (`screens/block-tower`): „bardzo proste animacje,
+chcę coś dużo mocniejszego, bardziej konkretnego". Wieża z HTML zostaje jako tania wersja
+i wizualizacja na stronę. Ta karta opisuje rolkę reklamową, która ma zatrzymać kciuk.
+
+## Pomysł w jednym zdaniu
+
+Kamera jest **w środku** świata klocków. Drogie narzędzia spadają na krzywy stos i **wybuchają
+w zwolnionym tempie prosto w obiektyw**. Z ciemności wynurza się rozżarzony pomarańczowy
+fundament, a moduły zatrzaskują się na nim z metalicznym klikiem, podczas gdy kamera okrąża
+rosnącą wieżę. Na koniec światło z wieży rozlewa się na miniaturową halę produkcyjną, bo to
+jest firma widza. Między ujęciami 2× Mateusz na kamerze: prawdziwy, bez AI.
+
+Różnica względem HTML: fizyka, odłamki, głębia ostrości, ruch kamery i światło. Tego płaską
+animacją nie zrobimy (Three.js dałby 3D, ale nie fotorealizm i nie w rozsądnym czasie).
+
+## Ujęcia (9:16, ~24 s)
+
+| # | Sek. | Co widać | Źródło | Klatki startu/końca |
+|---|---|---|---|---|
+| 1 | 0–3 | **Hook.** Makro: ciężki, błyszczący klocek-narzędzie spada w slow-mo na krzywy stos, kamera nurkuje za nim. Stos przechyla się. | Higgsfield, 5 s → cięcie do 3 s | start: `b1-premium-stack` |
+| 2 | 3–6 | Stos pęka. Wybuch w zwolnionym tempie, odłamki lecą w kamerę, czerwony błysk. | Higgsfield, 5 s | start: `b1`, koniec: `b2-explosion` |
+| 3 | 6–8,5 | **Mateusz:** „Kiedyś każdy nowy klocek był problemem. Nie gadał z poprzednim." | nagranie | — |
+| 4 | 8,5–12 | Ciemność. Z podłogi wynurza się rozżarzony pomarańczowy fundament, fala światła biegnie po posadzce. | Higgsfield, 5 s | koniec: `a2-foundation` (przegenerowany z prostokątnymi zaczepami) |
+| 5 | 12–17 | Moduły spadają z góry i **zatrzaskują się** jeden po drugim; kamera okrąża wieżę o ~120°. | Higgsfield, 5 s | start: `a2`, koniec: `a3-tower-on-foundation` |
+| 6 | 17–20 | Impuls światła z fundamentu na szczyt, kamera odjeżdża w górę: wieża stoi w środku miniaturowej hali produkcyjnej, która się rozświetla. | Higgsfield, 5 s | start: `a3`, koniec: nowa grafika GPT „hala" |
+| 7 | 20–24 | **Mateusz:** „2027: składasz z klocków, ale na jednym fundamencie." + stoper 40 → 5–10 min (HTML, `final/`) + plansza końcowa | nagranie + HTML | — |
+
+Polski tekst na ekranie i stoper kładziemy w HTML (HyperFrames), nie w generatorze. Klatki
+startu i końca robimy w GPT Image (Codex, bez kredytów Higgsfield). Dzięki temu Higgsfield
+dostaje gotowy kadr i tylko go ożywia, a my nie płacimy za losowanie kompozycji.
+Dźwięk: kliki zatrzasków i huk wybuchu z biblioteki efektów, nie z generatora.
+
+## Model i koszt (wycena z Higgsfield 10.12.2026, bez generowania)
+
+| Wariant | Koszt za ujęcie 5 s |
+|---|---|
+| Seedance 2.5, szkic 480p (do iteracji) | **15 kr.** |
+| Seedance 2.5, 1080p, klatka startu + końca | **80 kr.** |
+| Cinema Studio 3.0, 1080p (alternatywa „kinowa") | **65 kr.** |
+
+**Budżet na 5 ujęć AI:** ~3 szkice na ujęcie (5 × 3 × 15 = 225) + finał 1080p (5 × 80 = 400)
++ zapas na 2 poprawki (160) ≈ **~800 kredytów**. To szacunek: zależy od tego, ile szkiców
+trzeba, zanim fizyka „siądzie". Szkic Seedance da się potem dokończyć w 1080p bez losowania od nowa.
+
+**Stan konta Higgsfield dziś: 0 kredytów, plan free.** Żeby ruszyć, trzeba dokupić kredyty.
+To Twoja decyzja, ja niczego nie kupuję ani nie generuję.
+
+## Czego to wymaga od Ciebie
+
+1. Zgoda na kredyty (~800) i doładowanie konta.
+2. Dwa krótkie nagrania na kamerze (ujęcia 3 i 7, tekst w tabeli). Resztę składam sam.
+3. Wybór: Seedance (tańsza iteracja przez szkice) czy Cinema Studio (mocniejszy „film look",
+   bez trybu szkicu). Rekomenduję Seedance: szkice po 15 kr. pozwalają trafić ruch, zanim zapłacimy za 1080p.
+
+## Oznaczenie AI — wraca
+
+Ujęcia 1, 2, 4, 5 i 6 to treść generowana AI (art. 50 ust. 4 AI Act). Rolka dostaje znak
+„Wideo zawiera sceny wygenerowane z pomocą AI" w kadrze przez pierwsze ~4 s (y ≥ 250) oraz
+ręczny przełącznik AI przy publikacji. Nagrania Mateusza, tekst i stoper z HTML to nie AI.
+
+## Twarde zasady — jak w pozostałych wariantach
+
+- Jedyna liczba: 40 min → 5–10 min (przygotowanie jednej oferty, szwalnia).
+- Zero nazw i logotypów narzędzi w obrazie (klocki-narzędzia to „drogie materiały", jak w `b1`).
+- Zero prawdziwych klientów; hala w ujęciu 6 jest ogólna, bez szyldów.
+- Prompty: bez tekstu, liter i cyfr w kadrze; klocki z prostokątnymi zaczepami (nie LEGO).
+
+## Kolejność, gdy dasz zielone światło
+
+1. Przegenerować `a2` (prostokątne zaczepy) i dorobić grafikę „hala" w GPT (0 kr., ~10 min).
+2. Szkice 480p wszystkich 5 ujęć, pokazuję zestaw (link w tailnecie).
+3. Poprawki promptów tylko tam, gdzie ruch nie siadł.
+4. Finał 1080p, montaż z nagraniem Mateusza, napisy i oznaczenie AI w HTML.
