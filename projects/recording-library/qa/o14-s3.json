@@ -1,0 +1,594 @@
+{
+ "id": "o14-s3",
+ "file": "final/samples/o14-s3__reels-F.mp4",
+ "checked_at": "2026-12-10T13:05:08",
+ "ok": true,
+ "items": {
+  "A": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "edge_check"
+  },
+  "B": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "edge_check"
+  },
+  "C": {
+   "ok": true,
+   "time": null,
+   "quote": "",
+   "note": "Nie ma zdania wyrwanego z kontekstu ani samotnej poprawki. Sklejki dają zdania domknięte."
+  },
+  "D": {
+   "ok": true,
+   "time": null,
+   "quote": "",
+   "note": "Drugi transkrypt nie pokazuje yyy/eee ani powtórzonej frazy. „mógł” trwa 0,98 s, czyli poniżej progu 1,2 s. Tropy z połówkami „MOOC.” i „nać.” to szum Whispera."
+  },
+  "E": {
+   "ok": true,
+   "time": null,
+   "quote": "",
+   "note": "Hook „Na koniec coś, co klienci pytają mnie na każdym spotkaniu.” jest domknięty. „Zlecam mojemu agentowi, to aby mógł…” brzmi potocznie, ale da się je zrozumieć. „Ile zamówień, jakiej sumie, ile sztuk” to eliptyczna wyliczanka, ale jej sens widać z kontekstu."
+  },
+  "F": {
+   "ok": true,
+   "time": null,
+   "quote": "",
+   "note": "Agent, karta klienta i role są wyjaśnione mową albo planszami („Agent AI · terminal”, „Zakładka zamówień w karcie klienta”). Wyliczanka 30/90/12 miesięcy jest jasna."
+  },
+  "G": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "zoom-cut albo przebitka z rysunkiem (WYTYCZNE §2)"
+  },
+  "H": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "fakt na planszy → storyboard „facts” z datą weryfikacji ≤ 14 dni; zero znaczników roboczych (MK 09.12)"
+  },
+  "I": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "punkt listy pojawia się, gdy o nim mówię; reszta rozmyta (MK 09.12)"
+  },
+  "J": {
+   "ok": true,
+   "warn": [],
+   "quote": "",
+   "time": null,
+   "note": "ostrzeżenie — przybliżenie na element, o którym mówię (MK 09.12)"
+  },
+  "M": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "rolka z ekranem = ekran u góry, twarz na dole (MK 10.12, WYTYCZNE §7, KATALOG `split`)"
+  }
+ },
+ "transcript": [
+  {
+   "word": "Na",
+   "start": 0.0,
+   "end": 0.36
+  },
+  {
+   "word": "koniec",
+   "start": 0.36,
+   "end": 0.64
+  },
+  {
+   "word": "coś,",
+   "start": 0.64,
+   "end": 0.84
+  },
+  {
+   "word": "co",
+   "start": 0.98,
+   "end": 1.04
+  },
+  {
+   "word": "klienci",
+   "start": 1.04,
+   "end": 1.52
+  },
+  {
+   "word": "pytają",
+   "start": 1.52,
+   "end": 2.1
+  },
+  {
+   "word": "mnie",
+   "start": 2.1,
+   "end": 2.7
+  },
+  {
+   "word": "na",
+   "start": 2.7,
+   "end": 2.92
+  },
+  {
+   "word": "każdym",
+   "start": 2.92,
+   "end": 3.4
+  },
+  {
+   "word": "spotkaniu.",
+   "start": 3.4,
+   "end": 4.2
+  },
+  {
+   "word": "Chcę",
+   "start": 4.26,
+   "end": 4.42
+  },
+  {
+   "word": "wejść",
+   "start": 4.42,
+   "end": 4.72
+  },
+  {
+   "word": "w",
+   "start": 4.72,
+   "end": 4.86
+  },
+  {
+   "word": "kartę",
+   "start": 4.86,
+   "end": 5.16
+  },
+  {
+   "word": "klienta",
+   "start": 5.16,
+   "end": 5.52
+  },
+  {
+   "word": "i",
+   "start": 5.52,
+   "end": 5.6
+  },
+  {
+   "word": "wiedzieć,",
+   "start": 5.6,
+   "end": 5.8
+  },
+  {
+   "word": "co",
+   "start": 5.86,
+   "end": 6.44
+  },
+  {
+   "word": "u",
+   "start": 6.44,
+   "end": 6.8
+  },
+  {
+   "word": "niego",
+   "start": 6.8,
+   "end": 7.34
+  },
+  {
+   "word": "było",
+   "start": 7.34,
+   "end": 7.84
+  },
+  {
+   "word": "zamawiane.",
+   "start": 7.84,
+   "end": 8.38
+  },
+  {
+   "word": "Chciałbym,",
+   "start": 8.56,
+   "end": 8.96
+  },
+  {
+   "word": "żeby",
+   "start": 9.34,
+   "end": 9.68
+  },
+  {
+   "word": "w",
+   "start": 9.68,
+   "end": 10.28
+  },
+  {
+   "word": "karcie",
+   "start": 10.28,
+   "end": 10.86
+  },
+  {
+   "word": "klienta",
+   "start": 10.86,
+   "end": 11.54
+  },
+  {
+   "word": "było",
+   "start": 11.54,
+   "end": 11.98
+  },
+  {
+   "word": "widać",
+   "start": 11.98,
+   "end": 12.46
+  },
+  {
+   "word": "zamówienia,",
+   "start": 12.46,
+   "end": 13.38
+  },
+  {
+   "word": "jakie",
+   "start": 13.5,
+   "end": 13.7
+  },
+  {
+   "word": "ten",
+   "start": 13.7,
+   "end": 13.9
+  },
+  {
+   "word": "klient",
+   "start": 13.9,
+   "end": 14.42
+  },
+  {
+   "word": "zrealizował.",
+   "start": 14.42,
+   "end": 15.28
+  },
+  {
+   "word": "Zlecam",
+   "start": 15.44,
+   "end": 16.14
+  },
+  {
+   "word": "mojemu",
+   "start": 16.14,
+   "end": 16.98
+  },
+  {
+   "word": "agentowi,",
+   "start": 16.98,
+   "end": 17.56
+  },
+  {
+   "word": "to",
+   "start": 17.72,
+   "end": 18.26
+  },
+  {
+   "word": "aby",
+   "start": 18.26,
+   "end": 18.62
+  },
+  {
+   "word": "mógł",
+   "start": 18.62,
+   "end": 19.7
+  },
+  {
+   "word": "tę",
+   "start": 19.7,
+   "end": 20.0
+  },
+  {
+   "word": "pracę",
+   "start": 20.0,
+   "end": 20.36
+  },
+  {
+   "word": "wykonać.",
+   "start": 20.36,
+   "end": 20.88
+  },
+  {
+   "word": "Już",
+   "start": 21.2,
+   "end": 21.84
+  },
+  {
+   "word": "nasz",
+   "start": 21.84,
+   "end": 22.24
+  },
+  {
+   "word": "agent",
+   "start": 22.24,
+   "end": 22.46
+  },
+  {
+   "word": "zaktualizował",
+   "start": 22.46,
+   "end": 23.36
+  },
+  {
+   "word": "nasz",
+   "start": 23.36,
+   "end": 23.86
+  },
+  {
+   "word": "serwer",
+   "start": 23.86,
+   "end": 24.48
+  },
+  {
+   "word": "i",
+   "start": 24.48,
+   "end": 25.16
+  },
+  {
+   "word": "mamy",
+   "start": 25.16,
+   "end": 25.5
+  },
+  {
+   "word": "zamówienia",
+   "start": 25.5,
+   "end": 26.0
+  },
+  {
+   "word": "i",
+   "start": 26.0,
+   "end": 26.3
+  },
+  {
+   "word": "produkty.",
+   "start": 26.3,
+   "end": 26.68
+  },
+  {
+   "word": "Zobaczcie,",
+   "start": 27.0,
+   "end": 27.38
+  },
+  {
+   "word": "jaką",
+   "start": 27.4,
+   "end": 27.56
+  },
+  {
+   "word": "dostaliśmy",
+   "start": 27.56,
+   "end": 27.98
+  },
+  {
+   "word": "świetną",
+   "start": 27.98,
+   "end": 28.54
+  },
+  {
+   "word": "listę",
+   "start": 28.54,
+   "end": 29.1
+  },
+  {
+   "word": "tych",
+   "start": 29.1,
+   "end": 29.26
+  },
+  {
+   "word": "rzeczy.",
+   "start": 29.26,
+   "end": 29.54
+  },
+  {
+   "word": "Ile",
+   "start": 30.08,
+   "end": 30.52
+  },
+  {
+   "word": "zamówień,",
+   "start": 30.52,
+   "end": 30.96
+  },
+  {
+   "word": "jakiej",
+   "start": 31.1,
+   "end": 31.36
+  },
+  {
+   "word": "sumie,",
+   "start": 31.36,
+   "end": 31.84
+  },
+  {
+   "word": "ile",
+   "start": 32.2,
+   "end": 32.36
+  },
+  {
+   "word": "sztuk.",
+   "start": 32.36,
+   "end": 32.8
+  },
+  {
+   "word": "Mamy",
+   "start": 32.92,
+   "end": 33.12
+  },
+  {
+   "word": "z",
+   "start": 33.12,
+   "end": 33.24
+  },
+  {
+   "word": "ostatnich",
+   "start": 33.24,
+   "end": 33.56
+  },
+  {
+   "word": "30",
+   "start": 33.56,
+   "end": 33.74
+  },
+  {
+   "word": "dni,",
+   "start": 33.74,
+   "end": 34.1
+  },
+  {
+   "word": "z",
+   "start": 34.26,
+   "end": 34.26
+  },
+  {
+   "word": "90,",
+   "start": 34.26,
+   "end": 34.6
+  },
+  {
+   "word": "z",
+   "start": 34.9,
+   "end": 34.96
+  },
+  {
+   "word": "12",
+   "start": 34.96,
+   "end": 35.12
+  },
+  {
+   "word": "miesięcy.",
+   "start": 35.12,
+   "end": 35.78
+  },
+  {
+   "word": "Kto",
+   "start": 36.02,
+   "end": 36.42
+  },
+  {
+   "word": "te",
+   "start": 36.42,
+   "end": 36.6
+  },
+  {
+   "word": "rzeczy",
+   "start": 36.6,
+   "end": 36.82
+  },
+  {
+   "word": "będzie",
+   "start": 36.82,
+   "end": 37.04
+  },
+  {
+   "word": "widział",
+   "start": 37.04,
+   "end": 37.56
+  },
+  {
+   "word": "i",
+   "start": 37.56,
+   "end": 37.72
+  },
+  {
+   "word": "te",
+   "start": 37.72,
+   "end": 37.86
+  },
+  {
+   "word": "dane",
+   "start": 37.86,
+   "end": 38.04
+  },
+  {
+   "word": "będzie",
+   "start": 38.04,
+   "end": 38.26
+  },
+  {
+   "word": "widział,",
+   "start": 38.26,
+   "end": 38.58
+  },
+  {
+   "word": "to",
+   "start": 38.64,
+   "end": 38.86
+  },
+  {
+   "word": "też",
+   "start": 38.86,
+   "end": 39.1
+  },
+  {
+   "word": "zależy",
+   "start": 39.1,
+   "end": 39.46
+  },
+  {
+   "word": "od",
+   "start": 39.46,
+   "end": 39.7
+  },
+  {
+   "word": "Was,",
+   "start": 39.7,
+   "end": 39.82
+  },
+  {
+   "word": "bo",
+   "start": 39.92,
+   "end": 40.0
+  },
+  {
+   "word": "możemy",
+   "start": 40.0,
+   "end": 40.3
+  },
+  {
+   "word": "je",
+   "start": 40.3,
+   "end": 40.44
+  },
+  {
+   "word": "ograniczyć",
+   "start": 40.44,
+   "end": 40.96
+  },
+  {
+   "word": "rolami.",
+   "start": 40.96,
+   "end": 41.46
+  }
+ ],
+ "hints": [
+  {
+   "czas_master": 9.42,
+   "czas_rolka": 8.97,
+   "rodzaj": "dźwięk bez słowa",
+   "cytat": "160 ms mowy w luce 9.42–9.82 s",
+   "połówki": [
+    "że",
+    "w"
+   ]
+  },
+  {
+   "czas_master": 19.56,
+   "czas_rolka": 18.63,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "mógł 0.98 s, przerwa 19.80 s",
+   "połówki": [
+    "aby...",
+    "MOOC."
+   ]
+  },
+  {
+   "czas_master": 21.92,
+   "czas_rolka": 20.88,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "już 0.96 s, przerwa 22.04 s",
+   "połówki": [
+    "nać.",
+    "Już nasz"
+   ]
+  }
+ ]
+}

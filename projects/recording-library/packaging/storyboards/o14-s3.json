@@ -1,0 +1,66 @@
+{
+ "clip": "o14-s3",
+ "brand": "flowbiz",
+ "formats": [
+  "reels"
+ ],
+ "cta": {
+  "youtube": "Cały pokaz w odcinku na kanale YouTube"
+ },
+ "captions_over_topic": true,
+ "hook": {
+  "text": "Na koniec coś, co klienci pytają mnie na każdym spotkaniu. Chcę wejść w kartę klienta i widzieć, co u niego było zamawiane.",
+  "poster": "Klient pyta, co zamawiał? [Agent dokłada zakładkę]",
+  "poster_sub": "Polecenie głosem, a 10 minut później zakładka zamówień w karcie klienta.",
+  "until": "Chciałbym",
+  "poster_logos": [
+   "openmercato"
+  ]
+ },
+ "cover": {
+  "kicker": "Pokaz na żywo · agent AI"
+ },
+ "topic": {
+  "kicker": "Agent AI",
+  "text": "Nowa zakładka *w karcie klienta",
+  "sub": "zamówienia i produkty klienta"
+ },
+ "events": [
+  {
+   "type": "split",
+   "at": "Chciałbym",
+   "until": "Już",
+   "src": "build/screens/o14-s3-split.mp4",
+   "kicker": "Agent AI · terminal",
+   "labels": [
+    {
+     "at": "Chciałbym",
+     "until": "Zlecam",
+     "kicker": "Polecenie dla agenta",
+     "text": "Zakładka *zamówień w karcie klienta"
+    },
+    {
+     "at": "Zlecam",
+     "until": "Już",
+     "kicker": "Agent AI",
+     "text": "Zadanie *dyktuję *głosem"
+    }
+   ]
+  },
+  {
+   "type": "split",
+   "at": "Już",
+   "until": "+99",
+   "src": "build/screens/o14-s3-split.mp4",
+   "kicker": "Karta klienta · nowa zakładka",
+   "labels": [
+    {
+     "at": "Już",
+     "until": "+2.2",
+     "kicker": "Skok w czasie",
+     "text": "*10 *minut później"
+    }
+   ]
+  }
+ ]
+}

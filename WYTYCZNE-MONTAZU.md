@@ -345,6 +345,18 @@ Wszystkie układy z klatkami i podpowiedzią, kiedy którego użyć: [`KATALOG-U
   mowa, pokazane jak na telefonie albo w systemie — lista zadań, która przytłacza, rozmowa na Telegramie z asystentem,
   okno czatu AI, formularz w systemie, kinetyczne hasło. Cel: ok. połowa czasu rolki na ekranach, twarz wraca między
   nimi choćby na 1–2 s. Gdy mowa o narzędziu (Telegram, czat AI, system) — pokaż jego ekran, nie kartę z nazwą.
+- **Rolka z ekranem systemu = ekran u góry, MK na dole (✅ 10.12, MK: „jeżeli mamy rolki przygotowane z ekranem,
+  to musimy dzielić ekran góra-dół, tak żeby u góry pokazywać ekran, a na dole była moja postać”).** Zastępuje
+  „ekran systemu na cały pion” z 01.12 — makiety rolek (`telegram`, `ai_chat`, `timeline`…) dalej mogą iść na cały pion,
+  ale **nagranie ekranu systemu** zawsze w układzie `split` (KATALOG-UKLADOW §4):
+  - ekran 1080×810 pod paskiem 190 px („Pokazuję na żywo” + temat), na całą szerokość, czytelny: przybliżenie bazowe
+    1,6× i najazd 1,7–2,2× na klikany element (`packaging/split/<id>.json` → `tools/split_screen.py`, czas kamery);
+  - kadr nigdy poza oknem aplikacji: bez paska adresu (ID rozszerzenia, adres IP serwera), tapety i banera nagrywarki;
+    terminal z nazwami innych sesji rozmyty + podpis na ekranie (`labels`);
+  - kamera 1080×820 od y = 1100, twarz cała w kadrze, ~100 px zapasu nad głową, broda nad dolnym UI Reels;
+  - napisy na szwie (pas 1000–1100 px) — nie zasłaniają ani ekranu, ani twarzy; prawa krawędź i dół = strefa UI Reels;
+  - kontrola M w `qa_review.py`: nagranie ekranu jako `broll` + `full` = FAIL; w każdym oknie `split` ekran ma treść,
+    a w dolnej części jest twarz.
 - **Standard każdej rolki (✅ 01.12 wieczór, „to są standardowe wytyczne do wszystkich rolek”):**
   - **Okładka z ikonami narzędzi** — nad etykietą serii 1–3 kafelki z logo tego, czego używam w tym temacie
     (asystent: Telegram + Hermes + Obsidian; czaty: ChatGPT + Claude; Open Mercato; Wispr Flow). Rolka ma być

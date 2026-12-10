@@ -1,0 +1,69 @@
+{
+ "clip": "o14-s1",
+ "brand": "flowbiz",
+ "formats": [
+  "reels"
+ ],
+ "cta": {
+  "youtube": "Cały pokaz w odcinku na kanale YouTube"
+ },
+ "captions_over_topic": true,
+ "hook": {
+  "text": "Klient przysyła Excela z zamówieniem po niemiecku.",
+  "poster": "Pokazuję: Excel po niemiecku, [16 na 16]",
+  "poster_sub": "Import zamówienia klienta w systemie na Open Mercato — dopasowanie do katalogu.",
+  "until": "Ile",
+  "poster_logos": [
+   "excel",
+   "openmercato"
+  ]
+ },
+ "cover": {
+  "kicker": "Pokaz na żywo · producent mebli"
+ },
+ "topic": {
+  "kicker": "Import zamówień",
+  "text": "Excel klienta *→ katalog",
+  "sub": "dopasowanie pozycji w Open Mercato"
+ },
+ "events": [
+  {
+   "type": "mockup",
+   "name": "kinetic",
+   "at": "Ile",
+   "until": "Wybieramy",
+   "lines": [
+    "Ile metrów tkaniny",
+    "*na to zamówienie?"
+   ]
+  },
+  {
+   "type": "split",
+   "at": "Wybieramy",
+   "until": "Klikamy",
+   "src": "build/screens/o14-s1-split.mp4",
+   "kicker": "Import · wybór klienta"
+  },
+  {
+   "type": "split",
+   "at": "Klikamy",
+   "until": "Możemy",
+   "src": "build/screens/o14-s1-split.mp4",
+   "kicker": "Importuj i dopasuj"
+  },
+  {
+   "type": "split",
+   "at": "Możemy",
+   "until": "Tu inny",
+   "src": "build/screens/o14-s1-split.mp4",
+   "kicker": "Poprawka tkaniny"
+  },
+  {
+   "type": "split",
+   "at": "Tu inny",
+   "until": "+99",
+   "src": "build/screens/o14-s1-split.mp4",
+   "kicker": "Inny klient"
+  }
+ ]
+}

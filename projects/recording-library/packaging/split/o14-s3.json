@@ -1,0 +1,51 @@
+{
+ "screens": [
+  {
+   "camera": "bom3.mov",
+   "from": 665,
+   "to": 1877,
+   "file": "/Users/mac/Youtube Projects/27-11/BOM moduł w firmie produkujacej meble/Ekran nagrany/cursorful-video-1795983395344.mp4",
+   "offset": 665
+  },
+  {
+   "camera": "bom3.mov",
+   "from": 1958,
+   "to": 2290,
+   "file": "/Users/mac/Youtube Projects/27-11/BOM moduł w firmie produkujacej meble/Ekran nagrany/cursorful-video-1795987374124.mp4",
+   "offset": 1958
+  }
+ ],
+ "zooms": [
+  {
+   "t": 2158.6,
+   "cx": 950,
+   "cy": 440,
+   "z": 2.0,
+   "hold": 3.6,
+   "what": "nowa zakładka Zamówienia i produkty"
+  },
+  {
+   "t": 2164.8,
+   "cx": 980,
+   "cy": 300,
+   "z": 1.6,
+   "hold": 3.4,
+   "what": "Co zamówił ten klient — liczby"
+  },
+  {
+   "t": 2171.8,
+   "cx": 1400,
+   "cy": 280,
+   "z": 2.2,
+   "hold": 3.8,
+   "what": "30 dni / 90 dni / 12 miesięcy"
+  }
+ ],
+ "blur": [
+  [
+   1966.0,
+   2049.0
+  ]
+ ],
+ "tempo": 1.05
+}

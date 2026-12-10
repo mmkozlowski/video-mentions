@@ -1,0 +1,87 @@
+{
+ "screens": [
+  {
+   "camera": "bom3.mov",
+   "from": 665,
+   "to": 1877,
+   "file": "/Users/mac/Youtube Projects/27-11/BOM moduł w firmie produkujacej meble/Ekran nagrany/cursorful-video-1795983395344.mp4",
+   "offset": 665
+  },
+  {
+   "camera": "bom3.mov",
+   "from": 1958,
+   "to": 2290,
+   "file": "/Users/mac/Youtube Projects/27-11/BOM moduł w firmie produkujacej meble/Ekran nagrany/cursorful-video-1795987374124.mp4",
+   "offset": 1958
+  },
+  {
+   "camera": "bom3.mov",
+   "from": 1751,
+   "to": 1765,
+   "file": "/Users/mac/Youtube Projects/27-11/BOM moduł w firmie produkujacej meble/Ekran nagrany/cursorful-video-1795983395344.mp4",
+   "t0": 1185.0,
+   "at": 1752.56
+  }
+ ],
+ "zooms": [
+  {
+   "t": 689.8,
+   "cx": 760,
+   "cy": 380,
+   "z": 1.7,
+   "hold": 6.2,
+   "what": "lista klientów"
+  },
+  {
+   "t": 726.6,
+   "cx": 1150,
+   "cy": 800,
+   "z": 1.8,
+   "hold": 2.8,
+   "what": "Importuj i dopasuj"
+  },
+  {
+   "t": 741.9,
+   "cx": 580,
+   "cy": 260,
+   "z": 2.2,
+   "hold": 4.6,
+   "what": "16/16 (100%)"
+  },
+  {
+   "t": 762.2,
+   "cx": 900,
+   "cy": 380,
+   "z": 1.7,
+   "hold": 7.4,
+   "what": "pozycja „sand” i tkanina"
+  },
+  {
+   "t": 773.5,
+   "cx": 1250,
+   "cy": 420,
+   "z": 2.0,
+   "hold": 2.7,
+   "what": "Piaskowa (Standard)"
+  },
+  {
+   "t": 1752.7,
+   "cx": 900,
+   "cy": 600,
+   "z": 1.6,
+   "hold": 11.3,
+   "what": "2 pozycje: brak dopasowania"
+  }
+ ],
+ "banner": {
+  "file": "/Users/mac/Youtube Projects/27-11/BOM moduł w firmie produkujacej meble/Ekran nagrany/cursorful-video-1795983395344.mp4",
+  "until": 62,
+  "box": [
+   528,
+   950,
+   636,
+   49
+  ]
+ },
+ "tempo": 1.05
+}

@@ -52,6 +52,7 @@ CATEGORIES = {
     "J": "OSTRZEŻENIE: ekran systemu > 4 s bez przybliżenia, gdy narracja mówi o konkretnym elemencie",
     "K": "odcinek: brak łącznika (wzorzec ep-8-wdrozen) przed rozdziałem albo brak chapters/inserts dla spisu Studia",
     "L": "OSTRZEŻENIE (odcinek): dziura > 30 s bez zmiany formy (wstawka, plansza, przebitka, przybliżenie, kamera↔ekran)",
+    "M": "rolka z ekranem systemu: ekran u góry i twarz na dole naraz (układ `split`), nie ekran na cały pion bez twarzy",
 }
 RHYTHM_GAP = 30.0
 CONCRETE = re.compile(r"^(\d+[\d,%/]*|klik\w*|przycisk\w*|pol[ea]|pól|kolumn\w*|zakładk\w*|filtr\w*|cen\w*|status\w*|"
@@ -305,6 +306,59 @@ def screens_without_zoom(clip, words):
     return out
 
 
+def split_layout(clip, final_file):
+    """M (MK 10.12: „jeżeli mamy rolki z ekranem, to musimy dzielić ekran góra-dół — u góry ekran, na dole moja postać”).
+    1) storyboard: nagranie ekranu (`build/screens/…`) jako `broll` + `full` = ekran na cały pion bez twarzy → FAIL;
+    2) gotowy plik: w każdym oknie `split` (czasy z kompozycji) górna ramka 190–1000 px ma treść (nie pusta),
+       a w dolnej 1100–1920 px jest twarz (detektor twarzy OpenCV w co najmniej jednej z 3 klatek okna),
+       cała w kadrze, z zapasem nad głową."""
+    if episode(clip):
+        return []
+    board_file = STORYBOARDS / f"{clip}.json"
+    if not board_file.exists():
+        return []
+    board = json.load(open(board_file))
+    out = [f"ekran na cały pion bez twarzy: broll od „{ev.get('at')}” ({Path(ev.get('src_v', ev.get('src', ''))).name}) — użyj `split`"
+           for ev in board.get("events", [])
+           if ev.get("type") == "broll" and ev.get("full") and "build/screens/" in str(ev.get("src_v", ev.get("src", "")))
+           and not str(ev.get("src", "")).endswith("-split.mp4")]
+    if not any(ev.get("type") == "split" for ev in board.get("events", [])):
+        return out
+    comp = PROJECT / "build" / "packaging" / clip / "reels-F" / "index.html"
+    if not comp.exists():
+        return out + ["brak kompozycji build/packaging/<id>/reels-F/index.html — nie da się sprawdzić okien split"]
+    html = comp.read_text()
+    shown = dict(re.findall(r'tl\.set\("#(sp\d+)",\{opacity:1\},([\d.]+)\)', html))
+    hidden = dict(re.findall(r'tl\.set\("#(sp\d+)",\{opacity:0\},([\d.]+)\)', html))
+    import cv2
+    import numpy as np
+    # twarz z przodu albo z profilu (MK patrzy w laptopa: przy samym detektorze frontalnym okno 2,6 s wychodziło „bez twarzy”)
+    detectors = [cv2.CascadeClassifier(cv2.data.haarcascades + n) for n in
+                 ("haarcascade_frontalface_default.xml", "haarcascade_frontalface_alt2.xml", "haarcascade_profileface.xml")]
+    for sid, a in shown.items():
+        a, b = float(a), float(hidden.get(sid, a))
+        faces, blank = 0, 0
+        for t in (a + 0.6, (a + b) / 2, b - 0.3):
+            raw = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{t:.2f}", "-i", str(final_file), "-frames:v", "1",
+                                  "-f", "image2pipe", "-vcodec", "png", "-"], capture_output=True).stdout
+            img = cv2.imdecode(np.frombuffer(raw, np.uint8), cv2.IMREAD_GRAYSCALE)
+            if img is None:
+                continue
+            if img[190:1000].std() < 12:
+                blank += 1
+            low = img[1100:1920]
+            found = [f for d in detectors for im in (low, cv2.flip(low, 1)) for f in d.detectMultiScale(im, 1.08, 4, minSize=(140, 140))]
+            for (x, y, w, h) in found:
+                if y >= 20 and y + h <= low.shape[0] - 120:   # głowa nie ucięta: zapas nad czołem, broda nad dolnym UI
+                    faces += 1
+                    break
+        if blank:
+            out.append(f"[{int(a // 60)}:{int(a % 60):02d}] okno split: pusta górna ramka w {blank}/3 klatek")
+        if not faces:
+            out.append(f"[{int(a // 60)}:{int(a % 60):02d}] okno split {b - a:.1f} s: nie widać twarzy w dolnej części")
+    return out
+
+
 def ask_model(prompt):
     run = subprocess.run(["claude", "-p", "--model", "sonnet", "--output-format", "json", prompt],
                          capture_output=True, text=True, timeout=600)
@@ -388,6 +442,8 @@ def build(clip, final_file=None):
              # J to ostrzeżenie: nie blokuje, ale idzie do raportu
              "J": {"ok": True, "warn": (j := screens_without_zoom(clip, words)), "quote": "; ".join(j), "time": None,
                    "note": "ostrzeżenie — przybliżenie na element, o którym mówię (MK 09.12)"},
+             "M": {"ok": not (sp := split_layout(clip, final_file)), "quote": "; ".join(sp), "time": None,
+                   "note": "rolka z ekranem = ekran u góry, twarz na dole (MK 10.12, WYTYCZNE §7, KATALOG `split`)"},
              **({"K": {"ok": not (k := chapter_connectors(clip)), "quote": "; ".join(k), "time": None,
                        "note": "łącznik przed każdym rozdziałem jak ep-8-wdrozen, chapters+inserts w spisie (MK 09.12)"},
                  "L": {"ok": True, "warn": (r := rhythm_gaps(clip)), "quote": "; ".join(r), "time": None,

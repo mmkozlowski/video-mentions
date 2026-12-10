@@ -338,6 +338,7 @@ class Composition:
         self.topic_cards = set()
         self.slates = []
         self.ai_until = 0.0
+        self.split_windows = []   # (od, do) układu ekran-góra / MK-dół — napisy idą wtedy na szew
 
     @staticmethod
     def fix(word, fixes, previous=""):
@@ -778,6 +779,50 @@ class Composition:
             if end - shown > 0.8:
                 self.js.append(f'tl.fromTo("#{bid} .broll-label",{{opacity:0,y:16}},{{opacity:1,y:0,duration:0.35}},{self.q(shown)});')
 
+    # układ ekran-góra / MK-dół (MK 10.12: „u góry pokazywać ekran, a na dole była moja postać”)
+    SPLIT_SCREEN_Y, SPLIT_SCREEN_H, SPLIT_FACE_Y = 190, 810, 1100   # szew z napisami 1000–1100
+
+    def card_split(self, ev, start, end):
+        """Ekran systemu u góry na całą szerokość (ścieżka z tools/split_screen.py: synchronizacja z mową,
+        przybliżenia na klikany element), pod nim kamera z twarzą; napisy na szwie między nimi.
+        `labels`: podpisy na ekranie (np. „10 minut później”, zakryty terminal) — [{at, until, kicker, text}]."""
+        if not self.vertical:
+            raise SystemExit("split: układ tylko dla pionu 9:16")
+        name = Path(ev["src"]).name
+        self.media[name] = (PROJECT / ev["src"]).resolve()
+        sid, start, end = self.uid("sp"), self.q(start), self.q(end)
+        dur = round(end - start, 4)
+        self.panel_busy.append((start, end))
+        self.split_windows.append((start, end))
+        face_x = FACE_CENTER_X[self.clip["source"]] / SOURCE_W * 100
+        kicker = ev.get("kicker") or self.board.get("topic", {}).get("kicker", "")
+        labels = ""
+        for k, lab in enumerate(ev.get("labels", [])):
+            la = self.q(max(start, self.clock.at(lab["at"], floor=start - 0.3)))
+            lb = self.q(min(end, self.clock.at(lab["until"], base=la, floor=la) if "until" in lab else la + 2.5))
+            lid = f"{sid}-l{k}"
+            labels += (f'<div class="split-label" id="{lid}"><div class="kicker">{esc(lab.get("kicker", ""))}</div>'
+                       f'<div class="split-label-text">{self.words_html(lab["text"])}</div></div>')
+            self.js.append(f'tl.set("#{lid}",{{opacity:0}},0);'
+                           f'tl.fromTo("#{lid}",{{opacity:0,scale:.92}},{{opacity:1,scale:1,duration:.3,ease:"back.out(1.6)"}},{la});'
+                           f'tl.to("#{lid}",{{opacity:0,duration:.2}},{self.q(max(la + 0.3, lb - 0.2))});')
+            self.cards.append((la, lb, lab["text"]))   # napisy nie dublują podpisu
+        self.html.append(
+            # okno bez data-start (widoczność z osi GSAP) — wideo w środku ma własne data-start; zagnieżdżone okna z czasem
+            # rozjeżdżają klatki źródła (ostrzeżenie hyperframes 10.12)
+            f'<div class="split" id="{sid}" style="opacity:0">'
+            f'<div class="split-top"><span class="split-live"><i></i>Pokazuję na żywo</span>'
+            f'<span class="split-kicker">{esc(kicker)}</span></div>'
+            f'<div class="split-screen"><video id="{sid}-s" class="clip" src="media/{name}" muted playsinline '
+            f'data-start="{start}" data-duration="{dur}" data-media-start="{start}" data-track-index="11"></video>{labels}</div>'
+            f'<div class="split-face"><div class="split-fz"><video id="{sid}-f" class="clip" src="media/face.mp4" muted playsinline '
+            f'data-start="{start}" data-duration="{dur}" data-media-start="{start}" data-track-index="12" '
+            f'style="object-position:{face_x:.1f}% 50%"></video></div></div></div>')
+        # wejście: ekran zjeżdża z góry, twarz wjeżdża z dołu (twarz w pełnym kadrze → twarz na dole bez skoku głosu)
+        self.js.append(f'tl.set("#{sid}",{{opacity:1}},{start});tl.set("#{sid}",{{opacity:0}},{end});')
+        self.js.append(f'tl.fromTo("#{sid} .split-screen",{{yPercent:-12,opacity:0}},{{yPercent:0,opacity:1,duration:.35,ease:"power3.out"}},{start});'
+                       f'tl.fromTo("#{sid} .split-face",{{yPercent:10}},{{yPercent:0,duration:.35,ease:"power3.out"}},{start});')
+
     def ai_label(self, start, dur):
         # art. 50 ust. 4 AI Act: przy pierwszej ekspozycji, u góry kadru (dół zasłania UI)
         place = "left:40px;top:318px" if self.vertical else "right:40px;top:40px"
@@ -973,11 +1018,18 @@ class Composition:
                     start = b
                 elif start < a < end:
                     end = a
+            # granica układu ekran-góra / MK-dół: napis nie przechodzi z szwu na twarz (i odwrotnie)
+            seam = any(a - 0.05 <= start < b for a, b in self.split_windows)
+            for a, b in self.split_windows:
+                if seam and a - 0.05 <= start < b:
+                    end = min(end, b)
+                elif not seam and start < a < end:
+                    end = a
             if end - start < 0.3:
                 continue
             cid = self.uid("cap")
             spans = "".join(f'<span class="cw" id="{cid}-{k}">{esc(w["word"])}</span> ' for k, w in enumerate(line))
-            self.html.append(f'<div class="cap clip" id="{cid}" data-start="{start}" data-duration="{round(end - start, 4)}" '
+            self.html.append(f'<div class="cap clip{" seam" if seam else ""}" id="{cid}" data-start="{start}" data-duration="{round(end - start, 4)}" '
                              f'data-track-index="6"><div class="cap-in">{spans}</div></div>')
             for k, w in enumerate(line):
                 self.js.append(f'tl.set("#{cid}-{k}",{{color:"{self.pal["accent"]}"}},{self.q(w["start"])});')
@@ -1154,7 +1206,8 @@ class Composition:
         # 16:9: pełny kadr źródła pokazuje brzeg monitora i kable z lewej (Mateusz 10.10:
         # „nie może tego być w ogóle”) — baza +10%, środek przybliżenia na twarzy
         base = 1.0 if self.vertical else 1.10
-        self.js.append(f'tl.set("#face-zoom",{{scale:{base}}},0);')
+        FACE_ZOOM = "#face-zoom,.split-fz"   # twarz w układzie ekran-góra / MK-dół też maskuje sklejki zmianą planu
+        self.js.append(f'tl.set("{FACE_ZOOM}",{{scale:{base}}},0);')
         close = False
         for (t0, kind), (t1, _) in zip(bounds, bounds[1:]):
             t0, t1 = self.q(t0), self.q(t1)
@@ -1167,11 +1220,11 @@ class Composition:
                 continue
             if kind == "hook":   # odjazd razem z wjazdem panelu, potem dryf
                 scale, close = base, False
-                self.js.append(f'tl.to("#face-zoom",{{scale:{base},duration:0.7,ease:"power3.inOut"}},{t0});')
+                self.js.append(f'tl.to("{FACE_ZOOM}",{{scale:{base},duration:0.7,ease:"power3.inOut"}},{t0});')
                 if span > 0.8:
-                    self.js.append(f'tl.to("#face-zoom",{{scale:{round(base * 1.03, 3)},duration:{round(span - 0.72, 3)},ease:"none"}},{self.q(t0 + 0.72)});')
+                    self.js.append(f'tl.to("{FACE_ZOOM}",{{scale:{round(base * 1.03, 3)},duration:{round(span - 0.72, 3)},ease:"none"}},{self.q(t0 + 0.72)});')
                 continue
-            self.js.append(f'tl.fromTo("#face-zoom",{{scale:{scale}}},{{scale:{round(scale + 0.03, 3)},duration:{span},ease:"none"}},{t0});')
+            self.js.append(f'tl.fromTo("{FACE_ZOOM}",{{scale:{scale}}},{{scale:{round(scale + 0.03, 3)},duration:{span},ease:"none"}},{t0});')
 
     def fill_panel_gaps(self):
         """Pion: w lukach między kartami panel nie stoi pusty — wraca karta tematu."""
@@ -1236,7 +1289,7 @@ class Composition:
                 if end - start < 0.8:
                     print(f"  ⚠ {ev['type']} @ {ev['at']} pominięte — mieściło się pod plakatem")
                     continue
-            if ev["type"] not in ("broll", "logos", "slate", "mockup", "beat") and ev.get("zone", self.default_zone()) == "panel":
+            if ev["type"] not in ("broll", "logos", "slate", "mockup", "beat", "split") and ev.get("zone", self.default_zone()) == "panel":
                 start = max(start, self.panel_from())   # panel wjeżdża dopiero po hooku
                 if end - start < 0.8:
                     continue
@@ -1312,6 +1365,20 @@ html,body{{width:100%;height:100%;overflow:hidden;background:{bg};color:{text};f
 .end-yt-small{{font-size:30px;gap:16px;margin-top:22px;font-weight:700;opacity:.92}}
 .flash{{position:absolute;inset:0;background:#fff;opacity:0;z-index:10;pointer-events:none}}
 .broll-full{{position:absolute;inset:0;z-index:7;background:#000}} .broll-full video{{width:100%;height:100%;object-fit:cover}}
+.split{{position:absolute;inset:0;z-index:7;background:{bg}}}
+.split-top{{position:absolute;left:0;right:0;top:0;height:190px;display:flex;align-items:flex-end;gap:18px;padding:0 40px 14px}}
+.split-live{{display:flex;align-items:center;gap:12px;font-size:28px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;padding:10px 20px;border-radius:30px;background:{accent};color:{on_accent};white-space:nowrap;flex:none}}
+.split-live i{{width:14px;height:14px;border-radius:50%;background:#E5484D;box-shadow:0 0 0 4px rgba(229,72,77,.35)}}
+.split-kicker{{font-family:'{mono}',sans-serif;font-size:28px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:{muted};padding-bottom:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}}
+.split-screen{{position:absolute;left:0;top:190px;width:1080px;height:810px;overflow:hidden;background:#fff;border-top:6px solid {accent};border-bottom:6px solid {accent}}}
+.split-screen video{{width:100%;height:100%;object-fit:cover;display:block}}
+.split-face{{position:absolute;left:0;top:1100px;width:1080px;height:820px;overflow:hidden;background:#000}}
+.split-fz{{position:absolute;inset:0;transform-origin:50% 40%}}
+.split-fz video{{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.3);transform-origin:50% 20%}}   /* ~100 px zapasu nad głową, broda nad dolnym UI Reels */
+.split-label{{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);min-width:640px;padding:30px 40px;border-radius:22px;background:rgba(10,20,17,.9);border-left:10px solid {accent};opacity:0}}
+.split-label .kicker{{font-family:'{mono}',sans-serif;font-size:28px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:{accent};margin-bottom:10px}}
+.split-label-text{{font-size:64px;font-weight:800;line-height:1.05;color:#fff}} .split-label-text .acc{{color:{accent}}}
+.cap.seam{{top:1050px;transform:translateY(-50%);z-index:8}} .cap.seam .cap-in{{font-size:46px;padding:8px 20px}}
 .beat{{position:relative;width:100%;text-align:center;display:flex;flex-direction:column;align-items:center;gap:26px}}
 .bt-label{{font-size:34px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:{accent}}}
 .bt-main,.bt-num,.bt-l1,.bt-l3{{font-weight:900;line-height:1;letter-spacing:-.03em}}

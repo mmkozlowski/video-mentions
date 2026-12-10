@@ -62,6 +62,7 @@ Napisy (tylko pion) idą same z transkrypcji i znikają, gdy karta powtarza wypo
 |---|---|---|
 | **Przebitka w pionie** `broll` — zastępuje twarz, panel zostaje | ilustracja tego, co pada; najpierw własne nagrania Mateusza | <img src="projects/recording-library/final/catalog/broll-reels.jpg" width="130"> |
 | **Przebitka na cały pion** `broll` + `full` — animacja na pełny ekran 9:16 | klocek animacji flowbiz, który w ramce twarzy byłby obcięty | <img src="projects/recording-library/final/catalog/broll-full.jpg" width="130"> |
+| **Ekran u góry / MK na dole** `split` (✅ 10.12, MK: „u góry ekran, na dole moja postać”) — pasek „Pokazuję na żywo” + temat, ekran systemu 1080×810 z najazdem na klikany element, napisy na szwie, kamera na dole | **każde nagranie ekranu systemu w rolce** (zamiast ekranu na cały pion); ścieżka ekranu z `tools/split_screen.py` (`packaging/split/<id>.json`), podpisy na ekranie przez `labels`; kontrola M w `qa_review.py` | <img src="projects/recording-library/final/catalog/split-reels.jpg" width="130"> |
 | **Przebitka w odcinku** `broll` — pełny kadr 16:9, powolny najazd | jak wyżej; materiał z generatora dostaje znak „AI” u góry | <img src="projects/recording-library/final/catalog/broll-youtube.jpg" width="230"> |
 
 ## 5. Makiety — pokazanie mechanizmu

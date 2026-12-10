@@ -1,0 +1,669 @@
+{
+ "id": "o14-s2",
+ "file": "final/samples/o14-s2__reels-F.mp4",
+ "checked_at": "2026-12-10T12:57:15",
+ "ok": true,
+ "items": {
+  "A": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "edge_check"
+  },
+  "B": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "edge_check"
+  },
+  "C": {
+   "ok": true,
+   "time": null,
+   "quote": "",
+   "note": "Brak fragmentu wyrwanego z kontekstu; sklejki wypadają na granicach zdań."
+  },
+  "D": {
+   "ok": true,
+   "time": null,
+   "quote": "możliwość[3.8]",
+   "note": "Trop 3.39 („czy” + „możliwość”) to szum Whispera: transkrypt z podpowiedzią wypełniaczy nie pokazuje yyy/eee ani powtórki. Trop 13.33 („Dummy”) to halucynacja krótkiej połówki, a w gotowej rolce jest czyste „Też fajną opcją”."
+  },
+  "E": {
+   "ok": true,
+   "time": null,
+   "quote": "",
+   "note": "Zdania są domknięte. Hook „To co jest świetne znowu z Open Mercato…” jest zrozumiały. „Zwroty, tak, historie” to potoczne wyliczenie, nie zbitka."
+  },
+  "F": {
+   "ok": true,
+   "time": null,
+   "quote": "Dostajemy od razu takie zakładki jak adresy, korekty, wysyłki, płatności, zwroty, historie, logi",
+   "note": "Pojęcia (filtry, perspektywy, zakładki, logi, eksport CSV/Markdown) tłumaczy mowa albo plansze („Filtry”, „Perspektywy · kolumny”, „Zamówienie · zakładki”, „Logi audytu”, „Eksport · CSV do Markdown”). Logi mają też wyjaśnienie w mowie: „coś, co pokazuje nam, co się kiedy działo”."
+  },
+  "G": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "zoom-cut albo przebitka z rysunkiem (WYTYCZNE §2)"
+  },
+  "H": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "fakt na planszy → storyboard „facts” z datą weryfikacji ≤ 14 dni; zero znaczników roboczych (MK 09.12)"
+  },
+  "I": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "punkt listy pojawia się, gdy o nim mówię; reszta rozmyta (MK 09.12)"
+  },
+  "J": {
+   "ok": true,
+   "warn": [],
+   "quote": "",
+   "time": null,
+   "note": "ostrzeżenie — przybliżenie na element, o którym mówię (MK 09.12)"
+  },
+  "M": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "rolka z ekranem = ekran u góry, twarz na dole (MK 10.12, WYTYCZNE §7, KATALOG `split`)"
+  }
+ },
+ "transcript": [
+  {
+   "word": "To",
+   "start": 0.0,
+   "end": 0.76
+  },
+  {
+   "word": "co",
+   "start": 0.76,
+   "end": 0.9
+  },
+  {
+   "word": "jest",
+   "start": 0.9,
+   "end": 1.08
+  },
+  {
+   "word": "świetne",
+   "start": 1.08,
+   "end": 1.48
+  },
+  {
+   "word": "znowu",
+   "start": 1.48,
+   "end": 1.76
+  },
+  {
+   "word": "z",
+   "start": 1.76,
+   "end": 1.88
+  },
+  {
+   "word": "Open",
+   "start": 1.88,
+   "end": 2.06
+  },
+  {
+   "word": "Mercato,",
+   "start": 2.06,
+   "end": 2.56
+  },
+  {
+   "word": "dostajecie",
+   "start": 2.76,
+   "end": 3.8
+  },
+  {
+   "word": "możliwość",
+   "start": 3.8,
+   "end": 4.64
+  },
+  {
+   "word": "gotowych",
+   "start": 4.64,
+   "end": 5.56
+  },
+  {
+   "word": "filtrów",
+   "start": 5.56,
+   "end": 6.24
+  },
+  {
+   "word": "i",
+   "start": 6.24,
+   "end": 6.38
+  },
+  {
+   "word": "tutaj",
+   "start": 6.38,
+   "end": 6.54
+  },
+  {
+   "word": "też",
+   "start": 6.54,
+   "end": 6.74
+  },
+  {
+   "word": "sobie",
+   "start": 6.74,
+   "end": 6.9
+  },
+  {
+   "word": "definiujecie",
+   "start": 6.9,
+   "end": 7.44
+  },
+  {
+   "word": "po",
+   "start": 7.44,
+   "end": 7.62
+  },
+  {
+   "word": "czym",
+   "start": 7.62,
+   "end": 7.74
+  },
+  {
+   "word": "to",
+   "start": 7.74,
+   "end": 7.86
+  },
+  {
+   "word": "ma",
+   "start": 7.86,
+   "end": 7.96
+  },
+  {
+   "word": "być",
+   "start": 7.96,
+   "end": 8.14
+  },
+  {
+   "word": "filtrowane.",
+   "start": 8.14,
+   "end": 8.7
+  },
+  {
+   "word": "Możesz",
+   "start": 9.24,
+   "end": 9.42
+  },
+  {
+   "word": "sobie",
+   "start": 9.42,
+   "end": 9.62
+  },
+  {
+   "word": "takie",
+   "start": 9.62,
+   "end": 9.8
+  },
+  {
+   "word": "filtry",
+   "start": 9.8,
+   "end": 10.3
+  },
+  {
+   "word": "tworzyć",
+   "start": 10.3,
+   "end": 10.96
+  },
+  {
+   "word": "dowolnie",
+   "start": 10.96,
+   "end": 11.78
+  },
+  {
+   "word": "z",
+   "start": 11.78,
+   "end": 12.46
+  },
+  {
+   "word": "różnymi",
+   "start": 12.46,
+   "end": 12.76
+  },
+  {
+   "word": "opcjami.",
+   "start": 12.76,
+   "end": 13.34
+  },
+  {
+   "word": "Też",
+   "start": 13.9,
+   "end": 14.04
+  },
+  {
+   "word": "fajną",
+   "start": 14.04,
+   "end": 14.32
+  },
+  {
+   "word": "opcją",
+   "start": 14.32,
+   "end": 14.66
+  },
+  {
+   "word": "jest",
+   "start": 14.66,
+   "end": 14.82
+  },
+  {
+   "word": "tak",
+   "start": 14.82,
+   "end": 15.06
+  },
+  {
+   "word": "zwane",
+   "start": 15.06,
+   "end": 15.38
+  },
+  {
+   "word": "perspektywy.",
+   "start": 15.38,
+   "end": 16.08
+  },
+  {
+   "word": "Dostajemy",
+   "start": 16.46,
+   "end": 17.1
+  },
+  {
+   "word": "od",
+   "start": 17.1,
+   "end": 17.34
+  },
+  {
+   "word": "razu",
+   "start": 17.34,
+   "end": 17.56
+  },
+  {
+   "word": "takie",
+   "start": 17.56,
+   "end": 17.82
+  },
+  {
+   "word": "zakładki",
+   "start": 17.82,
+   "end": 18.32
+  },
+  {
+   "word": "jak",
+   "start": 18.32,
+   "end": 18.46
+  },
+  {
+   "word": "adresy,",
+   "start": 18.46,
+   "end": 19.02
+  },
+  {
+   "word": "korekty,",
+   "start": 19.24,
+   "end": 19.74
+  },
+  {
+   "word": "wysyłki,",
+   "start": 19.94,
+   "end": 20.4
+  },
+  {
+   "word": "płatności,",
+   "start": 20.54,
+   "end": 21.08
+  },
+  {
+   "word": "zwroty,",
+   "start": 21.7,
+   "end": 22.12
+  },
+  {
+   "word": "historie,",
+   "start": 22.68,
+   "end": 23.62
+  },
+  {
+   "word": "logi,",
+   "start": 23.98,
+   "end": 24.32
+  },
+  {
+   "word": "czyli",
+   "start": 24.58,
+   "end": 24.74
+  },
+  {
+   "word": "coś",
+   "start": 24.74,
+   "end": 25.06
+  },
+  {
+   "word": "co",
+   "start": 25.06,
+   "end": 25.2
+  },
+  {
+   "word": "pokazuje",
+   "start": 25.2,
+   "end": 25.64
+  },
+  {
+   "word": "nam",
+   "start": 25.64,
+   "end": 25.92
+  },
+  {
+   "word": "co",
+   "start": 25.92,
+   "end": 26.28
+  },
+  {
+   "word": "się",
+   "start": 26.28,
+   "end": 26.58
+  },
+  {
+   "word": "kiedy",
+   "start": 26.58,
+   "end": 26.98
+  },
+  {
+   "word": "działo.",
+   "start": 26.98,
+   "end": 27.4
+  },
+  {
+   "word": "Zobaczcie,",
+   "start": 27.4,
+   "end": 28.16
+  },
+  {
+   "word": "że",
+   "start": 28.22,
+   "end": 28.32
+  },
+  {
+   "word": "właśnie",
+   "start": 28.32,
+   "end": 28.56
+  },
+  {
+   "word": "tutaj",
+   "start": 28.56,
+   "end": 28.78
+  },
+  {
+   "word": "zaktualizuj",
+   "start": 28.78,
+   "end": 29.64
+  },
+  {
+   "word": "korektę,",
+   "start": 29.64,
+   "end": 30.12
+  },
+  {
+   "word": "zostało",
+   "start": 30.24,
+   "end": 30.44
+  },
+  {
+   "word": "zrobione,",
+   "start": 30.44,
+   "end": 30.82
+  },
+  {
+   "word": "utwórz",
+   "start": 31.0,
+   "end": 31.28
+  },
+  {
+   "word": "notatkę,",
+   "start": 31.28,
+   "end": 31.74
+  },
+  {
+   "word": "utwórz",
+   "start": 31.94,
+   "end": 32.2
+  },
+  {
+   "word": "zamówienie,",
+   "start": 32.2,
+   "end": 32.68
+  },
+  {
+   "word": "wszystkie",
+   "start": 32.9,
+   "end": 33.42
+  },
+  {
+   "word": "akcje",
+   "start": 33.42,
+   "end": 33.94
+  },
+  {
+   "word": "są",
+   "start": 33.94,
+   "end": 34.16
+  },
+  {
+   "word": "dosłownie",
+   "start": 34.16,
+   "end": 34.64
+  },
+  {
+   "word": "zapisywane.",
+   "start": 34.64,
+   "end": 35.26
+  },
+  {
+   "word": "Tutaj",
+   "start": 35.52,
+   "end": 35.7
+  },
+  {
+   "word": "macie",
+   "start": 35.7,
+   "end": 36.18
+  },
+  {
+   "word": "tak",
+   "start": 36.18,
+   "end": 36.76
+  },
+  {
+   "word": "naprawdę",
+   "start": 36.76,
+   "end": 37.12
+  },
+  {
+   "word": "zawsze",
+   "start": 37.12,
+   "end": 37.62
+  },
+  {
+   "word": "domyślnie",
+   "start": 37.62,
+   "end": 38.3
+  },
+  {
+   "word": "możliwość",
+   "start": 38.3,
+   "end": 39.1
+  },
+  {
+   "word": "wyeksportowania",
+   "start": 39.1,
+   "end": 39.78
+  },
+  {
+   "word": "od",
+   "start": 39.78,
+   "end": 40.06
+  },
+  {
+   "word": "CSV",
+   "start": 40.06,
+   "end": 40.32
+  },
+  {
+   "word": "do",
+   "start": 40.32,
+   "end": 40.68
+  },
+  {
+   "word": "Markdown,",
+   "start": 40.68,
+   "end": 41.18
+  },
+  {
+   "word": "macie",
+   "start": 41.48,
+   "end": 41.88
+  },
+  {
+   "word": "możliwość",
+   "start": 41.88,
+   "end": 42.24
+  },
+  {
+   "word": "wyeksportowania",
+   "start": 42.24,
+   "end": 42.86
+  },
+  {
+   "word": "nie",
+   "start": 42.86,
+   "end": 43.02
+  },
+  {
+   "word": "tylko",
+   "start": 43.02,
+   "end": 43.24
+  },
+  {
+   "word": "tego",
+   "start": 43.24,
+   "end": 43.5
+  },
+  {
+   "word": "co",
+   "start": 43.5,
+   "end": 43.68
+  },
+  {
+   "word": "widzicie,",
+   "start": 43.68,
+   "end": 44.08
+  },
+  {
+   "word": "ale",
+   "start": 44.28,
+   "end": 44.42
+  },
+  {
+   "word": "całej",
+   "start": 44.42,
+   "end": 45.6
+  },
+  {
+   "word": "bazy",
+   "start": 45.6,
+   "end": 45.94
+  },
+  {
+   "word": "tutaj",
+   "start": 45.94,
+   "end": 46.56
+  },
+  {
+   "word": "akurat",
+   "start": 46.56,
+   "end": 46.88
+  },
+  {
+   "word": "z",
+   "start": 46.88,
+   "end": 47.04
+  },
+  {
+   "word": "tego",
+   "start": 47.04,
+   "end": 47.22
+  },
+  {
+   "word": "modułu,",
+   "start": 47.22,
+   "end": 47.62
+  },
+  {
+   "word": "więc",
+   "start": 48.04,
+   "end": 48.18
+  },
+  {
+   "word": "naprawdę",
+   "start": 48.18,
+   "end": 48.58
+  },
+  {
+   "word": "sporo",
+   "start": 48.58,
+   "end": 49.12
+  },
+  {
+   "word": "tutaj",
+   "start": 49.12,
+   "end": 49.38
+  },
+  {
+   "word": "rzeczy",
+   "start": 49.38,
+   "end": 49.88
+  },
+  {
+   "word": "już",
+   "start": 49.88,
+   "end": 50.1
+  },
+  {
+   "word": "jest",
+   "start": 50.1,
+   "end": 50.32
+  },
+  {
+   "word": "gotowych.",
+   "start": 50.32,
+   "end": 50.78
+  }
+ ],
+ "hints": [
+  {
+   "czas_master": 3.56,
+   "czas_rolka": 3.39,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "możliwość 1.32 s, przerwa 3.94 s",
+   "połówki": [
+    "czy",
+    "możliwość"
+   ]
+  },
+  {
+   "czas_master": 14.0,
+   "czas_rolka": 13.33,
+   "rodzaj": "dźwięk bez słowa",
+   "cytat": "120 ms mowy w luce 14.00–14.56 s",
+   "połówki": [
+    "Dummy.",
+    "też fajną optym"
+   ]
+  }
+ ]
+}

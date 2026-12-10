@@ -1,0 +1,65 @@
+{
+ "clip": "o14-s2",
+ "brand": "flowbiz",
+ "formats": [
+  "reels"
+ ],
+ "cta": {
+  "youtube": "Cały pokaz w odcinku na kanale YouTube"
+ },
+ "captions_over_topic": true,
+ "hook": {
+  "text": "To co jest świetne znowu z Open Mercato, dostajecie możliwość gotowych filtrów.",
+  "poster": "Pokazuję, co dostajesz [od ręki]",
+  "poster_sub": "Filtry, perspektywy, zakładki zamówienia, logi i eksport — gotowe w Open Mercato.",
+  "until": "tutaj",
+  "poster_logos": [
+   "openmercato"
+  ]
+ },
+ "cover": {
+  "kicker": "Pokaz na żywo · Open Mercato"
+ },
+ "topic": {
+  "kicker": "Gotowe w Open Mercato",
+  "text": "Co dostajesz *od ręki",
+  "sub": "zanim dopiszesz coś pod swoją firmę"
+ },
+ "events": [
+  {
+   "type": "split",
+   "at": "tutaj",
+   "until": "Też fajną",
+   "src": "build/screens/o14-s2-split.mp4",
+   "kicker": "Filtry"
+  },
+  {
+   "type": "split",
+   "at": "Też fajną",
+   "until": "Dostajemy",
+   "src": "build/screens/o14-s2-split.mp4",
+   "kicker": "Perspektywy · kolumny"
+  },
+  {
+   "type": "split",
+   "at": "Dostajemy",
+   "until": "Logi",
+   "src": "build/screens/o14-s2-split.mp4",
+   "kicker": "Zamówienie · zakładki"
+  },
+  {
+   "type": "split",
+   "at": "Logi",
+   "until": "Tutaj macie",
+   "src": "build/screens/o14-s2-split.mp4",
+   "kicker": "Logi audytu"
+  },
+  {
+   "type": "split",
+   "at": "Tutaj macie",
+   "until": "+99",
+   "src": "build/screens/o14-s2-split.mp4",
+   "kicker": "Eksport · CSV do Markdown"
+  }
+ ]
+}

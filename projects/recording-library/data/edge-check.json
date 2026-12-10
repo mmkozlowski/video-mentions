@@ -667,5 +667,55 @@
   "tail_db": -180.0,
   "head": "I na czasów może zazwyczaj",
   "tail": ""
+ },
+ "o14-s1": {
+  "label": "o14-s1",
+  "file": "/Users/mac/orca/workspaces/video-mentions/rolki-odcinek14/projects/recording-library/build/library/o14-s1/master.mp4",
+  "ok": true,
+  "fail": [],
+  "warn": [
+   "sklejka 8.18 s: mowa przed cięciem (-18.0 dB) — odsłuchaj",
+   "sklejka 9.05 s: mowa przed cięciem (-15.4 dB) — odsłuchaj",
+   "sklejka 22.05 s: mowa przed cięciem (-15.3 dB) — odsłuchaj",
+   "sklejka 22.05 s: mowa po cięciem (-12.4 dB) — odsłuchaj",
+   "sklejka 31.75 s: mowa przed cięciem (-24.8 dB) — odsłuchaj",
+   "sklejka 34.80 s: mowa po cięciem (-28.2 dB) — odsłuchaj"
+  ],
+  "speech_db": -14.5,
+  "head_db": -64.2,
+  "tail_db": -180.0,
+  "head": "Klient przysyła Excela z zamówieniem",
+  "tail": "i zostawiać decyzje człowiekowi."
+ },
+ "o14-s2": {
+  "label": "o14-s2",
+  "file": "/Users/mac/orca/workspaces/video-mentions/rolki-odcinek14/projects/recording-library/build/library/o14-s2/master.mp4",
+  "ok": true,
+  "fail": [],
+  "warn": [
+   "sklejka 47.11 s: mowa po cięciem (-26.1 dB) — odsłuchaj"
+  ],
+  "speech_db": -14.4,
+  "head_db": -54.1,
+  "tail_db": -180.0,
+  "head": "To co jest świetne znowu zobaczcie",
+  "tail": "rzeczy już jest gotowych."
+ },
+ "o14-s3": {
+  "label": "o14-s3",
+  "file": "/Users/mac/orca/workspaces/video-mentions/rolki-odcinek14/projects/recording-library/build/library/o14-s3/master.mp4",
+  "ok": true,
+  "fail": [],
+  "warn": [
+   "sklejka 17.19 s: mowa przed cięciem (-24.8 dB) — odsłuchaj",
+   "sklejka 17.19 s: mowa po cięciem (-27.8 dB) — odsłuchaj",
+   "sklejka 32.82 s: mowa przed cięciem (-24.5 dB) — odsłuchaj",
+   "sklejka 32.82 s: mowa po cięciem (-19.7 dB) — odsłuchaj"
+  ],
+  "speech_db": -14.5,
+  "head_db": -45.8,
+  "tail_db": -180.0,
+  "head": "Na koniec coś, co klienci pytają",
+  "tail": "je ograniczyć rolami."
  }
 }

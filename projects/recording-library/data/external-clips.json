@@ -402,6 +402,170 @@
   "origin": "Youtube Projects/27-11 (odcinek14_rolki.py, odcinek 14 BOM)"
  },
  {
+  "id": "o14-s1",
+  "kind": "chapter",
+  "source": "o14",
+  "code": "S1",
+  "title": "Pokazuję: Excel klienta po niemiecku, 16 na 16 dopasowanych",
+  "brand": "flowbiz",
+  "ranges": [
+   [
+    28.673,
+    31.6
+   ],
+   [
+    42.42,
+    45.72
+   ],
+   [
+    59.496,
+    61.45
+   ],
+   [
+    62.08,
+    62.95
+   ],
+   [
+    689.62,
+    696.22
+   ],
+   [
+    726.55,
+    729.5
+   ],
+   [
+    735.8,
+    739.25
+   ],
+   [
+    741.8,
+    751.5
+   ],
+   [
+    762.05,
+    765.1
+   ],
+   [
+    766.19,
+    769.86
+   ],
+   [
+    773.42,
+    776.3
+   ],
+   [
+    1752.56,
+    1764.19
+   ]
+  ],
+  "duration": 53.381,
+  "splices": 11,
+  "uses": [
+   "reels-organic"
+  ],
+  "origin": "Youtube Projects/27-11 (odcinek14_rolki.py, odcinek 14 BOM)"
+ },
+ {
+  "id": "o14-s2",
+  "kind": "chapter",
+  "source": "o14",
+  "code": "S2",
+  "title": "Pokazuję, co Open Mercato daje od ręki: filtry, zakładki, logi, eksport",
+  "brand": "flowbiz",
+  "ranges": [
+   [
+    1149.47,
+    1163.95
+   ],
+   [
+    1173.7,
+    1176.4
+   ],
+   [
+    1013.95,
+    1021.8
+   ],
+   [
+    1584.7,
+    1596.76
+   ],
+   [
+    1207.2,
+    1217.22
+   ],
+   [
+    1217.97,
+    1224.45
+   ]
+  ],
+  "duration": 53.99,
+  "splices": 5,
+  "uses": [
+   "reels-organic"
+  ],
+  "origin": "Youtube Projects/27-11 (odcinek14_rolki.py, odcinek 14 BOM)"
+ },
+ {
+  "id": "o14-s3",
+  "kind": "chapter",
+  "source": "o14",
+  "code": "S3",
+  "title": "Pokazuję: agent dokłada zakładkę zamówień w karcie klienta",
+  "brand": "flowbiz",
+  "ranges": [
+   [
+    1927.45,
+    1936.4
+   ],
+   [
+    1971.9,
+    1976.258
+   ],
+   [
+    1977.17,
+    1980.05
+   ],
+   [
+    2013.1,
+    2014.1
+   ],
+   [
+    2014.95,
+    2018.384
+   ],
+   [
+    2018.623,
+    2020.05
+   ],
+   [
+    2158.44,
+    2166.52
+   ],
+   [
+    2166.812,
+    2169.5
+   ],
+   [
+    2169.78,
+    2170.7
+   ],
+   [
+    2171.7,
+    2175.7
+   ],
+   [
+    2193.0,
+    2199.34
+   ]
+  ],
+  "duration": 44.287,
+  "splices": 10,
+  "uses": [
+   "reels-organic"
+  ],
+  "origin": "Youtube Projects/27-11 (odcinek14_rolki.py, odcinek 14 BOM)"
+ },
+ {
   "id": "r2711-1",
   "kind": "chapter",
   "source": "r2711",

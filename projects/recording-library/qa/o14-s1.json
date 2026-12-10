@@ -1,0 +1,749 @@
+{
+ "id": "o14-s1",
+ "file": "final/samples/o14-s1__reels-F.mp4",
+ "checked_at": "2026-12-10T13:04:26",
+ "ok": true,
+ "items": {
+  "A": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "edge_check"
+  },
+  "B": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "edge_check"
+  },
+  "C": {
+   "ok": true,
+   "time": null,
+   "quote": "",
+   "note": "Brak zdań wyrwanych z kontekstu ani samotnych słów-poprawek."
+  },
+  "D": {
+   "ok": true,
+   "time": null,
+   "quote": "",
+   "note": "Tropy to szum. „importuj” trwa 1,24 s, ale to pauza przed „i dopasuj”, a nie wypełniacz ani powtórka. Połówki tropów („Zostanamy”, „W tym roku”) są zmyślone przez Whispera. Transkrypt z podpowiedzią wypełniaczy nie pokazuje żadnego yyy/eee."
+  },
+  "E": {
+   "ok": true,
+   "time": null,
+   "quote": "",
+   "note": "Hook jest domknięty: pytanie „Ile metrów tkaniny…?” dostaje odpowiedź w dalszej części. „Tu inny klient wie pozycję na czerwono” to najpewniej błąd Whispera, a nie zbitka ze sklejki, i plansza „Inny klient” to wyjaśnia."
+  },
+  "F": {
+   "ok": true,
+   "time": null,
+   "quote": "",
+   "note": "„Uczymy system pod każdego klienta” tłumaczy mowa. „Importuj i dopasuj”, „Poprawka tkaniny” i „Inny klient” widać na planszach."
+  },
+  "G": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "zoom-cut albo przebitka z rysunkiem (WYTYCZNE §2)"
+  },
+  "H": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "fakt na planszy → storyboard „facts” z datą weryfikacji ≤ 14 dni; zero znaczników roboczych (MK 09.12)"
+  },
+  "I": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "punkt listy pojawia się, gdy o nim mówię; reszta rozmyta (MK 09.12)"
+  },
+  "J": {
+   "ok": true,
+   "warn": [],
+   "quote": "",
+   "time": null,
+   "note": "ostrzeżenie — przybliżenie na element, o którym mówię (MK 09.12)"
+  },
+  "M": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "rolka z ekranem = ekran u góry, twarz na dole (MK 10.12, WYTYCZNE §7, KATALOG `split`)"
+  }
+ },
+ "transcript": [
+  {
+   "word": "Klient",
+   "start": 0.0,
+   "end": 0.46
+  },
+  {
+   "word": "przysłała",
+   "start": 0.46,
+   "end": 0.9
+  },
+  {
+   "word": "Excela",
+   "start": 0.9,
+   "end": 1.2
+  },
+  {
+   "word": "z",
+   "start": 1.2,
+   "end": 1.38
+  },
+  {
+   "word": "zamówieniem",
+   "start": 1.38,
+   "end": 1.96
+  },
+  {
+   "word": "po",
+   "start": 1.96,
+   "end": 2.28
+  },
+  {
+   "word": "niemiecku.",
+   "start": 2.28,
+   "end": 2.7
+  },
+  {
+   "word": "18",
+   "start": 2.86,
+   "end": 3.32
+  },
+  {
+   "word": "pozycji,",
+   "start": 3.32,
+   "end": 4.12
+  },
+  {
+   "word": "każda",
+   "start": 4.44,
+   "end": 4.84
+  },
+  {
+   "word": "nazwana",
+   "start": 4.84,
+   "end": 5.24
+  },
+  {
+   "word": "po",
+   "start": 5.24,
+   "end": 5.42
+  },
+  {
+   "word": "swojemu.",
+   "start": 5.42,
+   "end": 5.88
+  },
+  {
+   "word": "Ile",
+   "start": 6.04,
+   "end": 6.26
+  },
+  {
+   "word": "metrów",
+   "start": 6.26,
+   "end": 6.58
+  },
+  {
+   "word": "tkaniny",
+   "start": 6.58,
+   "end": 7.06
+  },
+  {
+   "word": "potrzebujesz",
+   "start": 7.06,
+   "end": 7.64
+  },
+  {
+   "word": "na",
+   "start": 7.64,
+   "end": 7.76
+  },
+  {
+   "word": "to",
+   "start": 7.76,
+   "end": 8.1
+  },
+  {
+   "word": "zamówienie?",
+   "start": 8.1,
+   "end": 8.58
+  },
+  {
+   "word": "Wybieramy",
+   "start": 8.88,
+   "end": 9.42
+  },
+  {
+   "word": "sobie",
+   "start": 9.42,
+   "end": 9.62
+  },
+  {
+   "word": "klienta,",
+   "start": 9.62,
+   "end": 10.2
+  },
+  {
+   "word": "bo",
+   "start": 10.34,
+   "end": 10.4
+  },
+  {
+   "word": "też",
+   "start": 10.4,
+   "end": 10.78
+  },
+  {
+   "word": "trzeba",
+   "start": 10.78,
+   "end": 11.1
+  },
+  {
+   "word": "pamiętać",
+   "start": 11.1,
+   "end": 11.44
+  },
+  {
+   "word": "o",
+   "start": 11.44,
+   "end": 11.62
+  },
+  {
+   "word": "tym,",
+   "start": 11.62,
+   "end": 11.76
+  },
+  {
+   "word": "że",
+   "start": 11.88,
+   "end": 12.02
+  },
+  {
+   "word": "uczymy",
+   "start": 12.02,
+   "end": 12.92
+  },
+  {
+   "word": "system",
+   "start": 12.92,
+   "end": 13.34
+  },
+  {
+   "word": "pod",
+   "start": 13.34,
+   "end": 13.9
+  },
+  {
+   "word": "każdego",
+   "start": 13.9,
+   "end": 14.28
+  },
+  {
+   "word": "klienta.",
+   "start": 14.28,
+   "end": 14.82
+  },
+  {
+   "word": "Klikamy",
+   "start": 14.98,
+   "end": 15.6
+  },
+  {
+   "word": "importuj",
+   "start": 15.6,
+   "end": 16.78
+  },
+  {
+   "word": "i",
+   "start": 16.78,
+   "end": 16.94
+  },
+  {
+   "word": "dopasuj",
+   "start": 16.94,
+   "end": 17.4
+  },
+  {
+   "word": "i",
+   "start": 17.4,
+   "end": 18.22
+  },
+  {
+   "word": "widzimy,",
+   "start": 18.22,
+   "end": 18.6
+  },
+  {
+   "word": "że",
+   "start": 18.6,
+   "end": 18.88
+  },
+  {
+   "word": "system",
+   "start": 18.88,
+   "end": 19.26
+  },
+  {
+   "word": "zaczyna",
+   "start": 19.26,
+   "end": 19.68
+  },
+  {
+   "word": "rozpoznawać",
+   "start": 19.68,
+   "end": 20.36
+  },
+  {
+   "word": "produkty.",
+   "start": 20.36,
+   "end": 20.88
+  },
+  {
+   "word": "I",
+   "start": 21.06,
+   "end": 21.1
+  },
+  {
+   "word": "16",
+   "start": 21.1,
+   "end": 21.56
+  },
+  {
+   "word": "na",
+   "start": 21.56,
+   "end": 21.98
+  },
+  {
+   "word": "16",
+   "start": 21.98,
+   "end": 22.36
+  },
+  {
+   "word": "rozpoznał,",
+   "start": 22.36,
+   "end": 23.1
+  },
+  {
+   "word": "znalazł",
+   "start": 23.46,
+   "end": 23.9
+  },
+  {
+   "word": "100",
+   "start": 23.9,
+   "end": 24.28
+  },
+  {
+   "word": "%",
+   "start": 24.28,
+   "end": 24.74
+  },
+  {
+   "word": "dopasowania.",
+   "start": 24.74,
+   "end": 25.3
+  },
+  {
+   "word": "I",
+   "start": 25.4,
+   "end": 25.46
+  },
+  {
+   "word": "oczywiście",
+   "start": 25.46,
+   "end": 25.72
+  },
+  {
+   "word": "tutaj",
+   "start": 25.72,
+   "end": 25.92
+  },
+  {
+   "word": "to",
+   "start": 25.92,
+   "end": 26.1
+  },
+  {
+   "word": "jest",
+   "start": 26.1,
+   "end": 26.24
+  },
+  {
+   "word": "tak",
+   "start": 26.24,
+   "end": 26.42
+  },
+  {
+   "word": "zrobione,",
+   "start": 26.42,
+   "end": 26.8
+  },
+  {
+   "word": "że",
+   "start": 26.8,
+   "end": 26.94
+  },
+  {
+   "word": "już",
+   "start": 26.94,
+   "end": 27.12
+  },
+  {
+   "word": "ten",
+   "start": 27.12,
+   "end": 27.58
+  },
+  {
+   "word": "system",
+   "start": 27.58,
+   "end": 27.86
+  },
+  {
+   "word": "wiedział",
+   "start": 27.86,
+   "end": 28.36
+  },
+  {
+   "word": "o",
+   "start": 28.36,
+   "end": 28.5
+  },
+  {
+   "word": "tym",
+   "start": 28.5,
+   "end": 28.66
+  },
+  {
+   "word": "i",
+   "start": 28.66,
+   "end": 28.88
+  },
+  {
+   "word": "łatwiej",
+   "start": 28.88,
+   "end": 29.22
+  },
+  {
+   "word": "mu",
+   "start": 29.22,
+   "end": 29.34
+  },
+  {
+   "word": "było",
+   "start": 29.34,
+   "end": 29.54
+  },
+  {
+   "word": "dopasować.",
+   "start": 29.54,
+   "end": 30.2
+  },
+  {
+   "word": "Możemy",
+   "start": 30.38,
+   "end": 30.94
+  },
+  {
+   "word": "też",
+   "start": 30.94,
+   "end": 31.12
+  },
+  {
+   "word": "poprawić",
+   "start": 31.12,
+   "end": 31.68
+  },
+  {
+   "word": "ewentualną",
+   "start": 31.68,
+   "end": 32.26
+  },
+  {
+   "word": "tkaninę,",
+   "start": 32.26,
+   "end": 32.9
+  },
+  {
+   "word": "bo",
+   "start": 33.02,
+   "end": 33.52
+  },
+  {
+   "word": "widzimy,",
+   "start": 33.52,
+   "end": 33.94
+  },
+  {
+   "word": "że",
+   "start": 33.96,
+   "end": 34.1
+  },
+  {
+   "word": "na",
+   "start": 34.1,
+   "end": 34.22
+  },
+  {
+   "word": "przykład",
+   "start": 34.22,
+   "end": 34.4
+  },
+  {
+   "word": "sand",
+   "start": 34.4,
+   "end": 34.9
+  },
+  {
+   "word": "została",
+   "start": 34.9,
+   "end": 35.3
+  },
+  {
+   "word": "tkanina",
+   "start": 35.3,
+   "end": 35.72
+  },
+  {
+   "word": "wybrana.",
+   "start": 35.72,
+   "end": 36.18
+  },
+  {
+   "word": "Tutaj",
+   "start": 36.44,
+   "end": 37.0
+  },
+  {
+   "word": "została",
+   "start": 37.0,
+   "end": 37.56
+  },
+  {
+   "word": "do",
+   "start": 37.56,
+   "end": 38.0
+  },
+  {
+   "word": "piaskowej,",
+   "start": 38.0,
+   "end": 38.48
+  },
+  {
+   "word": "czyli",
+   "start": 38.54,
+   "end": 38.7
+  },
+  {
+   "word": "prawidłowo.",
+   "start": 38.7,
+   "end": 39.28
+  },
+  {
+   "word": "Tu",
+   "start": 39.38,
+   "end": 39.52
+  },
+  {
+   "word": "inny",
+   "start": 39.52,
+   "end": 40.06
+  },
+  {
+   "word": "klient",
+   "start": 40.06,
+   "end": 40.44
+  },
+  {
+   "word": "wie",
+   "start": 40.44,
+   "end": 40.64
+  },
+  {
+   "word": "pozycję",
+   "start": 40.64,
+   "end": 41.12
+  },
+  {
+   "word": "na",
+   "start": 41.12,
+   "end": 41.24
+  },
+  {
+   "word": "czerwono,",
+   "start": 41.24,
+   "end": 41.7
+  },
+  {
+   "word": "brak",
+   "start": 41.96,
+   "end": 42.14
+  },
+  {
+   "word": "dopasowania",
+   "start": 42.14,
+   "end": 42.7
+  },
+  {
+   "word": "i",
+   "start": 42.7,
+   "end": 42.88
+  },
+  {
+   "word": "to",
+   "start": 42.88,
+   "end": 43.0
+  },
+  {
+   "word": "jest",
+   "start": 43.0,
+   "end": 43.16
+  },
+  {
+   "word": "dobra",
+   "start": 43.16,
+   "end": 43.46
+  },
+  {
+   "word": "wiadomość.",
+   "start": 43.46,
+   "end": 43.9
+  },
+  {
+   "word": "System",
+   "start": 43.98,
+   "end": 44.16
+  },
+  {
+   "word": "nie",
+   "start": 44.16,
+   "end": 44.52
+  },
+  {
+   "word": "zgaduje",
+   "start": 44.52,
+   "end": 45.2
+  },
+  {
+   "word": "na",
+   "start": 45.2,
+   "end": 45.36
+  },
+  {
+   "word": "siłę.",
+   "start": 45.36,
+   "end": 45.62
+  },
+  {
+   "word": "Jeśli",
+   "start": 45.8,
+   "end": 46.16
+  },
+  {
+   "word": "czegoś",
+   "start": 46.16,
+   "end": 46.82
+  },
+  {
+   "word": "nie",
+   "start": 46.82,
+   "end": 47.02
+  },
+  {
+   "word": "ma",
+   "start": 47.02,
+   "end": 47.22
+  },
+  {
+   "word": "w",
+   "start": 47.22,
+   "end": 47.44
+  },
+  {
+   "word": "katalogu,",
+   "start": 47.44,
+   "end": 47.9
+  },
+  {
+   "word": "mówi",
+   "start": 47.94,
+   "end": 48.12
+  },
+  {
+   "word": "to",
+   "start": 48.12,
+   "end": 48.32
+  },
+  {
+   "word": "wprost",
+   "start": 48.32,
+   "end": 48.74
+  },
+  {
+   "word": "i",
+   "start": 48.74,
+   "end": 49.08
+  },
+  {
+   "word": "zostawia",
+   "start": 49.08,
+   "end": 49.4
+  },
+  {
+   "word": "decyzję",
+   "start": 49.4,
+   "end": 49.78
+  },
+  {
+   "word": "człowiekowi.",
+   "start": 49.78,
+   "end": 50.36
+  }
+ ],
+ "hints": [
+  {
+   "czas_master": 12.6,
+   "czas_rolka": 12.0,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "uczymy 0.96 s, przerwa 12.96 s",
+   "połówki": [
+    "że...",
+    "system"
+   ]
+  },
+  {
+   "czas_master": 16.38,
+   "czas_rolka": 15.6,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "importuj 1.24 s, przerwa 16.54 s",
+   "połówki": [
+    "Zostanamy.",
+    "W tym roku"
+   ]
+  },
+  {
+   "czas_master": 18.26,
+   "czas_rolka": 17.39,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "i 0.86 s, przerwa 18.50 s",
+   "połówki": [
+    "Zasuj.",
+    "I widzimy, że"
+   ]
+  },
+  {
+   "czas_master": 43.78,
+   "czas_rolka": 41.7,
+   "rodzaj": "dźwięk bez słowa",
+   "cytat": "140 ms mowy w luce 43.78–44.04 s",
+   "połówki": [
+    "Dzwonom, brak do...",
+    "I to jest..."
+   ]
+  }
+ ]
+}
