@@ -17,8 +17,13 @@ import edl_odcinek14 as E
 
 def png(name, a, b): return dict(kind="png", name=name, a=a, b=b)
 def split(name, a, b): return dict(kind="split", name=name, a=a, b=b)
-def broll(screen, t0, a, b): return dict(kind="broll", screen=screen, t0=t0, a=a, b=b)
+def broll(screen, t0, a, b, pip=True):
+    """Ekran pod mową; pip=False = sam ekran, bez kamery w rogu (MK 10.12: „pokazany ekran sam beze mnie”)."""
+    return dict(kind="broll", screen=screen, t0=t0, a=a, b=b, **({} if pip else {"pip": False}))
 def camera(a, b): return dict(kind="camera", a=a, b=b)
+def cutaway(file, a, b, t0=0.0):
+    """Przebitka na cały kadr z biblioteki assets/broll (wideo albo zdjęcie z powolnym najazdem); głos MK leci dalej."""
+    return dict(kind="cutaway", file=file, a=a, b=b, t0=t0)
 def blur(a, b): return dict(kind="blur", a=a, b=b)
 def zoom(a, b, cx, cy, z=2.0): return dict(kind="zoom", a=a, b=b, cx=cx, cy=cy, z=z)   # przybliżenie na element ekranu
 
@@ -42,7 +47,10 @@ SRC_CUTS = {
              (2169.50, 2169.78),   # „jakie, jakiej sumie” → „jakiej sumie”
              (2170.70, 2171.70),   # „sumie, yyy, ile sztuk”
              (2199.10, 2199.70),   # „rolami, yyy, i do danej roli”
-             (1330.76, 1331.24),   # B3 09.12: „ma właśnie, eee, swoje ceny” (wypełniacz 1330,80–1331,08)
+             (1330.76, 1331.85),   # B3 09.12: „ma właśnie, eee, swoje ceny” (wypełniacz 1330,80–1331,08)  # 10.12 B3 v3: +„swoje,” (powtórka; sklejka z filtrem wypełniaczy: „ma właśnie swoje ceny”)
+             (412.66, 414.80),     # 10.12 MK [2:44] „dziwna przerwa”: 2,7 s ciszy po „w danym produkcie.” → 0,3 s + 0,3 s (oddech 412,75–412,95 wycięty)
+             (1528.10, 1528.88),   # 10.12 „procentach, w [sławnych] tym podziale” — powtórzone „sławnych” (dołki −41/−56 dB)
+             (1525.70, 1526.40),   # 10.12 B3 v3: „80, eee, sławnych” — garb −20 dB ±1 dB 1525,92–1526,37 (sklejka bez zmiany tekstu)
              (1487.90, 1496.00),   # „siedzisko” całe do 1487,88 (1487,66 ucinało „-ko”); „możemy właśnie wygrać cały półprodukt… możemy wybrać” — pierwsza próba
              (2254.07, 2255.70),   # „to, czego do… czego do wyrobu” — pierwsza próba
              (1255.50, 1257.15),   # B3 09.12: „o wiele szybciej, o wiele szybciej” — pierwsza próba (splice: „przewidzieć o wiele szybciej do tego dojść”)
@@ -53,13 +61,14 @@ SRC_CUTS = {
              (1380.50, 1381.70),   # „zmieniać, eee, dostosowywać” (1381,04–1381,68)
              (896.86, 897.64),     # „jest na, yyy, szwalnie” (897,00–897,52)
              (944.94, 946.14),     # „półprodukty, to, yyy, do tego” (945,52–946,04)
-             (1790.80, 1793.50),   # „ile godzin pracy | będzie nam tym wszystkim, eee, podtrzy…” — przejęzyczenie i porzucone słowo,
+             (1791.10, 1793.50),   # 10.12 B3 v3: 1790,80 ucinało „-cy” (master: „prac.”; „-cy” 1790,80–1791,05, cisza −53 dB od 1791,08) |
+             #                       „ile godzin pracy | będzie nam tym wszystkim, eee, podtrzy…” — przejęzyczenie i porzucone słowo,
                                    #   zdanie kończy się na „ile godzin pracy.” (autokorekta, sens bez zmian)
              # 09.12 skaner garbów stałego poziomu + weryfikacja sklejką (tekst bez zmian = wypełniacz):
              (1519.69, 1520.19),   # „to jest, eee, to samo”
              (716.64, 717.21),     # „wybieramy, eee, tutaj”
              (758.60, 759.08),     # „już na, yyy, ile sztuk”
-             (952.54, 953.32),     # „całe, całe tutaj” — pierwsze „całe”
+             (952.50, 953.66),     # „całe, całe tutaj” — pierwsze „całe”  # 10.12 B3 v3: zostawało „cały, cały” — wycięte też pierwsze „cały” (dołki −46/−45 dB)
              (961.43, 961.90),     # „paczki. eee Więc znowu”
              (2179.55, 2180.28),   # „zrobimy. yyy Tutaj to są”
              (821.48, 822.12),     # „Przejdźmy sobie, hmm, tutaj te wszystkie rzeczy” (B2 E)
@@ -100,7 +109,8 @@ EDGE_FIX = {
     ("bom3", 1308.63): 1308.60, #   W ŚRODKU „potrzebne” — granica z transkrypcji długiego okna (całe do 1308,56, „I teraz” od 1308,62)
     ("bom3", 1345.47): 1343.10, # 07→08 przed łącznikiem: rozdział zaczyna się od pytania „ale teraz na czym to polega?”
     ("bom3", 1345.53): 1343.10, #   (B3 09.12: 1344,66 ucinało „polega” za łącznikiem); dołek −54 dB po „inna,”
-    ("bom3", 1527.11): 1527.25, # „…procentach,” — 1527,11 wchodziło w końcówkę, 1526,90 ucinało „procentach” (szczelina w słowie);
+    ("bom3", 1527.11): 1530.68, # 10.12 MK v2j [9:59] „sławnych procent… urywa”: zdanie dokończone „…w tym podziale z Open Mercato.” (dołek −52 dB)
+    # (wcześniej 1527.25) „…procentach,” — 1527,11 wchodziło w końcówkę, 1526,90 ucinało „procentach” (szczelina w słowie);
                                 #   dołek −45 dB 1527,25, transkrypcja długiego okna: „procentach” całe od 1527,22
     ("bom3", 2048.33): 2047.30, # „co pokazuje, że” urwane → koniec po „na karcie firmy.” (dołek −65 dB)
     ("bom3", 2242.71): 2242.92, # „w innej formie.” — ogon do 2242,8
@@ -123,13 +133,19 @@ def split_cuts(src, s, e):
 
 EXTRAS = {
     "01-hak": [png("card-question", 58.95, 62.95),      # z rolki B2 (kinetic): „Ile metrów tkaniny / na to zamówienie?”
+               # 10.12 MK v2j [1:12] i [1:20]: przebitki z biblioteki — hala szwalni pod „musisz zadzwonić na halę”,
+               # zeszyt (pismo nieczytelne) pod „siedziała w zeszycie jednej osoby”
+               cutaway("stills/s08-szwalnia-meble-ogrodowe.jpg", 63.30, 66.40),
+               cutaway("video/s05-zeszyt-na-hali.mp4", 72.50, 75.90),
                png("lower-case-study", 75.9, 82.6)],
     # punkty: „Zamówienie” 103,2 · „Ktoś siada i przepisuje” 106,3 · „potem liczy na kartce” 114,6 · „dopóki ta jedna osoba” 119,4
     "02-problem": split_steps("panel-problem", 103.0, 124.45, [103.2, 106.3, 114.6, 119.4]),
     "04-koncepcja": [
         # mowa: półprodukty 397,1 · produkty końcowe 399,4 · zestawy 404,5 (panel w tej kolejności — build_graphics REVEAL)
-        *split_steps("panel-levels", 394.5, 414.75, [397.1, 399.4, 404.5]),
-        broll("E2", 680.0, 414.75, 427.1),     # wyroby: zestawy / półprodukty / produkty końcowe
+        # 10.12 MK v2j [2:44] „dziwna przerwa… mówię, że zapraszam na ekran, a ekranu nie ma… ekran sam beze mnie”:
+        # panel z trzema poziomami (pasek boczny) do pełnego odsłonięcia, potem SAM ekran Wyrobów (BOM), bez kamery w rogu
+        *split_steps("panel-levels", 394.5, 406.0, [397.1, 399.4, 404.5]),
+        broll("E2", 680.0, 406.0, 427.1, pip=False),   # wyroby: zakładki zestawy / półprodukty / produkty końcowe
         broll("E2", 450.0, 427.1, 440.25),     # materiały: lista
         broll("E2", 648.0, 440.25, 445.5),     # tkaniny: grupy
         split("panel-fabric", 445.5, 461.5),
@@ -157,8 +173,10 @@ EXTRAS = {
     "15-logi": [png("card-logs", 1584.2, 1588.2)],
     "16-zakladka-intro": [png("card-ciekawa", 1923.9, 1927.4)],
     "17-zakladka-agent": [blur(1966.0, 2049.0), png("terminal", 1970.4, 1980.0), png("term-ask", 1980.3, 1989.4), png("term-data", 1998.3, 2004.6),
-                          png("term-voice", 2011.3, 2016.4), png("term-work", 2022.0, 2031.0), png("card-honest", 2041.6, 2048.3),
-                          png("card-honest-small", 2158.4, 2162.4), png("card-tab-result", 2164.5, 2170.0)],
+                          png("term-voice", 2011.3, 2016.4), png("term-work", 2022.0, 2031.0),
+                          # 10.12 MK v2j [19:07] [19:48]: „Kod zakładki był przygotowany wcześniej” i „Zakładka przygotowana przed
+                          # nagraniem” usunięte; [20:00] w miejscu skoku w nagraniu (2105,7 → 2158,4) plansza „10 minut później”
+                          png("card-later", 2158.44, 2161.6), png("card-tab-result", 2164.5, 2170.0)],
     "18-granice": split_steps("panel-limits", 2217.2, 2242.8, [2219.5, 2224.6, 2229.5]),   # norma · zapotrzebowanie · pięć wyrobów
 }
 

@@ -19,6 +19,7 @@ import episode14_plan as PL
 from render_rough import CAM, SCREEN, OFFSET, words, snap
 
 GFX = HERE / "graphics"
+BROLL = Path.home() / "Repo/video-mentions/projects/recording-library/assets/broll"
 SAMPLES = Path.home() / "Media/flowbiz-wideo/projects/recording-library/final/samples"
 DORAM = SAMPLES / "ep-doram__youtube-F--with-inserts.mp4"
 INS_MID = SAMPLES / "ins-mid__youtube-F.mp4"
@@ -58,7 +59,8 @@ def clip(windows, s, e):
     for w in windows:
         a, b = max(w["a"], s), min(w["b"], e)
         if b - a > 0.05:
-            out.append({**w, "a": round(a - s, 3), "b": round(b - s, 3)})
+            moved = {"t0": round(w["t0"] + (a - w["a"]), 3)} if "t0" in w else {}   # 10.12: ekran ciągły przez cięcie
+            out.append({**w, **moved, "a": round(a - s, 3), "b": round(b - s, 3)})
     return out
 
 
@@ -103,6 +105,7 @@ def shot(out, src, s, e, screen=None, extras=(), zoom=1.04, voice_fade=True):
     cams = [w for w in ex if w["kind"] == "camera"]
     blurs = [w for w in ex if w["kind"] == "blur"]
     zooms = [w for w in ex if w["kind"] == "zoom"]
+    cutaways = [w for w in ex if w["kind"] == "cutaway"]
     layers = []   # (input index, kind, window)
     # okna ekranu zsynchronizowanego = całe ujęcie minus okna „camera”
     screen_wins = []
@@ -119,7 +122,14 @@ def shot(out, src, s, e, screen=None, extras=(), zoom=1.04, voice_fade=True):
         layers.append((n_in, "screen", dict(a=a, b=b, name=name, st=st + a))); n_in += 1
     for w in brolls:
         inputs += ["-ss", f"{w['t0']:.3f}", "-t", f"{w['b'] - w['a']:.3f}", "-i", str(SCREEN[w["screen"]])]
-        layers.append((n_in, "screen", dict(a=w["a"], b=w["b"], name=w["screen"], st=w["t0"]))); n_in += 1
+        layers.append((n_in, "screen", dict(a=w["a"], b=w["b"], name=w["screen"], st=w["t0"], pip=w.get("pip", True)))); n_in += 1
+    for w in cutaways:
+        path = BROLL / w["file"]
+        if path.suffix.lower() in (".jpg", ".jpeg", ".png"):
+            inputs += ["-loop", "1", "-t", f"{w['b'] - w['a']:.3f}", "-i", str(path)]
+        else:
+            inputs += ["-ss", f"{w['t0']:.3f}", "-t", f"{w['b'] - w['a']:.3f}", "-i", str(path)]
+        layers.append((n_in, "cutaway", w)); n_in += 1
     for w in pngs:
         inputs += ["-loop", "1", "-t", f"{d:.3f}", "-i", str(GFX / f"{w['name']}.png")]
         layers.append((n_in, w["kind"], w)); n_in += 1
@@ -141,8 +151,20 @@ def shot(out, src, s, e, screen=None, extras=(), zoom=1.04, voice_fade=True):
             chain += f",pad=1920:1080:96:0:color=0x111111,setpts=PTS-STARTPTS+{a:.3f}/TB[s{k}]"
             f.append(chain)
             f.append(f"[c{ci}]scale=400:-2[p{k}]"); ci += 1
-            f.append(f"[{base}][s{k}]overlay=0:0:enable='{en}':eof_action=pass[b{k}a]")
-            f.append(f"[b{k}a][p{k}]overlay=W-w-24:H-h-24:enable='{en}'[b{k}]")
+            if w.get("pip", True):
+                f.append(f"[{base}][s{k}]overlay=0:0:enable='{en}':eof_action=pass[b{k}a]")
+                f.append(f"[b{k}a][p{k}]overlay=W-w-24:H-h-24:enable='{en}'[b{k}]")
+            else:
+                f.append(f"[p{k}]nullsink")
+                f.append(f"[{base}][s{k}]overlay=0:0:enable='{en}':eof_action=pass[b{k}]")
+        elif kind == "cutaway":
+            n = max(1, round((b - a) * 30))
+            still = (BROLL / w["file"]).suffix.lower() in (".jpg", ".jpeg", ".png")
+            move = (f",scale=3840:-2,zoompan=z='1+0.06*on/{n}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1920x1080:fps=30"
+                    if still else ",fps=30")
+            f.append(f"[{idx}:v]scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080{move},setsar=1,"
+                     f"format=rgba,fade=t=in:d=0.2:alpha=1,setpts=PTS-STARTPTS+{a:.3f}/TB[s{k}]")
+            f.append(f"[{base}][s{k}]overlay=0:0:enable='{en}':eof_action=pass[b{k}]")
         elif kind == "split":
             f.append(f"[c{ci}]crop=1170:1080:{SPLIT_SHIFT}:0[x{k}]"); ci += 1
             f.append(f"[{base}][x{k}]overlay=0:0:enable='{en}'[b{k}a]")

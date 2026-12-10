@@ -22,7 +22,7 @@ PIECES = {
     "zeszyt":    ("bom4", 69.20, 75.84, None),          # „W jednej firmie meblowej cała wiedza o tym, z czego jest każdy wyrób, siedziała w zeszycie jednej osoby.”
     "osoba":     ("bom4", 118.96, 124.32, None),        # „To działa, dopóki ta jedna osoba jest w pracy. Jak jej nie ma, wszystko się staje i sypie.”
     "sypie":     ("bom4", 121.30, 124.32, None),        # „Jak jej nie ma, wszystko się staje i sypie.”
-    "16na16":    ("bom3", 741.68, 746.08, ("E2", None)),  # „16 na 16 rozpoznał, znalazł 100% dopasowania.”
+    "16na16":    ("bom3", 741.68, 746.52, ("E2", None)),  # „16 na 16 rozpoznał, znalazł 100% dopasowania.” — 10.12 MK [0:16] „dopa… urywa”: 746,08 = „dopasowanie-”, całe do dołka 746,52
     "niezgaduje": ("bom3", 1757.05, 1764.36, "E2AT"),   # „System nie zgaduje na siłę. Jeśli czegoś nie ma w katalogu, mówi to wprost i zostawia decyzję człowiekowi.”
 }
 VARIANTS = {

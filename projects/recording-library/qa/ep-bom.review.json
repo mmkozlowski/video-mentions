@@ -2,7 +2,7 @@
  "id": "ep-bom",
  "file": "/Users/mac/Youtube Projects/27-11/_robocze/out/odcinek14-AB.mp4",
  "model": "opus",
- "checked_at": "2026-12-09T17:04:39",
+ "checked_at": "2026-12-10T12:25:24",
  "ok": false,
  "items": {
   "A": {
@@ -19,39 +19,39 @@
   },
   "C": {
    "ok": false,
-   "quote": "W następnym odcinku pytanie, które pada w każdej filmie. Klientce na piątek damy radę?",
-   "time": 1271.8,
-   "note": "Przejęzyczenie „filmie” zamiast „firmie” i niezrozumiałe „Klientce na piątek damy radę?” w zapowiedzi następnego odcinka. Podobnie „Bom of materials to norma” (1235.6) zamiast „Bill of materials”."
+   "quote": "W następnym odcinku pytanie, które pada w każdej filmie: klientce na piątek damy radę?",
+   "time": 1271.4,
+   "note": "Przejęzyczenie „filmie” zamiast „firmie”. Oba zapisy słyszą „filmie”. To zapowiedź następnego odcinka w zakończeniu, więc wpadka jest dobrze słyszalna. Zdanie „klientce na piątek damy radę” też brzmi koślawo."
   },
   "D": {
    "ok": false,
-   "quote": "byśmy uczyli… eee… nasz system tego, że ta tkanina się nazywa inaczej",
-   "time": 696.2,
-   "note": "Kilka wypełniaczy i powtórzeń zostało w środku zdań: „uczyli… eee… nasz” (cięcie 36), „zrobić… yyy, o, tak” (~508), „ma właśnie swoje, swoje ceny” (~420), „na, po, na podstawie” (~637), „eee, jakby poszczególne kroki” (~721), „całe, całe tutaj jakby paczka” (~880), „i… mmm… możemy” (~892), „yyy, żeby pokazać” (~859), „moduł yyy dodać… po prostu yyy programować” (~1090–1094), „Yyy, bierze tak zwane… yyy” (cięcie 57, ~1128)."
+   "quote": "…tutaj byśmy u… yyy… uczyli nasz system | Yyy, bierze tak zwane official model products, yyy | albo w tych 80 (yyy, eee) sławnych procentach | Garden House Leidenhof. Eee, firmy. | i zobaczmy… zobaczmy, czy te zakładki | ile godzin pracy. My… | najciekawsza, yyy, rzecz",
+   "time": 694.3,
+   "note": "Wypełniacze i falstarty przy cięciach albo tuż obok nich: 694,3 (porzucone „u…” i „yyy” przed „uczyli”), 1127,9 (dwa razy „yyy” wokół „bierze… products”), 593,1 („yyy… eee” zostało przy sklejce 80 / sławnych). W środku zakresów: 1166 („eee, firmy”), 1172 (powtórzone „zobaczmy”), 774 (porzucone „My…” przed „W zakładce”) i 1047 („najciekawsza, yyy, rzecz”). Mniejsze, do decyzji: 406 („na cztery, na kilka”), 445 („mmm, nasza”), 493 („eee, nie wszystkich”), 570 („tak, i, i”), 636 („na, po, na podstawie”) i 720 („eee, jakby”)."
   },
   "E": {
    "ok": false,
    "quote": "…siedziała w zeszycie jednej osoby i 16 na 16 rozpoznał, znalazł 100% dopasowania.",
    "time": 11.2,
-   "note": "W hooku sklejka dwóch scen przez „i”: wychodzi jedno zdanie, w którym to ta osoba „rozpoznała 16 na 16”. Podmiot jest niejasny, a hook ma mieć domknięte zdania."
+   "note": "Hak: przez doklejone „i” zdanie o zeszycie jednej osoby przechodzi w „16 na 16 rozpoznał” bez podmiotu. Brzmi, jakby to ta osoba rozpoznała. Do tego „przepisanie tego” na samym starcie nie ma do czego się odnieść, bo Excel jeszcze nie padł. Hak trzeba domknąć: kropka po „osoby”, a potem zdanie z „system”."
   },
   "F": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": ""
+   "note": "Na granicy: „core'owe moduły” (ok. 291 s) i „bufor” (ok. 803 s) nie są wyjaśnione ani w mowie, ani na planszy. Nie blokuje."
   },
   "G": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Przejrzane klatki (cięcia 15, 36) są przykryte przebitką albo planszą rozdziału, skoku nie widać. Uwaga: przy 370–372 s są trzy cięcia w 1,5 s — sprawdzić w kontroli deterministycznej."
+   "note": "Obejrzane klatki przy cięciach 16, 32 i 39: nagranie ekranu z kamerą w rogu. Po cięciu skacze tylko kursor i postać w małym okienku. Seria cięć 15–17 (368,5–370,1 s): trzy skoki w 1,5 s, warto przykryć przybliżeniem."
   },
   "H": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": ""
+   "note": "Kwoty ~8 tys. i ~5 tys. zł pochodzą z wymyślonych danych demo, a plansza mówi o tym wprost. Brak znaczników roboczych."
   },
   "I": {
    "ok": true,
@@ -78,6 +78,6 @@
    "note": ""
   }
  },
- "notatka_mk": "Hook: rozdziel „…jednej osoby.” i „16 na 16 rozpoznał” albo zmień łącznik, bo teraz brzmi, jakby to ta osoba rozpoznała pozycje. Wytnij wypełniacze i powtórki w części ekranowej (eee przy 696, yyy przy 508/859/1090–1094/1128, „swoje, swoje”, „całe, całe”, „na, po, na podstawie”). Zapowiedź na końcu („w każdej filmie. Klientce na piątek…”) i „Bom of materials” przy 1235 nagraj ponownie albo zakryj napisem.",
+ "notatka_mk": "Dotnij wypełniacze przy cięciach: 694 („byśmy u… yyy… uczyli”), 1128 („yyy, bierze… products, yyy”) i 593 (yyy/eee przy „80 sławnych”). Wytnij też „eee, firmy” (1166), podwójne „zobaczmy” (1172) i porzucone „My…” (774). W haku postaw kropkę po „osoby”, żeby „16 na 16 rozpoznał” miało podmiot (system), a w zapowiedzi następnego odcinka „w każdej filmie” trzeba poprawić albo wyciąć.",
  "uwagi": []
 }

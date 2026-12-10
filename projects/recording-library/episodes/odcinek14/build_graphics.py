@@ -100,6 +100,8 @@ GRAPHICS = {
     "card-logs": card("Logi audytu", "Każda akcja *zapisana*"),
     "card-honest": card("Uczciwie", "Kod zakładki był *przygotowany wcześniej*", "tu agent go tylko włącza w demie", pos="left", top=64),
     "card-honest-small": card("Przypomnienie", "Zakładka przygotowana *przed nagraniem*", pos="left"),
+    # 10.12 MK v2j [20:00]: zamiast „było przygotowane” — skok w czasie
+    "card-later": card("Skok w czasie", "*10 minut* później", pos="left"),
     "card-tab-result": card("Karta klienta · nowa zakładka", "*Zamówienia i produkty*", "30 / 90 dni / 12 miesięcy · dostęp wg ról"),
     "card-ciekawa": card("Teraz najciekawsze", "Zakładka, której *nie było*"),
     "marker-23": marker("Prompter: „23 zł”, na ekranie poduszka kosztuje 7,53 zł — zdecyduj przed publikacją"),

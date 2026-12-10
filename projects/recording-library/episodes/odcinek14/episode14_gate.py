@@ -24,7 +24,9 @@ import edge_check
 # krawędzie zweryfikowane testem sklejki (transkrypcja złączonego audio, scratchpad/splice.sh) 09.12 —
 # ciągła mowa po wycięciu zająknięcia/„przepraszam”/„eee”, słowo brzmi całe; stuk = początek „Klient”
 VERIFIED = {
-    ("bom4", 61.78): "sklejka „na to zamówienie?” cała (wycięty falstart)",
+    ("bom4", 62.08): "start w dołku −60 dB po falstarcie „na to, żeby,” — sklejka 61,45|62,08: „potrzebujesz na to zamówienie?”",
+    ("bom3", 1526.4): "start w najgłębszym punkcie (−34 dB) między „eee” (do 1526,37) a „sławnych”; plateau −30 dB od 1526,40 to szczelinowe „s” — sklejka 1525,70|1526,40: „w tych 80 sławnych procentach”",
+    ("bom3", 1528.88): "sklejka 1528,10|1528,88: „procentach w tym podziale z Open Mercato.” (wycięte powtórzone „sławnych”)",
     ("bom3", 1277.0): "sklejka „przenieść, zmienić” cała (wycięte „eee, zmi-”)",
     ("bom3", 1280.1): "sklejka „architekturę systemu” cała (wycięte „przepraszam”)",
     ("bom3", 1280.6): "sklejka „architekturę systemu” cała (wycięte „przepraszam”)",
@@ -33,7 +35,6 @@ VERIFIED = {
     ("bom3", 1527.19): "„stuk” to końcówka „procentach” na poziomie mowy (−20 dB); Whisper kończy słowo 1526,96 za wcześnie — transkrypcja długiego okna: słowo całe do 1527,22",
     ("bom3", 1487.9): "ogon −53 dB to szum po „siedzisko,” — transkrypcja okna 1482–1488,0 kończy się na „siedzisko.”, bez nagłosu „możemy”",
     ("bom3", 1384.9): "mowa ciągła „ważne, żeby, żeby” bez ciszy — cięcie w najgłębszym dołku (−29 dB); sklejka: „naprawdę ważne, żeby tutaj sobie to uporządkować”",
-    ("bom3", 1790.8): "koniec na „pracy.” bez ciszy (dalej „będzie nam…” wycięte) — dołek −37 dB, transkrypcja okna 1786–1790,8: „…i ile godzin pracy.”",
     ("bom3", 2272.4): "koniec w oddechu −48 dB między „konsultację.” a „Dziękuję” (słowo od 2272,72)",
 }
 TOK = re.compile(r"[\wąćęłńóśźż%]+", re.I)
@@ -69,6 +70,16 @@ def check_segment(seg, ws):
                     f"tekst kończy się „…”: „…{tail[-40:]}” (kontekst: „…{tail_ctx[-50:]}”)"))
     if tt and len(tc) >= len(tt) and tc[len(tt) - 1] != tt[-1] and tc[len(tt) - 1].startswith(tt[-1]):
         out.append(("FAIL", "A", e, f"ostatnie słowo „{tt[-1]}” to początek „{tc[len(tt) - 1]}”"))
+    elif tt and len(tc) >= len(tt) and tc[len(tt) - 1] != tt[-1] and len(tt[-1]) >= 5 \
+            and tc[len(tt) - 1][:len(tt[-1]) - 2] == tt[-1][:-2]:
+        # 10.12 MK [0:16] „dopa… urywa”: ucięta ostatnia sylaba Whisper słyszy jako INNE pełne słowo
+        # („dopasowanie” zamiast „dopasowania”) — sama kontrola „początek słowa” tego nie łapała
+        out.append(("FAIL", "A", e, f"ostatnie słowo „{tt[-1]}” w kontekście brzmi „{tc[len(tt) - 1]}” — ucięta końcówka"))
+    if not seg.get("internal_end") and tail.strip() and not tail.rstrip().endswith((".", "?", "!")) \
+            and len(tc) > len(tt):
+        # 10.12 MK [9:59] „sławnych procent… urywa”: blok przed łącznikiem / wstawką kończy się w środku zdania
+        # („…procentach,” → dalej „w tym podziale z Open Mercato.”) — widz słyszy urwanie, choć słowo jest całe
+        out.append(("FAIL", "A", e, f"koniec bloku w środku zdania: „…{tail[-40:]}” → dalej „{' '.join(tc[len(tt):len(tt) + 6])}…”"))
     head, head_ctx = edge_check.transcribe(f, s, s + 3.0), edge_check.transcribe(f, s - 1.5, s + 3.0)
     ht, hc = toks(head), toks(head_ctx)
     if ht and hc:

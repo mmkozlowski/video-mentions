@@ -31,9 +31,10 @@ BLOCKS = [
     dict(id="01-hak", src="bom4", screen=None, prio="A",
          # 09.12: „syste|mu” było rozcięte między dwa zakresy (58,57 | 58,63 — 60 ms zjedzone, a teaser zaczynał się od
          # „-mu”); jeden zakres w dołkach RMS. Falstart „na to, żeby na to zamówienie” wycięty jak w rolce B2 (61,27–61,78).
+         # 10.12 MK v2j [1:06] „urywa nagle”: 61,78 nie było w dołku (−24 dB, ogon „żeby”) → 61,45 | 62,08 (dołki −46/−60 dB).
          # Decyzja MK 10: CUT_18 = True usuwa „18 pozycji, każda nazwana po swojemu”.
          ranges=[(28.5, 31.5, 28.5, 31.45)] + ([] if CUT_18 else [(41.7, 45.7, 41.7, 45.7)])
-                + [(54.3, 61.2, 54.20, 61.27), (61.7, 95.2, 61.78, 95.23)],
+                + [(54.3, 61.2, 54.20, 61.45), (61.7, 95.2, 62.08, 95.23)],
          notes="Hak: Excel po niemiecku, 18 pozycji (dubel 2 — w 1. potknięcie), pytanie w wersji „do systemu”, "
                "metry tkaniny, zeszyt jednej osoby, „Dziś pokażę Ci…”, „Dane są wymyślone, ale proces prawdziwy”."),
     dict(id="02-problem", src="bom4", screen=None, prio="A",

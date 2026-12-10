@@ -80,6 +80,21 @@ traci to, co ma najcenniejsze.
    B1–B3, a poprzednia wersja nie trafiła do `versions/` (przepadła). Render zapisuje przez plik tymczasowy
    i `os.replace`, do Studia plik wchodzi wyłącznie przez `studio_publish.py` (kopia + archiwum). Sprawdzenie:
    `stat -f %l final/samples/<plik>` = 1.
+13. **Blok przed łącznikiem, wstawką albo jinglem kończy się końcem zdania, nie przecinkiem** (MK 10.12, v2j [0:16],
+   [9:59]: „100 procent dopa… urywa”, „sławnych procent… urywa”). Całe słowo to za mało — „…procentach,” z dalszym
+   „w tym podziale z Open Mercato.” brzmi jak urwane. Ucięta ostatnia sylaba bywa przez Whispera słyszana jako INNE
+   pełne słowo („dopasowanie” zamiast „dopasowania”) — porównuj ostatnie słowo z transkrypcją z kontekstem.
+   Bramka źródła (`episodes/odcinek14/episode14_gate.py`) łapie oba przypadki od 10.12.
+   Transkrypcja okna ze ŹRÓDŁA dopowiada ucięte słowo (10.12: koniec 1790,80 w dołku „pra|cy” — źródło czytało
+   „pracy.”, master „prac.”). Zweryfikowany koniec = po ostatnim dźwięku cisza ≥ 80 ms na obwiedni, a dowód
+   tekstowy bierzesz z transkrypcji gotowego mastera.
+14. **Test sklejki nie zwalnia z dołka** (MK 10.12, v2j [1:06] „ile metrów tkaniny i urywa nagle”): sklejka
+   61,27|61,78 czytała się poprawnie, ale start 61,78 leżał na ogonie „żeby” (−24 dB). Obie krawędzie cięcia
+   w dołku ≤ −40 dB, dopiero potem transkrypcja sklejki.
+15. **„Zobaczcie / tutaj / na ekranie” = ekran w kadrze, sam, bez kamery w rogu** (MK 10.12, [2:44]); pauzy
+   > 1 s bez akcji na ekranie skracasz do ~0,3 s. Zdanie o zeszycie, hali, telefonie → przebitka z
+   `assets/broll/` (MK: „tu może być b-roll”). Nie piszesz na planszach, że coś było przygotowane przed nagraniem —
+   skok w nagraniu oznaczasz planszą „X minut później” (MK 10.12, [19:07], [19:48], [20:00]).
 
 ### Korekta znaczeniowa transkryptu — PRZED cięciem (✅ 08.12)
 
