@@ -18,6 +18,7 @@ i przesunięcie, którymi maska alfa wycinka przechodzi na kadr. Szerokość twa
 czyli mniej niż od ucha do ucha: próg 18% liczony na niej jest ostrzejszy niż w regule, nie łagodniejszy.
 """
 import datetime
+import hashlib
 import json
 import sys
 from pathlib import Path
@@ -25,7 +26,7 @@ from pathlib import Path
 import numpy as np
 from PIL import Image
 
-TOOL_VERSION = 1
+TOOL_VERSION = 2
 EYES_MIN, EYES_MAX = 35.0, 40.0
 FACE_WIDTH_MIN = 18.0
 FIGURE_HEIGHT_MIN = 100 / 3
@@ -138,6 +139,11 @@ def measure(thumb_path, cut_path, detect_face=haar_face):
     return metrics, failed
 
 
+def file_sha256(path):
+    """Odcisk miniatury w raporcie: po git clone/pull czasy plików są przypadkowe, hash nie."""
+    return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+
+
 def check_path(thumb_path):
     return Path(thumb_path).with_suffix(".check.json")
 
@@ -149,6 +155,7 @@ def run(thumb_path, cut_path, detect_face=haar_face):
         "metrics": metrics,
         "failed": failed,
         "thumb": Path(thumb_path).name,
+        "image_sha256": file_sha256(thumb_path),
         "cut": str(cut_path),
         "manual": ["M4: hasło 3–8 słów, główne słowo 12–18% wysokości, odznaki badges.py",
                    "M6: brak danych klientów, maili, paska adresu, „DO SPRAWDZENIA”, kwot spoza filmu"],

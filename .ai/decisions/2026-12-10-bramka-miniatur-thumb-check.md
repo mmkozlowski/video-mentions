@@ -15,7 +15,8 @@ MK, 10.12: „zbuduj tę granicę i wymagania bardziej szczelnie, żebyś zawsze
   - **M3:** maska postaci nie dotyka lewej, prawej ani górnej krawędzi (dół wolno).
   - **M5:** skala wycinka ≤ 1,05, czyli bez powiększania.
 - Położenie postaci: twarz z Haara w miniaturze i w wycinku daje skalę i przesunięcie maski alfa. Oczy z kaskady oczu, a gdy ich nie ma, 40% ramki twarzy (`eyes_estimated: true`).
-- `tools/thumb_preview.py <katalog>` buduje `podglad.html` tylko z wariantów, które mają PASS **nowszy niż obraz**. Reszta jest wymieniona z nazwy i powodu, bez obrazka. Wcześniej generatora nie było: `podglad.html` powstawał ręcznie według skilla `premiera-odcinka`.
+- Raport (v2) zawiera `image_sha256` miniatury. Po git clone/pull czasy plików są przypadkowe, więc o tym, czy raport dotyczy tego obrazu, decyduje hash (wynik przeglądu kodu Studia).
+- `tools/thumb_preview.py <katalog>` buduje `podglad.html` tylko z wariantów, które mają PASS **dla tego samego obrazu** (hash; przy starym raporcie czas pliku). Reszta jest wymieniona z nazwy i powodu, bez obrazka. Wcześniej generatora nie było: `podglad.html` powstawał ręcznie według skilla `premiera-odcinka`.
 - Studio (flowbiz-ads-studio) czyta ten sam `.check.json` przy miniaturach odcinka. Bez PASS miniatura jest czerwona i nie da się jej wybrać jako finalnej.
 
 ## M4 i M6 zostają do oka

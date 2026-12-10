@@ -4,10 +4,11 @@
   python3 tools/thumb_preview.py <katalog z miniaturami> [--title "ep-bom — miniatury"]
 
 Bierze każdy obraz (.jpg/.jpeg/.png) z katalogu. Do podglądu trafia tylko taki, który ma obok <nazwa>.check.json
-z result = PASS, zrobiony po ostatniej zmianie obrazu. Pozostałe są wymienione z nazwy i powodu, bez obrazka:
+z result = PASS dla tego samego obrazu (odcisk sha256; starsze raporty: czas pliku). Pozostałe są wymienione z nazwy i powodu, bez obrazka:
 wariant bez kompletu nie trafia do podglądu (bramka M, monti.md). Kod wyjścia 1, gdy żaden wariant nie przeszedł.
 """
 import argparse
+import hashlib
 import html
 import json
 import sys
@@ -27,7 +28,13 @@ def gate_status(image):
         return False, "uszkodzony .check.json"
     if report.get("result") != "PASS":
         return False, "; ".join(report.get("failed") or ["FAIL"])
-    if check.stat().st_mtime < image.stat().st_mtime:
+    # Odcisk obrazu w raporcie (thumb_check v2) rozstrzyga; czas pliku tylko dla starszych raportów — po git clone/pull
+    # kolejność czasów jest przypadkowa.
+    expected = report.get("image_sha256")
+    if expected:
+        if hashlib.sha256(image.read_bytes()).hexdigest() != expected:
+            return False, "obraz zmieniony po sprawdzeniu — thumb_check od nowa"
+    elif check.stat().st_mtime < image.stat().st_mtime:
         return False, "obraz zmieniony po sprawdzeniu — thumb_check od nowa"
     return True, report.get("metrics", {})
 

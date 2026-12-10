@@ -136,7 +136,25 @@ class ThumbPreviewTest(unittest.TestCase):
             self.assertNotIn('<img src="C-bez-sprawdzenia.png"', page)
             self.assertIn("brak thumb_check", page)
 
-    def test_image_changed_after_the_check_is_not_shown(self):
+    def test_hash_decides_not_file_times(self):
+        """Po git clone/pull obraz bywa nowszy niż raport — liczy się odcisk obrazu, nie czas pliku."""
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            cutout = make_cutout()
+            cutout.save(root / "cut.source.png")
+            thumb = root / "A.png"
+            compose(cutout, 0.9, 500, -18).save(thumb)
+            report = thumb_check.run(thumb, root / "cut.source.png", detect_face=red_box_face)
+            self.assertEqual(report["image_sha256"], thumb_check.file_sha256(thumb))
+            stamp = thumb.with_suffix(".check.json").stat().st_mtime
+            os.utime(thumb, (stamp + 10, stamp + 10))
+            self.assertTrue(thumb_preview.gate_status(thumb)[0], "ten sam obraz, nowszy czas → nadal PASS")
+            compose(cutout, 0.9, 501, -18).save(thumb)
+            ok, reason = thumb_preview.gate_status(thumb)
+            self.assertFalse(ok)
+            self.assertIn("zmieniony po sprawdzeniu", reason)
+
+    def test_old_report_without_hash_falls_back_to_file_times(self):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)
             cutout = make_cutout()
@@ -145,6 +163,9 @@ class ThumbPreviewTest(unittest.TestCase):
             compose(cutout, 0.9, 500, -18).save(thumb)
             thumb_check.run(thumb, root / "cut.source.png", detect_face=red_box_face)
             check = thumb.with_suffix(".check.json")
+            old = json.loads(check.read_text(encoding="utf-8"))
+            del old["image_sha256"]
+            check.write_text(json.dumps(old), encoding="utf-8")
             stamp = check.stat().st_mtime
             os.utime(thumb, (stamp + 10, stamp + 10))
             ok, reason = thumb_preview.gate_status(thumb)
