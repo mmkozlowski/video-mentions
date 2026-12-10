@@ -12,9 +12,19 @@ wymienione w spisie. Od 21.11 wszystko leży we WSPÓLNYM folderze (`STUDIO_SHAR
 nie w repo: każdy worktree/gałąź publikuje tam swoje rendery, poprzednia wersja pliku idzie do `versions/`. Decyzje i uwagi zapisuje studio u siebie (data/videos/) — to repo ich nie
 dotyka. Oba pliki są odtwarzalne i lokalne (poza gitem), jak final/samples, z którego czytają.
 
-  python3 tools/export_studio.py      # po renderze albo scorecard.py
+  python3 tools/export_studio.py                 # scala filmy tego worktree z obecnym spisem
+  python3 tools/export_studio.py --prune         # spis TYLKO z tego worktree (karty spoza niego znikają)
+  python3 tools/export_studio.py --allow-shrink  # zgoda na spadek liczby kart o więcej niż 10%
+
+10.12 (render szkiców z worktree zbił spis z 81 kart do 36): eksport SCALA z istniejącym spisem po kluczu karty
+(w v2 też po wariancie i formacie), zamiast go nadpisywać. Karta znika tylko przy jawnym --prune albo gdy Studio ją
+odrzuciło/usunięto (removed.json). Bezpiecznik: spadek liczby kart o >10% → odmowa zapisu i kod 3. Przed każdym
+zapisem spisu kopia `<plik>.bak`, zapis atomowy (plik tymczasowy + rename).
 """
+import argparse
+import contextlib
 import datetime
+import fcntl
 import json
 import os
 import shutil
@@ -65,11 +75,133 @@ def publish(video, origin):
 
 
 def write_json(path, data):
-    """Zapis atomowy — Studio może czytać spis w trakcie eksportu z innego worktree."""
+    """Zapis atomowy — Studio może czytać spis w trakcie eksportu z innego worktree. Plik tymczasowy z PID-em,
+    żeby dwa równoległe eksporty nie pisały do jednego .tmp."""
     path.parent.mkdir(parents=True, exist_ok=True)
-    tmp = path.with_suffix(".tmp")
-    json.dump(data, open(tmp, "w"), ensure_ascii=False, indent=1)
+    tmp = path.with_name(f"{path.name}.{os.getpid()}.tmp")
+    with open(tmp, "w") as handle:
+        json.dump(data, handle, ensure_ascii=False, indent=1)
     os.replace(tmp, path)
+
+
+SHRINK_LIMIT = 0.10   # spadek liczby kart większy niż 10% = odmowa zapisu (obejście: --allow-shrink)
+
+
+class ShrinkRefused(Exception):
+    """Zapis zmniejszyłby spis o więcej niż SHRINK_LIMIT — prawie zawsze eksport z niepełnego worktree."""
+
+
+class UnreadableListing(Exception):
+    """Spis istnieje, ale nie da się go odczytać — scalenie z „pustym” zgubiłoby wszystkie karty spoza worktree."""
+
+
+def read_json(path, default):
+    if not path.exists():
+        return default
+    try:
+        with open(path) as handle:
+            return json.load(handle)
+    except (OSError, ValueError) as error:
+        raise UnreadableListing(f"{path.name}: {error}") from error
+
+
+def save_listing(path, data, keep_dated=False):
+    """Spis/indeks: kopia `<plik>.bak` przed każdym zapisem, potem zapis atomowy. Gdy spis się zmniejsza, dodatkowo
+    `<plik>.bak-<data>` — inaczej następny eksport nadpisałby jedyną kopię sprzed zmniejszenia."""
+    if path.exists():
+        shutil.copy2(path, path.with_name(path.name + ".bak"))
+        if keep_dated:
+            stamp = datetime.datetime.now().strftime("%Y-%m-%d-%H%M%S")
+            shutil.copy2(path, path.with_name(f"{path.name}.bak-{stamp}-przed-zmniejszeniem"))
+    write_json(path, data)
+
+
+@contextlib.contextmanager
+def export_lock(folder):
+    """Jeden eksport naraz na wspólny folder: dwa worktree czytające ten sam spis nadpisałyby sobie karty."""
+    folder.mkdir(parents=True, exist_ok=True)
+    with open(folder / ".export.lock", "w") as handle:
+        fcntl.flock(handle, fcntl.LOCK_EX)
+        try:
+            yield
+        finally:
+            fcntl.flock(handle, fcntl.LOCK_UN)
+
+
+def without_missing_files(cards, root):
+    """Formaty, których pliku nie ma już we wspólnym folderze (studio_cleanup, przemianowanie), wypadają ze spisu;
+    wariant bez formatów i karta bez wariantów też. Przy scalaniu stare wpisy nie zostają więc w nieskończoność."""
+    out = []
+    for card in cards:
+        variants = []
+        for variant in card.get("variants") or []:
+            formats = [f for f in variant.get("formats") or [] if not f.get("file") or (root / f["file"]).exists()]
+            if formats:
+                variants.append(dict(variant, formats=formats))
+        if not variants:
+            continue
+        card = dict(card, variants=variants)
+        card["primary"] = primary_of(card)
+        out.append(card)
+    return out
+
+
+def check_shrink(name, before, after, allow=False):
+    """Odmowa, gdy po zapisie zostałoby mniej niż 90% obecnych kart. `before` = obecny spis pomniejszony o jawne
+    decyzje (odrzucenia w Studiu, removed.json, pliki usunięte ze wspólnego folderu) — bezpiecznik łapie karty,
+    które giną tylko dlatego, że worktree ich nie ma, a nie blokuje świadomego sprzątania."""
+    if before and after < before * (1 - SHRINK_LIMIT) and not allow:
+        raise ShrinkRefused(f"{name}: {before} → {after} kart (spadek o {round(100 * (before - after) / before)}% > "
+                            f"{round(100 * SHRINK_LIMIT)}%). Nie zapisuję. Jeśli to zamierzone: --allow-shrink.")
+
+
+def merge_by_key(existing, fresh, key, prune=False, drop=frozenset(), combine=None):
+    """Scalenie list słowników po kluczu: świeży wpis zastępuje stary w tym samym miejscu (albo łączy się z nim
+    przez `combine`), nowe idą na koniec. Stare wpisy spoza `fresh` zostają — chyba że `prune` albo klucz w `drop`."""
+    fresh_by_key = {item[key]: item for item in fresh}
+    merged, seen = [], set()
+    for old in existing:
+        k = old.get(key)
+        if k in fresh_by_key:
+            merged.append(combine(old, fresh_by_key[k]) if combine else fresh_by_key[k])
+            seen.add(k)
+        elif not prune and k not in drop:
+            merged.append(old)
+    merged += [item for k, item in fresh_by_key.items() if k not in seen]
+    return merged
+
+
+def primary_of(card):
+    """Wariant główny: bazowy (id karty), a jeśli go nie ma — pierwszy."""
+    base = next((v for v in card["variants"] if v["id"] == card["id"]), card["variants"][0] if card["variants"] else None)
+    return {"variant": base["id"] if base else None, "format": base["formats"][0]["format"] if base and base["formats"] else None}
+
+
+def merge_cards(existing, fresh, prune=False, drop=frozenset(), drop_variants=frozenset()):
+    """Spis v2: karta po `id`, w niej wariant po `id`, w wariancie format po `format`. Worktree z częścią renderów
+    (np. tylko 9:16 wariantu A) podmienia tylko to, co sam ma — reszta karty zostaje.
+
+    `drop` = karty odrzucone/usunięte w całości; `drop_variants` = pojedyncze warianty oznaczone „odrzucony”. Te dwa
+    poziomy trzeba trzymać osobno: wariant bazowy ma id karty, a jego odrzucenie nie usuwa pozostałych wariantów."""
+    def combine_variant(old, new):
+        return dict(new, formats=merge_by_key(old.get("formats") or [], new["formats"], "format", prune))
+
+    def combine_card(old, new):
+        variants = merge_by_key(old.get("variants") or [], new["variants"], "id", prune, drop, combine_variant)
+        card = dict(new, variants=variants)
+        card["primary"] = primary_of(card)
+        return card
+
+    cards = []
+    for card in merge_by_key(existing, fresh, "id", prune, drop, combine_card):
+        variants = [v for v in card.get("variants") or [] if v.get("id") not in drop_variants]
+        if not variants:
+            continue   # wszystkie warianty odrzucone — karta nie ma czego pokazać
+        if len(variants) != len(card.get("variants") or []):
+            card = dict(card, variants=variants)
+            card["primary"] = primary_of(card)
+        cards.append(card)
+    return cards
 VERSION = 1
 KIND_ORDER = ["rolka", "reklama", "zajawka", "odcinek"]
 
@@ -110,7 +242,71 @@ def video_entry(row, history, versions):
     }
 
 
-def main():
+def merge_and_save(fresh_videos, fresh_cards, origin, drop, prune=False, allow_shrink=False,
+                   manifest=None, manifest_v2=None, index_file=None, drop_variants=frozenset(), files_root=None):
+    """Scala świeże wpisy z obecnymi spisami (v1 po id filmu, v2 po karcie/wariancie/formacie), sprawdza bezpiecznik
+    i dopiero wtedy zapisuje oba spisy i indeks (każdy z .bak, atomowo). Kod 3 = odmowa, nic nie zapisane."""
+    manifest, manifest_v2, index_file = manifest or MANIFEST, manifest_v2 or MANIFEST_V2, index_file or INDEX
+    with export_lock(manifest_v2.parent):
+        return _merge_and_save(fresh_videos, fresh_cards, origin, drop, prune, allow_shrink, manifest, manifest_v2,
+                               index_file, drop_variants, files_root)
+
+
+def _merge_and_save(fresh_videos, fresh_cards, origin, drop, prune, allow_shrink, manifest, manifest_v2, index_file,
+                    drop_variants, files_root):
+    try:
+        old_v1 = read_json(manifest, {}).get("videos") or []
+        old_v2 = read_json(manifest_v2, {}).get("cards") or []
+        index = read_json(index_file, {"version": VERSION, "repo": "video-mentions", "projects": []})
+    except UnreadableListing as error:
+        if not allow_shrink:
+            print(f"  ✋ nieczytelny spis ({error}). Nie zapisuję — przywróć go z .bak albo daj --allow-shrink "
+                  f"(spis tylko z tego worktree).")
+            return 3
+        print(f"  ⚠ nieczytelny spis ({error}) — --allow-shrink: zaczynam od pustego")
+        old_v1, old_v2, index = [], [], {"version": VERSION, "repo": "video-mentions", "projects": []}
+    v1_drop = drop | drop_variants   # v1 ma id wariantów
+    present_v1 = (lambda items: [v for v in items if not v.get("file") or (files_root / v["file"]).exists()]) if files_root else (lambda items: items)
+    present_v2 = (lambda items: without_missing_files(items, files_root)) if files_root else (lambda items: items)
+    videos = present_v1(merge_by_key(old_v1, fresh_videos, "id", prune, v1_drop))
+    cards = present_v2(merge_cards(old_v2, fresh_cards, prune, drop, drop_variants))
+    # punkt odniesienia bezpiecznika: obecny spis po jawnych decyzjach (bez --prune i bez świeżych renderów)
+    baseline_v1 = present_v1(merge_by_key(old_v1, [], "id", False, v1_drop))
+    baseline_v2 = present_v2(merge_cards(old_v2, [], False, drop, drop_variants))
+    try:
+        check_shrink(manifest_v2.name, len(baseline_v2), len(cards), allow_shrink)
+        check_shrink(manifest.name, len(baseline_v1), len(videos), allow_shrink)
+    except ShrinkRefused as refusal:
+        print(f"  ✋ {refusal}")
+        print(f"     Z tego worktree: {len(fresh_cards)} kart. Pojedyncze filmy: python3 tools/studio_publish.py final/samples/<plik>.mp4")
+        return 3
+    now = datetime.datetime.now().isoformat(timespec="seconds")
+    save_listing(manifest, keep_dated=len(videos) < len(old_v1), data={"version": VERSION, "project": PROJECT.name, "name": "Rolki i odcinki YouTube", "generatedAt": now,
+                            "root": "..", "source": origin, "videos": videos})
+    save_listing(manifest_v2, keep_dated=len(cards) < len(old_v2), data={"version": 2, "project": PROJECT.name, "name": "Rolki i odcinki YouTube", "generatedAt": now,
+                               "root": "..", "source": origin, "cards": cards})
+    groups = list(dict.fromkeys(v["group"] for v in videos))
+    project = {"id": PROJECT.name, "name": "Rolki i odcinki YouTube",
+               "description": "Klipy z sesji nagraniowych i starszych odcinków kanału: rolki, reklamy, zajawki, odcinki 16:9",
+               "groups": groups, "formats": [k for k in KIND_ORDER if any(v["kind"] == k for v in videos)],
+               # 21.11: panel (Studio main, karty) czyta manifest v2; v1 zostaje obok dla zgodności
+               "manifest": str(manifest_v2.relative_to(index_file.parent)), "updated": now, "videos": len(videos),
+               # 21.11: baza kwestii z dogrywek (export_lines.py) — strona /kwestie w Studiu
+               "lines": str((manifest_v2.parent / "lines.json").relative_to(index_file.parent))}
+    index["projects"] = [p for p in index["projects"] if p["id"] != project["id"]] + [project]
+    index["generatedAt"] = now
+    save_listing(index_file, index)
+    print(f"{len(videos)} filmów w {len(groups)} seriach → {index_file} [{origin.get('branch')} {origin.get('commit')}]")
+    print(f"v2: {len(cards)} kart (z tego worktree {len(fresh_cards)}{', --prune' if prune else ', scalone z obecnym spisem'}), "
+          f"pominięte odrzucone/usunięte: {len(drop)} kart, {len(drop_variants)} wariantów")
+    return 0
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description="Eksport filmów do Studia (scalenie z obecnym spisem).")
+    ap.add_argument("--prune", action="store_true", help="spis tylko z tego worktree: karty spoza niego znikają")
+    ap.add_argument("--allow-shrink", action="store_true", help="zgoda na spadek liczby kart o więcej niż 10%%")
+    args = ap.parse_args([] if argv is None else argv)
     # 21.11: spis filmów z karty ocen — liczona na nowo przy każdym eksporcie (0,1 s), inaczej nowe/przemianowane
     # klipy nie trafiały do Studia (stara „kody-15-minut” zamiast „kody-od-generowania”)
     import contextlib, io, scorecard
@@ -152,27 +348,21 @@ def main():
             ledger.setdefault(video.stem, []).insert(0, entry)
         thumbnail(SAMPLES / video.name, row, THUMBS / f"{row['id']}.jpg")
         videos.append(video_entry(row, history, ledger))
-    now = datetime.datetime.now().isoformat(timespec="seconds")
+    fresh_cards, stats = build_v2(rows, history, ledger, origin, removed)
+    # pliki są już we wspólnym folderze — historia wersji zapisuje się zawsze, także przy odmowie zapisu spisu
     write_json(ledger_file, ledger)
-    write_json(MANIFEST, {"version": VERSION, "project": PROJECT.name, "name": "Rolki i odcinki YouTube", "generatedAt": now,
-                          "root": "..", "source": origin, "videos": videos})
-    groups = list(dict.fromkeys(v["group"] for v in videos))
-    project = {"id": PROJECT.name, "name": "Rolki i odcinki YouTube",
-               "description": "Klipy z sesji nagraniowych i starszych odcinków kanału: rolki, reklamy, zajawki, odcinki 16:9",
-               "groups": groups, "formats": [k for k in KIND_ORDER if any(v["kind"] == k for v in videos)],
-               # 21.11: panel (Studio main, karty) czyta manifest v2; v1 zostaje obok dla zgodności
-               "manifest": str(MANIFEST_V2.relative_to(SHARED)), "updated": now, "videos": len(videos),
-               # 21.11: baza kwestii z dogrywek (export_lines.py) — strona /kwestie w Studiu
-               "lines": str((OUT / "exports" / "lines.json").relative_to(SHARED))}
-    index = json.load(open(INDEX)) if INDEX.exists() else {"version": VERSION, "repo": "video-mentions", "projects": []}
-    index["projects"] = [p for p in index["projects"] if p["id"] != project["id"]] + [project]
-    index["generatedAt"] = now
-    write_json(INDEX, index)
-    print(f"{len(videos)} filmów w {len(groups)} seriach ({published} nowych wersji) → {INDEX} [{origin['branch']} {origin['commit']}]")
-    main_v2(rows, history, ledger, origin, removed)
-    write_json(ledger_file, ledger)
+    rejected_cards, rejected_variants = studio_rejections()
+    code = merge_and_save(videos, fresh_cards, origin, rejected_cards | removed, prune=args.prune, allow_shrink=args.allow_shrink,
+                          drop_variants=rejected_variants | removed, files_root=OUT)
+    if code:
+        return code
+    print(f"   {published} nowych wersji plików, {stats['files']} plików v2, {stats['built']} nowych podglądów")
     import export_lines
-    export_lines.main()
+    try:
+        export_lines.main()
+    except FileNotFoundError as error:   # worktree bez raw/ (poza gitem) — spis już zapisany, baza kwestii zostaje stara
+        print(f"  ⚠ baza kwestii bez zmian: {error.filename} nie istnieje w tym worktree")
+    return 0
 
 
 
@@ -194,6 +384,24 @@ MASTERS = {"ep-doram": "26-11-meble-zamowienia-z-excela", "ep-open-mercato-offer
 MASTER_DIR = Path.home() / "tailnet-pliki" / "odcinki-2026-11-21"
 # paleta: F (forest, Flowbiz) i S (AI Słupsk); A to stara paleta sprzed 13.10 — pomijana
 FILE_RE = _re.compile(r"^(?P<variant>.+?)__(?P<fmt>[a-z0-9]+)-(?P<pal>[FS])(?P<pub>--with-dubs|--with-inserts)?\.mp4$")
+
+
+def studio_rejections(project=None):
+    """(karty odrzucone w Studiu w całości, warianty oznaczone „odrzucony”) — osobno, patrz merge_cards."""
+    project = project or PROJECT.name
+    cards, variants = set(), set()
+    for f in STUDIO_DECISIONS.glob(f"video-mentions--{project}--*.json"):
+        try:
+            d = json.load(open(f))
+        except Exception:
+            continue
+        vid = f.stem.split(f"--{project}--", 1)[1]
+        if d.get("section") == "odrzucone":
+            cards.add(vid)
+            if "--" in vid:   # plik decyzji samego wariantu (karta--wariant) — to odrzucenie wariantu, nie karty
+                variants.add(vid)
+        variants |= {variant for variant, mark in (d.get("variants") or {}).items() if (mark or {}).get("mark") == "odrzucony"}
+    return cards, variants
 
 
 def rejected_ids(project=None):
@@ -243,7 +451,8 @@ def episode_marks(vid, src):
     return marks
 
 
-def main_v2(rows, history, ledger, origin, removed):
+def build_v2(rows, history, ledger, origin, removed):
+    """Karty v2 z renderów TEGO worktree (bez zapisu — scala i zapisuje main())."""
     rejected = rejected_ids() | removed
     by_variant = {}
     for f in sorted((FINAL / "samples").glob("*.mp4")):
@@ -286,15 +495,11 @@ def main_v2(rows, history, ledger, origin, removed):
                                  "history": history.get(vid) or [], "formats": formats})
     with ThreadPoolExecutor(max_workers=4) as pool:
         built = sum(pool.map(lambda j: build_preview(*j), jobs))
-    for card in cards.values():   # wariant główny: bazowy, a jeśli go nie ma — pierwszy
-        base = next((v for v in card["variants"] if v["id"] == card["id"]), card["variants"][0])
-        card["primary"] = {"variant": base["id"], "format": base["formats"][0]["format"] if base["formats"] else None}
-    now = datetime.datetime.now().isoformat(timespec="seconds")
-    write_json(MANIFEST_V2, {"version": 2, "project": PROJECT.name, "name": "Rolki i odcinki YouTube", "generatedAt": now,
-                             "root": "..", "source": origin, "cards": list(cards.values())})
-    print(f"v2: {len(cards)} kart, {sum(len(c['variants']) for c in cards.values())} wariantów, "
-          f"{len(jobs)} plików, {built} nowych podglądów, pominięte odrzucone: {len(rejected)}")
+    for card in cards.values():
+        card["primary"] = primary_of(card)
+    return list(cards.values()), {"files": len(jobs), "built": built}
 
 
 if __name__ == "__main__":
-    main()
+    import sys
+    sys.exit(main(sys.argv[1:]))

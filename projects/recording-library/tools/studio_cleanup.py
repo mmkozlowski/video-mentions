@@ -53,10 +53,14 @@ def main(apply):
     if not apply:
         print("podgląd — nic nie usunięto; usuń: python3 tools/studio_cleanup.py --tak")
         return
+    E.write_json(REMOVED, sorted(set(removed) | set(rejected)))
+    # spis bez usuniętych NAJPIERW — przy odmowie zapisu (kod ≠ 0) pliki zostają, Studio nie wskazuje na nieistniejące
+    code = E.main([])
+    if code:
+        print(f"eksport odmówił zapisu spisu (kod {code}) — nic nie usunięto; wykluczenia zapisane w removed.json")
+        sys.exit(code)
     for p in to_delete:
         p.unlink()
-    E.write_json(REMOVED, sorted(set(removed) | set(rejected)))
-    E.main()   # spis bez usuniętych
     print(f"usunięto {len(to_delete)} plików; wykluczone z publikacji: {len(set(removed) | set(rejected))}")
 
 
