@@ -37,6 +37,31 @@ def duration(path):
     return round(float(out), 1)
 
 
+def format_versions(fmt_entry, ledger_versions, samples_dir):
+    """Historia wersji formatu karty — po karcie i formacie, nie po nazwie pliku (10.12, ep-bom v2j wyszedł w Studiu jako v1).
+
+    Rejestr exports/versions.json jest kluczowany nazwą pliku: render pod nową nazwą (sufiks palety A → F, F → G)
+    zaczynał historię od zera, a Studio numeruje wersje z tej listy. Tu: dotychczasowe `versions` formatu zostają,
+    dochodzą wpisy z rejestru dla nowego pliku, a poprzedni plik bez żadnego wpisu (dopisany ręcznie) wchodzi jako
+    wersja z czasem modyfikacji pliku. Kolejność jak w rejestrze: najnowsza pierwsza.
+    """
+    carried = list(fmt_entry.get("versions") or [])
+    old_file = Path(fmt_entry["file"]).name if fmt_entry.get("file") else None
+    known_files = {v.get("file") for v in carried + list(ledger_versions)}
+    if old_file and old_file not in known_files:
+        old_path = Path(samples_dir) / old_file
+        at = (datetime.datetime.fromtimestamp(old_path.stat().st_mtime).isoformat(timespec="seconds")
+              if old_path.exists() else "")
+        carried.append({"branch": "", "commit": "", "file": old_file, "at": at})
+    merged, seen = [], set()
+    for v in list(ledger_versions) + carried:
+        key = (v.get("file"), v.get("at"))
+        if key not in seen:
+            seen.add(key)
+            merged.append(v)
+    return sorted(merged, key=lambda v: v.get("at") or "", reverse=True)
+
+
 def main():
     files = [Path(f).resolve() for f in sys.argv[1:]]
     if not files:
@@ -109,9 +134,10 @@ def main():
         if fmt_entry is None:
             fmt_entry = {"format": fmt, "label": ex.FORMAT_LABEL.get(fmt, fmt)}
             target_variant["formats"].append(fmt_entry)
+        versions = format_versions(fmt_entry, ledger.get(video.stem, []), ex.SAMPLES)
         fmt_entry.update({"file": f"final/samples/{video.name}", "preview": f"final/previews/{video.stem}.mp4",
                           "thumb": f"final/thumbs/{video.stem}.jpg", "duration": duration(sample),
-                          "versions": ledger.get(video.stem, [])})
+                          "versions": versions})
         # 09.12 odcinek jak ep-8-wdrozen: rozdziały i wstawki w spisie (Studio pokazuje podział); źródło: eksport odcinka
         ep_file = PROJECT / "build" / "library" / clip / "episode.json"
         if ep_file and ep_file.exists():
