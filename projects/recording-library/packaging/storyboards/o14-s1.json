@@ -16,7 +16,12 @@
   "poster_logos": [
    "excel",
    "openmercato"
-  ]
+  ],
+  "poster_split": {
+   "img": "packaging/covers/o14-s1-screen.png",
+   "lead": "AI czyta Excel po niemiecku:",
+   "main": "16/16"
+  }
  },
  "cover": {
   "kicker": "Pokaz na żywo · producent mebli"

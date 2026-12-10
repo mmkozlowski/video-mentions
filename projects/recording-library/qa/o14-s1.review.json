@@ -1,0 +1,104 @@
+{
+ "id": "o14-s1",
+ "file": "/Users/mac/orca/workspaces/video-mentions/rolki-odcinek14/projects/recording-library/final/samples/o14-s1__reels-F.mp4",
+ "model": "opus",
+ "checked_at": "2026-12-10T13:54:11",
+ "ok": false,
+ "items": {
+  "A": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Końce przy cięciach są całe: „niemiecku.”, „zamówienie?”, „klienta.”, „dopasuj.”, „produkty.”, „dopasować.”, „tkaninę,”, „wybrana.”, „prawidłowo.”. Ostatnie słowo rolki, „człowiekowi”, też jest całe."
+  },
+  "B": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Rolka zaczyna się od „Klient”. Po cięciach zakresy zaczynają się od pełnych słów: „Ile”, „Wybieramy”, „Klikamy”, „I widzimy”, „I 16”, „Możemy”, „bo”, „Tutaj”, „Tu”."
+  },
+  "C": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "D": {
+   "ok": true,
+   "quote": "Tu inny klient wie pozycję na czerwono",
+   "time": 40.2,
+   "note": "Mam wątpliwość, więc nie blokuję. „wie” może być zjedzonym „widzisz/widzi”, a w audio przy cięciu 11 słychać „pozycje na czerwę”. Trzeba odsłuchać 40,0–41,5. Rozciągnięte „i” po „dopasuj” (17,4–18,2) wypadło na cięciu 6, w napisach jest czyste „I widzimy”."
+  },
+  "E": {
+   "ok": false,
+   "quote": "18 pozycji, każda nazwana po swojemu. […] I 16 na 16 rozpoznał",
+   "time": 2.9,
+   "note": "W haku mówię o 18 pozycjach, a na klatce 0 jest plansza „16/16” i potem pada „16 na 16 rozpoznał”. Widz pyta, gdzie są pozostałe dwie. To sprzeczność liczb w samym haku, który ma się spłacić później."
+  },
+  "F": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "„sand” wyjaśnia się zaraz potem przez „piaskowej”. Import i dopasowanie mają plansze w tej samej scenie."
+  },
+  "G": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "uwaga w „uwagi” (G blokuje B2)"
+  },
+  "H": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Na planszach nie ma cen, licencji ani płatnych funkcji. Nie ma też znaczników roboczych."
+  },
+  "I": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "J": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "K": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "L": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "M": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "N": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  }
+ },
+ "notatka_mk": "Hak się nie zgadza: mówię „18 pozycji”, a na klatce 0 i zaraz potem jest „16 na 16”. Albo wytnij „18 pozycji”, albo weź ujęcie, w którym liczba się zgadza (plik ma 16 pozycji?). Przy okazji odsłuchaj „Tu inny klient wie pozycję na czerwono” (~40 s), bo brzmi jak zjedzone słowo. Dodaj zoom-cut przy cięciach 21,0 i 36,3 s.",
+ "uwagi": [
+  {
+   "G": {
+    "ok": false,
+    "quote": "wybrana. | Tutaj została do piaskowej",
+    "time": 36.34,
+    "note": "Uwaga, nie blokuje. Przy cięciach 10 (36,34 s) i 7 (21,00 s) dolna ramka pokazuje tę samą pozę i tę samą skalę przed i po, więc głowa lekko skacze bez zoom-cut. Przy pozostałych cięciach przybliżenie się zmienia."
+   }
+  }
+ ]
+}

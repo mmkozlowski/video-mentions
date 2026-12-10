@@ -892,7 +892,39 @@ class Composition:
         joined = re.sub(r'</span> <span class="w">([.,?!:;…]+)</span>', r'</span><span class="w pn">\1</span>', " ".join(out))
         return glue_short_words(joined)
 
+    def poster_split(self, hook, end):
+        """Okładka pół na pół (MK 10.12: „okładki dawaj takie, żeby było pół na pół, żeby było widać system, a nie tylko
+        moją twarz”): u góry ostry ekran systemu z kluczowego momentu (`hook.poster_split.img`, kadr z
+        packaging/covers/ — nazwy firm demo zamazane), na szwie mocny nagłówek (linia `poster_split.lead` +
+        główne słowo `poster_split.main` ~12–14% wysokości kadru), na dole twarz (kamera, od czoła do piersi)."""
+        spec = hook["poster_split"]
+        img = PROJECT / spec["img"]
+        self.media[img.name] = img
+        cid = self.uid("ps")
+        main, lead = spec["main"], spec.get("lead", "")
+        main_size = int(min(230, fit(main, 1000, 230, 1, 120)))
+        lead_size = int(min(76, fit(lead.replace("*", ""), 990, 76, 1, 40))) if lead else 0
+        face_x = FACE_CENTER_X[self.clip["source"]] / SOURCE_W * 100
+        self.hook_words = {norm(w) for w in (lead + " " + main + " " + hook["text"]).replace("*", "").split() if len(norm(w)) >= 4}
+        self.split_windows.append((0.0, self.q(end)))
+        self.html.append(
+            f'<div class="psplit clip" id="{cid}" data-start="0" data-duration="{self.q(end)}" data-track-index="6">'
+            f'<div class="split-top">{self.poster_logos(hook).replace("plogos", "plogos ps-logos")}'
+            f'<span class="split-live"><i></i>Pokazuję na żywo</span></div>'
+            f'<div class="ps-screen"><img src="media/{img.name}" alt=""></div>'
+            f'<div class="split-face ps-face"><div class="split-fz"><video id="{cid}-f" class="clip" src="media/face.mp4" muted playsinline '
+            f'data-start="0" data-duration="{self.q(end)}" data-media-start="0" data-track-index="12" '
+            f'style="object-position:{face_x:.1f}% 50%"></video></div></div>'
+            f'<div class="ps-band">' + "".join(
+                (f'<div class="ps-main" style="font-size:{main_size}px">{esc(main.replace("*", ""))}</div>',
+                 f'<div class="ps-lead" style="font-size:{lead_size}px">{self.words_html(lead)}</div>' if lead else "")
+                [::1 if spec.get("main_first") else -1]) + '</div></div>')
+        self.js.append(f'tl.fromTo("#{cid} .ps-main",{{scale:1}},{{scale:1.05,duration:0.18,yoyo:true,repeat:1,ease:"power2.out"}},0.35);')
+        self.js.append(f'tl.to("#{cid}",{{opacity:0,duration:0.25}},{self.q(end - 0.25)});')
+
     def poster(self, hook, end):
+        if hook.get("poster_split") and self.vertical:
+            return self.poster_split(hook, end)
         g = self.geo
         cover = self.board.get("cover", {})
         parts = sentences(hook["text"])
@@ -1224,7 +1256,10 @@ class Composition:
                 if span > 0.8:
                     self.js.append(f'tl.to("{FACE_ZOOM}",{{scale:{round(base * 1.03, 3)},duration:{round(span - 0.72, 3)},ease:"none"}},{self.q(t0 + 0.72)});')
                 continue
-            self.js.append(f'tl.fromTo("{FACE_ZOOM}",{{scale:{scale}}},{{scale:{round(scale + 0.03, 3)},duration:{span},ease:"none"}},{t0});')
+            self.js.append(f'tl.fromTo("#face-zoom",{{scale:{scale}}},{{scale:{round(scale + 0.03, 3)},duration:{span},ease:"none"}},{t0});')
+            # 10.12 B3 (o14-s3): w dolnej ramce split 13% nie maskowało skoku głowy — tam plan zmienia się mocniej (1,24×)
+            split_scale = 1.24 if close else 1.0
+            self.js.append(f'tl.fromTo(".split-fz",{{scale:{split_scale}}},{{scale:{round(split_scale + 0.03, 3)},duration:{span},ease:"none"}},{t0});')
 
     def fill_panel_gaps(self):
         """Pion: w lukach między kartami panel nie stoi pusty — wraca karta tematu."""
@@ -1479,6 +1514,15 @@ html,body{{width:100%;height:100%;overflow:hidden;background:{bg};color:{text};f
 .fmt-ad .poster{{bottom:700px}} .fmt-ad .poster-scrim{{height:80%}} .fmt-ad .hook{{bottom:700px}}
 .fmt-ad .brand-mark{{top:290px}} .fmt-ad .zone-panel{{padding-top:26px}} .fmt-ad .zone-full{{top:200px;bottom:520px}} .fmt-ad .lower-third{{bottom:700px}}
 .fmt-ad .endcard{{align-items:flex-start;padding-top:300px}} .fmt-ad .end-phone{{display:none}}
+.psplit{{position:absolute;inset:0;z-index:7;background:{bg}}}
+.psplit .split-top{{height:110px;align-items:center;padding:0 40px}} .ps-logos{{margin:0;gap:12px}} .ps-logos .plogo{{width:80px;height:80px;border-radius:20px}} .ps-logos .plogo img{{width:54px;height:54px}} .ps-logos .plogo.wide{{width:auto;padding:0 20px}}
+.ps-screen{{position:absolute;left:0;top:110px;width:1080px;height:770px;overflow:hidden;background:#fff;border-top:6px solid {accent};border-bottom:6px solid {accent}}}
+.ps-screen img{{width:100%;height:100%;object-fit:cover;display:block}}
+.ps-face{{top:1170px;height:750px}} .ps-face .split-fz video{{transform:scale(1.65);transform-origin:50% 26%}}
+.ps-band{{position:absolute;left:0;right:0;top:880px;height:290px;padding:0 40px;display:flex;flex-direction:column;justify-content:center;
+  background:linear-gradient(180deg,{bg}E6 0%,{bg} 22%,{bg} 100%);border-top:6px solid {accent}}}
+.ps-lead{{font-weight:800;line-height:1.02;color:{text};letter-spacing:-.01em;white-space:nowrap}} .ps-lead .acc{{color:{accent}}}
+.ps-main{{font-weight:900;line-height:.92;color:{accent};letter-spacing:-.03em;white-space:nowrap}}
 .plogos{{display:flex;gap:16px;margin:0 0 22px}}
 .plogo{{width:124px;height:124px;border-radius:32px;background:{raised};display:flex;align-items:center;justify-content:center;box-shadow:0 12px 30px rgba(0,0,0,.35);border:2px solid rgba(255,255,255,.08)}}
 .plogo img{{width:84px;height:84px;object-fit:contain}}

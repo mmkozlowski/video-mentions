@@ -64,7 +64,7 @@ CLIPS = {
     "S1": dict(title="Pokazuję: Excel klienta po niemiecku, 16 na 16 dopasowanych", parts=None),   # = części B2 (zweryfikowane)
     "S2": dict(title="Pokazuję, co Open Mercato daje od ręki: filtry, zakładki, logi, eksport", parts=[
         ("bom3", 1149.47, 1163.95),   # To co jest świetne… dostajecie możliwość gotowych filtrów… z różnymi opcjami.
-        ("bom3", 1173.70, 1176.40),   # Też fajną opcją jest tak zwane perspektywy.
+        ("bom3", 1173.70, 1179.22),   # Też fajną opcją jest tak zwane perspektywy. Dostosowujemy sobie kolumny, które chcemy widzieć.   (B3 10.12 F: pojęcie bez wyjaśnienia; koniec w dołku 1179,20 −51 dB)
         ("bom3", 1013.95, 1021.80),   # dostajemy od razu takie zakładki jak adresy, korekty, wysyłki, płatności, zwroty, historie,
         ("bom3", 1584.70, 1596.76),   # Logi, czyli coś, co pokazuje nam, co się kiedy działo… wszystkie akcje są dosłownie zapisywane
         ("bom3", 1207.20, 1224.45),   # Tutaj macie… wyeksportowania od CSV do Markdown… więc naprawdę sporo tutaj rzeczy już jest gotowych.
@@ -90,7 +90,7 @@ CLIPS["S1"]["parts"] = [(src, a, {729.30: 729.50, 769.40: 769.86}.get(b, b)) for
 FRESH = [("bom3", 445, 462), ("bom3", 466, 496), ("bom3", 1440, 1472), ("bom4", 27, 33), ("bom4", 41, 47),
          ("bom4", 57.5, 63.5), ("bom3", 688, 697), ("bom3", 725, 752), ("bom3", 760, 777), ("bom3", 1750, 1765),
          ("bom3", 1237, 1272), ("bom3", 1272, 1310),
-         ("bom3", 1147, 1165), ("bom3", 1171.5, 1178), ("bom3", 1205, 1226), ("bom3", 1011, 1023), ("bom3", 1582.5, 1598),
+         ("bom3", 1147, 1165), ("bom3", 1171.5, 1180), ("bom3", 1205, 1226), ("bom3", 1011, 1023), ("bom3", 1582.5, 1598),
          ("bom3", 1925, 1937), ("bom3", 1968.5, 1981), ("bom3", 2012, 2021), ("bom3", 2156, 2177), ("bom3", 2191, 2200.5)]
 FRESH_DIR = rp.HERE / "transkrypt" / "o14"
 
@@ -124,8 +124,8 @@ ex.SRC_CUTS.update({
 # S1 = B2, ale falstart w dołkach z odcinka v3 (MK v2j [1:06] „urywa nagle”: 61,78 nie było w dołku → 61,45 | 62,08)
 ex.SRC_CUTS["S1"] = [dict(cut=(61.45, 62.08), why="potrzebujesz na to, żeby na to zamówienie → potrzebujesz na to zamówienie (dołki z odcinka v3)"),
                      # B2 qa_review 10.12: „tkaninę. eee… Tak, bo” — „eee” 765,30–765,83 (połówki: „Um…”), dołki 765,10 (−52 dB) | 766,19 (−50 dB)
-                     dict(cut=(765.10, 766.19), why="tkaninę. eee… Tak → tkaninę. Tak")]
-ex.SRC_CUTS["S2"] = [dict(cut=(1217.22, 1217.97), why="ale wszystkich, całej bazy → ale całej bazy (autokorekta; cisza −60 dB po oddechu 1217,04–1217,13, dołek −52 dB przed „całej”)")]
+                     dict(cut=(765.10, 766.50), why="tkaninę. eee… Tak, bo → tkaninę, bo (B3 10.12: „Tak” po „eee” to ten sam wypełniacz; dołek 766,49–766,51 −33 dB)")]
+ex.SRC_CUTS["S2"] = [dict(cut=(1217.22, 1217.97), why="ale wszystkich, całej bazy → ale całej bazy (autokorekta; cisza −60 dB po oddechu 1217,04–1217,13, dołek −52 dB przed „całej”)"), dict(cut=(1020.40, 1020.88), why="zwroty, tak, historie → zwroty, historie (B3 10.12; „tak” 1020,58–1020,72 — wycinek 1020,3–1021,0: „Tak.”; „zwroty” kończy się 1020,10)")]
 ex.CROP_FIX.update({})
 # bom3/bom4: szum pokoju (wentylator) ok. −50 dB z pikami ponad −42 dB — silencedetect z −42 dB nie widział pauz
 # (np. „Klikamy … importuj” 0,5 s). Mowa ma średnio −18 dB, więc −33 dB łapie ciszę bez zjadania spółgłosek.
@@ -153,11 +153,12 @@ def words_for(src, s, e):
 
 # Whisper przesunął słowo na ciszę/wtrącenie obok — czasy z RMS i transkrypcji wycinka
 WORD_TIME_FIX = {("bom3", 1280.02): dict(start=1279.44, end=1280.08),   # „architekturę” przed „przepraszam”
-                 ("bom3", 1971.36): dict(start=1972.00, end=1972.44),   # S3 „chciałbym” po pauzie (RMS: głos od 1972,00)
+                 ("bom3", 1971.36): dict(start=1972.00, end=1972.44),
+                 ("bom3", 1019.5): dict(start=1019.48, end=1020.10), ("bom3", 1020.56): dict(start=1021.02, end=1021.58),   # S2 „zwroty” / „historie” wokół wyciętego „tak” (RMS)   # S3 „chciałbym” po pauzie (RMS: głos od 1972,00)
                  ("bom3", 1752.44): dict(start=1752.58, end=1752.70),
                  # 10.12 rolki S2/S3: Whisper doklejał ciszę przed pierwszym słowem części — start z obwiedni RMS
                  ("bom3", 1013.82): dict(start=1014.12, end=1014.72), ("bom3", 1584.62): dict(start=1584.80, end=1585.22),
-                 ("bom3", 1927.36): dict(start=1927.77, end=1927.92), ("bom3", 1173.48): dict(start=1173.80, end=1173.96),
+                 ("bom3", 1927.36): dict(start=1927.77, end=1927.92), ("bom3", 1173.48): dict(start=1173.80, end=1173.96), ("bom3", 1173.5): dict(start=1173.80, end=1173.96),
                  ("bom3", 2012.74): dict(start=2013.22, end=2013.86), ("bom3", 2013.86): dict(start=2014.97, end=2015.60),
                  # „jakie,” (wycięte w odcinku 2169,50–2169,78) i sklejone „ile… ile” — czasy z RMS
                  ("bom3", 2169.34): dict(start=2169.58, end=2169.72), ("bom3", 2169.58): dict(start=2169.82, end=2170.02),
@@ -172,7 +173,7 @@ def segs_for(code):
 # Słowa po cięciu ustawione ręcznie tam, gdzie Whisper skleił powtórzenie (czasy z RMS)
 AFTER_CUT_WORDS = {
     ("S2", 1217.97): [dict(word="całej", start=1218.00, end=1218.36)],
-    ("S1", 766.19): [dict(word="Tak,", start=766.24, end=766.42), dict(word="bo", start=766.55, end=766.58),
+    ("S1", 766.50): [dict(word="bo", start=766.52, end=766.58),
                         dict(word="widzimy,", start=766.59, end=767.03)],   # po wycięciu „eee” Whisper skleja „Tak, bo” w „bo”
     ("B3", 1280.60): [dict(word="systemu,", start=1280.64, end=1281.22)],
     ("B3", 1277.00): [dict(word="zmienić", start=1277.02, end=1277.76)],
@@ -216,7 +217,9 @@ def scan(code):
 
 # Napisy po złożeniu: dokładne sekwencje słów (z interpunkcją) → zamiana, ta sama liczba słów
 POST_FIX = {
-    "S2": [(("perspektywy.", "dostajemy"), ("perspektywy.", "Dostajemy")), (("zapisywane", "Tutaj"), ("zapisywane.", "Tutaj"))],
+    "S2": [(("widzieć,", "dostajemy"), ("widzieć.", "Dostajemy")), (("widzieć", "Dostajemy"), ("widzieć.", "Dostajemy")),
+           (("Zostosowujemy",), ("Dostosowujemy",)), (("zostosowujemy",), ("Dostosowujemy",)), (("dostosowujemy",), ("Dostosowujemy",)),
+           (("perspektywy.", "dostajemy"), ("perspektywy.", "Dostajemy")), (("zapisywane", "Tutaj"), ("zapisywane.", "Tutaj"))],
     "S3": [(("chciałbym,",), ("Chciałbym,",)), (("miesięcy,",), ("miesięcy.",)), (("od", "was,"), ("od", "Was,")),
            (("zrealizował.", "zlecam"), ("zrealizował.", "Zlecam")), (("wykonać", "Już"), ("wykonać.", "Już"))],
     "B1": [(("Jeżeli", "np.."), ("Jeżeli", "np.")), (("jeżeli", "np."), ("Jeżeli", "np.")), (("tkaninę,", "Tu"), ("tkaninę,", "tu"))],
@@ -229,7 +232,7 @@ POST_FIX = {
 }
 
 
-POST_FIX["S1"] = POST_FIX["B2"] + [(("tkaninę,", "Tak,"), ("tkaninę.", "Tak,"))]
+POST_FIX["S1"] = POST_FIX["B2"] + [(("i", "Tutaj"), ("i", "tutaj"))]   # B3 10.12: wielka litera po „i” w napisie
 
 
 def post_fix(path, code):

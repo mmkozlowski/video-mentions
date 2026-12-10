@@ -15,7 +15,13 @@
   "until": "tutaj",
   "poster_logos": [
    "openmercato"
-  ]
+  ],
+  "poster_split": {
+   "img": "packaging/covers/o14-s2-screen.png",
+   "lead": "*zanim AI napisze kod",
+   "main": "80% gotowe",
+   "main_first": true
+  }
  },
  "cover": {
   "kicker": "Pokaz na żywo · Open Mercato"

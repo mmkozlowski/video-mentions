@@ -1,0 +1,104 @@
+{
+ "id": "o14-s2",
+ "file": "/Users/mac/orca/workspaces/video-mentions/rolki-odcinek14/projects/recording-library/final/samples/o14-s2__reels-F.mp4",
+ "model": "opus",
+ "checked_at": "2026-12-10T13:52:37",
+ "ok": true,
+ "items": {
+  "A": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "B": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "C": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "D": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Przy cięciu 47,10 s Whisper rozciągnął „całej” i „akurat”, ale zapis ze słuchu brzmi płynnie („ale całej bazy tutaj akurat z tego modułu”), bez yyy/eee i bez powtórek. „Jest tą tak zwane perspektywy” to moje przejęzyczenie z nagrania, cięcie go nie zrobiło."
+  },
+  "E": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "F": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Perspektywy wyjaśnia mowa w tej samej scenie („dostosowujemy sobie kolumny, które chcemy widzieć”) i plansza „Perspektywy · kolumny”."
+  },
+  "G": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "uwaga w „uwagi” (G blokuje B2)"
+  },
+  "H": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "I": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "J": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "K": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "L": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "M": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "N": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  }
+ },
+ "notatka_mk": "Dźwięk czysty: nic nie urywa, bez wypełniaczy, perspektywy są wyjaśnione. Do poprawy: na sklejkach 47,1 s i 25,2 s głowa na dole skacze bez zoom-cutu, a ekran u góry się nie zmienia. Daj tam wyraźne przybliżenie twarzy albo przybliżenie na ekranie.",
+ "uwagi": [
+  {
+   "G": {
+    "ok": false,
+    "quote": "ale całej | bazy tutaj akurat",
+    "time": 47.1,
+    "note": "Uwaga, nie blokuje. Przy 47,10 s ekran eksportu jest ten sam przed cięciem i po nim, a moja twarz w dolnej ramce ma tę samą wielkość i pozę, więc głowa skacze bez zoom-cutu. Podobnie wygląda 25,19 s (płatności, zwroty | historie): kamera bez zmiany, a u góry tylko zmiana zakładki."
+   }
+  }
+ ]
+}

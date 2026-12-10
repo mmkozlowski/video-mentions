@@ -23,6 +23,7 @@ Formaty: **rolka** 9:16 (twarz u góry, panel na dole) · **reklama** 9:16 z pla
 | Układ | Kiedy | Wygląd |
 |---|---|---|
 | **Okładka** `cover` — jedno zdanie kontekstu na pierwszym ekranie | każda rolka wycięta z dłuższego odcinka; bez niej „nie wiadomo, o czym mowa” | <img src="projects/recording-library/final/catalog/cover-reels.jpg" width="160"> <img src="projects/recording-library/final/catalog/cover-feed.jpg" width="190"> |
+| **Okładka pół na pół** `hook.poster_split` (✅ 10.12, MK: „żeby było widać system, a nie tylko moją twarz”) — ekran systemu z kluczowego momentu u góry, mocny nagłówek na szwie, twarz na dole | **każda rolka z ekranem systemu** (układ `split`); kontrola N w `qa_review.py` | <img src="projects/recording-library/final/catalog/poster-split-reels.jpg" width="160"> |
 | **Hook** `hook` — nagłówek na twarzy przez pierwsze 3–6 s, panel wjeżdża po nim | każda rolka, reklama i zajawka; odcinek 16:9 go nie ma | <img src="projects/recording-library/final/catalog/hook-reels.jpg" width="160"> <img src="projects/recording-library/final/catalog/hook-feed.jpg" width="190"> |
 
 ## 2. Przejścia i uderzenia

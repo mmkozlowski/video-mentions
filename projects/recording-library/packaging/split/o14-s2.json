@@ -41,12 +41,20 @@
    "what": "przycisk Perspektywy (panel otwiera się po końcu zdania)"
   },
   {
-   "t": 1014.1,
-   "cx": 640,
-   "cy": 490,
-   "z": 2.1,
-   "hold": 7.6,
-   "what": "zakładki zamówienia"
+   "t": 1176.9,
+   "cx": 1440,
+   "cy": 400,
+   "z": 2.0,
+   "hold": 2.2,
+   "what": "panel Perspektywy: kolumny do pokazania"
+  },
+  {
+   "t": 1207.4,
+   "cx": 1360,
+   "cy": 420,
+   "z": 2.2,
+   "hold": 9.5,
+   "what": "menu eksportu CSV/JSON/XML/Markdown"
   },
   {
    "t": 1585.0,
@@ -57,12 +65,12 @@
    "what": "dziennik działań"
   },
   {
-   "t": 1207.4,
-   "cx": 1360,
-   "cy": 420,
-   "z": 2.2,
-   "hold": 9.5,
-   "what": "menu eksportu CSV/JSON/XML/Markdown"
+   "t": 1014.1,
+   "cx": 640,
+   "cy": 490,
+   "z": 2.1,
+   "hold": 7.6,
+   "what": "zakładki zamówienia"
   }
  ],
  "tempo": 1.05

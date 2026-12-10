@@ -1,0 +1,95 @@
+{
+ "id": "o14-s3",
+ "file": "/Users/mac/orca/workspaces/video-mentions/rolki-odcinek14/projects/recording-library/final/samples/o14-s3__reels-F.mp4",
+ "model": "opus",
+ "checked_at": "2026-12-10T13:39:12",
+ "ok": true,
+ "items": {
+  "A": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Końcówki przy cięciach są całe: „zamawiane.”, „zrealizował.”, „wykonać.”, „sztuk.”, „miesięcy.”. Ostatnie słowo „rolami.” też jest całe."
+  },
+  "B": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Rolka zaczyna się od „Na koniec”. Po żadnym cięciu nie słychać ogona poprzedniego słowa."
+  },
+  "C": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "„Na koniec” sugeruje, że to wycinek z odcinka, ale zdanie jest pełne i zapowiada temat. Nie poprawiam."
+  },
+  "D": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Słowo „mógł” jest rozciągnięte (1,1 s), ale w zapisie ze słuchu i w oknie cięcia 5 nie ma przy nim wypełniacza ani powtórki. „…tych rzeczy, tak.” brzmi jak naturalne domknięcie, nie jak zająknięcie. W zapisie ze słuchu przy 35,2 s pojawia się „W tym miesięcy”, ale okno cięcia 10 słyszy czyste „z 12 miesięcy”. Wątpliwe, więc zostaje ok."
+  },
+  "E": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Kolejność jest logiczna: prośba klienta, polecenie dla agenta, skok w czasie, gotowa zakładka, uprawnienia przez role."
+  },
+  "F": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "„Karta klienta” i „agent” wyjaśniają plansze w tej samej scenie („Karta klienta · nowa zakładka”, „Agent AI · terminal”)."
+  },
+  "G": {
+   "ok": true,
+   "quote": "",
+   "time": 12.67,
+   "note": "Przy cięciu 2 („było widać | zamówienia”) dolna ramka zmienia tylko przybliżenie, a plansza u góry zostaje ta sama. Lekki skok głowy jest widoczny. To uwaga, nie blokuje."
+  },
+  "H": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Na planszach nie ma cen, licencji ani płatnych funkcji. Nie ma też znaczników roboczych. Kwoty na ekranie pochodzą z danych demo w systemie."
+  },
+  "I": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "J": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "K": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "L": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "M": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "N": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  }
+ },
+ "notatka_mk": "",
+ "uwagi": []
+}

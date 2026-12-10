@@ -53,6 +53,7 @@ CATEGORIES = {
     "K": "odcinek: brak łącznika (wzorzec ep-8-wdrozen) przed rozdziałem albo brak chapters/inserts dla spisu Studia",
     "L": "OSTRZEŻENIE (odcinek): dziura > 30 s bez zmiany formy (wstawka, plansza, przebitka, przybliżenie, kamera↔ekran)",
     "M": "rolka z ekranem systemu: ekran u góry i twarz na dole naraz (układ `split`), nie ekran na cały pion bez twarzy",
+    "N": "okładka rolki z ekranem systemu: klatka 0 pół na pół — ekran systemu w górnej połowie, twarz w dolnej",
 }
 RHYTHM_GAP = 30.0
 CONCRETE = re.compile(r"^(\d+[\d,%/]*|klik\w*|przycisk\w*|pol[ea]|pól|kolumn\w*|zakładk\w*|filtr\w*|cen\w*|status\w*|"
@@ -359,6 +360,37 @@ def split_layout(clip, final_file):
     return out
 
 
+def split_cover(clip, final_file):
+    """N (MK 10.12: „okładki dawaj takie, żeby było pół na pół, żeby było widać system, a nie tylko moją twarz”).
+    Rolka z ekranem systemu (zdarzenie `split`): storyboard ma `hook.poster_split`, a w klatce 0 gotowego pliku
+    górna połowa (110–880 px) to jasny ekran systemu z treścią, w dolnej (1170–1920 px) jest twarz."""
+    if episode(clip):
+        return []
+    board_file = STORYBOARDS / f"{clip}.json"
+    if not board_file.exists():
+        return []
+    board = json.load(open(board_file))
+    if not any(ev.get("type") == "split" for ev in board.get("events", [])):
+        return []
+    out = [] if (board.get("hook") or {}).get("poster_split") else ["storyboard bez `hook.poster_split` — okładka bez ekranu systemu"]
+    import cv2
+    import numpy as np
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-ss", "0.05", "-i", str(final_file), "-frames:v", "1",
+                          "-f", "image2pipe", "-vcodec", "png", "-"], capture_output=True).stdout
+    img = cv2.imdecode(np.frombuffer(raw, np.uint8), cv2.IMREAD_GRAYSCALE)
+    if img is None:
+        return out + ["nie da się odczytać klatki 0"]
+    top = img[120:870]
+    if top.mean() < 150 or top.std() < 20:   # interfejs systemu = jasne tło z tekstem; twarz/ciemna plansza nie przejdzie
+        out.append(f"klatka 0: w górnej połowie nie ma ekranu systemu (jasność {top.mean():.0f}, kontrast {top.std():.0f})")
+    detectors = [cv2.CascadeClassifier(cv2.data.haarcascades + n) for n in
+                 ("haarcascade_frontalface_default.xml", "haarcascade_frontalface_alt2.xml", "haarcascade_profileface.xml")]
+    low = img[1170:1920]
+    if not any(len(d.detectMultiScale(low, 1.08, 4, minSize=(160, 160))) for d in detectors):
+        out.append("klatka 0: w dolnej połowie nie widać twarzy")
+    return out
+
+
 def ask_model(prompt):
     run = subprocess.run(["claude", "-p", "--model", "sonnet", "--output-format", "json", prompt],
                          capture_output=True, text=True, timeout=600)
@@ -444,6 +476,8 @@ def build(clip, final_file=None):
                    "note": "ostrzeżenie — przybliżenie na element, o którym mówię (MK 09.12)"},
              "M": {"ok": not (sp := split_layout(clip, final_file)), "quote": "; ".join(sp), "time": None,
                    "note": "rolka z ekranem = ekran u góry, twarz na dole (MK 10.12, WYTYCZNE §7, KATALOG `split`)"},
+             "N": {"ok": not (cv := split_cover(clip, final_file)), "quote": "; ".join(cv), "time": 0.0 if cv else None,
+                   "note": "okładka pół na pół: system u góry, twarz na dole (MK 10.12, WYTYCZNE §7, KATALOG `poster_split`)"},
              **({"K": {"ok": not (k := chapter_connectors(clip)), "quote": "; ".join(k), "time": None,
                        "note": "łącznik przed każdym rozdziałem jak ep-8-wdrozen, chapters+inserts w spisie (MK 09.12)"},
                  "L": {"ok": True, "warn": (r := rhythm_gaps(clip)), "quote": "; ".join(r), "time": None,

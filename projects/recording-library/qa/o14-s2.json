@@ -1,7 +1,7 @@
 {
  "id": "o14-s2",
  "file": "final/samples/o14-s2__reels-F.mp4",
- "checked_at": "2026-12-10T12:57:15",
+ "checked_at": "2026-12-10T13:51:35",
  "ok": true,
  "items": {
   "A": {
@@ -20,25 +20,25 @@
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Brak fragmentu wyrwanego z kontekstu; sklejki wypadają na granicach zdań."
+   "note": "Brak zdań wyrwanych z kontekstu ani słów-poprawek zostawionych samych."
   },
   "D": {
    "ok": true,
    "time": null,
-   "quote": "możliwość[3.8]",
-   "note": "Trop 3.39 („czy” + „możliwość”) to szum Whispera: transkrypt z podpowiedzią wypełniaczy nie pokazuje yyy/eee ani powtórki. Trop 13.33 („Dummy”) to halucynacja krótkiej połówki, a w gotowej rolce jest czyste „Też fajną opcją”."
+   "quote": "dostajecie możliwość gotowych filtrów",
+   "note": "Tropy z detektora to szum. Transkrypt z podpowiedzią wypełniaczy nie pokazuje yyy/eee ani powtórzonej frazy. „Dummy” w luce 14.00–14.56 s nie jest słowem rolki."
   },
   "E": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Zdania są domknięte. Hook „To co jest świetne znowu z Open Mercato…” jest zrozumiały. „Zwroty, tak, historie” to potoczne wyliczenie, nie zbitka."
+   "note": "Zdania są domknięte. Hook jest kompletny, a na sklejkach nie ma zbitek."
   },
   "F": {
    "ok": true,
    "time": null,
-   "quote": "Dostajemy od razu takie zakładki jak adresy, korekty, wysyłki, płatności, zwroty, historie, logi",
-   "note": "Pojęcia (filtry, perspektywy, zakładki, logi, eksport CSV/Markdown) tłumaczy mowa albo plansze („Filtry”, „Perspektywy · kolumny”, „Zamówienie · zakładki”, „Logi audytu”, „Eksport · CSV do Markdown”). Logi mają też wyjaśnienie w mowie: „coś, co pokazuje nam, co się kiedy działo”."
+   "quote": "tak zwane perspektywy. Dostosowujemy sobie kolumny",
+   "note": "Perspektywy tłumaczy mowa („kolumny, które chcemy widzieć”) i plansza „Perspektywy · kolumny”. Logi tłumaczy „czyli coś co pokazuje nam co się kiedy działo” i plansza „Logi audytu”. Eksport CSV/Markdown jest na planszy."
   },
   "G": {
    "ok": true,
@@ -70,17 +70,23 @@
    "quote": "",
    "time": null,
    "note": "rolka z ekranem = ekran u góry, twarz na dole (MK 10.12, WYTYCZNE §7, KATALOG `split`)"
+  },
+  "N": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "okładka pół na pół: system u góry, twarz na dole (MK 10.12, WYTYCZNE §7, KATALOG `poster_split`)"
   }
  },
  "transcript": [
   {
    "word": "To",
    "start": 0.0,
-   "end": 0.76
+   "end": 0.74
   },
   {
    "word": "co",
-   "start": 0.76,
+   "start": 0.74,
    "end": 0.9
   },
   {
@@ -96,31 +102,31 @@
   {
    "word": "znowu",
    "start": 1.48,
-   "end": 1.76
+   "end": 1.78
   },
   {
    "word": "z",
-   "start": 1.76,
+   "start": 1.78,
    "end": 1.88
   },
   {
    "word": "Open",
    "start": 1.88,
-   "end": 2.06
+   "end": 2.08
   },
   {
    "word": "Mercato,",
-   "start": 2.06,
+   "start": 2.08,
    "end": 2.56
   },
   {
    "word": "dostajecie",
    "start": 2.76,
-   "end": 3.8
+   "end": 3.78
   },
   {
    "word": "możliwość",
-   "start": 3.8,
+   "start": 3.78,
    "end": 4.64
   },
   {
@@ -146,26 +152,26 @@
   {
    "word": "też",
    "start": 6.54,
-   "end": 6.74
+   "end": 6.72
   },
   {
    "word": "sobie",
-   "start": 6.74,
-   "end": 6.9
+   "start": 6.72,
+   "end": 6.92
   },
   {
    "word": "definiujecie",
-   "start": 6.9,
-   "end": 7.44
+   "start": 6.92,
+   "end": 7.46
   },
   {
    "word": "po",
-   "start": 7.44,
-   "end": 7.62
+   "start": 7.46,
+   "end": 7.6
   },
   {
    "word": "czym",
-   "start": 7.62,
+   "start": 7.6,
    "end": 7.74
   },
   {
@@ -189,13 +195,13 @@
    "end": 8.7
   },
   {
-   "word": "Możesz",
-   "start": 9.24,
-   "end": 9.42
+   "word": "Możecie",
+   "start": 9.22,
+   "end": 9.48
   },
   {
    "word": "sobie",
-   "start": 9.42,
+   "start": 9.48,
    "end": 9.62
   },
   {
@@ -226,16 +232,16 @@
   {
    "word": "różnymi",
    "start": 12.46,
-   "end": 12.76
+   "end": 12.74
   },
   {
    "word": "opcjami.",
-   "start": 12.76,
+   "start": 12.74,
    "end": 13.34
   },
   {
    "word": "Też",
-   "start": 13.9,
+   "start": 13.88,
    "end": 14.04
   },
   {
@@ -254,394 +260,424 @@
    "end": 14.82
   },
   {
-   "word": "tak",
+   "word": "to",
    "start": 14.82,
-   "end": 15.06
+   "end": 14.92
+  },
+  {
+   "word": "tak",
+   "start": 14.92,
+   "end": 15.14
   },
   {
    "word": "zwane",
-   "start": 15.06,
+   "start": 15.14,
    "end": 15.38
   },
   {
    "word": "perspektywy.",
    "start": 15.38,
-   "end": 16.08
+   "end": 16.1
+  },
+  {
+   "word": "Dostosowujemy",
+   "start": 16.6,
+   "end": 17.22
+  },
+  {
+   "word": "sobie",
+   "start": 17.22,
+   "end": 17.48
+  },
+  {
+   "word": "kolumny,",
+   "start": 17.48,
+   "end": 17.98
+  },
+  {
+   "word": "które",
+   "start": 18.12,
+   "end": 18.24
+  },
+  {
+   "word": "chcemy",
+   "start": 18.24,
+   "end": 18.66
+  },
+  {
+   "word": "widzieć.",
+   "start": 18.66,
+   "end": 19.0
   },
   {
    "word": "Dostajemy",
-   "start": 16.46,
-   "end": 17.1
+   "start": 19.28,
+   "end": 19.8
   },
   {
    "word": "od",
-   "start": 17.1,
-   "end": 17.34
+   "start": 19.8,
+   "end": 20.04
   },
   {
    "word": "razu",
-   "start": 17.34,
-   "end": 17.56
+   "start": 20.04,
+   "end": 20.26
   },
   {
    "word": "takie",
-   "start": 17.56,
-   "end": 17.82
+   "start": 20.26,
+   "end": 20.5
   },
   {
    "word": "zakładki",
-   "start": 17.82,
-   "end": 18.32
+   "start": 20.5,
+   "end": 21.0
   },
   {
    "word": "jak",
-   "start": 18.32,
-   "end": 18.46
+   "start": 21.0,
+   "end": 21.14
   },
   {
    "word": "adresy,",
-   "start": 18.46,
-   "end": 19.02
+   "start": 21.14,
+   "end": 21.72
   },
   {
    "word": "korekty,",
-   "start": 19.24,
-   "end": 19.74
+   "start": 21.94,
+   "end": 22.42
   },
   {
    "word": "wysyłki,",
-   "start": 19.94,
-   "end": 20.4
+   "start": 22.62,
+   "end": 23.08
   },
   {
    "word": "płatności,",
-   "start": 20.54,
-   "end": 21.08
+   "start": 23.24,
+   "end": 23.76
   },
   {
    "word": "zwroty,",
-   "start": 21.7,
-   "end": 22.12
+   "start": 24.34,
+   "end": 24.78
   },
   {
    "word": "historie,",
-   "start": 22.68,
-   "end": 23.62
+   "start": 25.32,
+   "end": 25.86
   },
   {
    "word": "logi,",
-   "start": 23.98,
-   "end": 24.32
+   "start": 26.22,
+   "end": 26.56
   },
   {
    "word": "czyli",
-   "start": 24.58,
-   "end": 24.74
+   "start": 26.8,
+   "end": 26.96
   },
   {
    "word": "coś",
-   "start": 24.74,
-   "end": 25.06
+   "start": 26.96,
+   "end": 27.28
   },
   {
    "word": "co",
-   "start": 25.06,
-   "end": 25.2
+   "start": 27.28,
+   "end": 27.42
   },
   {
    "word": "pokazuje",
-   "start": 25.2,
-   "end": 25.64
+   "start": 27.42,
+   "end": 27.88
   },
   {
    "word": "nam",
-   "start": 25.64,
-   "end": 25.92
-  },
-  {
-   "word": "co",
-   "start": 25.92,
-   "end": 26.28
-  },
-  {
-   "word": "się",
-   "start": 26.28,
-   "end": 26.58
-  },
-  {
-   "word": "kiedy",
-   "start": 26.58,
-   "end": 26.98
-  },
-  {
-   "word": "działo.",
-   "start": 26.98,
-   "end": 27.4
-  },
-  {
-   "word": "Zobaczcie,",
-   "start": 27.4,
+   "start": 27.88,
    "end": 28.16
   },
   {
-   "word": "że",
-   "start": 28.22,
-   "end": 28.32
+   "word": "co",
+   "start": 28.16,
+   "end": 28.5
   },
   {
-   "word": "właśnie",
-   "start": 28.32,
-   "end": 28.56
+   "word": "się",
+   "start": 28.5,
+   "end": 28.82
   },
   {
-   "word": "tutaj",
-   "start": 28.56,
-   "end": 28.78
+   "word": "kiedy",
+   "start": 28.82,
+   "end": 29.22
   },
   {
-   "word": "zaktualizuj",
-   "start": 28.78,
+   "word": "działo.",
+   "start": 29.22,
    "end": 29.64
   },
   {
-   "word": "korektę,",
+   "word": "Zobaczcie,",
    "start": 29.64,
-   "end": 30.12
+   "end": 30.4
+  },
+  {
+   "word": "że",
+   "start": 30.46,
+   "end": 30.54
+  },
+  {
+   "word": "właśnie",
+   "start": 30.54,
+   "end": 30.78
+  },
+  {
+   "word": "tutaj",
+   "start": 30.78,
+   "end": 31.02
+  },
+  {
+   "word": "zaktualizuj",
+   "start": 31.02,
+   "end": 31.88
+  },
+  {
+   "word": "korektę,",
+   "start": 31.88,
+   "end": 32.36
   },
   {
    "word": "zostało",
-   "start": 30.24,
-   "end": 30.44
+   "start": 32.46,
+   "end": 32.66
   },
   {
    "word": "zrobione,",
-   "start": 30.44,
-   "end": 30.82
+   "start": 32.66,
+   "end": 33.04
   },
   {
    "word": "utwórz",
-   "start": 31.0,
-   "end": 31.28
+   "start": 33.22,
+   "end": 33.52
   },
   {
    "word": "notatkę,",
-   "start": 31.28,
-   "end": 31.74
+   "start": 33.52,
+   "end": 33.96
   },
   {
    "word": "utwórz",
-   "start": 31.94,
-   "end": 32.2
+   "start": 34.16,
+   "end": 34.42
   },
   {
    "word": "zamówienie,",
-   "start": 32.2,
-   "end": 32.68
+   "start": 34.42,
+   "end": 34.9
   },
   {
    "word": "wszystkie",
-   "start": 32.9,
-   "end": 33.42
+   "start": 35.12,
+   "end": 35.66
   },
   {
    "word": "akcje",
-   "start": 33.42,
-   "end": 33.94
+   "start": 35.66,
+   "end": 36.16
   },
   {
    "word": "są",
-   "start": 33.94,
-   "end": 34.16
+   "start": 36.16,
+   "end": 36.4
   },
   {
    "word": "dosłownie",
-   "start": 34.16,
-   "end": 34.64
+   "start": 36.4,
+   "end": 36.86
   },
   {
    "word": "zapisywane.",
-   "start": 34.64,
-   "end": 35.26
+   "start": 36.86,
+   "end": 37.48
   },
   {
    "word": "Tutaj",
-   "start": 35.52,
-   "end": 35.7
+   "start": 37.72,
+   "end": 37.94
   },
   {
    "word": "macie",
-   "start": 35.7,
-   "end": 36.18
+   "start": 37.94,
+   "end": 38.4
   },
   {
    "word": "tak",
-   "start": 36.18,
-   "end": 36.76
+   "start": 38.4,
+   "end": 38.98
   },
   {
    "word": "naprawdę",
-   "start": 36.76,
-   "end": 37.12
+   "start": 38.98,
+   "end": 39.34
   },
   {
    "word": "zawsze",
-   "start": 37.12,
-   "end": 37.62
+   "start": 39.34,
+   "end": 39.82
   },
   {
    "word": "domyślnie",
-   "start": 37.62,
-   "end": 38.3
+   "start": 39.82,
+   "end": 40.52
   },
   {
    "word": "możliwość",
-   "start": 38.3,
-   "end": 39.1
+   "start": 40.52,
+   "end": 41.34
   },
   {
    "word": "wyeksportowania",
-   "start": 39.1,
-   "end": 39.78
+   "start": 41.34,
+   "end": 42.02
   },
   {
    "word": "od",
-   "start": 39.78,
-   "end": 40.06
+   "start": 42.02,
+   "end": 42.26
   },
   {
    "word": "CSV",
-   "start": 40.06,
-   "end": 40.32
+   "start": 42.26,
+   "end": 42.56
   },
   {
    "word": "do",
-   "start": 40.32,
-   "end": 40.68
+   "start": 42.56,
+   "end": 42.92
   },
   {
    "word": "Markdown,",
-   "start": 40.68,
-   "end": 41.18
+   "start": 42.92,
+   "end": 43.42
   },
   {
    "word": "macie",
-   "start": 41.48,
-   "end": 41.88
+   "start": 43.68,
+   "end": 44.12
   },
   {
    "word": "możliwość",
-   "start": 41.88,
-   "end": 42.24
+   "start": 44.12,
+   "end": 44.46
   },
   {
    "word": "wyeksportowania",
-   "start": 42.24,
-   "end": 42.86
+   "start": 44.46,
+   "end": 45.1
   },
   {
    "word": "nie",
-   "start": 42.86,
-   "end": 43.02
+   "start": 45.1,
+   "end": 45.26
   },
   {
    "word": "tylko",
-   "start": 43.02,
-   "end": 43.24
+   "start": 45.26,
+   "end": 45.48
   },
   {
    "word": "tego",
-   "start": 43.24,
-   "end": 43.5
+   "start": 45.48,
+   "end": 45.74
   },
   {
    "word": "co",
-   "start": 43.5,
-   "end": 43.68
+   "start": 45.74,
+   "end": 45.92
   },
   {
    "word": "widzicie,",
-   "start": 43.68,
-   "end": 44.08
+   "start": 45.92,
+   "end": 46.32
   },
   {
    "word": "ale",
-   "start": 44.28,
-   "end": 44.42
+   "start": 46.52,
+   "end": 46.66
   },
   {
    "word": "całej",
-   "start": 44.42,
-   "end": 45.6
+   "start": 46.66,
+   "end": 47.82
   },
   {
    "word": "bazy",
-   "start": 45.6,
-   "end": 45.94
-  },
-  {
-   "word": "tutaj",
-   "start": 45.94,
-   "end": 46.56
-  },
-  {
-   "word": "akurat",
-   "start": 46.56,
-   "end": 46.88
-  },
-  {
-   "word": "z",
-   "start": 46.88,
-   "end": 47.04
-  },
-  {
-   "word": "tego",
-   "start": 47.04,
-   "end": 47.22
-  },
-  {
-   "word": "modułu,",
-   "start": 47.22,
-   "end": 47.62
-  },
-  {
-   "word": "więc",
-   "start": 48.04,
+   "start": 47.82,
    "end": 48.18
   },
   {
-   "word": "naprawdę",
+   "word": "akurat",
    "start": 48.18,
-   "end": 48.58
+   "end": 49.1
+  },
+  {
+   "word": "z",
+   "start": 49.1,
+   "end": 49.26
+  },
+  {
+   "word": "tego",
+   "start": 49.26,
+   "end": 49.42
+  },
+  {
+   "word": "modułu,",
+   "start": 49.42,
+   "end": 49.86
+  },
+  {
+   "word": "więc",
+   "start": 50.24,
+   "end": 50.4
+  },
+  {
+   "word": "naprawdę",
+   "start": 50.4,
+   "end": 50.8
   },
   {
    "word": "sporo",
-   "start": 48.58,
-   "end": 49.12
+   "start": 50.8,
+   "end": 51.34
   },
   {
    "word": "tutaj",
-   "start": 49.12,
-   "end": 49.38
+   "start": 51.34,
+   "end": 51.62
   },
   {
    "word": "rzeczy",
-   "start": 49.38,
-   "end": 49.88
+   "start": 51.62,
+   "end": 52.1
   },
   {
    "word": "już",
-   "start": 49.88,
-   "end": 50.1
+   "start": 52.1,
+   "end": 52.32
   },
   {
    "word": "jest",
-   "start": 50.1,
-   "end": 50.32
+   "start": 52.32,
+   "end": 52.54
   },
   {
    "word": "gotowych.",
-   "start": 50.32,
-   "end": 50.78
+   "start": 52.54,
+   "end": 53.0
   }
  ],
  "hints": [
@@ -649,7 +685,7 @@
    "czas_master": 3.56,
    "czas_rolka": 3.39,
    "rodzaj": "zająknięcie w słowie (przerwa w środku)",
-   "cytat": "możliwość 1.32 s, przerwa 3.94 s",
+   "cytat": "możliwość 1.30 s, przerwa 3.94 s",
    "połówki": [
     "czy",
     "możliwość"

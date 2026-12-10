@@ -1,7 +1,7 @@
 {
  "id": "o14-s3",
  "file": "final/samples/o14-s3__reels-F.mp4",
- "checked_at": "2026-12-10T13:05:08",
+ "checked_at": "2026-12-10T13:35:10",
  "ok": true,
  "items": {
   "A": {
@@ -20,25 +20,25 @@
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Nie ma zdania wyrwanego z kontekstu ani samotnej poprawki. Sklejki dają zdania domknięte."
+   "note": "Brak zdań wyrwanych z kontekstu ani samotnych słów-poprawek."
   },
   "D": {
    "ok": true,
    "time": null,
-   "quote": "",
-   "note": "Drugi transkrypt nie pokazuje yyy/eee ani powtórzonej frazy. „mógł” trwa 0,98 s, czyli poniżej progu 1,2 s. Tropy z połówkami „MOOC.” i „nać.” to szum Whispera."
+   "quote": "Zlecam mojemu agentowi, to aby mógł tę pracę wykonać.",
+   "note": "„mógł” trwa ok. 1,0 s, czyli poniżej progu 1,2 s. W transkrypcie nie widać yyy ani eee. Trop „Już” to ok. 0,6 s i jest fałszywy. Powtórka „będzie widział” brzmi jak zwykły styl mówienia."
   },
   "E": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Hook „Na koniec coś, co klienci pytają mnie na każdym spotkaniu.” jest domknięty. „Zlecam mojemu agentowi, to aby mógł…” brzmi potocznie, ale da się je zrozumieć. „Ile zamówień, jakiej sumie, ile sztuk” to eliptyczna wyliczanka, ale jej sens widać z kontekstu."
+   "note": "Sklejki dają zrozumiałe zdania. Podpowiedziane „W tym miesięcy” to artefakt okna Whispera."
   },
   "F": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Agent, karta klienta i role są wyjaśnione mową albo planszami („Agent AI · terminal”, „Zakładka zamówień w karcie klienta”). Wyliczanka 30/90/12 miesięcy jest jasna."
+   "note": "Widz ma wyjaśnienie z mowy i z plansz (zakładka zamówień, agent, role)."
   },
   "G": {
    "ok": true,
@@ -70,6 +70,12 @@
    "quote": "",
    "time": null,
    "note": "rolka z ekranem = ekran u góry, twarz na dole (MK 10.12, WYTYCZNE §7, KATALOG `split`)"
+  },
+  "N": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "okładka pół na pół: system u góry, twarz na dole (MK 10.12, WYTYCZNE §7, KATALOG `poster_split`)"
   }
  },
  "transcript": [

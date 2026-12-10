@@ -358,6 +358,14 @@ Wszystkie układy z klatkami i podpowiedzią, kiedy którego użyć: [`KATALOG-U
   - kontrola M w `qa_review.py`: nagranie ekranu jako `broll` + `full` = FAIL; w każdym oknie `split` ekran ma treść,
     a w dolnej części jest twarz.
 - **Standard każdej rolki (✅ 01.12 wieczór, „to są standardowe wytyczne do wszystkich rolek”):**
+  - **Okładka rolki z ekranem systemu = pół na pół (✅ 10.12, MK: „okładki dawaj takie, żeby było pół na pół, żeby
+    było widać system, a nie tylko moją twarz”).** Klatka 0 (= okładka): u góry ostry, czytelny ekran systemu
+    z kluczowego momentu rolki (wynik, panel, nowa zakładka — kadr w `packaging/covers/<id>-screen.png`, wycięty
+    z nagrania ekranu w pełnej rozdzielczości, nazwy firm demo zamazane, bez paska adresu), na szwie mocny nagłówek
+    3–8 słów (linia `lead` + główne słowo `main` ~12% wysokości kadru), na dole twarz od czoła do piersi (kamera
+    rolki, ten sam głos). Pole `hook.poster_split` ({img, lead, main, main_first}); ikony narzędzi w pasku u góry.
+    Nagłówki „typu AI” (MK 10.12), tylko z tym, co pada albo widać w filmie. Kontrola N w `qa_review.py`:
+    rolka ze `split` bez ekranu systemu w górnej połowie klatki 0 albo bez twarzy w dolnej = FAIL.
   - **Okładka z ikonami narzędzi** — nad etykietą serii 1–3 kafelki z logo tego, czego używam w tym temacie
     (asystent: Telegram + Hermes + Obsidian; czaty: ChatGPT + Claude; Open Mercato; Wispr Flow). Rolka ma być
     chętniej klikana. Pole `hook.poster_logos`. Ikony widoczne od klatki 0 (okładka = klatka 0).

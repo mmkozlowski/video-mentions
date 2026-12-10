@@ -15,7 +15,12 @@
   "until": "Chciałbym",
   "poster_logos": [
    "openmercato"
-  ]
+  ],
+  "poster_split": {
+   "img": "packaging/covers/o14-s3-screen.png",
+   "lead": "Agent AI dorobił zakładkę",
+   "main": "w 10 min"
+  }
  },
  "cover": {
   "kicker": "Pokaz na żywo · agent AI"

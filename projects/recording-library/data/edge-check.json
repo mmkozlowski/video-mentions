@@ -679,7 +679,7 @@
    "sklejka 22.05 s: mowa przed cięciem (-15.3 dB) — odsłuchaj",
    "sklejka 22.05 s: mowa po cięciem (-12.4 dB) — odsłuchaj",
    "sklejka 31.75 s: mowa przed cięciem (-24.8 dB) — odsłuchaj",
-   "sklejka 34.80 s: mowa po cięciem (-28.2 dB) — odsłuchaj"
+   "sklejka 34.80 s: mowa po cięciem (-21.4 dB) — odsłuchaj"
   ],
   "speech_db": -14.5,
   "head_db": -64.2,
@@ -693,10 +693,11 @@
   "ok": true,
   "fail": [],
   "warn": [
-   "sklejka 47.11 s: mowa po cięciem (-26.1 dB) — odsłuchaj"
+   "sklejka 20.00 s: mowa przed cięciem (-20.1 dB) — odsłuchaj",
+   "sklejka 49.45 s: mowa po cięciem (-26.2 dB) — odsłuchaj"
   ],
   "speech_db": -14.4,
-  "head_db": -54.1,
+  "head_db": -54.4,
   "tail_db": -180.0,
   "head": "To co jest świetne znowu zobaczcie",
   "tail": "rzeczy już jest gotowych."
