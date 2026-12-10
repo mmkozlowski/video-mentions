@@ -99,3 +99,4 @@ jednego klienta/produktu leżą w `projects/<nazwa>/ai/`, nie tutaj.
 - [Pauza w zdaniu = zacięcie](memory/pauza-w-zdaniu-to-zaciecie.md) — > 0,4 s w środku zdania skracaj do ~0,25 s z sygnału; koniec zdania zostaje; słowa ze startem w ciszy do następnego kawałka
 - [Whisper skleja zająknięcia](memory/whisper-skleja-zajakniecia.md) — powtórki i falstarty znikają w jednym długim słowie; łap po długości i wycinku
 - [Wypełniacz rozstrzyga analiza głosu](memory/wypelniacz-rozstrzyga-analiza-glosu.md) — „yyy” z podpowiedzią Whispera sprawdzaj f0/ZCR i testem wycięcia; prawdziwe w zatwierdzonej rolce = wyjątek D, nie zmiana progu
+- [Bramka miniatur thumb_check](memory/bramka-miniatur-thumb-check.md) — <nazwa>.check.json z PASS (python3.13) albo miniatura nie idzie dalej; podglad.html tylko z thumb_preview.py; M4/M6 okiem
