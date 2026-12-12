@@ -39,6 +39,24 @@ nasze przejście na dużym przeskoku w nagraniu. Rytm: co 15–30 s inna forma.
 | **Plansza rozdziału** `slate` — tytuł części na pełnym ekranie, twarz w okienku | początek nowej części odcinka; zmiana tematu | <img src="projects/recording-library/final/catalog/slate-youtube.jpg" width="300"> |
 | **Zmiana planu** (automatyczna) — przybliżenie/oddalenie twarzy | na każdej sklejce i co kilka zdań; nic nie trzeba zamawiać | — |
 
+### Katalog przejść 12.12 — szkic do wyboru kierunków (brief 3 cmo)
+
+Wejścia plansz z ruchem marki, poza cyklem automatycznym: wpisujesz jawnie w zdarzeniu `slate`/`beat`.
+Podgląd każdego jako krótki MP4 w tailnecie (`https://macbook-pro-mateusz.taild4f545.ts.net/pliki/przejscia-1212/`),
+próbka całości: storyboard `ch-offers-1-oferta-5-minut--katalog-przejsc`. **Status: do wyboru MK**; zanim MK
+wybierze, nie wchodzą do cyklu `auto` i nie trafiają do odcinków.
+
+| Nazwa w storyboardzie | Co robi | Kiedy |
+|---|---|---|
+| `"enter": "swipe"` | miętowa belka po skosie przecina kadr, plansza odsłania się za nią | łącznik rozdziału, mocne wejście |
+| `"enter": "bars"` | pięć pasów marki spada, zakrywa kadr i zjeżdża w dół | zmiana tematu, wyliczenie „po pierwsze…” |
+| `"enter": "doors"` | otwarcie od środka na boki | spokojna plansza z tezą |
+| `"enter": "diagonal"` | cięcie po skosie przez kadr | dynamiczne wejście w rolkach |
+| `"enter": "blur-zoom"` | najazd z rozmyciem z twarzy w planszę | pytanie, „a teraz uwaga” |
+| `"enter": "glitch"` | cyfrowe przesunięcie pasów (0,35 s) | zwrot akcji; najwyżej raz na blok |
+| `"type": "beat", "style": "count"` (+ `to`, `suffix`, `count_dur`) | licznik od zera w pierścieniu, puls na końcu | akcent na liczbie: „5 minut”, „8 wdrożeń” |
+| `"bg": "bg3d-forest-01"` (do każdej planszy) | tło 3D z Higgsfield (kolory forest) z powolnym najazdem | łącznik rozdziału odcinka |
+
 ## 3. Teksty na twarzy i w panelu
 
 W rolce lądują w dolnym panelu, w odcinku w panelu bocznym (700 px) albo na **pasku dolnym**
