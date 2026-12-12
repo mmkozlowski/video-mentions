@@ -253,6 +253,18 @@ ENTER_FX = {
     "blinds": ('{clipPath:"inset(50% 0% 50% 0%)"}', '{clipPath:"inset(0% 0% 0% 0%)"}', 0.45),
 }
 ENTER_CYCLE = ["wipe", "push", "iris", "rise", "zoom", "blinds"]
+# Katalog przejść 12.12 (brief 3 cmo, vault marketing/plans/2026-12-12-plan-higgsfield.md): wejścia
+# z ruchem marki zamiast samego przenikania. Proste z/do jak wyżej + trzy z dodatkową warstwą
+# (ENTER_LAYERED: belka, pasy, cyfrowe przesunięcie). Poza cyklem auto — tylko jawnie: `"enter": "swipe"`.
+# Podgląd każdego: final/catalog/transitions/ (KATALOG-UKLADOW, sekcja „Przejścia”).
+ENTER_FX.update({
+    "doors": ('{clipPath:"inset(0% 50% 0% 50%)"}', '{clipPath:"inset(0% 0% 0% 0%)"}', 0.55),
+    "diagonal": ('{clipPath:"polygon(0% 0%,0% 0%,-40% 100%,-40% 100%)"}', '{clipPath:"polygon(0% 0%,140% 0%,100% 100%,-40% 100%)"}', 0.6),
+    "blur-zoom": ('{scale:1.5,opacity:0,filter:"blur(28px)"}', '{scale:1,opacity:1,filter:"blur(0px)"}', 0.55),
+})
+ENTER_LAYERED = ("swipe", "bars", "glitch")
+# Tła 3D na plansze/łączniki (Higgsfield GPT Image, kolory forest; 1 kr za sztukę) — `"bg": "<nazwa>"`.
+BG3D = PROJECT / "assets" / "higgsfield"
 
 
 DIGIT_GROUP = re.compile(r"^\*?\+?\d[\d\u00a0]*%?$")
@@ -328,7 +340,7 @@ class Composition:
         self.html, self.js, self.media = [], [], {}
         self.n = 0
         self.ai_shown = False
-        self.next_enter, self.enter_n = None, 0
+        self.next_enter, self.enter_n, self.next_bg, self.last_enter = None, 0, None, None
         self.panel_busy = []
         self.side_windows = []
         self.hook_end = 0.0
@@ -558,10 +570,20 @@ class Composition:
                            f'duration:0.5,ease:"power3.inOut"}},{start});')
             self.js.append(f'tl.to("#video-wrap",{{scale:1,x:0,y:0,borderRadius:0,duration:0.5,ease:"power3.inOut"}},{round(end - 0.5, 4)});')
             self.js.append(f'tl.set("#video-wrap",{{zIndex:1}},{end});')
+        bg, self.next_bg = getattr(self, "next_bg", None), None
+        backdrop = '<div class="end-grid"></div>'
+        if bg:
+            # tło 3D z Higgsfield pod siatką: powolny najazd, żeby plansza nie stała martwo
+            self.media[f"{bg}.png"] = BG3D / f"{bg}.png"
+            backdrop = f'<img class="slate-bg" src="media/{bg}.png" alt="">' + backdrop
         self.html.append(f'<div class="slate clip{" pip" if pip else ""}{" " + cls if cls else ""}" id="{sid}" style="opacity:0" data-start="{start}" data-duration="{round(end - start, 4)}" '
-                         f'data-track-index="8"><div class="end-grid"></div><div class="slate-body">{self.series_tag()}{inner}</div></div>')
+                         f'data-track-index="8">{backdrop}<div class="slate-body">{self.series_tag()}{inner}</div></div>')
+        if bg:
+            self.js.append(f'tl.fromTo("#{sid} .slate-bg",{{scale:1.12,xPercent:-2}},{{scale:1,xPercent:2,duration:{round(end - start, 4)},ease:"none"}},{start});')
         enter = None if instant else self.take_enter()
-        if instant:
+        if enter in ENTER_LAYERED:
+            self.layered_enter(enter, sid, start)
+        elif instant:
             self.js.append(f'tl.set("#{sid}",{{opacity:1}},{start});')
         elif enter in ENTER_FX:
             self.js.append(f'tl.set("#{sid}",{{opacity:1}},{start});')
@@ -573,6 +595,31 @@ class Composition:
         self.js.append(f'tl.to("#{sid}",{{opacity:0,duration:0.22}},{round(end - 0.22, 4)});')
         return sid
 
+    def layered_enter(self, enter, sid, start):
+        """Wejścia z dodatkową warstwą nad planszą (katalog przejść 12.12)."""
+        q, accent = self.q, self.pal["accent"]
+        lid = self.uid("x")
+        if enter == "swipe":
+            # miętowa belka przecina ekran po skosie, plansza odsłania się tuż za jej krawędzią
+            self.html.append(f'<div class="fx-swipe clip" id="{lid}" data-start="{q(start)}" data-duration="0.7" data-track-index="9"><i></i></div>')
+            self.js.append(f'tl.fromTo("#{lid} i",{{xPercent:-160}},{{xPercent:280,duration:0.6,ease:"power3.inOut"}},{q(start)});')
+            self.js.append(f'tl.set("#{sid}",{{opacity:1}},{q(start)});')
+            self.js.append(f'tl.fromTo("#{sid}",{{clipPath:"inset(0% 100% 0% 0%)"}},{{clipPath:"inset(0% 0% 0% 0%)",duration:0.6,ease:"power3.inOut"}},{q(start + 0.06)});')
+        elif enter == "bars":
+            # pięć pasów marki spada z przesunięciem, zakrywa kadr i rozjeżdża się w dół, odsłaniając planszę
+            bars = "".join(f'<i style="left:{k * 20}%"></i>' for k in range(5))
+            self.html.append(f'<div class="fx-bars clip" id="{lid}" data-start="{q(start)}" data-duration="0.95" data-track-index="9">{bars}</div>')
+            self.js.append(f'tl.fromTo("#{lid} i",{{yPercent:-100}},{{yPercent:0,duration:0.32,ease:"power3.in",stagger:0.05}},{q(start)});')
+            self.js.append(f'tl.set("#{sid}",{{opacity:1}},{q(start + 0.5)});')
+            self.js.append(f'tl.to("#{lid} i",{{yPercent:100,duration:0.32,ease:"power3.out",stagger:0.05}},{q(start + 0.5)});')
+        else:   # glitch — krótko (0,35 s), do mocnych zmian tematu, nie częściej niż raz na blok
+            self.html.append(f'<div class="fx-glitch clip" id="{lid}" data-start="{q(start)}" data-duration="0.4" data-track-index="9"><i></i><i></i><i></i></div>')
+            self.js.append(f'tl.set("#{sid}",{{opacity:1}},{q(start)});')
+            for k, (dx, clip) in enumerate([(-60, "inset(10% 0 62% 0)"), (40, "inset(48% 0 30% 0)"), (-24, "inset(76% 0 6% 0)"), (0, "inset(0% 0 0% 0)")]):
+                self.js.append(f'tl.set("#{sid}",{{x:{dx},clipPath:"{clip}"}},{q(start + k * 0.07)});')
+            self.js.append(f'tl.fromTo("#{lid} i",{{opacity:0.9,xPercent:-20}},{{opacity:0,xPercent:20,duration:0.3,stagger:0.04,ease:"steps(4)"}},{q(start)});')
+            self.js.append(f'tl.set("#{sid}",{{clipPath:"none"}},{q(start + 0.3)});')
+
     def take_enter(self):
         """Przejście planszy: z pola `enter` zdarzenia albo kolejne z cyklu (MK 01.12: „masz sporo fajnych
         przejść… a wykorzystujesz cały czas to samo”). Okładka i plansza końcowa zostają przy przenikaniu."""
@@ -580,6 +627,7 @@ class Composition:
         if enter == "auto":
             enter = ENTER_CYCLE[self.enter_n % len(ENTER_CYCLE)]
             self.enter_n += 1
+        self.last_enter = enter
         return enter
 
     def card_mockup(self, ev, start, end):
@@ -607,6 +655,15 @@ class Composition:
             inner = (label + f'<div class="bt-num" style="font-size:{big}px">{esc(ev["num"])}<div class="bt-burst">'
                      + "".join('<i></i>' for _ in range(10)) + '</div></div>'
                      + (f'<div class="bt-bottom">{esc(ev["bottom"])}</div>' if ev.get("bottom") else ""))
+        elif style == "count":
+            # akcent na liczbie (12.12): licznik od zera w pierścieniu, który domyka się razem z liczbą
+            shown = f'{ev.get("prefix", "")}{ev["to"]}{ev.get("suffix", "")}'
+            big = fit(shown, 560 if self.vertical else 620, 220, 1, 90)
+            ring = 620 if self.vertical else 560
+            inner = (label + f'<div class="bt-count" style="width:{ring}px;height:{ring}px"><svg viewBox="0 0 100 100"><circle class="bt-track" cx="50" cy="50" r="46"/>'
+                     f'<circle class="bt-ring" cx="50" cy="50" r="46" pathLength="100"/></svg>'
+                     f'<div class="bt-num" style="font-size:{big}px">{esc(ev.get("prefix", ""))}<span class="bt-val">{ev.get("from", 0)}</span>{esc(ev.get("suffix", ""))}</div></div>'
+                     + (f'<div class="bt-bottom">{esc(ev["bottom"])}</div>' if ev.get("bottom") else ""))
         else:   # slam
             l1, l2, l3 = ev["lines"]
             # 16:9: trzy linie o 30% mniejsze — pełny rozmiar łamał się na dwie linie i wychodził z kadru (Mateusz 12.10)
@@ -630,13 +687,22 @@ class Composition:
                 angle = i * 36
                 self.js.append(f'tl.fromTo("#{sid} .bt-burst i:nth-child({i + 1})",{{opacity:1,x:0,y:0}},'
                                f'{{opacity:0,x:Math.cos({angle}*Math.PI/180)*260,y:Math.sin({angle}*Math.PI/180)*260,duration:0.6,ease:"power2.out"}},{q(t + 0.75 + i * 0.03)});')
+        elif style == "count":
+            dur = ev.get("count_dur", 1.3)   # `dur` to czas całej planszy, nie liczenia
+            self.js.append(f'tl.fromTo("#{sid} .bt-count",{{opacity:0,scale:0.7}},{{opacity:1,scale:1,duration:0.4,ease:"back.out(1.6)"}},{q(t + 0.1)});')
+            self.js.append(f'tl.fromTo("#{sid} .bt-ring",{{strokeDashoffset:100}},{{strokeDashoffset:0,duration:{dur},ease:"power2.out"}},{q(t + 0.3)});')
+            self.js.append(f'(function(){{var o={{v:{ev.get("from", 0)}}};tl.to(o,{{v:{ev["to"]},duration:{dur},ease:"power2.out",onUpdate:function(){{'
+                           f'var e=document.querySelector("#{sid} .bt-val");if(e)e.textContent=Math.round(o.v)}}}},{q(t + 0.3)});}})();')
+            self.js.append(f'tl.fromTo("#{sid} .bt-num",{{scale:1}},{{scale:1.12,duration:0.12,yoyo:true,repeat:1,ease:"power2.out"}},{q(t + 0.3 + dur)});')
+            self.js.append(f'tl.fromTo("#{sid} .bt-bottom",{{opacity:0,y:25}},{{opacity:1,y:0,duration:0.4}},{q(t + 0.5 + dur)});')
         else:
             for k, line in enumerate(("l1", "l2", "l3")):
                 self.js.append(f'tl.fromTo("#{sid} .bt-{line}",{{opacity:0,x:-100}},{{opacity:1,x:0,duration:0.42,ease:"back.out(1.6)"}},{q(t + 0.15 + k * 0.2)});')
             self.js.append(f'tl.fromTo("#{sid} .bt-slam",{{opacity:0,scaleX:0}},{{opacity:1,scaleX:1,duration:0.2,ease:"power4.out"}},{q(t + 0.95)});')
             for k, dx in enumerate((-6, 6, -3, 0)):
                 self.js.append(f'tl.to("#{sid} .beat",{{x:{dx},duration:0.05,ease:"none"}},{q(t + 0.95 + k * 0.05)});')
-        self.flash(start)
+        if self.last_enter not in ENTER_LAYERED:   # wejście z warstwą samo jest przejściem — bez błysku na nim
+            self.flash(start)
 
     def pick_zone(self):
         if not hasattr(self, "zone_rng"):
@@ -1336,6 +1402,7 @@ class Composition:
             self.card_w = 1000 if ev.get("zone") == "lower" else (888 if self.vertical else 700)
             self.sfx_cues.append((round(start, 3), ev["type"], ev.get("style") or ev.get("name") or ""))
             self.next_enter = ev.get("enter", "auto") if self.vertical else ev.get("enter")
+            self.next_bg, self.last_enter = ev.get("bg"), None
             getattr(self, "broll" if ev["type"] == "broll" else f"card_{ev['type']}")(ev, start, end)
             self.next_enter = None
         self.fill_panel_gaps()
@@ -1399,6 +1466,13 @@ html,body{{width:100%;height:100%;overflow:hidden;background:{bg};color:{text};f
 .end-yt-big{{margin-bottom:-10px}} .end-ep{{font-size:38px;font-weight:700}}
 .end-yt-small{{font-size:30px;gap:16px;margin-top:22px;font-weight:700;opacity:.92}}
 .flash{{position:absolute;inset:0;background:#fff;opacity:0;z-index:10;pointer-events:none}}
+.slate-bg{{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}}
+.fx-swipe{{position:absolute;inset:0;z-index:10;pointer-events:none;overflow:hidden}} .fx-swipe i{{position:absolute;top:-20%;bottom:-20%;left:0;width:40%;background:linear-gradient(90deg,transparent,{accent} 30%,{accent} 70%,transparent);transform:skewX(-14deg);box-shadow:0 0 120px {accent}}}
+.fx-bars{{position:absolute;inset:0;z-index:10;pointer-events:none;overflow:hidden}} .fx-bars i{{position:absolute;top:0;width:20.5%;height:100%;background:{accent}}} .fx-bars i:nth-child(even){{background:{panel}}}
+.fx-glitch{{position:absolute;inset:0;z-index:10;pointer-events:none;mix-blend-mode:screen}} .fx-glitch i{{position:absolute;left:0;right:0;opacity:0}}
+.fx-glitch i:nth-child(1){{top:12%;height:9%;background:{accent}}} .fx-glitch i:nth-child(2){{top:47%;height:5%;background:{accent2}}} .fx-glitch i:nth-child(3){{top:71%;height:12%;background:{accent}}}
+.bt-count{{position:relative;display:flex;align-items:center;justify-content:center}} .bt-count svg{{position:absolute;inset:0;transform:rotate(-90deg)}}
+.bt-track{{fill:none;stroke:{line};stroke-width:3}} .bt-ring{{fill:none;stroke:{accent};stroke-width:3.4;stroke-linecap:round;stroke-dasharray:100;stroke-dashoffset:100;filter:drop-shadow(0 0 6px {accent})}}
 .broll-full{{position:absolute;inset:0;z-index:7;background:#000}} .broll-full video{{width:100%;height:100%;object-fit:cover}}
 .split{{position:absolute;inset:0;z-index:7;background:{bg}}}
 .split-top{{position:absolute;left:0;right:0;top:0;height:190px;display:flex;align-items:flex-end;gap:18px;padding:0 40px 14px}}

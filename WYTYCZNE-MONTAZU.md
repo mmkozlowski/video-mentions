@@ -369,7 +369,7 @@ Wszystkie układy z klatkami i podpowiedzią, kiedy którego użyć: [`KATALOG-U
   - **Okładka z ikonami narzędzi** — nad etykietą serii 1–3 kafelki z logo tego, czego używam w tym temacie
     (asystent: Telegram + Hermes + Obsidian; czaty: ChatGPT + Claude; Open Mercato; Wispr Flow). Rolka ma być
     chętniej klikana. Pole `hook.poster_logos`. Ikony widoczne od klatki 0 (okładka = klatka 0).
-  - **Różne przejścia między ekranami** — nie jedno przenikanie w kółko: kurtyna, wjazd z boku, koło, wjazd z dołu,
+  - **Różne przejścia między ekranami** (katalog szkiców 12.12 do wyboru MK: KATALOG-UKLADOW §2) — nie jedno przenikanie w kółko: kurtyna, wjazd z boku, koło, wjazd z dołu,
     najazd, żaluzja (cykl automatyczny w `package.py`, `enter` w zdarzeniu wymusza konkretne).
   - **Mieszaj ekrany z katalogu** — linia z przystankami (`timeline`) przy wyliczeniu, okno promptu (`master_prompt`),
     słownik, historia zmian, warstwy uprawnień, moduły, schodki, logotypy, makiety rolek. Ta sama lista tekstowa
