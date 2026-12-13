@@ -1,0 +1,587 @@
+<!doctype html>
+<html lang="pl" class="__HTMLCLASS__">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=__W__, height=__H__" />
+    <title>flowbiz — chaos w infrastrukturze, chaos w firmie</title>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <link rel="stylesheet" href="assets/flowbiz.css" />
+    <style>
+      /* ── Klocek 7: chaos w infrastrukturze → chaos w firmie (7 s) ──
+         Scena jest rysowana na płótnie 1080×1920 (#cc-canvas). W poziomie płótno jest
+         skalowane i wyśrodkowane — scena powstała pod rolkę 9:16, poziom to tylko podgląd. */
+      #cc-canvas {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 1080px;
+        height: 1920px;
+        transform-origin: 0 0;
+      }
+      .fmt-land #cc-canvas {
+        left: 657px;
+        transform: scale(0.5625);
+      }
+      #cc-cam {
+        position: absolute;
+        inset: 0;
+        transform-origin: 540px 1000px;
+      }
+      .cc-head {
+        position: absolute;
+        left: 60px;
+        right: 60px;
+        top: 150px;
+        font-size: 76px;
+        font-weight: 800;
+        line-height: 1.02;
+        letter-spacing: -0.02em;
+      }
+      .cc-head em {
+        font-style: normal;
+        color: var(--red-tx);
+      }
+      .cc-pill {
+        position: absolute;
+        left: 60px;
+        top: 86px;
+        display: inline-flex;
+        align-items: center;
+        gap: 12px;
+        font-size: 24px;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--red-tx);
+      }
+      .cc-pill i {
+        display: block;
+        width: 14px;
+        height: 14px;
+        border-radius: 50%;
+        background: var(--red);
+        box-shadow: 0 0 14px var(--red);
+      }
+
+      /* Infrastruktura: kafelki narzędzi + splątane połączenia */
+      #cc-infra {
+        position: absolute;
+        inset: 0;
+        transform-origin: 540px 800px;
+      }
+      #cc-wires {
+        position: absolute;
+        left: 0;
+        top: 0;
+      }
+      .tile {
+        position: absolute;
+        width: 260px;
+        height: 104px;
+        border-radius: 22px;
+        background: var(--card);
+        border: 1px solid var(--line2);
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        padding: 0 22px;
+        box-shadow: 0 20px 44px rgba(0, 0, 0, 0.55);
+      }
+      .tile .pic {
+        width: 56px;
+        height: 56px;
+        border-radius: 15px;
+        background: var(--card3);
+        color: var(--tx2);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 30px;
+        flex: none;
+      }
+      .tile b {
+        font-size: 30px;
+        font-weight: 800;
+        white-space: nowrap;
+      }
+      .tile .bad {
+        position: absolute;
+        right: -14px;
+        top: -14px;
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        background: var(--red);
+        color: #fff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 24px;
+        box-shadow: 0 0 22px var(--red);
+      }
+      .err {
+        position: absolute;
+        left: 60px;
+        width: 960px;
+        height: 92px;
+        border-radius: 20px;
+        background: #221312;
+        border: 1px solid rgba(184, 68, 60, 0.75);
+        box-shadow: 0 0 40px rgba(184, 68, 60, 0.3), 0 20px 40px rgba(0, 0, 0, 0.5);
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        padding: 0 26px;
+        font-size: 28px;
+        font-weight: 700;
+        white-space: nowrap;
+      }
+      .err .x {
+        width: 46px;
+        height: 46px;
+        border-radius: 50%;
+        background: var(--red);
+        color: #fff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 26px;
+        flex: none;
+      }
+      .err small {
+        font-family: var(--mono);
+        font-size: 22px;
+        font-weight: 600;
+        color: var(--red-tx);
+        margin-left: auto;
+      }
+
+      /* Firma: okna Excela mnożą się */
+      .xwin {
+        position: absolute;
+        width: 900px;
+        border-radius: 18px;
+        background: #f4f5f4;
+        color: #1b1d1c;
+        overflow: hidden;
+        box-shadow: 0 40px 90px rgba(0, 0, 0, 0.7);
+        border: 1px solid #c9ccca;
+      }
+      .xwin .bar {
+        height: 58px;
+        background: #1f6b44;
+        color: #eafff2;
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        padding: 0 22px;
+        font-family: var(--mono);
+        font-size: 23px;
+        font-weight: 700;
+        white-space: nowrap;
+      }
+      .xwin .bar .ico {
+        font-size: 28px;
+      }
+      .xwin .fx {
+        height: 46px;
+        border-bottom: 1px solid #d5d8d6;
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        padding: 0 16px;
+        font-family: var(--mono);
+        font-size: 20px;
+        color: #4a4f4c;
+        background: #fff;
+      }
+      .xwin .fx b {
+        color: #1f6b44;
+      }
+      .xg {
+        display: grid;
+        grid-template-columns: 44px 300px 150px 190px 1fr;
+        font-size: 23px;
+      }
+      .xg > span {
+        height: 52px;
+        border-right: 1px solid #dfe2e0;
+        border-bottom: 1px solid #dfe2e0;
+        display: flex;
+        align-items: center;
+        padding: 0 12px;
+        white-space: nowrap;
+        overflow: hidden;
+        background: #fff;
+      }
+      .xg > .hd {
+        background: #e9ecea;
+        color: #5d635f;
+        font-family: var(--mono);
+        font-size: 18px;
+        justify-content: center;
+        height: 36px;
+      }
+      .xg > .rn {
+        background: #e9ecea;
+        color: #5d635f;
+        font-family: var(--mono);
+        font-size: 18px;
+        justify-content: center;
+      }
+      .xg > .th {
+        font-weight: 800;
+        background: #f0f6f2;
+      }
+      .xg > .dup {
+        background: #fde3df;
+        color: #8f241b;
+        font-weight: 700;
+      }
+      .xg > .ref {
+        font-family: var(--mono);
+        font-weight: 800;
+        color: #b3261e;
+        background: #fde3df;
+      }
+      .xg > .num {
+        justify-content: flex-end;
+        font-family: var(--mono);
+      }
+      .xcopy {
+        position: absolute;
+        width: 760px;
+        height: 300px;
+        border-radius: 16px;
+        background: #f4f5f4;
+        overflow: hidden;
+        border: 1px solid #c9ccca;
+        box-shadow: 0 30px 70px rgba(0, 0, 0, 0.65);
+      }
+      .xcopy .bar {
+        height: 54px;
+        background: #1f6b44;
+        color: #eafff2;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 0 20px;
+        font-family: var(--mono);
+        font-size: 22px;
+        font-weight: 700;
+        white-space: nowrap;
+      }
+      .xcopy .lines {
+        padding: 18px 20px;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 14px;
+      }
+      .xcopy .lines i {
+        display: block;
+        height: 14px;
+        border-radius: 4px;
+        background: #cfd4d1;
+      }
+
+      /* Trzy źródła, trzy rabaty */
+      #cc-cmp {
+        position: absolute;
+        left: 60px;
+        top: 1340px;
+        width: 960px;
+        border-radius: 24px;
+        background: #19110f;
+        border: 1px solid rgba(184, 68, 60, 0.8);
+        box-shadow: 0 0 60px rgba(184, 68, 60, 0.35), 0 30px 60px rgba(0, 0, 0, 0.6);
+        padding: 26px 30px 30px;
+      }
+      #cc-cmp h4 {
+        margin: 0 0 20px;
+        font-size: 30px;
+        font-weight: 800;
+      }
+      #cc-cmp h4 span {
+        color: var(--red-tx);
+      }
+      .src {
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        height: 76px;
+        border-top: 1px solid rgba(255, 255, 255, 0.08);
+        font-size: 28px;
+        font-weight: 600;
+        color: var(--tx2);
+      }
+      .src .pic {
+        width: 48px;
+        height: 48px;
+        border-radius: 13px;
+        background: var(--card3);
+        color: var(--tx2);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 26px;
+      }
+      .src b {
+        margin-left: auto;
+        font-family: var(--mono);
+        font-size: 40px;
+        font-weight: 800;
+        color: var(--red-tx);
+      }
+      .cc-note {
+        position: absolute;
+        width: 300px;
+        padding: 22px 24px;
+        border-radius: 6px 6px 18px 6px;
+        background: linear-gradient(170deg, #ffb27a, #f28a3e);
+        color: #2a1203;
+        font-size: 30px;
+        font-weight: 800;
+        line-height: 1.2;
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.55);
+      }
+      .cc-phone {
+        position: absolute;
+        width: 420px;
+        height: 132px;
+        border-radius: 24px;
+        background: #221312;
+        border: 1px solid rgba(184, 68, 60, 0.75);
+        box-shadow: 0 0 50px rgba(184, 68, 60, 0.45);
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        padding: 0 24px;
+      }
+      .cc-phone .ring {
+        width: 72px;
+        height: 72px;
+        border-radius: 50%;
+        background: var(--red);
+        color: #fff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 34px;
+        flex: none;
+      }
+      .cc-phone b {
+        display: block;
+        font-size: 30px;
+      }
+      .cc-phone small {
+        display: block;
+        font-size: 24px;
+        color: var(--red-tx);
+        margin-top: 4px;
+      }
+      #cc-flash {
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(ellipse at 50% 55%, rgba(255, 70, 50, 0.55), rgba(120, 10, 0, 0.85));
+        mix-blend-mode: screen;
+      }
+      #cc-black {
+        position: absolute;
+        inset: 0;
+        background: #000;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root" class="fmt-__FMT__" data-composition-id="__ID__" data-start="0" data-duration="7" data-width="__W__" data-height="__H__" data-fps="30" style="width: __W__px; height: __H__px">
+      <div class="stage" data-layout-ignore></div>
+      <div class="grid" data-layout-ignore></div>
+      <section id="cc-clip" class="clip" data-start="0" data-duration="7" data-track-index="1" style="position: absolute; inset: 0">
+        <div id="cc-canvas">
+          <div id="cc-cam">
+            <div class="cc-pill" id="cc-pill"><i></i><span id="cc-pill-tx">Twoja firma dziś</span></div>
+            <div class="cc-head" id="cc-head1">Chaos w&nbsp;<em>infrastrukturze.</em></div>
+            <div class="cc-head" id="cc-head2" style="opacity: 0">Chaos w&nbsp;<em>firmie.</em></div>
+
+            <div id="cc-infra" data-layout-allow-overlap>
+              <svg id="cc-wires" width="1080" height="1920" viewBox="0 0 1080 1920" data-layout-ignore></svg>
+              <div id="cc-tiles"></div>
+              <div id="cc-errs"></div>
+            </div>
+
+            <div id="cc-firm" data-layout-allow-overlap>
+              <div id="cc-copies"></div>
+              <div class="xwin" id="cc-x" style="left: 90px; top: 420px; opacity: 0">
+                <div class="bar"><i data-ico="sheet"></i>klienci_FINAL_v3 (2).xlsx</div>
+                <div class="fx"><b>fx</b>=WYSZUKAJ.PIONOWO(A4;'[cennik_v7_FINAL.xlsx]'!A:D;3;0)</div>
+                <div class="xg" id="cc-grid"></div>
+              </div>
+              <div class="cc-note" id="cc-note" style="left: 700px; top: 300px; opacity: 0">Kto ma aktualny cennik?!</div>
+              <div id="cc-cmp" style="opacity: 0">
+                <h4>Rabat Nordtex: <span>3 źródła, 3 odpowiedzi</span></h4>
+                <div class="src"><span class="pic"><i data-ico="sheet"></i></span>Excel · klienci_v3<b>8%</b></div>
+                <div class="src"><span class="pic"><i data-ico="mail"></i></span>Gmail · RE: RE: FW: cennik<b>12%</b></div>
+                <div class="src"><span class="pic"><i data-ico="receipt"></i></span>wFirma · ostatnia faktura<b>10%</b></div>
+              </div>
+              <div class="cc-phone" id="cc-phone" style="left: 600px; top: 1720px; opacity: 0">
+                <span class="ring" id="cc-ring"><i data-ico="phone"></i></span>
+                <span><b>Nordtex dzwoni</b><small>„Gdzie ta oferta?”</small></span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div id="cc-flash" style="opacity: 0" data-layout-ignore></div>
+        <div id="cc-black" style="opacity: 0" data-layout-ignore></div>
+      </section>
+      <div class="grain" data-layout-ignore></div>
+      <div class="vignette" data-layout-ignore></div>
+    </div>
+
+    <script src="assets/kit.js"></script>
+    <script>
+      const { icon } = window.FB;
+
+      // ── Infrastruktura: narzędzia tekstem, bez logotypów (te same co w klocku 4) ──
+      const TILES = [
+        ["Excel", "sheet", 70, 420],
+        ["Gmail", "mail", 750, 400],
+        ["wFirma", "receipt", 420, 600],
+        ["BaseLinker", "package", 60, 820],
+        ["Allegro", "store", 760, 800],
+        ["Make / n8n", "workflow", 410, 1010],
+      ];
+      const center = (i) => [TILES[i][2] + 130, TILES[i][3] + 52];
+      document.getElementById("cc-tiles").innerHTML = TILES.map(
+        ([name, ico, x, y], i) =>
+          `<div class="tile" id="cc-t${i}" style="left:${x}px;top:${y}px"><span class="pic">${icon(ico)}</span><b>${name}</b><span class="bad" id="cc-tb${i}" style="opacity:0">${icon("x", 3)}</span></div>`,
+      ).join("");
+
+      // Każdy z każdym — splątane krzywe (deterministyczne „losowe” odchylenia z tabeli)
+      const BEND = [160, -220, 260, -140, 200, -260, 120, -180, 240, -120, 180, -240, 140, -200, 220];
+      const PAIRS = [];
+      for (let a = 0; a < TILES.length; a++) for (let b = a + 1; b < TILES.length; b++) PAIRS.push([a, b]);
+      const wires = document.getElementById("cc-wires");
+      wires.innerHTML = PAIRS.map(([a, b], k) => {
+        const [x1, y1] = center(a), [x2, y2] = center(b);
+        const mx = (x1 + x2) / 2 + BEND[k], my = (y1 + y2) / 2 - BEND[(k + 5) % BEND.length];
+        const d = `M${x1},${y1} Q${mx},${my} ${x2},${y2}`;
+        return `<path id="cc-w${k}" d="${d}" fill="none" stroke="#ff8a3d" stroke-width="4" stroke-linecap="round" opacity="0.55" stroke-dasharray="1400" stroke-dashoffset="1400"/>` +
+          `<path id="cc-f${k}" d="${d}" fill="none" stroke="#ffd2b3" stroke-width="5" stroke-linecap="round" stroke-dasharray="14 60" stroke-dashoffset="0" opacity="0"/>`;
+      }).join("");
+
+      const ERRS = [
+        ["Błąd synchronizacji", "BaseLinker → wFirma", 1240],
+        ["Duplikat klienta", "Nordtex ≠ NORDTEX Sp. z o.o.", 1350],
+        ["Stan magazynu się nie zgadza", "120 ≠ 84 szt.", 1460],
+        ["Scenariusz zatrzymany", "Make · HTTP 500", 1570],
+      ];
+      document.getElementById("cc-errs").innerHTML = ERRS.map(
+        ([t, s, y], i) => `<div class="err" id="cc-e${i}" style="top:${y}px;opacity:0"><span class="x">${icon("x", 3)}</span>${t}<small>${s}</small></div>`,
+      ).join("");
+
+      // ── Firma: arkusz z danymi, które się nie zgadzają (dane fikcyjne) ──
+      const ROWS = [
+        ["th", "Klient", "Rabat", "Cennik", "Opiekun"],
+        ["", "Nordtex", "8%", "v7", "Basia"],
+        ["", "Pracownia Bałtyk", "5%", "v6", "Marek"],
+        ["dup", "NORDTEX Sp. z o.o.", "12%", "v7_FINAL", "?"],
+        ["", "Szwalnia Ustka", "#ADR!", "v5", "Basia"],
+        ["dup", "Pracownia Baltyk", "5%", "v7", "Marek"],
+        ["", "Hotel Rowokół", "0%", "v6", "—"],
+      ];
+      const COLS = ["", "A", "B", "C", "D"];
+      let g = COLS.map((c) => `<span class="hd">${c}</span>`).join("");
+      ROWS.forEach(([kind, ...cells], r) => {
+        g += `<span class="rn">${r + 1}</span>`;
+        cells.forEach((c, ci) => {
+          let cls = kind === "th" ? "th" : kind === "dup" ? "dup" : "";
+          if (c === "#ADR!") cls = "ref";
+          if (ci === 1 && kind !== "th") cls += " num";
+          g += `<span class="${cls} cc-r${r}">${c}</span>`;
+        });
+      });
+      document.getElementById("cc-grid").innerHTML = g;
+
+      // Kopie arkusza mnożą się kaskadą
+      const COPIES = [
+        "klienci.xlsx", "klienci_v2.xlsx", "klienci_FINAL.xlsx", "klienci_FINAL_v3.xlsx",
+        "klienci_Basia.xlsx", "klienci_NOWY.xlsx", "klienci_FINAL_v3 (1).xlsx", "klienci_do_faktur.xlsx",
+      ];
+      const LW = [60, 35, 80, 45, 70, 30, 55, 65];
+      document.getElementById("cc-copies").innerHTML = COPIES.map(
+        (f, i) =>
+          `<div class="xcopy" id="cc-k${i}" style="left:${40 + (i % 4) * 90}px;top:${280 + i * 120}px;opacity:0"><div class="bar">${icon("sheet")}${f}</div><div class="lines">${LW.map((w, j) => `<i style="width:${((w + i * 13 + j * 7) % 70) + 30}%"></i>`).join("")}</div></div>`,
+      ).join("");
+
+      // Wszystko na scenie leży na sobie celowo — waiver na każdym elemencie (nie dziedziczy się).
+      document.querySelectorAll("#cc-infra *, #cc-firm *").forEach((el) => {
+        el.setAttribute("data-layout-allow-occlusion", "");
+        el.setAttribute("data-layout-allow-overlap", "");
+      });
+
+      const tl = gsap.timeline({ paused: true });
+
+      // 0. Nagłówek
+      tl.fromTo("#cc-pill", { opacity: 0, y: -14 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.05);
+      tl.fromTo("#cc-head1", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.5, ease: "expo.out" }, 0.1);
+
+      // 1. Narzędzia wpadają
+      TILES.forEach((_, i) => {
+        tl.fromTo(`#cc-t${i}`, { opacity: 0, scale: 0.6, rotation: (i % 2 ? 6 : -6) }, { opacity: 1, scale: 1, rotation: (i % 2 ? 2 : -2), duration: 0.45, ease: "back.out(1.9)" }, 0.2 + i * 0.09);
+      });
+
+      // 2. Połączenia każdy z każdym — rysują się, dane płyną
+      PAIRS.forEach((_, k) => {
+        tl.to(`#cc-w${k}`, { strokeDashoffset: 0, duration: 0.55, ease: "power2.inOut" }, 0.55 + k * 0.05);
+        tl.set(`#cc-f${k}`, { opacity: 0.9 }, 1.1 + k * 0.03);
+        tl.to(`#cc-f${k}`, { strokeDashoffset: -370, duration: 1.6, ease: "none" }, 1.1 + k * 0.03);
+      });
+
+      // 3. Psuje się: kable czerwienieją, kafelki dostają krzyżyki, wpadają błędy
+      ERRS.forEach((_, i) => {
+        const at = 1.55 + i * 0.32;
+        tl.fromTo(`#cc-e${i}`, { opacity: 0, x: 120 }, { opacity: 1, x: 0, duration: 0.35, ease: "back.out(1.6)" }, at);
+      });
+      PAIRS.forEach((_, k) => {
+        tl.to(`#cc-w${k}`, { stroke: "#d0483d", opacity: 0.85, duration: 0.25 }, 1.6 + (k % 5) * 0.12);
+        tl.to(`#cc-f${k}`, { opacity: 0, duration: 0.25 }, 2.4 + (k % 4) * 0.08);
+      });
+      [3, 2, 5, 0].forEach((t, i) => {
+        const at = 1.6 + i * 0.32;
+        tl.fromTo(`#cc-tb${t}`, { opacity: 0, scale: 0.3 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2.4)" }, at);
+        tl.to(`#cc-t${t}`, { x: 7, duration: 0.05, repeat: 7, yoyo: true, ease: "none" }, at);
+      });
+
+      // 4. Przejście: infrastruktura odpływa w tło, nagłówek „w firmie”
+      tl.to("#cc-infra", { scale: 0.78, y: -120, opacity: 0.16, duration: 0.55, ease: "power3.inOut" }, 3.05);
+      tl.to("#cc-head1", { opacity: 0, y: -24, duration: 0.25, ease: "power2.in" }, 3.05);
+      tl.fromTo("#cc-head2", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.45, ease: "expo.out" }, 3.25);
+
+      // 5. Kopie arkuszy mnożą się kaskadą, potem główny arkusz z danymi
+      COPIES.forEach((_, i) => {
+        tl.fromTo(`#cc-k${i}`, { opacity: 0, scale: 0.85, y: 40 }, { opacity: 1, scale: 1, y: 0, duration: 0.3, ease: "back.out(1.6)" }, 3.2 + i * 0.075);
+      });
+      tl.fromTo("#cc-x", { opacity: 0, scale: 0.9, y: 60 }, { opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "expo.out" }, 3.85);
+      ROWS.forEach((_, r) => {
+        tl.fromTo(`.cc-r${r}`, { opacity: 0 }, { opacity: 1, duration: 0.15, ease: "none" }, 4.0 + r * 0.07);
+      });
+      tl.fromTo(".dup, .ref", { scale: 1 }, { scale: 1.06, duration: 0.12, repeat: 3, yoyo: true, ease: "sine.inOut" }, 4.6);
+
+      // 6. Trzy źródła — trzy rabaty; karteczka; telefon
+      tl.fromTo("#cc-cmp", { opacity: 0, y: 80, scale: 0.94 }, { opacity: 1, y: 0, scale: 1, duration: 0.5, ease: "back.out(1.5)" }, 4.55);
+      tl.fromTo("#cc-note", { opacity: 0, scale: 0.5, rotation: -14 }, { opacity: 1, scale: 1, rotation: 7, duration: 0.4, ease: "back.out(2.2)" }, 4.95);
+      tl.fromTo("#cc-phone", { opacity: 0, y: 60 }, { opacity: 1, y: 0, duration: 0.35, ease: "back.out(1.8)" }, 5.25);
+      tl.to("#cc-ring", { rotation: 16, duration: 0.06, repeat: 17, yoyo: true, ease: "sine.inOut" }, 5.35);
+
+      // 7. Przeciążenie: kamera trzęsie się coraz mocniej, czerwony błysk, cięcie w czerń
+      tl.fromTo("#cc-cam", { scale: 1 }, { scale: 1.06, duration: 7, ease: "none" }, 0);
+      tl.to("#cc-cam", { x: 10, duration: 0.05, repeat: 13, yoyo: true, ease: "none" }, 5.8);
+      tl.to("#cc-cam", { x: 22, y: 8, duration: 0.04, repeat: 9, yoyo: true, ease: "none" }, 6.5);
+      tl.to("#cc-flash", { opacity: 1, duration: 0.12, ease: "power2.in" }, 6.62);
+      tl.to("#cc-cam", { scale: 1.2, duration: 0.3, ease: "power3.in" }, 6.62);
+      tl.to("#cc-black", { opacity: 1, duration: 0.14, ease: "none" }, 6.84);
+
+      window.__timelines["__ID__"] = tl;
+    </script>
+  </body>
+</html>

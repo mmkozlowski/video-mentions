@@ -1,6 +1,6 @@
 # „System z klocków" — wersja wow (pomysł, Higgsfield)
 
-**Data:** 2026-12-10 · **Status:** szkice 480p z dźwiękiem gotowe (13.12.2026, 63 kr.), finał 1080p czeka na akceptację.
+**Data:** 2026-12-10 · **Status:** v2 (13.12.2026): klocki z Higgsfield + ekrany z danymi i excelami z HTML, 36 s z dźwiękiem; finał 1080p czeka na akceptację.
 **Skąd:** Mateusz po obejrzeniu wieży z HTML (`screens/block-tower`): „bardzo proste animacje,
 chcę coś dużo mocniejszego, bardziej konkretnego". Wieża z HTML zostaje jako tania wersja
 i wizualizacja na stronę. Ta karta opisuje rolkę reklamową, która ma zatrzymać kciuk.
@@ -90,3 +90,23 @@ Podgląd całości (21 s, 4 ujęcia, znak AI przez 4 s): `blocks-hf-draft.mp4` w
 
 Koszt: 63 kr. (saldo 1096,75 → 1033,75). Dokończenie 4 ujęć w 1080p z tych samych szkiców
 (bez losowania od nowa) — szacunek ~4 × 80 kr.
+
+## v2 — klocki + aplikacja, dane, excele (13.12.2026, 0 kr.)
+
+Uwaga Mateusza po szkicach: „fajnie to wygląda, ale musimy pokazać aplikację, dane, excele —
+chaos w infrastrukturze, chaos w firmie". Same klocki są metaforą, której właściciel firmy nie
+rozpozna jako swojej. Dlatego między ujęcia AI weszły ekrany z HTML (dane fikcyjne, bez AI):
+
+| # | Sek. | Co | Źródło |
+|---|---|---|---|
+| 1 | 0–3 | stos premium, spada kostka | Higgsfield `shot1` |
+| 2 | 3–10 | **chaos w infrastrukturze** (narzędzia każdy z każdym, kable czerwienieją, błędy synchronizacji) → **chaos w firmie** (kopie `klienci_FINAL_v3.xlsx`, duplikaty klientów, `#ADR!`, rabat Nordtex 8% / 12% / 10% z trzech źródeł, telefon) → przeciążenie, błysk | nowy klocek `screens/company-chaos` |
+| 3 | 10–14,4 | wybuch w obiektyw | Higgsfield `shot2` |
+| 4 | 14,4–20,4 | fundament, moduły w wieżę | Higgsfield `shot3` |
+| 5 | 20,4–25,3 | aplikacja: Klienci → Oferty → Magazyn | klocek `system-moduly-przelot` 0,3–5,2 s |
+| 6 | 25,3–31,3 | excele wsiąkają w konfigurator, 40 → 5–10 min, oferta gotowa | klocek `oferta-chaos-do-systemu` 2,2–8,2 s |
+| 7 | 31,3–36,3 | impuls po wieży, hala | Higgsfield `shot4` |
+
+Dźwięk części HTML: syntetyczne efekty z `screens/company-chaos/sound_design.py` (deterministyczne,
+bez bibliotek i bez AI), zsynchronizowane z osiami czasu scen. Podgląd: `blocks-hf-v2.mp4`
+w tailnecie. Nagrania Mateusza (ujęcia 3 i 7 z tabeli wyżej) jeszcze nie wpięte.
