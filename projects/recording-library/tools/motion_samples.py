@@ -80,6 +80,17 @@ ICONS = {   # obrysy w stylu lucide (24×24), bez znaków towarowych
     "pointer": '<path d="M18 11V6a2 2 0 0 0-4 0v0"/><path d="M14 10V4a2 2 0 0 0-4 0v2"/><path d="M10 10.5V6a2 2 0 0 0-4 0v8"/>'
                '<path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/>',
     "clock": '<circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>',
+    "sparkles": '<path d="M9.9 15.5A2 2 0 0 0 8.5 14.1l-6.1-1.6a.5.5 0 0 1 0-1l6.1-1.6a2 2 0 0 0 1.4-1.4l1.6-6.1a.5.5 0 0 1 1 0l1.6 6.1a2 2 0 0 0 1.4 1.4l6.1 1.6a.5.5 0 0 1 0 1l-6.1 1.6a2 2 0 0 0-1.4 1.4l-1.6 6.1a.5.5 0 0 1-1 0z"/>',
+    "code": '<path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/>',
+    "book": '<path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>',
+    "cart": '<circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2 2h3l2.7 12.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/>',
+    "database": '<ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/>',
+    "refresh": '<path d="M3 12a9 9 0 0 1 15-6.7L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-15 6.7L3 16"/><path d="M8 16H3v5"/>',
+    "layers": '<path d="m12 2 10 5-10 5L2 7z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/>',
+    "printer": '<path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/>',
+    "ruler": '<path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.4 2.4 0 0 1 0-3.4l2.6-2.6a2.4 2.4 0 0 1 3.4 0z"/><path d="m14.5 12.5 2-2"/><path d="m11.5 9.5 2-2"/><path d="m8.5 6.5 2-2"/><path d="m17.5 15.5 2-2"/>',
+    "swatch": '<circle cx="13.5" cy="6.5" r=".5"/><circle cx="17.5" cy="10.5" r=".5"/><circle cx="8.5" cy="7.5" r=".5"/><circle cx="6.5" cy="12.5" r=".5"/><path d="M12 2a10 10 0 0 0 0 20c.9 0 1.7-.8 1.7-1.7 0-.4-.2-.8-.4-1.1-.3-.3-.4-.7-.4-1.1a1.6 1.6 0 0 1 1.6-1.7h2A5.6 5.6 0 0 0 22 11c0-5-4.5-9-10-9z"/>',
+    "calendar": '<rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/>',
 }
 
 
@@ -223,14 +234,14 @@ class Sample:
 
     # ── D: ekran, na którym coś się dzieje + przejścia (MK 13.12 o r2711-vc2: „brakuje przejść, brakuje ekranu,
     #    jak coś się dzieje, animacji”) ──
-    def window(self, wid, top, version, rows, extra=""):
+    def window(self, wid, top, version, rows, extra="", title="Prototyp · Zamówienia"):
         """Okno prototypu w jasnym stylu makiet (jak okna systemu w rolkach). Treść neutralna — bez klientów."""
         m = PAL["mockup"]
         body = "".join(f'<div class="pw-row r{i + 1}"><b>{html.escape(r[0])}</b><span>{html.escape(r[1])}</span>'
                        f'<i class="pw-st{" st-on" if len(r) > 2 and r[2] else ""}">{html.escape(r[2] if len(r) > 2 else "")}</i></div>'
                        for i, r in enumerate(rows))
         return (f'<div class="pwin" id="{wid}" style="top:{top}px;background:{m["panel"]}">'
-                f'<div class="pw-bar"><i></i><i></i><i></i><span>Prototyp · Zamówienia</span><em class="pw-ver">{version}</em></div>'
+                f'<div class="pw-bar"><i></i><i></i><i></i><span>{html.escape(title)}</span>{f'<em class="pw-ver">{version}</em>' if version else ''}</div>'
                 f'<div class="pw-body">{body}</div>{extra}</div>')
 
     def docs_to_screen(self, el):
@@ -266,7 +277,8 @@ class Sample:
         for at in el["at"]:
             t, wid = self.clock.at(at), self.uid("wh")
             self.html.append(f'<div class="whip" id="{wid}"></div>')
-            self.cue(t - .15, "whoosh-2.mp3", -19)
+            if el.get("sfx", True):   # broll w gotowym pliku ma już swój szum — bez dubla
+                self.cue(t - .15, "whoosh-2.mp3", -19)
             self.js.append(f'tl.fromTo("#{wid}",{{opacity:1,xPercent:-160}},{{xPercent:160,duration:.42,ease:"power2.inOut"}},{t - .21});'
                            f'tl.set("#{wid}",{{opacity:0}},{t + .22});')
 
@@ -298,6 +310,176 @@ class Sample:
                        f'tl.fromTo("#{v2} .r2 .pw-st",{{opacity:0,scale:.3}},{{opacity:1,scale:1,duration:.3,ease:"back.out(3)"}},{t_fix + .3});'
                        f'tl.fromTo("#{v2}-h",{{opacity:0,scale:.3,rotation:20}},{{opacity:1,scale:1,rotation:0,duration:.35,ease:"back.out(2.5)"}},{t_hour});'
                        f'tl.to("#{v2}",{{opacity:0,y:80,duration:.3,ease:"power2.in"}},{out - .3});')
+
+
+    # ── partia rolek (13.12): elementy stylu D/A/B na całą rolkę ──
+    def cover(self, top, t_in, t_out):
+        """Zasłona dolnego panelu gotowej rolki pod oknem — inaczej spod okna wystają litery planszy (MK 13.12 kontrola)."""
+        cid = self.uid("cv")
+        self.html.append(f'<div class="cover" id="{cid}" style="top:{top - 34}px"></div>')
+        self.js.append(f'tl.fromTo("#{cid}",{{opacity:0}},{{opacity:1,duration:.25}},{t_in - .05});'
+                       f'tl.to("#{cid}",{{opacity:0,duration:.25}},{t_out - .2});')
+
+    def form_fill(self, el):
+        """Okno systemu, w którym pola wypełniają się na słowach, palec klika przycisk, wychodzi wynik."""
+        top, out = el["top"], self.clock.at(el["until"])
+        wid = self.uid("ff")
+        rows = el["rows"]
+        body = "".join(f'<div class="pw-row"><b>{html.escape(r[0])}</b><span class="ff-v" id="{wid}-v{i}">{html.escape(r[1])}</span></div>'
+                       for i, r in enumerate(rows))
+        extra = ""
+        if el.get("button"):   # przycisk w pasku okna — okno mieści się między napisami a strefą Reels (y ≤ 1660)
+            extra += (f'<div class="ff-btn" id="{wid}-b">{html.escape(el["button"]["text"])}</div>'
+                      f'<div class="tap" id="{wid}-tap" style="left:820px;top:33px"></div>'
+                      f'<div class="finger" id="{wid}-f" style="left:800px;top:40px">{icon("pointer", 96, "#0E1F1A", 1.8)}</div>')
+        if el.get("result"):
+            extra += (f'<div class="hour" id="{wid}-r">{icon(el["result"].get("icon", "clock"), 40, PAL["on_accent"], 2.6)}'
+                      f'<span>{html.escape(el["result"]["text"])}</span></div>')
+        self.html.append(f'<div class="pwin compact" id="{wid}" style="top:{top}px;background:{PAL["mockup"]["panel"]}">'
+                         f'<div class="pw-bar"><i></i><i></i><i></i><span>{html.escape(el["title"])}</span></div>'
+                         f'<div class="pw-body">{body}</div>{extra}</div>')
+        t0 = self.clock.at(el["enter_at"])
+        self.cover(top, t0, out)
+        self.cue(t0, "whoosh-2.mp3", -21)
+        self.js.append(f'tl.fromTo("#{wid}",{{opacity:0,y:160,scale:.92}},{{opacity:1,y:0,scale:1,duration:.45,ease:"back.out(1.4)"}},{t0});')
+        for i, r in enumerate(rows):
+            t = self.clock.at(r[2]) if len(r) > 2 and r[2] is not None else t0 + .2
+            if len(r) > 2 and r[2] is not None:
+                self.cue(t, "klik-2.mp3", -24)
+            self.js.append(f'tl.fromTo("#{wid}-v{i}",{{clipPath:"inset(0% 100% 0% 0%)"}},{{clipPath:"inset(0% 0% 0% 0%)",duration:.35,ease:"steps(8)"}},{t});'
+                           f'tl.fromTo("#{wid}-v{i}",{{backgroundColor:"rgba(47,211,160,.35)"}},{{backgroundColor:"rgba(47,211,160,0)",duration:.6}},{t + .35});')
+        if el.get("button"):
+            tc = self.clock.at(el["button"]["at"])
+            self.cue(tc, "klik-2.mp3", -14)
+            self.js.append(f'tl.fromTo("#{wid}-b",{{opacity:0}},{{opacity:1,duration:.25}},{t0 + .3});'
+                           f'tl.fromTo("#{wid}-f",{{opacity:0,x:260,y:200}},{{opacity:1,x:0,y:0,duration:.45,ease:"power2.out"}},{tc - .45});'
+                           f'tl.fromTo("#{wid}-tap",{{opacity:.9,scale:.2}},{{opacity:0,scale:2.4,duration:.5,ease:"power2.out"}},{tc});'
+                           f'tl.to("#{wid}-f",{{scale:.85,duration:.08,yoyo:true,repeat:1}},{tc});'
+                           f'tl.to("#{wid}-b",{{scale:.94,duration:.08,yoyo:true,repeat:1}},{tc});'
+                           f'tl.to("#{wid}-f",{{opacity:0,duration:.25}},{tc + .6});')
+        if el.get("result"):
+            tr = self.clock.at(el["result"]["at"])
+            self.cue(tr, "sukces-2.mp3", -19)
+            self.js.append(f'tl.fromTo("#{wid}-r",{{opacity:0,scale:.3,rotation:20}},{{opacity:1,scale:1,rotation:0,duration:.35,ease:"back.out(2.5)"}},{tr});')
+        self.js.append(f'tl.to("#{wid}",{{opacity:0,y:80,duration:.3,ease:"power2.in"}},{out - .3});')
+
+    def pdf_counter(self, el):
+        """Plik PDF rośnie stronami (licznik 1→N), potem drukarka wysuwa etykietę z kodem i etykieta ląduje na paczce."""
+        top, out = el["top"], self.clock.at(el["until"])
+        t0, tn = self.clock.at(el["at"]), self.clock.at(el["count_at"])
+        pid, cid = self.uid("pdf"), self.uid("cnt")
+        pages = "".join(f'<div class="pp" style="transform:translate({i * 14}px,{-i * 14}px)"><em>PDF</em>'
+                        + "".join('<s></s>' for _ in range(5)) + '<u></u></div>' for i in range(5, -1, -1))
+        bars = "".join(f'<i style="width:{w}px"></i>' for w in (4, 2, 6, 2, 3, 5, 2, 4, 6, 2, 3, 2, 5, 4, 2, 6, 3))
+        self.html.append(f'<div class="pdfbox" id="{pid}" style="top:{top}px"><div class="pstack">{pages}</div>'
+                         f'<div class="pcount"><b id="{cid}">1</b><span>{html.escape(el.get("unit", "stron"))}</span></div>'
+                         f'<div class="printer" id="{pid}-pr">{icon("printer", 110, "#fff", 1.6)}</div>'
+                         f'<div class="lbl" id="{pid}-l"><div class="bars">{bars}</div><small>{html.escape(el.get("code", "ZAM 0142 · 1/40"))}</small></div>'
+                         f'<div class="parcel" id="{pid}-box"></div></div>')
+        self.cue(t0, "whoosh-2.mp3", -21)
+        self.cue(t0 + .35, "licznik-3.mp3", -23)
+        self.cue(tn, "pop-1.mp3", -17)
+        self.js.append(f'tl.fromTo("#{pid}",{{opacity:0,y:140}},{{opacity:1,y:0,duration:.4,ease:"back.out(1.5)"}},{t0});'
+                       f'tl.fromTo("#{pid} .pp",{{opacity:0,y:60}},{{opacity:1,y:0,duration:.25,stagger:{max(.08, (tn - t0 - .4) / 6):.2f}}},{t0 + .15});'
+                       f'var c{cid}={{v:1}};tl.to(c{cid},{{v:{el.get("to", 40)},duration:{max(.4, tn - t0 - .3):.2f},ease:"power1.in",'
+                       f'onUpdate:function(){{document.getElementById("{cid}").textContent=Math.round(c{cid}.v)}}}},{t0 + .3});'
+                       f'tl.fromTo("#{pid} .pcount",{{scale:1}},{{scale:1.25,duration:.12,yoyo:true,repeat:1}},{tn});')
+        if el.get("print_at"):
+            tp = self.clock.at(el["print_at"])
+            self.cue(tp, "przycisk-2.mp3", -19)
+            self.js.append(f'tl.fromTo("#{pid}-pr",{{opacity:0,x:200}},{{opacity:1,x:0,duration:.35,ease:"power3.out"}},{tp - .3});'
+                           f'tl.fromTo("#{pid}-l",{{opacity:0,y:-60,clipPath:"inset(0% 0% 100% 0%)"}},{{opacity:1,y:0,clipPath:"inset(0% 0% 0% 0%)",duration:.6,ease:"power1.out"}},{tp});')
+        if el.get("stick_at"):
+            ts = self.clock.at(el["stick_at"])
+            self.cue(ts, "klik-2.mp3", -15)
+            self.js.append(f'tl.fromTo("#{pid}-box",{{opacity:0,y:80}},{{opacity:1,y:0,duration:.3,ease:"back.out(1.6)"}},{ts - .35});'
+                           f'tl.to("#{pid}-l",{{x:{el.get("stick_dx", 0)},y:{el.get("stick_dy", 230)},rotation:-4,scale:.86,duration:.22,ease:"power3.in"}},{ts - .1});'
+                           f'tl.to("#{pid}-box",{{scale:.95,duration:.08,yoyo:true,repeat:1}},{ts + .12});')
+        self.js.append(f'tl.to("#{pid}",{{opacity:0,y:80,duration:.3,ease:"power2.in"}},{out - .3});')
+
+    def icon_pops(self, el):
+        """Ikony z podpisem obok głowy (styl A), opcjonalnie przekreślone na słowie."""
+        out = self.clock.at(el["until"])
+        for it in el["items"]:
+            iid, t = self.uid("ip"), self.clock.at(it["at"])
+            glyph = logo_svg(it["logo"], it.get("color", "#fff")) if it.get("logo") else icon(it["icon"], it.get("size", 86), PAL["accent"], 2.2)
+            label = f'<span>{html.escape(it["label"])}</span>' if it.get("label") else ""
+            strike = '<i class="ip-x"></i>' if it.get("strike_at") else ""
+            self.html.append(f'<div class="ipop" id="{iid}" style="left:{it["x"]}px;top:{it["y"]}px">{glyph}{label}{strike}</div>')
+            self.cue(t, it.get("sfx", "pop-1.mp3"), it.get("peak", -20))
+            self.js.append(f'tl.fromTo("#{iid}",{{opacity:0,scale:.3,y:40,rotation:{it.get("rot", 8)}}},'
+                           f'{{opacity:1,scale:1,y:0,rotation:0,duration:.42,ease:"back.out(2.2)"}},{t});'
+                           f'tl.to("#{iid}",{{y:-10,duration:1,ease:"sine.inOut",yoyo:true,repeat:1}},{t + .42});')
+            if it.get("strike_at"):
+                tx = self.clock.at(it["strike_at"])
+                self.cue(tx, "glitch-4.mp3", -19)
+                self.js.append(f'tl.fromTo("#{iid} .ip-x",{{scaleX:0}},{{scaleX:1,duration:.22,ease:"power3.out"}},{tx});'
+                               f'tl.to("#{iid}",{{opacity:.55,duration:.2}},{tx + .2});')
+            end = self.clock.at(it["until"]) if it.get("until") else out
+            self.js.append(f'tl.to("#{iid}",{{opacity:0,scale:.6,y:-50,duration:.3,ease:"power2.in"}},{end - .3});')
+
+    def slots(self, el):
+        """Rząd pól formularza, który rośnie na słowach (3 → 6)."""
+        y, out = el["y"], self.clock.at(el["until"])
+        n_max = max(s["n"] for s in el["steps"])
+        w, gap = el.get("w", 130), el.get("gap", 16)
+        x0 = (W - (n_max * w + (n_max - 1) * gap)) / 2
+        sid = self.uid("sl")
+        boxes = "".join(f'<div class="fslot" id="{sid}-{k}" style="left:{x0 + k * (w + gap)}px;width:{w}px"><i></i><span>Pole {k + 1}</span></div>'
+                        for k in range(n_max))
+        self.html.append(f'<div class="fslots" id="{sid}" style="top:{y}px">{boxes}</div>')
+        shown = 0
+        for st in el["steps"]:
+            t = self.clock.at(st["at"])
+            self.cue(t, "pop-1.mp3", -19)
+            for k in range(shown, st["n"]):
+                self.js.append(f'tl.fromTo("#{sid}-{k}",{{opacity:0,scale:.3,y:30}},{{opacity:1,scale:1,y:0,duration:.3,ease:"back.out(2.6)"}},{t + (k - shown) * .07:.3f});')
+            if shown:
+                self.js.append(f'tl.fromTo("#{sid} .fslot",{{boxShadow:"0 0 0 0 rgba(0,0,0,0)"}},{{boxShadow:"0 0 30px {PAL["accent_glow"]}",duration:.25,yoyo:true,repeat:1}},{t + .2});')
+            shown = st["n"]
+        self.js.append(f'tl.to("#{sid} .fslot",{{opacity:0,y:30,duration:.25,stagger:.02,ease:"power2.in"}},{out - .35});')
+
+    def overload(self, el):
+        """Okno formularza, w którym pola mnożą się (N0→N1), na „pogubić” wszystko drga, jedno pole zostaje „nigdy nie użyte”."""
+        top, out = el["top"], self.clock.at(el["until"])
+        t0, tg = self.clock.at(el["at"]), self.clock.at(el["grow_until"])
+        n0, n1 = el.get("from", 6), el.get("to", 24)
+        oid, cid = self.uid("ov"), self.uid("cnt")
+        chips = "".join(f'<div class="chip c{k}"><i></i><s></s></div>' for k in range(n1))
+        cols = el.get("cols", 6)
+        self.html.append(f'<div class="pwin" id="{oid}" style="top:{top}px;background:{PAL["mockup"]["panel"]}">'
+                         f'<div class="pw-bar"><i></i><i></i><i></i><span>{html.escape(el["title"])}</span>'
+                         f'<em class="pw-ver">pola: <b id="{cid}">{n0}</b></em></div><div class="ovgrid" style="grid-template-columns:repeat({cols},1fr)">{chips}</div>'
+                         f'<div class="stamp unused" id="{oid}-x">{html.escape(el.get("unused_label", "nigdy nie użyte"))}</div></div>')
+        self.cover(top, t0, out)
+        self.cue(t0, "przycisk-2.mp3", -20)
+        self.cue(t0 + .4, "narastanie-1.mp3", -24)
+        step = max(.03, (tg - t0 - .3) / max(1, n1 - n0))
+        self.js.append(f'tl.fromTo("#{oid}",{{opacity:0,y:160,scale:.92}},{{opacity:1,y:0,scale:1,duration:.45,ease:"back.out(1.4)"}},{t0});'
+                       f'tl.set("#{oid} .chip",{{opacity:0}},0);'
+                       + "".join(f'tl.set("#{oid} .c{k}",{{opacity:1}},{t0 + .1});' for k in range(n0))
+                       + f'tl.to("#{oid} .chip:nth-child(n+{n0 + 1})",{{opacity:1,duration:.12,stagger:{step:.3f}}},{t0 + .3});'
+                       f'var c{cid}={{v:{n0}}};tl.to(c{cid},{{v:{n1},duration:{step * (n1 - n0):.2f},ease:"none",'
+                       f'onUpdate:function(){{document.getElementById("{cid}").textContent=Math.round(c{cid}.v)}}}},{t0 + .3});')
+        if el.get("glitch_at"):
+            tgl = self.clock.at(el["glitch_at"])
+            self.cue(tgl, "glitch-4.mp3", -17)
+            self.js.append(f'tl.to("#{oid}",{{x:-14,duration:.05,yoyo:true,repeat:5,ease:"none"}},{tgl});'
+                           f'tl.to("#{oid} .chip",{{backgroundColor:"#F9D7DC",duration:.15}},{tgl});'
+                           f'tl.to("#{oid} .chip",{{backgroundColor:"#EEF4F1",duration:.3}},{tgl + .5});')
+        if el.get("unused_at"):
+            tu = self.clock.at(el["unused_at"])
+            k = el.get("unused_index", n1 - 3)
+            self.cue(tu, "uderzenie-4.mp3", -19)
+            self.js.append(f'tl.to("#{oid} .chip:not(.c{k})",{{opacity:.35,duration:.25}},{tu});'
+                           f'tl.to("#{oid} .c{k}",{{scale:1.25,boxShadow:"inset 0 0 0 4px #E0475B",duration:.25,ease:"back.out(2)"}},{tu});'
+                           f'tl.fromTo("#{oid}-x",{{opacity:0,scale:2.4,rotation:-18}},{{opacity:1,scale:1,rotation:-8,duration:.25,ease:"power4.out"}},{tu + .15});')
+        self.js.append(f'tl.to("#{oid}",{{opacity:0,y:80,duration:.3,ease:"power2.in"}},{out - .3});')
+
+    def sound(self, el):
+        """Same efekty pod animacje, które już są w gotowym pliku (plansze, makiety) — w klatce ich pojawienia się."""
+        for it in el["items"]:
+            self.cue(self.clock.at(it["at"]), it["file"], it.get("peak", -20))
 
     def build(self):
         for el in self.spec["elements"]:
@@ -355,6 +537,41 @@ html,body{{width:{W}px;height:{H}px;overflow:hidden;background:#000;font-family:
 .note{{position:absolute;right:24px;top:118px;opacity:0;z-index:8;padding:16px 24px;border-radius:22px 22px 6px 22px;background:#FFE58A;color:#0E1F1A;font-size:32px;font-weight:800;box-shadow:0 10px 30px rgba(0,0,0,.35)}}
 .stamp{{position:absolute;left:30px;bottom:-40px;opacity:0;z-index:8;padding:8px 26px;border:7px solid #E0475B;border-radius:16px;color:#E0475B;font-size:56px;font-weight:900;background:rgba(255,255,255,.92)}}
 .hour{{position:absolute;right:-16px;top:-80px;opacity:0;z-index:8;display:flex;align-items:center;gap:12px;padding:12px 26px;border-radius:40px;background:{p['accent']};color:{p['on_accent']};font-size:40px;font-weight:900;box-shadow:0 0 50px {p['accent_glow']}}}
+.ff-v{{display:inline-block;padding:2px 8px;border-radius:8px;font-weight:700}}
+.ff-btn{{position:absolute;right:18px;top:9px;height:48px;padding:0 22px;border-radius:14px;background:{p['accent']};color:{p['on_accent']};font-size:25px;font-weight:900;
+  display:flex;align-items:center;justify-content:center;opacity:0;z-index:5}}
+.compact .pw-row{{height:62px;font-size:27px}} .compact .pw-body{{padding:10px 22px 14px}} .compact .pw-row b{{width:220px}}
+.pdfbox{{position:absolute;left:70px;width:940px;height:390px;border-radius:26px;background:#0B231C;box-shadow:0 24px 60px rgba(0,0,0,.55),0 0 0 3px {p['accent']};z-index:4;opacity:0}}
+.pstack{{position:absolute;left:100px;top:76px;width:240px;height:286px}}
+.pp{{position:absolute;inset:0;border-radius:16px;background:#fff;box-shadow:0 10px 30px rgba(0,0,0,.4);padding:60px 28px 0;opacity:0}}
+.pp em{{position:absolute;left:24px;top:18px;font-style:normal;font-weight:900;font-size:24px;color:#fff;background:#E0475B;border-radius:8px;padding:2px 12px}}
+.pp s{{display:block;height:12px;margin-bottom:20px;border-radius:6px;background:#D3DED9;text-decoration:none}}
+.pp u{{position:absolute;left:28px;right:28px;bottom:26px;height:64px;border-radius:8px;
+  background:repeating-linear-gradient(90deg,#0E1F1A 0 4px,#fff 4px 7px,#0E1F1A 7px 9px,#fff 9px 14px)}}
+.pcount{{position:absolute;left:0;top:6px;width:450px;text-align:center;color:#fff;font-weight:900;transform-origin:center}}
+.pcount b{{font-size:58px;color:{p['accent']};font-variant-numeric:tabular-nums;text-shadow:0 0 30px {p['accent_glow']}}}
+.pcount span{{font-size:36px;margin-left:12px}}
+.printer{{position:absolute;left:600px;top:18px;width:200px;height:150px;border-radius:30px;background:rgba(7,27,21,.92);border:3px solid {p['accent']};
+  display:flex;align-items:center;justify-content:center;opacity:0}}
+.lbl{{position:absolute;left:570px;top:160px;width:260px;height:116px;border-radius:12px;background:#fff;padding:18px 20px;opacity:0;box-shadow:0 10px 24px rgba(0,0,0,.4);z-index:6}}
+.lbl .bars{{display:flex;gap:4px;height:58px}} .lbl .bars i{{display:block;background:#0E1F1A;height:100%}}
+.lbl small{{display:block;margin-top:10px;font-size:20px;font-weight:800;color:#0E1F1A;letter-spacing:.06em}}
+.parcel{{position:absolute;left:530px;top:290px;width:340px;height:96px;border-radius:14px;background:#C89A62;opacity:0;
+  box-shadow:inset 0 -14px 0 rgba(0,0,0,.12),0 10px 24px rgba(0,0,0,.4)}}
+.ipop{{position:absolute;z-index:5;opacity:0;display:flex;flex-direction:column;align-items:center;gap:10px;padding:22px 22px 16px;border-radius:30px;
+  background:rgba(7,27,21,.9);border:3px solid {p['accent']};box-shadow:0 0 34px {p['accent_glow']};color:#fff;font-weight:800;font-size:30px;text-align:center}}
+.ipop svg{{display:block}}
+.ip-x{{position:absolute;left:-10px;right:-10px;top:50%;height:12px;margin-top:-6px;border-radius:6px;background:#E0475B;transform:rotate(-24deg) scaleX(0);transform-origin:left}}
+.fslots{{position:absolute;left:0;right:0;height:110px;z-index:4}}
+.fslot{{position:absolute;top:0;height:104px;border-radius:18px;background:#fff;opacity:0;padding:14px 14px 0;box-shadow:0 10px 26px rgba(0,0,0,.4)}}
+.fslot i{{display:block;height:34px;border-radius:8px;border:3px solid #C9D6D0}}
+.fslot span{{display:block;margin-top:10px;font-size:22px;font-weight:800;color:#14795E}}
+.ovgrid{{display:grid;gap:10px;padding:16px 22px 22px}}
+.chip{{height:58px;border-radius:12px;background:#EEF4F1;padding:10px 12px}}
+.chip i{{display:block;width:60%;height:10px;border-radius:5px;background:#9FB4AB;margin-bottom:8px}}
+.chip s{{display:block;height:14px;border-radius:5px;border:2px solid #C9D6D0;text-decoration:none}}
+.stamp.unused{{left:auto;right:30px;bottom:-34px;font-size:40px}}
+.cover{{position:absolute;left:0;right:0;height:450px;z-index:3;opacity:0;background:#071B15}}
 .whip{{position:absolute;top:-300px;left:0;width:520px;height:2520px;z-index:9;opacity:0;transform:rotate(18deg);
   background:linear-gradient(90deg,rgba(47,211,160,0),rgba(47,211,160,.55) 35%,rgba(255,255,255,.95) 50%,rgba(47,211,160,.55) 65%,rgba(47,211,160,0))}}
 """
@@ -373,14 +590,86 @@ def cut(src, start, dur, out):
                     "-c:a", "aac", "-b:a", "256k", "-ar", "48000", "-movflags", "+faststart", str(out)], check=True)
 
 
+def sound_plan(spec, sample):
+    """Efekty + warstwy dźwięku (jingiel/intro). Warstwa jest wymienna: zmiana pliku = `--reuse`, bez renderu obrazu."""
+    plan = sorted(sample.sfx)
+    layers = list(spec.get("sound_layers", []))
+    if spec.get("jingle"):
+        layers.append(spec["jingle"])
+    for layer in layers:
+        plan.append((sample.clock.at(layer["at"]), str(PROJECT / layer["file"]), layer.get("peak", -12)))
+    return plan
+
+
+def mux(video, audio_src, out, limiter=True):
+    """Obraz z renderu + dźwięk; limiter −1,5 dBTP, bo efekty i intro dokładamy do już znormalizowanego miksu."""
+    af = ["-af", "alimiter=limit=0.84:attack=1:release=60:level=false"] if limiter else []
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(video), "-i", str(audio_src), "-map", "0:v", "-map", "1:a",
+                    "-c:v", "copy", *af, "-c:a", "aac", "-b:a", "256k", "-ar", "48000", "-movflags", "+faststart", str(out)],
+                   check=True)
+
+
+def render_full(spec, snapshot=None, reuse=False):
+    """Cała rolka (partie od 13.12): gotowy plik <clip>__reels-F.mp4 + warstwa ruchu → final/samples/<variant>__reels-F.mp4.
+
+    Głos, cięcia, plansze i muzyka są 1:1 z oryginału (B1 krawędzie się nie zmieniają); dochodzą obraz i efekty.
+    Zapis przez plik tymczasowy i podmianę jednym ruchem (WYTYCZNE: render nadpisujący plik podlinkowany w Studiu).
+    """
+    clip, variant = spec["clip"], spec["variant"]
+    src = FINALS / f"{clip}__reels-F.mp4"
+    dur = round(float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
+                                      str(src)], capture_output=True, text=True).stdout), 3)
+    folder = BUILD / "motion" / variant
+    for sub in ("media", "vendor", "fonts"):
+        (folder / sub).mkdir(parents=True, exist_ok=True)
+    shutil.copy(GSAP, folder / "vendor" / "gsap.min.js")
+    for font in [*(BRAND / "fonts").glob("*.woff2"), *(BRAND / "fonts").glob("*.ttf")]:
+        shutil.copy(font, folder / "fonts" / font.name)
+    base = folder / "media" / "base.mp4"
+    if not base.exists() or base.stat().st_mtime < src.stat().st_mtime:
+        shutil.copy(src, base)
+    sample = Sample(spec, Clock(reel_words(clip, src), 0.0), dur)
+    (folder / "index.html").write_text(sample.build())
+    for media_name, path in sample.media.items():
+        shutil.copy(path, folder / "media" / media_name)
+    if snapshot is not None:
+        r = hf(["snapshot", ".", "--at", ",".join(str(t) for t in snapshot)], folder)
+        print(r.stdout[-1500:], r.stderr[-1500:])
+        return None
+    raw = folder / "render.mp4"
+    if not (reuse and raw.exists()):
+        raw.unlink(missing_ok=True)
+        r = hf(["render", ".", "-o", str(raw), "--fps", str(FPS), "--quality", "high"], folder)
+        if not raw.exists():
+            raise SystemExit(r.stdout[-3000:] + r.stderr[-3000:])
+    plan = sound_plan(spec, sample)
+    wav = add_sfx(src, plan, folder / "mix-sfx.wav") if plan else src
+    (folder / "sfx-plan.json").write_text(json.dumps(plan, indent=0))
+    final_dir = PROJECT / "final" / "samples"
+    final_dir.mkdir(parents=True, exist_ok=True)
+    out = final_dir / f"{variant}__reels-F.mp4"
+    tmp = out.with_name(f".{out.name}.tmp.mp4")
+    mux(raw, wav, tmp)
+    os.replace(tmp, out)
+    print(f"   {variant}: {len(plan)} efektów → {out}")
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("spec")
-    ap.add_argument("--out", required=True, help="katalog wyników (przed/po)")
+    ap.add_argument("--out", help="katalog wyników (przed/po) — tylko próbki z `fragment`")
     ap.add_argument("--snapshot", nargs="*", type=float, help="tylko klatki kontrolne (sekundy osi próbki)")
     ap.add_argument("--reuse", action="store_true", help="obraz z poprzedniego renderu (build/…/render.mp4), tylko dźwięk od nowa")
     a = ap.parse_args()
     spec = json.loads(Path(a.spec).read_text())
+    if "motion" in spec:   # storyboard wariantu z warstwą ruchu (package.py <wariant>)
+        spec = dict(spec["motion"], clip=spec["clip"], variant=Path(a.spec).stem)
+    if "fragment" not in spec:
+        render_full(spec, a.snapshot, a.reuse)
+        return
+    if not a.out:
+        raise SystemExit("próbka z `fragment` wymaga --out")
     clip, (f0, f1) = spec["clip"], spec["fragment"]
     src = FINALS / f"{clip}__reels-F.mp4"
     dur = round(f1 - f0, 3)

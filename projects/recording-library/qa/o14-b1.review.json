@@ -1,0 +1,95 @@
+{
+ "id": "o14-b1",
+ "file": "final/samples/o14-b1--anim__reels-F.mp4",
+ "model": "opus",
+ "checked_at": "2026-12-13T12:55:14",
+ "ok": false,
+ "items": {
+  "A": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Przy cięciu 1 (2,74 s) zapis okna słyszy „Bill of Material”, a zapis ze słuchu słyszy „Materials”. Warto odsłuchać, czy „-s” nie jest ucięte. Na razie to tylko wątpliwość."
+  },
+  "B": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "C": {
+   "ok": false,
+   "quote": "Tkanina nie wchodzi do bill of materials | wyrobu. | Wyrób wie tylko…",
+   "time": 2.74,
+   "note": "Między cięciami 2,74 i 3,86 s zostało samo „wyrobu.”, czyli około 1,1 s jako osobny kawałek. To ta sama sytuacja co wcześniej: przejęzyczenie „wyboru, wyrobu” wycięte, a poprawka została bez zdania. Brzmi jak wyrwane, a Whisper oznaczył to słowo jako rozciągnięte."
+  },
+  "D": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "„wyrobu” jest rozciągnięte, ale nie słychać w nim wypełniacza. Problem z nim jest opisany w C."
+  },
+  "E": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "F": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "BOM wyjaśnia następne zdanie („Wyrób wie tylko, ile metrów zużywa”), a skrót jest też w tytule planszy."
+  },
+  "G": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Na sprawdzonych parach klatek są zoom-cuty i zmiana kadru, więc cięcia są przykryte."
+  },
+  "H": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Kwoty 7 946 zł i 4 961 zł to przykład z kalkulacji w systemie, a nie cennik produktu. Nie ma znacznika roboczego."
+  },
+  "I": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "J": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "K": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "L": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "M": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "N": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  }
+ },
+ "notatka_mk": "Początek, 2,7–3,9 s: po wycięciu „wyboru” zostało samo „wyrobu.” jako osobny kawałek i brzmi jak wyrwane. Albo zrób jedną sklejkę „do bill of materials wyrobu.” bez przerwy w środku, albo wytnij „wyrobu” i skończ na „materials.”. Przy okazji odsłuchaj, czy na tym cięciu nie ucina się „-s” w „Materials”.",
+ "uwagi": []
+}

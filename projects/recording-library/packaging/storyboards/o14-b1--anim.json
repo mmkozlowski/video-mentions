@@ -1,0 +1,110 @@
+{
+ "clip": "o14-b1",
+ "formats": [
+  "reels"
+ ],
+ "motion": {
+  "label": "Animacje + dźwięki (styl D bazowo)",
+  "sound_layers": [
+   {
+    "file": "assets/jingle/jingiel-a.mp3",
+    "name": "jingiel",
+    "peak": -11,
+    "at": 45.47
+   }
+  ],
+  "elements": [
+   {
+    "type": "icon_pops",
+    "until": "dopiero",
+    "items": [
+     {
+      "icon": "swatch",
+      "label": "która tkanina?",
+      "at": "którą",
+      "x": 720,
+      "y": 560,
+      "rot": -8
+     }
+    ]
+   },
+   {
+    "type": "form_fill",
+    "top": 1272,
+    "title": "Nowe zamówienie",
+    "enter_at": "wybierasz",
+    "until": "popatrz",
+    "rows": [
+     [
+      "Wyrób",
+      "Poduszka 45×45",
+      "dopiero"
+     ],
+     [
+      "Ilość",
+      "200 szt.",
+      "przy"
+     ],
+     [
+      "Tkanina",
+      "welur · butelkowa zieleń",
+      "tworzeniu"
+     ]
+    ],
+    "button": {
+     "text": "Zapisz",
+     "at": "zamówienia"
+    }
+   },
+   {
+    "type": "whip",
+    "at": [
+     10.7,
+     29.74
+    ],
+    "sfx": false
+   },
+   {
+    "type": "icon_pops",
+    "until": "jak",
+    "items": [
+     {
+      "icon": "book",
+      "at": "katalog",
+      "x": 60,
+      "y": 420
+     },
+     {
+      "icon": "cart",
+      "at": "zamówienie",
+      "x": 800,
+      "y": 420,
+      "rot": -8
+     }
+    ]
+   },
+   {
+    "type": "sound",
+    "items": [
+     {
+      "at": "100",
+      "file": "pop-1.mp3",
+      "peak": -18
+     },
+     {
+      "at": "8",
+      "file": "kasa-2.mp3",
+      "peak": -21
+     },
+     {
+      "at": "5",
+      "file": "kasa-2.mp3",
+      "peak": -21
+     }
+    ]
+   }
+  ]
+ },
+ "brand": "flowbiz",
+ "variant": "anim"
+}

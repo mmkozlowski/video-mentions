@@ -1,0 +1,100 @@
+{
+ "clip": "ch-doram-6-kody-15-minut",
+ "formats": [
+  "reels"
+ ],
+ "motion": {
+  "label": "Animacje + dźwięki (styl D bazowo)",
+  "sound_layers": [
+   {
+    "file": "assets/jingle/jingiel-a.mp3",
+    "name": "jingiel",
+    "peak": -11,
+    "at": 31.8
+   }
+  ],
+  "elements": [
+   {
+    "type": "icon_pops",
+    "until": "system",
+    "items": [
+     {
+      "icon": "sparkles",
+      "label": "AI",
+      "at": "magii",
+      "strike_at": "ai",
+      "x": 60,
+      "y": 420
+     },
+     {
+      "icon": "code",
+      "label": "program",
+      "at": "program",
+      "x": 760,
+      "y": 420,
+      "rot": -8
+     }
+    ]
+   },
+   {
+    "type": "form_fill",
+    "top": 1272,
+    "title": "Etykiety do zamówienia",
+    "enter_at": "system",
+    "until": "po#4",
+    "rows": [
+     [
+      "Zamówienie",
+      "ZAM-0142",
+      "cztery"
+     ],
+     [
+      "Produkt",
+      "P-2318",
+      "numery"
+     ],
+     [
+      "Część",
+      "C-07",
+      "które"
+     ],
+     [
+      "Paczka",
+      "4 / 12",
+      "potrzebujemy"
+     ]
+    ],
+    "button": {
+     "text": "Generuj PDF",
+     "at": "kliknięciu"
+    }
+   },
+   {
+    "type": "pdf_counter",
+    "top": 1262,
+    "at": "po#4",
+    "count_at": "40",
+    "to": 40,
+    "unit": "stron etykiet",
+    "code": "ZAM-0142 · P-2318 · C-07",
+    "print_at": "wydrukować",
+    "stick_at": "przykleić",
+    "stick_dx": -10,
+    "stick_dy": 125,
+    "until": "nagle"
+   },
+   {
+    "type": "sound",
+    "items": [
+     {
+      "at": "15",
+      "file": "sukces-2.mp3",
+      "peak": -19
+     }
+    ]
+   }
+  ]
+ },
+ "brand": "flowbiz",
+ "variant": "anim"
+}

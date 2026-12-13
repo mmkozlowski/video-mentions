@@ -1,0 +1,926 @@
+{
+ "id": "o14-b3",
+ "file": "final/samples/o14-b3--anim__reels-F.mp4",
+ "checked_at": "2026-12-13T12:56:07",
+ "ok": false,
+ "items": {
+  "A": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "edge_check"
+  },
+  "B": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "edge_check"
+  },
+  "C": {
+   "ok": false,
+   "time": 28.8,
+   "quote": "porobić pewnego sposobu migrację. | trzeba te dane przenieść",
+   "note": "Zdanie „trzeba porobić pewnego sposobu migrację” jest zbitką bez sensu (Whisper zmyślił „pewnego sposobu”), a po sklejce 27.84/31.06 leży urwane „trzeba te dane przenieść” bez wprowadzenia."
+  },
+  "D": {
+   "ok": true,
+   "time": null,
+   "quote": "",
+   "note": "Brak konkretnego wypełniacza ani powtórzonej frazy w transkrypcie; tropy detektora szumne („Cześć”, „KONIEC”, „670.”)."
+  },
+  "E": {
+   "ok": false,
+   "time": 27.2,
+   "quote": "bo trzeba porobić pewnego sposobu migrację.",
+   "note": "Niezrozumiała zbitka po sklejce („porobić pewnego sposobu migrację”) — widz nie wyłapie sensu. Dodatkowo ok. 36.8 „wyciągnąć przed.” kończy się urwanym „przed”, a w wersji z podpowiedzią po nim pada „i...”, co sugeruje ścisk sklejki."
+  },
+  "F": {
+   "ok": true,
+   "time": null,
+   "quote": "",
+   "note": "Pojęcia (specyfikacje, migracja, architektura) są rozwinięte w mowie lub na planszach („Migracja”, „Przeniesienie danych”, „Nowa architektura”)."
+  },
+  "G": {
+   "ok": false,
+   "quote": "sklejki 14.69 i 14.96 s (master) — druga bez zmiany planu",
+   "time": 14.25,
+   "note": "zoom-cut albo przebitka z rysunkiem (WYTYCZNE §2)"
+  },
+  "H": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "fakt na planszy → storyboard „facts” z datą weryfikacji ≤ 14 dni; zero znaczników roboczych (MK 09.12)"
+  },
+  "I": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "punkt listy pojawia się, gdy o nim mówię; reszta rozmyta (MK 09.12)"
+  },
+  "J": {
+   "ok": true,
+   "warn": [],
+   "quote": "",
+   "time": null,
+   "note": "ostrzeżenie — przybliżenie na element, o którym mówię (MK 09.12)"
+  },
+  "M": {
+   "ok": false,
+   "quote": "ekran na cały pion bez twarzy: broll od „Ty” (o14-b3-formularz.mp4) — użyj `split`",
+   "time": null,
+   "note": "rolka z ekranem = ekran u góry, twarz na dole (MK 10.12, WYTYCZNE §7, KATALOG `split`)"
+  },
+  "N": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "okładka pół na pół: system u góry, twarz na dole (MK 10.12, WYTYCZNE §7, KATALOG `poster_split`)"
+  }
+ },
+ "transcript": [
+  {
+   "word": "raz,",
+   "start": 0.0,
+   "end": 0.5
+  },
+  {
+   "word": "dwa,",
+   "start": 0.74,
+   "end": 0.86
+  },
+  {
+   "word": "trzy,",
+   "start": 1.1,
+   "end": 1.2
+  },
+  {
+   "word": "cztery,",
+   "start": 1.42,
+   "end": 1.64
+  },
+  {
+   "word": "pięć,",
+   "start": 1.82,
+   "end": 1.98
+  },
+  {
+   "word": "sześć,",
+   "start": 2.08,
+   "end": 2.24
+  },
+  {
+   "word": "siedem,",
+   "start": 2.4,
+   "end": 2.64
+  },
+  {
+   "word": "osiem",
+   "start": 2.86,
+   "end": 3.02
+  },
+  {
+   "word": "pól.",
+   "start": 3.02,
+   "end": 3.32
+  },
+  {
+   "word": "Ty",
+   "start": 3.76,
+   "end": 3.82
+  },
+  {
+   "word": "możesz",
+   "start": 3.82,
+   "end": 4.1
+  },
+  {
+   "word": "mieć",
+   "start": 4.1,
+   "end": 4.26
+  },
+  {
+   "word": "dziesięć,",
+   "start": 4.26,
+   "end": 4.64
+  },
+  {
+   "word": "piętnaście,",
+   "start": 4.78,
+   "end": 5.2
+  },
+  {
+   "word": "trzy.",
+   "start": 5.98,
+   "end": 6.1
+  },
+  {
+   "word": "Wszystko",
+   "start": 6.34,
+   "end": 6.76
+  },
+  {
+   "word": "zależy",
+   "start": 6.76,
+   "end": 7.02
+  },
+  {
+   "word": "od",
+   "start": 7.02,
+   "end": 7.16
+  },
+  {
+   "word": "czego",
+   "start": 7.16,
+   "end": 7.42
+  },
+  {
+   "word": "potrzebujesz.",
+   "start": 7.42,
+   "end": 8.02
+  },
+  {
+   "word": "To,",
+   "start": 8.32,
+   "end": 8.38
+  },
+  {
+   "word": "że",
+   "start": 8.42,
+   "end": 8.5
+  },
+  {
+   "word": "masz",
+   "start": 8.5,
+   "end": 8.7
+  },
+  {
+   "word": "na",
+   "start": 8.7,
+   "end": 8.78
+  },
+  {
+   "word": "początku",
+   "start": 8.78,
+   "end": 9.1
+  },
+  {
+   "word": "trzy,",
+   "start": 9.1,
+   "end": 9.36
+  },
+  {
+   "word": "to",
+   "start": 9.46,
+   "end": 9.52
+  },
+  {
+   "word": "nie",
+   "start": 9.52,
+   "end": 9.62
+  },
+  {
+   "word": "znaczy,",
+   "start": 9.62,
+   "end": 9.86
+  },
+  {
+   "word": "że",
+   "start": 9.94,
+   "end": 10.04
+  },
+  {
+   "word": "nie",
+   "start": 10.04,
+   "end": 10.2
+  },
+  {
+   "word": "będziesz",
+   "start": 10.2,
+   "end": 10.5
+  },
+  {
+   "word": "mógł",
+   "start": 10.5,
+   "end": 10.66
+  },
+  {
+   "word": "ich",
+   "start": 10.66,
+   "end": 10.84
+  },
+  {
+   "word": "rozbudować",
+   "start": 10.84,
+   "end": 11.28
+  },
+  {
+   "word": "do",
+   "start": 11.28,
+   "end": 11.42
+  },
+  {
+   "word": "sześciu.",
+   "start": 11.42,
+   "end": 11.86
+  },
+  {
+   "word": "Ale",
+   "start": 12.08,
+   "end": 12.38
+  },
+  {
+   "word": "oczywiście",
+   "start": 12.38,
+   "end": 12.76
+  },
+  {
+   "word": "najlepiej",
+   "start": 12.76,
+   "end": 13.3
+  },
+  {
+   "word": "przewidzieć",
+   "start": 13.3,
+   "end": 13.84
+  },
+  {
+   "word": "to.",
+   "start": 13.84,
+   "end": 13.98
+  },
+  {
+   "word": "O",
+   "start": 14.12,
+   "end": 14.44
+  },
+  {
+   "word": "wiele",
+   "start": 14.44,
+   "end": 14.62
+  },
+  {
+   "word": "szybciej",
+   "start": 14.62,
+   "end": 15.24
+  },
+  {
+   "word": "do",
+   "start": 15.24,
+   "end": 15.4
+  },
+  {
+   "word": "tego",
+   "start": 15.4,
+   "end": 15.66
+  },
+  {
+   "word": "dojść",
+   "start": 15.66,
+   "end": 16.18
+  },
+  {
+   "word": "na",
+   "start": 16.18,
+   "end": 16.5
+  },
+  {
+   "word": "podstawie",
+   "start": 16.5,
+   "end": 17.04
+  },
+  {
+   "word": "budowania",
+   "start": 17.04,
+   "end": 17.66
+  },
+  {
+   "word": "samych",
+   "start": 17.66,
+   "end": 18.1
+  },
+  {
+   "word": "specyfikacji",
+   "start": 18.1,
+   "end": 18.9
+  },
+  {
+   "word": "w",
+   "start": 18.9,
+   "end": 19.66
+  },
+  {
+   "word": "Open",
+   "start": 19.66,
+   "end": 19.86
+  },
+  {
+   "word": "Mercato,",
+   "start": 19.86,
+   "end": 20.34
+  },
+  {
+   "word": "niż",
+   "start": 20.5,
+   "end": 20.98
+  },
+  {
+   "word": "robić",
+   "start": 20.98,
+   "end": 21.44
+  },
+  {
+   "word": "to",
+   "start": 21.44,
+   "end": 21.66
+  },
+  {
+   "word": "dopiero",
+   "start": 21.66,
+   "end": 22.08
+  },
+  {
+   "word": "jak",
+   "start": 22.08,
+   "end": 22.3
+  },
+  {
+   "word": "mamy",
+   "start": 22.3,
+   "end": 22.54
+  },
+  {
+   "word": "już",
+   "start": 22.54,
+   "end": 22.74
+  },
+  {
+   "word": "bazę",
+   "start": 22.74,
+   "end": 23.14
+  },
+  {
+   "word": "albo",
+   "start": 23.14,
+   "end": 23.66
+  },
+  {
+   "word": "system,",
+   "start": 23.66,
+   "end": 24.0
+  },
+  {
+   "word": "który",
+   "start": 24.1,
+   "end": 24.2
+  },
+  {
+   "word": "funkcjonuje",
+   "start": 24.2,
+   "end": 24.66
+  },
+  {
+   "word": "rok.",
+   "start": 24.66,
+   "end": 24.84
+  },
+  {
+   "word": "Jest",
+   "start": 25.02,
+   "end": 25.18
+  },
+  {
+   "word": "to",
+   "start": 25.18,
+   "end": 25.3
+  },
+  {
+   "word": "możliwe,",
+   "start": 25.3,
+   "end": 25.66
+  },
+  {
+   "word": "ale",
+   "start": 25.76,
+   "end": 25.88
+  },
+  {
+   "word": "na",
+   "start": 25.88,
+   "end": 25.98
+  },
+  {
+   "word": "pewno",
+   "start": 25.98,
+   "end": 26.1
+  },
+  {
+   "word": "to",
+   "start": 26.1,
+   "end": 26.24
+  },
+  {
+   "word": "jest",
+   "start": 26.24,
+   "end": 26.34
+  },
+  {
+   "word": "trudniejsze,",
+   "start": 26.34,
+   "end": 26.72
+  },
+  {
+   "word": "bo",
+   "start": 26.82,
+   "end": 26.88
+  },
+  {
+   "word": "trzeba",
+   "start": 26.88,
+   "end": 27.16
+  },
+  {
+   "word": "porobić",
+   "start": 27.16,
+   "end": 27.8
+  },
+  {
+   "word": "pewnego",
+   "start": 27.8,
+   "end": 28.3
+  },
+  {
+   "word": "sposobu",
+   "start": 28.3,
+   "end": 28.78
+  },
+  {
+   "word": "migrację.",
+   "start": 28.78,
+   "end": 29.3
+  },
+  {
+   "word": "trzeba",
+   "start": 29.3,
+   "end": 29.9
+  },
+  {
+   "word": "te",
+   "start": 29.9,
+   "end": 30.12
+  },
+  {
+   "word": "dane",
+   "start": 30.12,
+   "end": 30.38
+  },
+  {
+   "word": "przenieść,",
+   "start": 30.38,
+   "end": 30.9
+  },
+  {
+   "word": "zmienić",
+   "start": 31.18,
+   "end": 31.8
+  },
+  {
+   "word": "architekturę",
+   "start": 31.8,
+   "end": 32.42
+  },
+  {
+   "word": "systemu,",
+   "start": 32.42,
+   "end": 33.12
+  },
+  {
+   "word": "więc",
+   "start": 33.22,
+   "end": 33.7
+  },
+  {
+   "word": "tutaj",
+   "start": 33.7,
+   "end": 33.9
+  },
+  {
+   "word": "to",
+   "start": 33.9,
+   "end": 34.04
+  },
+  {
+   "word": "jest",
+   "start": 34.04,
+   "end": 34.16
+  },
+  {
+   "word": "to",
+   "start": 34.16,
+   "end": 34.3
+  },
+  {
+   "word": "kluczowe,",
+   "start": 34.3,
+   "end": 34.68
+  },
+  {
+   "word": "żeby",
+   "start": 34.8,
+   "end": 34.9
+  },
+  {
+   "word": "jak",
+   "start": 34.9,
+   "end": 35.24
+  },
+  {
+   "word": "najwięcej",
+   "start": 35.24,
+   "end": 35.72
+  },
+  {
+   "word": "informacji",
+   "start": 35.72,
+   "end": 36.3
+  },
+  {
+   "word": "wyciągnąć",
+   "start": 36.3,
+   "end": 36.76
+  },
+  {
+   "word": "przed.",
+   "start": 36.76,
+   "end": 37.02
+  },
+  {
+   "word": "I",
+   "start": 37.14,
+   "end": 37.26
+  },
+  {
+   "word": "oczywiście",
+   "start": 37.26,
+   "end": 37.66
+  },
+  {
+   "word": "też",
+   "start": 37.66,
+   "end": 37.96
+  },
+  {
+   "word": "tu",
+   "start": 37.96,
+   "end": 38.12
+  },
+  {
+   "word": "trzeba",
+   "start": 38.12,
+   "end": 38.34
+  },
+  {
+   "word": "znaleźć",
+   "start": 38.34,
+   "end": 38.64
+  },
+  {
+   "word": "granice,",
+   "start": 38.64,
+   "end": 38.9
+  },
+  {
+   "word": "żeby",
+   "start": 38.94,
+   "end": 39.12
+  },
+  {
+   "word": "nie",
+   "start": 39.12,
+   "end": 39.26
+  },
+  {
+   "word": "wybiegać",
+   "start": 39.26,
+   "end": 39.66
+  },
+  {
+   "word": "zbyt",
+   "start": 39.66,
+   "end": 39.9
+  },
+  {
+   "word": "daleko",
+   "start": 39.9,
+   "end": 40.26
+  },
+  {
+   "word": "i",
+   "start": 40.26,
+   "end": 40.4
+  },
+  {
+   "word": "nie",
+   "start": 40.4,
+   "end": 40.52
+  },
+  {
+   "word": "robić",
+   "start": 40.52,
+   "end": 40.84
+  },
+  {
+   "word": "ponad",
+   "start": 40.84,
+   "end": 41.4
+  },
+  {
+   "word": "normę",
+   "start": 41.4,
+   "end": 41.94
+  },
+  {
+   "word": "tych",
+   "start": 41.94,
+   "end": 42.16
+  },
+  {
+   "word": "rzeczy,",
+   "start": 42.16,
+   "end": 42.5
+  },
+  {
+   "word": "bo",
+   "start": 42.76,
+   "end": 43.0
+  },
+  {
+   "word": "znowu",
+   "start": 43.0,
+   "end": 43.3
+  },
+  {
+   "word": "jeżeli",
+   "start": 43.3,
+   "end": 43.48
+  },
+  {
+   "word": "zbyt",
+   "start": 43.48,
+   "end": 43.94
+  },
+  {
+   "word": "dużo",
+   "start": 43.94,
+   "end": 44.18
+  },
+  {
+   "word": "rzeczy",
+   "start": 44.18,
+   "end": 44.42
+  },
+  {
+   "word": "zdamy,",
+   "start": 44.42,
+   "end": 44.7
+  },
+  {
+   "word": "to",
+   "start": 44.86,
+   "end": 45.0
+  },
+  {
+   "word": "możemy",
+   "start": 45.0,
+   "end": 45.44
+  },
+  {
+   "word": "się",
+   "start": 45.44,
+   "end": 45.6
+  },
+  {
+   "word": "w",
+   "start": 45.6,
+   "end": 45.68
+  },
+  {
+   "word": "tym",
+   "start": 45.68,
+   "end": 45.72
+  },
+  {
+   "word": "pogubić,",
+   "start": 45.72,
+   "end": 46.26
+  },
+  {
+   "word": "a",
+   "start": 46.42,
+   "end": 46.7
+  },
+  {
+   "word": "na",
+   "start": 46.7,
+   "end": 47.16
+  },
+  {
+   "word": "przykład",
+   "start": 47.16,
+   "end": 47.32
+  },
+  {
+   "word": "danej",
+   "start": 47.32,
+   "end": 47.72
+  },
+  {
+   "word": "wartości",
+   "start": 47.72,
+   "end": 48.16
+  },
+  {
+   "word": "nigdy",
+   "start": 48.16,
+   "end": 48.5
+  },
+  {
+   "word": "nie",
+   "start": 48.5,
+   "end": 48.6
+  },
+  {
+   "word": "użyjemy,",
+   "start": 48.6,
+   "end": 49.04
+  },
+  {
+   "word": "więc",
+   "start": 49.36,
+   "end": 49.58
+  },
+  {
+   "word": "też",
+   "start": 49.58,
+   "end": 49.78
+  },
+  {
+   "word": "trzeba",
+   "start": 49.78,
+   "end": 50.06
+  },
+  {
+   "word": "to",
+   "start": 50.06,
+   "end": 50.26
+  },
+  {
+   "word": "robić",
+   "start": 50.26,
+   "end": 50.62
+  },
+  {
+   "word": "w",
+   "start": 50.62,
+   "end": 50.82
+  },
+  {
+   "word": "miarę",
+   "start": 50.82,
+   "end": 51.06
+  },
+  {
+   "word": "z",
+   "start": 51.06,
+   "end": 51.18
+  },
+  {
+   "word": "głową",
+   "start": 51.18,
+   "end": 51.44
+  },
+  {
+   "word": "i",
+   "start": 51.44,
+   "end": 51.64
+  },
+  {
+   "word": "zastanowić",
+   "start": 51.64,
+   "end": 52.08
+  },
+  {
+   "word": "się,",
+   "start": 52.08,
+   "end": 52.18
+  },
+  {
+   "word": "czy",
+   "start": 52.2,
+   "end": 52.28
+  },
+  {
+   "word": "to",
+   "start": 52.28,
+   "end": 52.36
+  },
+  {
+   "word": "będzie",
+   "start": 52.36,
+   "end": 52.64
+  },
+  {
+   "word": "potrzebne.",
+   "start": 52.64,
+   "end": 53.66
+  }
+ ],
+ "hints": [
+  {
+   "czas_master": 2.34,
+   "czas_rolka": 2.23,
+   "rodzaj": "dźwięk bez słowa",
+   "cytat": "140 ms mowy w luce 2.34–2.60 s",
+   "połówki": [
+    "670.",
+    "8 pól."
+   ]
+  },
+  {
+   "czas_master": 5.46,
+   "czas_rolka": 5.2,
+   "rodzaj": "dźwięk bez słowa",
+   "cytat": "180 ms mowy w luce 5.46–6.26 s",
+   "połówki": [
+    "Cześć!",
+    "trzy. Wszystko"
+   ]
+  },
+  {
+   "czas_master": 6.38,
+   "czas_rolka": 6.08,
+   "rodzaj": "dźwięk bez słowa",
+   "cytat": "120 ms mowy w luce 6.38–6.64 s",
+   "połówki": [
+    "trzy. Wszystko,",
+    "KONIEC"
+   ]
+  },
+  {
+   "czas_master": 19.84,
+   "czas_rolka": 18.9,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "w 0.80 s, przerwa 19.92 s",
+   "połówki": [
+    "z",
+    "w open mercado"
+   ]
+  },
+  {
+   "czas_master": 49.0,
+   "czas_rolka": 46.67,
+   "rodzaj": "zbitka / urywek",
+   "cytat": "np."
+  }
+ ]
+}

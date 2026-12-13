@@ -1856,6 +1856,15 @@ def main():
         edge_check.show(result)
         if not result["ok"]:
             raise SystemExit(f"✗ {clip['id']}: kontrola krawędzi nie przeszła — popraw zakres (WYTYCZNE-MONTAZU §2), render wstrzymany")
+    if board.get("motion"):
+        # 13.12 (MK o próbkach: „animacje + dźwięki — rewelacyjnie”): wariant <klip>--anim = gotowa rolka ze Studia
+        # + warstwa ruchu i efektów (motion_samples.render_full). Głos i cięcia 1:1 z oryginału.
+        import motion_samples
+        spec = dict(board["motion"], clip=clip["id"], variant=a.clip)
+        if a.render or a.snapshot is not None or a.finalize_only:
+            motion_samples.render_full(spec, snapshot=a.snapshot if a.snapshot is not None else None,
+                                       reuse=a.finalize_only)
+        return
     for fmt in a.format or board.get("formats", ["reels", "ad", "youtube"]):
         for pal in a.palette or palettes_for(board, clip, fmt):
             folder = OUT / name / f"{fmt}-{pal}"

@@ -1,0 +1,104 @@
+{
+ "id": "o14-b3",
+ "file": "final/samples/o14-b3--anim__reels-F.mp4",
+ "model": "opus",
+ "checked_at": "2026-12-13T12:58:02",
+ "ok": false,
+ "items": {
+  "A": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Na cięciach nie słychać urwanych końcówek. Cięcie 11 (32,50 s) wypada tuż na początku „systemu”, ale zapis ze słuchu czyta całe słowo."
+  },
+  "B": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Rolka zaczyna się od „Raz, dwa, trzy…” i to jest pełny początek, a nie końcówka poprzedniego zdania."
+  },
+  "C": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "D": {
+   "ok": false,
+   "quote": "…jak mamy już bazę, która, albo system, który funkcjonuje rok. / …do sześciu. Tak, ale oczywiście…",
+   "time": 22.7,
+   "note": "Falstart „bazę, która, albo system”: Whisper wchłonął „która” w rozciągnięte „albo” (23,1–23,7 s, 0,6 s), a zapis ze słuchu je pokazuje. Drugie miejsce to wtrącone „Tak” zaraz za cięciem 3 (ok. 12,0 s), ta sama pauza myślowa co we wcześniejszym „tkaninę. Tak, bo widzimy”."
+  },
+  "E": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Hallucynacja „a, z, a, z…” przy cięciu 7 to śmieć z transkrypcji okna. Transkrypcja główna czyta tam ciągłe „…funkcjonuje rok. Jest to możliwe”. Końcowe „Dzień dobry” (57,5 s) to też hallucynacja na outro."
+  },
+  "F": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "„Pola” wyjaśnia plansza „8 pól w kartotece materiału” i „Kiedy ustalić pola”. „Open Mercato” stoi na planszy w tej samej scenie."
+  },
+  "G": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "uwaga w „uwagi” (G blokuje B2)"
+  },
+  "H": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Na planszach nie ma cen, licencji ani znaczników roboczych."
+  },
+  "I": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "J": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "K": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "L": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "M": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "N": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  }
+ },
+ "notatka_mk": "Wytnij falstart „bazę, która, albo system” (ok. 22,7–23,7 s), ma zostać „mamy już bazę albo system” – Whisper go schował w rozciągniętym „albo”. Wytnij też wtrącone „Tak” po „do sześciu” (12,0 s). Seria czterech sklejek 31–33 s w zdaniu „zmienić architekturę systemu, więc” daje skaczącą głowę: połącz w jeden zakres albo przykryj zoom-cutem.",
+ "uwagi": [
+  {
+   "G": {
+    "ok": false,
+    "quote": "…zmienić | architekturę | systemu | więc…",
+    "time": 32.5,
+    "note": "Uwaga, nie blokuje: cztery sklejki w 2 s (31,06 / 31,79 / 32,50 / 33,12) w jednym zdaniu na kamerze w górnej ramce. Przy 32,50 kadr przed i po jest ten sam, nie ma zoom-cut, a głowa przeskakuje. Przy 27,84 („porobić | pewnego”) też ten sam kadr."
+   }
+  }
+ ]
+}
