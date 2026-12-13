@@ -263,6 +263,10 @@ ENTER_FX.update({
     "blur-zoom": ('{scale:1.5,opacity:0,filter:"blur(28px)"}', '{scale:1,opacity:1,filter:"blur(0px)"}', 0.55),
 })
 ENTER_LAYERED = ("swipe", "bars", "glitch")
+# Odcinki 16:9 (MK 13.12: „fajne te przejścia i dźwięki — opcje do wdrożenia do odcinków”): storyboard odcinka
+# z `"enters": "auto"` dostaje cykl z katalogu na planszach bez własnego `enter`. Bez pola — jak dotąd
+# (przenikanie + błysk), żeby gotowe odcinki renderowały się 1:1. `glitch` i `count` tylko jawnie.
+ENTER_CYCLE_EPISODE = ["swipe", "doors", "bars", "diagonal", "blur-zoom"]
 # Tła 3D na plansze/łączniki (Higgsfield GPT Image, kolory forest; 1 kr za sztukę) — `"bg": "<nazwa>"`.
 BG3D = PROJECT / "assets" / "higgsfield"
 
@@ -625,7 +629,8 @@ class Composition:
         przejść… a wykorzystujesz cały czas to samo”). Okładka i plansza końcowa zostają przy przenikaniu."""
         enter, self.next_enter = getattr(self, "next_enter", None), None
         if enter == "auto":
-            enter = ENTER_CYCLE[self.enter_n % len(ENTER_CYCLE)]
+            cycle = ENTER_CYCLE if self.vertical else ENTER_CYCLE_EPISODE
+            enter = cycle[self.enter_n % len(cycle)]
             self.enter_n += 1
         self.last_enter = enter
         return enter
@@ -1401,7 +1406,7 @@ class Composition:
                 ev = dict(ev, zone=self.pick_zone())
             self.card_w = 1000 if ev.get("zone") == "lower" else (888 if self.vertical else 700)
             self.sfx_cues.append((round(start, 3), ev["type"], ev.get("style") or ev.get("name") or ""))
-            self.next_enter = ev.get("enter", "auto") if self.vertical else ev.get("enter")
+            self.next_enter = ev.get("enter", "auto" if self.vertical or self.board.get("enters") == "auto" else None)
             self.next_bg, self.last_enter = ev.get("bg"), None
             getattr(self, "broll" if ev["type"] == "broll" else f"card_{ev['type']}")(ev, start, end)
             self.next_enter = None
@@ -1825,7 +1830,7 @@ SFX_DIR = PROJECT / "assets" / "sfx"
 # 21.11 (MK: „efekty, które zwrócą uwagę”; ElevenLabs Sound Effects, płatny plan): jeden efekt na wejście planszy.
 # Szczyt efektu w dBFS w surowym miksie (głos ~−2…−6 dBFS) — dyskretnie, efekt podbija ruch, nie zagłusza mowy.
 SFX_FOR = {("beat", "burst"): ("uderzenie-4.mp3", -14), ("beat", "slam"): ("puenta-4.mp3", -15),
-           ("beat", "strike"): ("glitch-4.mp3", -18), ("stat", ""): ("licznik-3.mp3", -18),
+           ("beat", "strike"): ("glitch-4.mp3", -18), ("beat", "count"): ("licznik-3.mp3", -18), ("stat", ""): ("licznik-3.mp3", -18),
            ("chat", ""): ("powiadomienie-3.mp3", -16), ("list", ""): ("pop-1.mp3", -20),
            ("title", ""): ("pop-1.mp3", -20), ("quote", ""): ("pop-1.mp3", -20), ("logos", ""): ("pop-1.mp3", -20),
            ("mockup", "kinetic"): ("whoosh-2.mp3", -22), ("mockup", ""): ("przycisk-2.mp3", -20),

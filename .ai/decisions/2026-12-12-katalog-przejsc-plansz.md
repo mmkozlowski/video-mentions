@@ -1,7 +1,7 @@
 # Katalog przejść plansz i akcent na liczbie (szkic do wyboru)
 
 **Data:** 2026-12-12
-**Status:** plan — szkic w package.py (PR draft), do wyboru MK; poza cyklem `auto`
+**Status:** ✅ 13.12 przejścia 01–07 przyjęte jako opcje do odcinków (`"enters": "auto"`); tło 3D odrzucone
 
 ## Problem
 
@@ -33,3 +33,17 @@ i bez wydawania kredytów ponad potrzebę.
   nie od konta.
 
 Powiązane: [2026-12-01-standard-rolek-ikony-przejscia-zajakniecia](../projects/recording-library/ai/decisions/2026-12-01-standard-rolek-ikony-przejscia-zajakniecia.md)
+
+## Aktualizacja 13.12 — decyzja MK
+
+MK: „fajne te przejścia i dźwięki, zapisz je jako opcje do wdrożenia do odcinków” oraz o `bg3d-forest-01`:
+„chyba zbyt grubo i futurystycznie w tle”.
+
+- Odcinki 16:9 dotąd **nie miały żadnego wejścia** (cykl `auto` działał tylko w pionie; 58 plansz w 8 odcinkach = przenikanie
+  + błysk). Nowy przełącznik storyboardu odcinka `"enters": "auto"` → cykl `ENTER_CYCLE_EPISODE`
+  (`swipe, doors, bars, diagonal, blur-zoom`). Domyślnie wyłączony: gotowe odcinki renderują się 1:1.
+- `count` dostał dźwięk `licznik-3` (wcześniej cisza — brak wpisu w `SFX_FOR`).
+- Tło 3D odrzucone; mechanizm `bg` zostaje, nowych teł nie generujemy bez słowa MK.
+- **Aktualne odcinki:** 8 odcinków ze storyboardem ma już plik publikacyjny 1440p — YouTube nie podmienia pliku pod tym
+  samym filmem, więc ich nie przerabiamy. Przejścia wchodzą od odcinka 14 (ep-bom, w toku) i każdego następnego:
+  `"enters": "auto"` + `count` na mocnych liczbach.

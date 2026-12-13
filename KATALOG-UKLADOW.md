@@ -39,12 +39,16 @@ nasze przejście na dużym przeskoku w nagraniu. Rytm: co 15–30 s inna forma.
 | **Plansza rozdziału** `slate` — tytuł części na pełnym ekranie, twarz w okienku | początek nowej części odcinka; zmiana tematu | <img src="projects/recording-library/final/catalog/slate-youtube.jpg" width="300"> |
 | **Zmiana planu** (automatyczna) — przybliżenie/oddalenie twarzy | na każdej sklejce i co kilka zdań; nic nie trzeba zamawiać | — |
 
-### Katalog przejść 12.12 — szkic do wyboru kierunków (brief 3 cmo)
+### Katalog przejść 12.12 — opcje do odcinków (✅ MK 13.12)
 
-Wejścia plansz z ruchem marki, poza cyklem automatycznym: wpisujesz jawnie w zdarzeniu `slate`/`beat`.
-Podgląd każdego jako krótki MP4 w tailnecie (`https://macbook-pro-mateusz.taild4f545.ts.net/pliki/przejscia-1212/`),
-próbka całości: storyboard `ch-offers-1-oferta-5-minut--katalog-przejsc`. **Status: do wyboru MK**; zanim MK
-wybierze, nie wchodzą do cyklu `auto` i nie trafiają do odcinków.
+MK 13.12: „fajne te przejścia i dźwięki, zapisz je jako opcje do wdrożenia do odcinków”. Podgląd każdego jako
+krótki MP4 w tailnecie (`https://macbook-pro-mateusz.taild4f545.ts.net/pliki/przejscia-1212/`), próbka całości:
+storyboard `ch-offers-1-oferta-5-minut--katalog-przejsc`.
+
+**Jak włączyć w odcinku:** w storyboardzie odcinka pole `"enters": "auto"` — plansze i uderzenia bez własnego
+`enter` dostają po kolei `swipe → doors → bars → diagonal → blur-zoom`. Bez pola odcinek renderuje się jak dotąd
+(przenikanie + błysk), więc opublikowane odcinki się nie zmieniają. Pojedyncza plansza: `"enter": "<nazwa>"`.
+Dźwięki: plansza = `whoosh-2`, `count` = `licznik-3` (`SFX_FOR` w package.py).
 
 | Nazwa w storyboardzie | Co robi | Kiedy |
 |---|---|---|
@@ -55,7 +59,7 @@ wybierze, nie wchodzą do cyklu `auto` i nie trafiają do odcinków.
 | `"enter": "blur-zoom"` | najazd z rozmyciem z twarzy w planszę | pytanie, „a teraz uwaga” |
 | `"enter": "glitch"` | cyfrowe przesunięcie pasów (0,35 s) | zwrot akcji; najwyżej raz na blok |
 | `"type": "beat", "style": "count"` (+ `to`, `suffix`, `count_dur`) | licznik od zera w pierścieniu, puls na końcu | akcent na liczbie: „5 minut”, „8 wdrożeń” |
-| `"bg": "bg3d-forest-01"` (do każdej planszy) | tło 3D z Higgsfield (kolory forest) z powolnym najazdem | łącznik rozdziału odcinka |
+| ~~`"bg": "bg3d-forest-01"`~~ | tło 3D z Higgsfield pod planszą | **odrzucone 13.12** (MK: „zbyt grubo i futurystycznie w tle”); mechanizm `bg` zostaje na spokojniejsze tło, jeśli MK zechce |
 
 ## 3. Teksty na twarzy i w panelu
 
