@@ -306,11 +306,11 @@ def fit(text, width, largest, lines=1, smallest=34):
 
 
 def fit_tight(text, width, largest, lines=1, smallest=60):
-    """Jak fit(), ale z szerokością znaku zmierzoną na klatkach Plus Jakarta 900 (13.12: ~0,49 em na znak) —
+    """Jak fit(), ale z szerokością znaku zmierzoną na klatkach Plus Jakarta 900 (13.12: ~0,49 em w „Na początku trzy?”, szerokie o/n/m do ~0,6 em — „Ponad normę” łamało się przy 0,52) —
     fit() z 0,64–0,68 em zostawiał nowe plansze tekstowe na ~70% szerokości kadru."""
     clean = text.replace("*", "")
     longest = max((len(w) for w in tokens(clean)), default=1)
-    size = min(largest, width / (0.56 * longest), width * lines / (0.52 * max(len(clean), 1)))
+    size = min(largest, width / (0.56 * longest), width * lines / (0.6 * max(len(clean), 1)))
     return max(smallest, int(size))
 
 
@@ -1592,7 +1592,7 @@ html,body{{width:100%;height:100%;overflow:hidden;background:{bg};color:{text};f
 .bt-slam{{width:100%;height:8px;background:{danger};transform-origin:left center}}
 .rv{{display:flex;flex-direction:column;align-items:center;gap:6px}} .rv-line{{font-weight:900;line-height:1.08;letter-spacing:-.03em;color:{text};white-space:nowrap}}
 .rv-m{{display:inline-block;overflow:hidden;vertical-align:bottom;padding:0 .04em .06em}} .rv-w{{display:inline-block;position:relative}}
-.rv-w b{{position:relative;font-weight:inherit}} .rv-acc{{color:{accent}}} .rv-acc b{{padding:0 .08em}}
+.rv-w b{{position:relative;font-weight:inherit}} .rv-acc{{color:{text}}} .rv-acc b{{padding:0 .08em}}
 .rv-hl{{position:absolute;left:0;right:0;top:12%;bottom:6%;background:{accent};border-radius:.08em;transform:scaleX(0);transform-origin:left center}}
 .hl-box{{position:relative;display:inline-block;padding:0 .12em}} .hl-bar{{position:absolute;left:0;right:-.1em;top:10%;bottom:4%;background:{accent};border-radius:.08em;transform:scaleX(0);transform-origin:left center}}
 .hl-txt{{position:relative;color:{text}}}
