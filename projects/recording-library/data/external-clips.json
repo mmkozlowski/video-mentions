@@ -49,6 +49,99 @@
   "parent": "ch-doram-6-kody-15-minut (master v1, doram.mov 601,97–637,38)"
  },
  {
+  "id": "ch-marpasz-2-100-godzin",
+  "kind": "chapter",
+  "source": "marpasz2m",
+  "code": "M2",
+  "title": "100 godzin miesięcznie mniej ręcznej pracy",
+  "brand": "flowbiz",
+  "ranges": [
+   [
+    0.1,
+    2.056
+   ],
+   [
+    2.341,
+    3.956
+   ],
+   [
+    4.311,
+    5.14
+   ],
+   [
+    5.98,
+    7.749
+   ],
+   [
+    7.954,
+    9.62
+   ],
+   [
+    10.46,
+    20.444
+   ],
+   [
+    20.86,
+    28.768
+   ],
+   [
+    28.925,
+    31.26
+   ],
+   [
+    34.9,
+    37.46
+   ],
+   [
+    37.645,
+    40.654
+   ],
+   [
+    40.796,
+    43.444
+   ],
+   [
+    43.705,
+    48.265
+   ],
+   [
+    48.49,
+    55.039
+   ],
+   [
+    55.318,
+    56.62
+   ],
+   [
+    57.24,
+    60.66
+   ],
+   [
+    62.16,
+    65.66
+   ],
+   [
+    66.62,
+    69.86
+   ],
+   [
+    73.42,
+    83.336
+   ],
+   [
+    83.566,
+    92.85
+   ]
+  ],
+  "duration": 78.432,
+  "splices": 18,
+  "uses": [
+   "reels-organic"
+  ],
+  "origin": "Youtube Projects/27-11 (master_recut.py, master biblioteki — surówki brak na dysku)",
+  "parent": "ch-marpasz-2-100-godzin (master v1, sesja 3444,40–3547,62)"
+ },
+ {
   "id": "ch-offers-1-oferta-5-minut",
   "kind": "chapter",
   "source": "offers1m",

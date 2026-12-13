@@ -83,14 +83,14 @@
   {
    "type": "title",
    "at": "Nikt",
-   "until": "Tak#1",
+   "until": "Dzięki",
    "kicker": "Praca, której nikt nie chce",
    "text": "Monotonna, *łatwa pomyłka, gaszenie pożarów"
   },
   {
    "type": "title",
-   "at": "Tak#1",
-   "until": 103.8,
+   "at": "Dzięki",
+   "until": 78.0,
    "kicker": "Co dalej z tą osobą?",
    "text": "Zadania, gdzie *człowiek jest potrzebny",
    "sub": "to, na co nigdy nie było czasu"

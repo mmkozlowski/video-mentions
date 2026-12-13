@@ -791,5 +791,24 @@
   "tail_db": -53.6,
   "head": "Pełna historia w odcinku",
   "tail": "Historia w odcinku na YouTube."
+ },
+ "ch-marpasz-2-100-godzin": {
+  "label": "ch-marpasz-2-100-godzin",
+  "file": "/Users/mac/orca/workspaces/video-mentions/rolki-anim-partia-03/projects/recording-library/build/library/ch-marpasz-2-100-godzin/master.mp4",
+  "ok": true,
+  "fail": [],
+  "warn": [
+   "sklejka 4.40 s: mowa po cięciem (-26.7 dB) — odsłuchaj",
+   "sklejka 28.06 s: mowa przed cięciem (-25.9 dB) — odsłuchaj",
+   "sklejka 48.69 s: mowa przed cięciem (-16.6 dB) — odsłuchaj",
+   "sklejka 48.69 s: mowa po cięciem (-28.4 dB) — odsłuchaj",
+   "sklejka 52.11 s: mowa przed cięciem (-16.5 dB) — odsłuchaj",
+   "sklejka 55.61 s: mowa przed cięciem (-18.1 dB) — odsłuchaj"
+  ],
+  "speech_db": -15.9,
+  "head_db": -41.1,
+  "tail_db": -180.0,
+  "head": "Teraz klient widzi,",
+  "tail": "było ważne, ale nigdy nie było czasu."
  }
 }
