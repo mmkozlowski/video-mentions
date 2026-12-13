@@ -1,0 +1,66 @@
+{
+ "clip": "r2711-a2",
+ "style": "A",
+ "label": "Animowane ikony i strzałki obok mówiącego",
+ "note": "Na pytania ludzi wyskakują dymki z ich słowami, na „trzy klocki” spadają logo Telegram, Hermes, Obsidian, na „razem” rysują się strzałki — schemat buduje się w rytm zdania.",
+ "fragment": [
+  4.6,
+  14.8
+ ],
+ "elements": [
+  {
+   "type": "bubbles",
+   "until": 8.45,
+   "items": [
+    {
+     "at": "pytają",
+     "text": "Co to za asystent?",
+     "x": 30,
+     "y": 700
+    },
+    {
+     "at": "właściwie",
+     "text": "Jakaś aplikacja?",
+     "x": 590,
+     "y": 840
+    },
+    {
+     "at": "asystent",
+     "big": true,
+     "x": 820,
+     "y": 230
+    }
+   ]
+  },
+  {
+   "type": "logo_stack",
+   "x": 860,
+   "y": 140,
+   "gap": 300,
+   "size": 172,
+   "link_at": "razem",
+   "pulse_at": "robotę",
+   "until": 13.05,
+   "items": [
+    {
+     "at": "trzy",
+     "logo": "telegram",
+     "color": "#229ED9",
+     "label": "Telegram"
+    },
+    {
+     "at": "klocki",
+     "logo": "hermes",
+     "color": "#0E1F1A",
+     "label": "Hermes"
+    },
+    {
+     "at": "które",
+     "logo": "obsidian",
+     "color": "#7C3AED",
+     "label": "Obsidian"
+    }
+   ]
+  }
+ ]
+}

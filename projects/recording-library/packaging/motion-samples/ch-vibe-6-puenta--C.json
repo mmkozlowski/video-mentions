@@ -1,0 +1,12 @@
+{
+ "clip": "ch-vibe-6-puenta",
+ "style": "C",
+ "label": "Wstawka-animacja AI z Higgsfield",
+ "note": "Na „AI obniżyło mocno bariery… wytwarzania kodu” w oknie twarzy na 3,8 s rozsypuje się mur z bloków kodu (Seedance 2.5, 4 s), z oznaczeniem AI; potem wraca twarz z „ale nie obniżyło bariery projektowania”.",
+ "higgsfield": {"job": "8235eab0-5d3b-4fa3-9243-5c5ac5746cbd", "model": "seedance_2_5", "duration": 4, "resolution": "720p", "aspect": "3:4", "credits": 28},
+ "fragment": [0, 13],
+ "elements": [
+  {"type": "insert", "at": "ai", "until": 4.85, "top": 0, "height": 1250,
+   "file": "assets/broll/video/hf-mur-kodu-pada.mp4"}
+ ]
+}

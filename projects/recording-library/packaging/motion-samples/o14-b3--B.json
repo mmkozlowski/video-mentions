@@ -1,0 +1,13 @@
+{
+ "clip": "o14-b3",
+ "style": "B",
+ "label": "Kinetyczna typografia liczby",
+ "note": "Każde wypowiedziane „raz, dwa… osiem” zapala kolejne pole i licznik obok głowy, na „pól” uderza „8 PÓL” — liczba z kartoteki wchodzi w oko, zanim pojawi się zrzut.",
+ "fragment": [0, 10],
+ "elements": [
+  {"type": "count_row", "y": 1050, "slot": 100, "gap": 18, "until": 3.62, "scrim_top": 960, "scrim_h": 330,
+   "words": ["raz", "dwa", "trzy", "cztery", "pięć", "sześć", "siedem", "osiem"],
+   "big": {"left": 20, "top": 330, "width": 290},
+   "slam": {"at": "pól", "text": "8 PÓL", "top": 990, "size": 150}}
+ ]
+}

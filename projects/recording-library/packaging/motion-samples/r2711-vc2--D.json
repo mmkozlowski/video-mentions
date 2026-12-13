@@ -1,0 +1,17 @@
+{
+ "clip": "r2711-vc2",
+ "style": "D",
+ "label": "Ekran, na którym coś się dzieje, plus przejścia (uwaga MK 13.12)",
+ "note": "Na „długich wymaganiach” spada stos stron z licznikiem do 20, na „prototyp” strony odlatują, a wjeżdża okno klikalnego prototypu z kliknięciem. Cięcia przecina pas światła. Przy „3 powodach” palec wskazuje błąd i pojawia się komentarz, „v1” zostaje przekreślone, wychodzi v2 z poprawką i znacznikiem „1 h”.",
+ "fragment": [12.6, 31.9],
+ "elements": [
+  {"type": "docs_to_screen", "top": 1230, "docs_at": "długich", "swap_at": "prototyp", "click_at": "klikalną", "until": 17.8,
+   "rows": [["ZAM/0142", "Stół dębowy"], ["ZAM/0143", "Krzesło tapicerowane"], ["ZAM/0144", "Komoda"]]},
+  {"type": "whip", "at": [17.8, 20.2]},
+  {"type": "proto_screen", "top": 1290, "at": "pierwsze", "point_at": "palcem", "note_at": "nie", "fail_at": "pomyłki",
+   "fix_at": "zła", "hour_at": "godzinę", "until": 31.85,
+   "note": "Brakuje statusu!", "hour": "1 h",
+   "rows": [["ZAM/0142", "Stół dębowy"], ["ZAM/0143", "Krzesło tapicerowane"], ["ZAM/0144", "Komoda"]],
+   "rows_v2": [["ZAM/0142", "Stół dębowy", "Nowe"], ["ZAM/0143", "Krzesło tapicerowane", "W produkcji"], ["ZAM/0144", "Komoda", "Nowe"]]}
+ ]
+}
