@@ -1,57 +1,57 @@
 {
  "id": "o14-b3",
- "file": "final/samples/o14-b3__reels-F.mp4",
+ "file": "final/samples/o14-b3--anim__reels-F.mp4",
  "model": "opus",
- "checked_at": "2026-12-13T17:16:40",
+ "checked_at": "2026-12-13T17:32:31",
  "ok": true,
  "items": {
   "A": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Na żadnym z 10 cięć nie ma urwanego słowa. W 28,84–30,23 s są trzy sklejki w 1,4 s, ale fraza „zmienić architekturę systemu, więc” czyta się w całości."
+   "note": "Na żadnym cięciu nie słychać urwanego słowa: „potrzebujesz.” @8,14, „sześciu.” @12,01 i „to.” @13,76 brzmią w całości, a słowa przy cięciach 9 i 10 też są pełne. Rolka kończy się pełnym „Dziękuję za oglądanie”."
   },
   "B": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Rolka zaczyna się od liczenia pól („Raz, dwa, trzy…”), a nie od końcówki poprzedniego zdania."
+   "note": "Rolka zaczyna się od „Raz, dwa…”, a mowa po każdym cięciu zaczyna się od pełnego słowa."
   },
   "C": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Na otwarciu „…osiem pól. Ty możesz mieć dziesięć, piętnaście, trzy.” nie pada, czego dotyczą pola. Kontekst dają plansze „Kiedy ustalić pola” i „Kartoteka materiału”. Mam wątpliwość, więc nie flaguję."
+   "note": ""
   },
   "D": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Rozciągnięte „zmienić” (1,0 s) leży tuż przed cięciem 8, a w zapisie ze słuchu nie ma tam wypełniacza. Przy „ponad normę” (43,2–44,1) też nie ma „eee” w zapisie ze słuchu. „Wszystko zależy to, od czego potrzebujesz” to lekko krzywa składnia w naturalnej mowie, a nie zająknięcie."
+   "note": "„ponad” jest rozciągnięte (43,2–44,1), ale w zapisie ze słuchu nie ma tam wypełniacza i obok nie ma cięcia. „zależy to, od czego potrzebujesz” to naturalna mowa, a nie zająknięcie, więc tego nie zgłaszam."
   },
   "E": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "„Najlepiej przewidzieć to o wiele szybciej do tego dojść” to elipsa z mowy, ale sens jest czytelny. Wątek „wcześniej, a nie po roku” jest domknięty. „Dziękuję” na planszy końcowej to najpewniej halucynacja Whispera na muzyce, bo zapis ze słuchu daje w tym miejscu inne słowa („Dzień dobry”)."
+   "note": "Hak (liczenie pól, a potem „Ty możesz mieć dziesięć, piętnaście, trzy”) jest domknięty i rozwija go dalsza część."
   },
   "F": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Pojęcia „specyfikacja” i „architektura” wspierają plansze w tej samej scenie: „Specyfikacja / budowanie samych specyfikacji”, „Przeniesienie danych”, „Nowa architektura”."
+   "note": "„Specyfikacja” ma na planszy dopisek „budowanie samych specyfikacji”, a „Po roku” dopisek „baza i działający system”. Na planszy „Pole dodane po roku to” są wyjaśnione oba koszty (przeniesienie danych, nowa architektura)."
   },
   "G": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Cięcia 1–3 i 5 wypadają na pełnoekranowych planszach. Na cięciach 6, 8, 9 i 10 przy kamerze widać zmianę kadru (zoom-cut) albo wejście planszy."
+   "note": "Cięcia 1–6 i 8–10 przykrywają plansze i animacje. Przy cięciu 7 (26,35) jest zoom-cut: twarz jest po nim wyraźnie większa."
   },
   "H": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Na planszach nie ma cen, licencji, płatnych funkcji ani znaczników roboczych."
+   "note": "Na planszach nie ma ceny, licencji ani płatnej funkcji, nie ma też znaczników roboczych."
   },
   "I": {
    "ok": true,

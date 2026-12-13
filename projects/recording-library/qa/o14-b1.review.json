@@ -1,57 +1,57 @@
 {
  "id": "o14-b1",
- "file": "final/samples/o14-b1__reels-F.mp4",
+ "file": "final/samples/o14-b1--anim__reels-F.mp4",
  "model": "opus",
- "checked_at": "2026-12-13T16:59:12",
+ "checked_at": "2026-12-13T17:30:01",
  "ok": true,
  "items": {
   "A": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Przy cięciu 7 (28,98 s) „kolorem” kończy się wg transkrypcji na 29,0, czyli tuż przy cięciu. W zapisie ze słuchu słowo jest całe, więc to wątpliwość, a nie błąd. Warto odsłuchać."
+   "note": "Końce przy cięciach brzmią do końca: „Materials.”, „zużywa,”, „zamówienia.”, „kolorem.”, „tysięcy.”, „tkaninę,”. Ostatnie słowo rolki „kosztować.” jest całe."
   },
   "B": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": ""
+   "note": "Rolka zaczyna się od pełnego „Tkanina”. Urwane „Ty wie…”, „Prac jest…” i „Myślę, że…” w zapisach przy cięciach to tylko początki dwusekundowych okien odsłuchu, a nie starty w środku słowa."
   },
   "C": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": ""
+   "note": "Przejście „…różniącej się tylko kolorem. | No to powiedzmy, że jak wybierzemy tkaninę premium” jest trochę nagłe, ale przykład z ceną domyka myśl o tkaninie, a plansza „8 → 5 tys. zł” to zapowiada."
   },
   "D": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Okno cięcia 9 (32,68 s) Whisper odczytał jako „I, a, a, a…”. To halucynacja: zapis ze słuchu „ona będzie tutaj kosztowała niecałe 8000” jest czysty."
+   "note": "W zapisie ze słuchu nie ma wypełniaczy ani powtórek. „Wymieszasz” jest rozciągnięte do 1,2 s, ale wypada przed pauzą na końcu zdania i ma dobrą końcówkę. Ciąg „a, a, a…” przy cięciu 9 to halucynacja odsłuchu: w transkrypcji i w zapisie ze słuchu w tym miejscu jest płynne „kosztowała niecałe 8 tysięcy”."
   },
   "E": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": ""
+   "note": "Wszystkie zdania są domknięte. Hook „Tkanina nie wchodzi do Bill of Materials” jest pełnym zdaniem i buduje napięcie, które spłaca przykład z ceną."
   },
   "F": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Termin „Bill of Materials” pada bez definicji. Plansza otwierająca „BOM w meblach tapicerowanych / nie w kartotece wyrobu” wystarcza widzowi z branży."
+   "note": "„Bill of Materials” wyjaśnia następne zdanie: „Wyrób wie tylko, ile metrów zużywa”. Pomagają też plansze „Kartoteka wyrobu” i „Katalog: jaki wyrób / Zamówienie: w czym”."
   },
   "G": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "uwaga w „uwagi” (G blokuje B2)"
+   "note": "Cięcia są przykryte przejściem split ↔ pełna twarz, planszą 100 poduszek z wipe'em albo przybliżeniem (cięcia 9 i 10). Przy cięciu 9 zmiana skali w dolnej ramce jest niewielka, ale widoczna."
   },
   "H": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Kwoty 4 961 zł i 7 946 zł to wyniki z demo systemu, a nie cennik produktu. Nie ma znaczników roboczych."
+   "note": "Kwoty 7 946 zł i 4 961 zł pochodzą z pokazywanego na żywo ekranu z danymi demonstracyjnymi, a nie z cennika produktu. Na ekranie nie ma znaczników roboczych."
   },
   "I": {
    "ok": true,
@@ -90,15 +90,6 @@
    "note": ""
   }
  },
- "notatka_mk": "Rolka jest ok do publikacji. Odsłuchaj tylko koniec „kolorem” przy 28,98 s, czy nie jest ścięty. Skok głowy w dolnej ramce na 32,68 s warto przykryć zoomem albo przybliżeniem ekranu.",
- "uwagi": [
-  {
-   "G": {
-    "ok": false,
-    "quote": "tutaj kosztowała | niecałe 8",
-    "time": 32.68,
-    "note": "Uwaga, nie blokuje. W dolnej ramce split ta sama poza, a głowa lekko przesuwa się na cięciu 9 (32,68 s) i na cięciu 1 (2,95 s). Na cięciu 10 (34,05 s) skok przykrywa zmiana ekranu u góry."
-   }
-  }
- ]
+ "notatka_mk": "",
+ "uwagi": []
 }
