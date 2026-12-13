@@ -672,7 +672,7 @@ class Composition:
         elif style == "reveal":
             # 13.12 (MK o o14-b3: „3 linie tekstu, przekreślenie… topornie… ciekawsze przejścia tekstowe”): słowa wychodzą
             # spod maski od dołu z rozmycia na ostrość, linia po linii na mowie (`at`), słowo z * dostaje marker
-            sizes = [int(min(fit(ln.replace("*", ""), width, 190 if self.vertical else 150, 1, 60), 190)) for ln in ev["lines"]]
+            sizes = [int(fit(ln.replace("*", ""), 980 if self.vertical else 1500, 210 if self.vertical else 150, 1, 80)) for ln in ev["lines"]]
             rows = "".join(f'<div class="rv-line" style="font-size:{sz}px">'
                            + " ".join(f'<span class="rv-m"><span class="rv-w{" rv-acc" if w.startswith("*") else ""}">'
                                       + (f'<i class="rv-hl"></i>' if w.startswith("*") else "") + f'<b>{esc(w.lstrip("*"))}</b></span></span>'
@@ -681,14 +681,14 @@ class Composition:
             inner = label + f'<div class="rv">{rows}</div>'
         elif style == "highlight":
             # zamiast przekreślenia: marker przesuwa się po słowie (13.12) — tekst gaśnie pod markerem do koloru tła
-            big = fit(ev["main"], width, 240 if not self.vertical else 190, 1, 90)
+            big = fit(ev["main"], 980 if self.vertical else 1500, 240, 1, 90)
             inner = (label + f'<div class="bt-main hl-main" style="font-size:{big}px"><span class="hl-box"><i class="hl-bar"></i>'
                      f'<span class="hl-txt">{esc(ev["main"])}</span></span></div>'
                      + '<div class="bt-sub">' + "".join(f'<span class="w">{esc(w)}</span>' for w in ev.get("sub", [])) + '</div>')
         elif style == "meter":
             # pasek „norma” wypełnia się do kreski limitu i przelewa za nią (13.12, pomysł z sesji --anim)
-            track = 860 if self.vertical else 1200
-            big = fit(ev["title"], width, 150 if self.vertical else 120, 1, 60)
+            track = 940 if self.vertical else 1300
+            big = fit(ev["title"], 980 if self.vertical else 1500, 200 if self.vertical else 150, 1, 80)
             inner = (label + f'<div class="mt-title" style="font-size:{big}px">{esc(ev["title"])}</div>'
                      f'<div class="mt" style="width:{track}px"><div class="mt-track"><i class="mt-fill"></i><i class="mt-over"></i></div>'
                      f'<div class="mt-limit"><span>{esc(ev.get("limit_label", "norma"))}</span></div>'
@@ -697,9 +697,9 @@ class Composition:
         elif style == "timeline":
             # krótka oś czasu: linia się rysuje, przystanki zapalają się po kolei, znacznik (np. „PRZED”) spada na odcinek
             stops = ev["stops"]
-            axis = 900 if self.vertical else 1300
-            big = fit(ev.get("title", ""), width, 120 if self.vertical else 96, 2, 50) if ev.get("title") else 0
-            pos = [round(i * 100 / (len(stops) - 1), 2) for i in range(len(stops))]
+            axis = 980 if self.vertical else 1400
+            big = fit(ev.get("title", ""), 980 if self.vertical else 1500, 150 if self.vertical else 110, 2, 70) if ev.get("title") else 0
+            pos = [round(14 + i * 72 / (len(stops) - 1), 2) for i in range(len(stops))]   # podpisy przystanków mieszczą się w kadrze
             seg = ev.get("marker_between", [0, 1])
             mpos = (pos[seg[0]] + pos[seg[1]]) / 2
             inner = (label + (f'<div class="tl-title" style="font-size:{big}px">{self.words_html(ev["title"])}</div>' if big else "")
@@ -747,6 +747,7 @@ class Composition:
                 self.js.append(f'tl.fromTo("{line} .rv-w",{{yPercent:110,opacity:0,filter:"blur(14px)"}},'
                                f'{{yPercent:0,opacity:1,filter:"blur(0px)",duration:0.5,stagger:0.07,ease:"power3.out"}},{q(when)});')
                 self.js.append(f'tl.fromTo("{line} .rv-hl",{{scaleX:0}},{{scaleX:1,duration:0.35,ease:"power2.inOut"}},{q(when + 0.45)});')
+                self.js.append(f'tl.to("{line} .rv-acc b",{{color:"{self.pal["on_accent"]}",duration:0.15}},{q(when + 0.6)});')
                 when += 0.45
         elif style == "highlight":
             mark = self.clock.at(ev["mark_at"], floor=start - 0.3) if ev.get("mark_at") else t + 0.9
@@ -1582,20 +1583,20 @@ html,body{{width:100%;height:100%;overflow:hidden;background:{bg};color:{text};f
 .bt-slam{{width:100%;height:8px;background:{danger};transform-origin:left center}}
 .rv{{display:flex;flex-direction:column;align-items:center;gap:6px}} .rv-line{{font-weight:900;line-height:1.08;letter-spacing:-.03em;color:{text};white-space:nowrap}}
 .rv-m{{display:inline-block;overflow:hidden;vertical-align:bottom;padding:0 .04em .06em}} .rv-w{{display:inline-block;position:relative}}
-.rv-w b{{position:relative;font-weight:inherit}} .rv-acc{{color:{on_accent}}} .rv-acc b{{padding:0 .08em}}
+.rv-w b{{position:relative;font-weight:inherit}} .rv-acc{{color:{accent}}} .rv-acc b{{padding:0 .08em}}
 .rv-hl{{position:absolute;left:0;right:0;top:12%;bottom:6%;background:{accent};border-radius:.08em;transform:scaleX(0);transform-origin:left center}}
 .hl-box{{position:relative;display:inline-block;padding:0 .12em}} .hl-bar{{position:absolute;left:0;right:0;top:10%;bottom:4%;background:{accent};border-radius:.08em;transform:scaleX(0);transform-origin:left center}}
 .hl-txt{{position:relative;color:{text}}}
 .mt-title{{font-weight:900;line-height:1;letter-spacing:-.03em;color:{text}}}
-.mt{{position:relative;padding-top:64px}} .mt-track{{position:relative;height:56px;border-radius:28px;background:{line};overflow:hidden}}
+.mt{{position:relative;padding-top:70px}} .mt-track{{position:relative;height:72px;border-radius:36px;background:{line};overflow:hidden}}
 .mt-fill{{position:absolute;left:0;top:0;bottom:0;width:0;background:{accent}}} .mt-over{{position:absolute;top:0;bottom:0;width:0;background:{accent2}}}
-.mt-limit{{position:absolute;top:0;bottom:-14px;width:0;border-left:5px dashed {text}}} .mt-limit span{{position:absolute;left:-200px;width:400px;top:0;text-align:center;font-family:'{mono}',sans-serif;font-size:30px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:{muted}}}
-.mt-val{{margin-top:22px;font-size:96px;font-weight:900;color:{accent};letter-spacing:-.03em}}
+.mt-limit{{position:absolute;top:0;bottom:-14px;width:0;border-left:5px dashed {text}}} .mt-limit span{{position:absolute;right:16px;white-space:nowrap;top:4px;text-align:right;font-family:'{mono}',sans-serif;font-size:30px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:{muted}}}
+.mt-val{{margin-top:22px;font-size:130px;font-weight:900;color:{accent};letter-spacing:-.03em}}
 .tl-title{{font-weight:900;line-height:1.05;letter-spacing:-.03em;color:{text};max-width:960px}} .tl-title .w{{display:inline-block}} .tl-title .acc{{color:{accent}}}
 .tl{{position:relative;height:300px;margin-top:40px}} .tl-line{{position:absolute;left:0;right:0;top:150px;height:8px;margin-top:-4px;border-radius:4px;background:{muted};transform:scaleX(0);transform-origin:left center}}
 .tl-stop{{position:absolute;top:150px;width:0}} .tl-stop i{{position:absolute;left:-18px;top:-18px;width:36px;height:36px;border-radius:50%;background:{bg};border:7px solid {muted};box-sizing:border-box}}
-.tl-stop span{{position:absolute;left:-180px;width:360px;top:40px;text-align:center;font-size:40px;font-weight:700;color:{text}}}
-.tl-mark{{position:absolute;top:0;width:0}} .tl-mark span{{position:absolute;left:-140px;width:280px;top:0;text-align:center;font-family:'{mono}',sans-serif;font-size:44px;font-weight:700;letter-spacing:.1em;padding:12px 0;border-radius:16px;background:{accent};color:{on_accent}}}
+.tl-stop span{{position:absolute;left:-170px;width:340px;top:44px;text-align:center;font-size:46px;font-weight:700;color:{text}}}
+.tl-mark{{position:absolute;top:0;width:0}} .tl-mark span{{position:absolute;left:-150px;width:300px;top:0;text-align:center;font-family:'{mono}',sans-serif;font-size:52px;font-weight:700;letter-spacing:.1em;padding:12px 0;border-radius:16px;background:{accent};color:{on_accent}}}
 .tl-mark i{{position:absolute;left:-14px;top:78px;width:0;height:0;border-left:14px solid transparent;border-right:14px solid transparent;border-top:22px solid {accent}}}
 .zone-lower{{left:70px;bottom:70px;width:1140px}}
 .zone-lower .card{{background:{bg}F0;padding:30px 40px 34px;border-radius:26px;border-left:8px solid {accent};box-shadow:0 18px 50px rgba(0,0,0,.45)}}
