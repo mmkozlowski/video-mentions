@@ -1,6 +1,6 @@
 # „System z klocków" — wersja wow (pomysł, Higgsfield)
 
-**Data:** 2026-12-10 · **Status:** pomysł do decyzji. Nic nie wygenerowane, 0 kredytów wydanych.
+**Data:** 2026-12-10 · **Status:** szkice 480p z dźwiękiem gotowe (13.12.2026, 63 kr.), finał 1080p czeka na akceptację.
 **Skąd:** Mateusz po obejrzeniu wieży z HTML (`screens/block-tower`): „bardzo proste animacje,
 chcę coś dużo mocniejszego, bardziej konkretnego". Wieża z HTML zostaje jako tania wersja
 i wizualizacja na stronę. Ta karta opisuje rolkę reklamową, która ma zatrzymać kciuk.
@@ -74,3 +74,19 @@ ręczny przełącznik AI przy publikacji. Nagrania Mateusza, tekst i stoper z HT
 2. Szkice 480p wszystkich 5 ujęć, pokazuję zestaw (link w tailnecie).
 3. Poprawki promptów tylko tam, gdzie ruch nie siadł.
 4. Finał 1080p, montaż z nagraniem Mateusza, napisy i oznaczenie AI w HTML.
+
+## Szkice 13.12.2026 (Seedance 2.5, 480p, z dźwiękiem z generatora)
+
+Podgląd całości (21 s, 4 ujęcia, znak AI przez 4 s): `blocks-hf-draft.mp4` w tailnecie
+(`pliki/flowbiz-klocki-2027/`), pojedyncze ujęcia `hf-shot1..4-draft.mp4`. Pliki poza gitem
+(`build/hf-blocks/`). Kadry startowe: grafiki GPT z dopełnioną górą do 9:16 (`a2` pominięte — wypustki LEGO).
+
+| # | Ujęcie | Job ID (do dokończenia w 1080p przez `draft_job_id`) |
+|---|---|---|
+| 1 | stos premium, spada chromowa kostka, stos się przechyla | `f8c27a47-564d-45d3-b4c2-2f6561686746` |
+| 2 | wybuch w slow-mo w obiektyw, ciemność | `98d1f16e-f052-4aba-9cbd-9c56349293a6` |
+| 3 | fundament z falą światła, moduły zatrzaskują się w wieżę | `e360ec73-c344-45ad-8d59-1a34938d9c5b` |
+| 4 | impuls po szwie, nowy moduł, odjazd do hali produkcyjnej | `af2d75af-15f0-4ebe-858e-4f717bf9ac1a` |
+
+Koszt: 63 kr. (saldo 1096,75 → 1033,75). Dokończenie 4 ujęć w 1080p z tych samych szkiców
+(bez losowania od nowa) — szacunek ~4 × 80 kr.
