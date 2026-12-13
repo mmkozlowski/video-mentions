@@ -4,6 +4,7 @@ Wiedza **cross-project** o produkcji wideo reklamowego. Zasady montażu zebrane 
 [`WYTYCZNE-MONTAZU.md`](../WYTYCZNE-MONTAZU.md) — nowa ogólna poprawka Mateusza trafia też tam. Rzeczy specyficzne dla
 jednego klienta/produktu leżą w `projects/<nazwa>/ai/`, nie tutaj.
 
+- [Przejścia plansz: pułapki](memory/przejscia-enter-pulapki.md) — `count_dur` ≠ `dur`, `xPercent` belki liczy się od własnej szerokości, master z dowiązanej biblioteki bywa starszy niż edl
 - [Higgsfield MCP: limity](memory/higgsfield-mcp-limity.md) — trial „unlimited" nie działa przez MCP (liczą się tylko kredyty); `veo3_1_lite` wymusza 8 s przy start+end frame; polski TTS tylko przez `text2speech_v2`/elevenlabs
 - [Pipeline montażu](memory/pipeline-montazu.md) — kredyty wyłącznie na generacje, cały montaż lokalnie za darmo; zmiana copy nie kosztuje ani kredyta
 - [Copy i hook](memory/copy-i-hook.md) — ból odbiorcy bije opis produktu, ruch w 1. s bije treść; narracja kupuje sustain kosztem hooka

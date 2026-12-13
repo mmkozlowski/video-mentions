@@ -1,0 +1,18 @@
+{
+ "clip": "ch-offers-1-oferta-5-minut",
+ "variant": "katalog-przejsc",
+ "brand": "flowbiz",
+ "formats": ["youtube"],
+ "_note": "Szkic katalogu przejść 12.12 (brief 3 cmo) — próbka do wyboru kierunków, nie do publikacji. Nadtytuł planszy = nazwa przejścia do storyboardu.",
+ "topic": {"kicker": "Oferty w 5 minut", "text": "Asystent AI *czyta maile", "sub": "szkic oferty w locie"},
+ "events": [
+  {"type": "slate", "enter": "swipe", "at": 5.0, "dur": 2.9, "kicker": "enter: swipe", "text": "Producent *maszyn sportowych"},
+  {"type": "slate", "enter": "doors", "at": 8.2, "dur": 3.0, "kicker": "enter: doors", "text": "Asystent AI *czyta maile"},
+  {"type": "slate", "enter": "bars", "at": 15.9, "dur": 3.0, "kicker": "enter: bars", "text": "Szkic oferty *w locie"},
+  {"type": "slate", "enter": "diagonal", "at": 21.8, "dur": 3.0, "kicker": "enter: diagonal", "text": "Powiadomienie *na Telegramie"},
+  {"type": "slate", "enter": "blur-zoom", "at": 26.5, "dur": 3.0, "kicker": "enter: blur-zoom", "text": "Akceptujesz *albo poprawiasz"},
+  {"type": "beat", "style": "count", "at": 31.6, "dur": 4.6, "label": "Wszystko w ciągu", "to": 5, "suffix": " min", "bottom": "wcześniej: nawet kilkanaście godzin"},
+  {"type": "slate", "enter": "glitch", "at": 41.8, "dur": 3.0, "kicker": "enter: glitch", "text": "Odkopywanie *starych ofert"},
+  {"type": "slate", "enter": "swipe", "bg": "bg3d-forest-01", "at": 52.4, "dur": 4.4, "kicker": "łącznik · bg: bg3d-forest-01", "text": "Od poniedziałku *do wtorku"}
+ ]
+}

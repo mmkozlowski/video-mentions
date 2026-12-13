@@ -253,6 +253,22 @@ ENTER_FX = {
     "blinds": ('{clipPath:"inset(50% 0% 50% 0%)"}', '{clipPath:"inset(0% 0% 0% 0%)"}', 0.45),
 }
 ENTER_CYCLE = ["wipe", "push", "iris", "rise", "zoom", "blinds"]
+# Katalog przejść 12.12 (brief 3 cmo, vault marketing/plans/2026-12-12-plan-higgsfield.md): wejścia
+# z ruchem marki zamiast samego przenikania. Proste z/do jak wyżej + trzy z dodatkową warstwą
+# (ENTER_LAYERED: belka, pasy, cyfrowe przesunięcie). Poza cyklem auto — tylko jawnie: `"enter": "swipe"`.
+# Podgląd każdego: final/catalog/transitions/ (KATALOG-UKLADOW, sekcja „Przejścia”).
+ENTER_FX.update({
+    "doors": ('{clipPath:"inset(0% 50% 0% 50%)"}', '{clipPath:"inset(0% 0% 0% 0%)"}', 0.55),
+    "diagonal": ('{clipPath:"polygon(0% 0%,0% 0%,-40% 100%,-40% 100%)"}', '{clipPath:"polygon(0% 0%,140% 0%,100% 100%,-40% 100%)"}', 0.6),
+    "blur-zoom": ('{scale:1.5,opacity:0,filter:"blur(28px)"}', '{scale:1,opacity:1,filter:"blur(0px)"}', 0.55),
+})
+ENTER_LAYERED = ("swipe", "bars", "glitch")
+# Odcinki 16:9 (MK 13.12: „fajne te przejścia i dźwięki — opcje do wdrożenia do odcinków”): storyboard odcinka
+# z `"enters": "auto"` dostaje cykl z katalogu na planszach bez własnego `enter`. Bez pola — jak dotąd
+# (przenikanie + błysk), żeby gotowe odcinki renderowały się 1:1. `glitch` i `count` tylko jawnie.
+ENTER_CYCLE_EPISODE = ["swipe", "doors", "bars", "diagonal", "blur-zoom"]
+# Tła 3D na plansze/łączniki (Higgsfield GPT Image, kolory forest; 1 kr za sztukę) — `"bg": "<nazwa>"`.
+BG3D = PROJECT / "assets" / "higgsfield"
 
 
 DIGIT_GROUP = re.compile(r"^\*?\+?\d[\d\u00a0]*%?$")
@@ -286,6 +302,15 @@ def fit(text, width, largest, lines=1, smallest=34):
     clean = text.replace("*", "")
     longest = max((len(w) for w in tokens(clean)), default=1)
     size = min(largest, width / (0.68 * longest), width * lines / (0.64 * max(len(clean), 1)))
+    return max(smallest, int(size))
+
+
+def fit_tight(text, width, largest, lines=1, smallest=60):
+    """Jak fit(), ale z szerokością znaku zmierzoną na klatkach Plus Jakarta 900 (13.12: ~0,49 em w „Na początku trzy?”, szerokie o/n/m do ~0,6 em — „Ponad normę” łamało się przy 0,52) —
+    fit() z 0,64–0,68 em zostawiał nowe plansze tekstowe na ~70% szerokości kadru."""
+    clean = text.replace("*", "")
+    longest = max((len(w) for w in tokens(clean)), default=1)
+    size = min(largest, width / (0.56 * longest), width * lines / (0.6 * max(len(clean), 1)))
     return max(smallest, int(size))
 
 
@@ -328,7 +353,7 @@ class Composition:
         self.html, self.js, self.media = [], [], {}
         self.n = 0
         self.ai_shown = False
-        self.next_enter, self.enter_n = None, 0
+        self.next_enter, self.enter_n, self.next_bg, self.last_enter = None, 0, None, None
         self.panel_busy = []
         self.side_windows = []
         self.hook_end = 0.0
@@ -558,10 +583,20 @@ class Composition:
                            f'duration:0.5,ease:"power3.inOut"}},{start});')
             self.js.append(f'tl.to("#video-wrap",{{scale:1,x:0,y:0,borderRadius:0,duration:0.5,ease:"power3.inOut"}},{round(end - 0.5, 4)});')
             self.js.append(f'tl.set("#video-wrap",{{zIndex:1}},{end});')
+        bg, self.next_bg = getattr(self, "next_bg", None), None
+        backdrop = '<div class="end-grid"></div>'
+        if bg:
+            # tło 3D z Higgsfield pod siatką: powolny najazd, żeby plansza nie stała martwo
+            self.media[f"{bg}.png"] = BG3D / f"{bg}.png"
+            backdrop = f'<img class="slate-bg" src="media/{bg}.png" alt="">' + backdrop
         self.html.append(f'<div class="slate clip{" pip" if pip else ""}{" " + cls if cls else ""}" id="{sid}" style="opacity:0" data-start="{start}" data-duration="{round(end - start, 4)}" '
-                         f'data-track-index="8"><div class="end-grid"></div><div class="slate-body">{self.series_tag()}{inner}</div></div>')
+                         f'data-track-index="8">{backdrop}<div class="slate-body">{self.series_tag()}{inner}</div></div>')
+        if bg:
+            self.js.append(f'tl.fromTo("#{sid} .slate-bg",{{scale:1.12,xPercent:-2}},{{scale:1,xPercent:2,duration:{round(end - start, 4)},ease:"none"}},{start});')
         enter = None if instant else self.take_enter()
-        if instant:
+        if enter in ENTER_LAYERED:
+            self.layered_enter(enter, sid, start)
+        elif instant:
             self.js.append(f'tl.set("#{sid}",{{opacity:1}},{start});')
         elif enter in ENTER_FX:
             self.js.append(f'tl.set("#{sid}",{{opacity:1}},{start});')
@@ -573,13 +608,40 @@ class Composition:
         self.js.append(f'tl.to("#{sid}",{{opacity:0,duration:0.22}},{round(end - 0.22, 4)});')
         return sid
 
+    def layered_enter(self, enter, sid, start):
+        """Wejścia z dodatkową warstwą nad planszą (katalog przejść 12.12)."""
+        q, accent = self.q, self.pal["accent"]
+        lid = self.uid("x")
+        if enter == "swipe":
+            # miętowa belka przecina ekran po skosie, plansza odsłania się tuż za jej krawędzią
+            self.html.append(f'<div class="fx-swipe clip" id="{lid}" data-start="{q(start)}" data-duration="0.7" data-track-index="9"><i></i></div>')
+            self.js.append(f'tl.fromTo("#{lid} i",{{xPercent:-160}},{{xPercent:280,duration:0.6,ease:"power3.inOut"}},{q(start)});')
+            self.js.append(f'tl.set("#{sid}",{{opacity:1}},{q(start)});')
+            self.js.append(f'tl.fromTo("#{sid}",{{clipPath:"inset(0% 100% 0% 0%)"}},{{clipPath:"inset(0% 0% 0% 0%)",duration:0.6,ease:"power3.inOut"}},{q(start + 0.06)});')
+        elif enter == "bars":
+            # pięć pasów marki spada z przesunięciem, zakrywa kadr i rozjeżdża się w dół, odsłaniając planszę
+            bars = "".join(f'<i style="left:{k * 20}%"></i>' for k in range(5))
+            self.html.append(f'<div class="fx-bars clip" id="{lid}" data-start="{q(start)}" data-duration="0.95" data-track-index="9">{bars}</div>')
+            self.js.append(f'tl.fromTo("#{lid} i",{{yPercent:-100}},{{yPercent:0,duration:0.32,ease:"power3.in",stagger:0.05}},{q(start)});')
+            self.js.append(f'tl.set("#{sid}",{{opacity:1}},{q(start + 0.5)});')
+            self.js.append(f'tl.to("#{lid} i",{{yPercent:100,duration:0.32,ease:"power3.out",stagger:0.05}},{q(start + 0.5)});')
+        else:   # glitch — krótko (0,35 s), do mocnych zmian tematu, nie częściej niż raz na blok
+            self.html.append(f'<div class="fx-glitch clip" id="{lid}" data-start="{q(start)}" data-duration="0.4" data-track-index="9"><i></i><i></i><i></i></div>')
+            self.js.append(f'tl.set("#{sid}",{{opacity:1}},{q(start)});')
+            for k, (dx, clip) in enumerate([(-60, "inset(10% 0 62% 0)"), (40, "inset(48% 0 30% 0)"), (-24, "inset(76% 0 6% 0)"), (0, "inset(0% 0 0% 0)")]):
+                self.js.append(f'tl.set("#{sid}",{{x:{dx},clipPath:"{clip}"}},{q(start + k * 0.07)});')
+            self.js.append(f'tl.fromTo("#{lid} i",{{opacity:0.9,xPercent:-20}},{{opacity:0,xPercent:20,duration:0.3,stagger:0.04,ease:"steps(4)"}},{q(start)});')
+            self.js.append(f'tl.set("#{sid}",{{clipPath:"none"}},{q(start + 0.3)});')
+
     def take_enter(self):
         """Przejście planszy: z pola `enter` zdarzenia albo kolejne z cyklu (MK 01.12: „masz sporo fajnych
         przejść… a wykorzystujesz cały czas to samo”). Okładka i plansza końcowa zostają przy przenikaniu."""
         enter, self.next_enter = getattr(self, "next_enter", None), None
         if enter == "auto":
-            enter = ENTER_CYCLE[self.enter_n % len(ENTER_CYCLE)]
+            cycle = ENTER_CYCLE if self.vertical else ENTER_CYCLE_EPISODE
+            enter = cycle[self.enter_n % len(cycle)]
             self.enter_n += 1
+        self.last_enter = enter
         return enter
 
     def card_mockup(self, ev, start, end):
@@ -607,6 +669,52 @@ class Composition:
             inner = (label + f'<div class="bt-num" style="font-size:{big}px">{esc(ev["num"])}<div class="bt-burst">'
                      + "".join('<i></i>' for _ in range(10)) + '</div></div>'
                      + (f'<div class="bt-bottom">{esc(ev["bottom"])}</div>' if ev.get("bottom") else ""))
+        elif style == "count":
+            # akcent na liczbie (12.12): licznik od zera w pierścieniu, który domyka się razem z liczbą
+            shown = f'{ev.get("prefix", "")}{ev["to"]}{ev.get("suffix", "")}'
+            big = fit(shown, 560 if self.vertical else 620, 220, 1, 90)
+            ring = 620 if self.vertical else 560
+            inner = (label + f'<div class="bt-count" style="width:{ring}px;height:{ring}px"><svg viewBox="0 0 100 100"><circle class="bt-track" cx="50" cy="50" r="46"/>'
+                     f'<circle class="bt-ring" cx="50" cy="50" r="46" pathLength="100"/></svg>'
+                     f'<div class="bt-num" style="font-size:{big}px">{esc(ev.get("prefix", ""))}<span class="bt-val">{ev.get("from", 0)}</span>{esc(ev.get("suffix", ""))}</div></div>'
+                     + (f'<div class="bt-bottom">{esc(ev["bottom"])}</div>' if ev.get("bottom") else ""))
+        elif style == "reveal":
+            # 13.12 (MK o o14-b3: „3 linie tekstu, przekreślenie… topornie… ciekawsze przejścia tekstowe”): słowa wychodzą
+            # spod maski od dołu z rozmycia na ostrość, linia po linii na mowie (`at`), słowo z * dostaje marker
+            sizes = [fit_tight(ln, 900 if self.vertical else 1500, 230 if self.vertical else 160) for ln in ev["lines"]]
+            rows = "".join(f'<div class="rv-line" style="font-size:{sz}px">'
+                           + " ".join(f'<span class="rv-m"><span class="rv-w{" rv-acc" if w.startswith("*") else ""}">'
+                                      + (f'<i class="rv-hl"></i>' if w.startswith("*") else "") + f'<b>{esc(w.lstrip("*"))}</b></span></span>'
+                                      for w in ln.split())
+                           + '</div>' for ln, sz in zip(ev["lines"], sizes))
+            inner = label + f'<div class="rv">{rows}</div>'
+        elif style == "highlight":
+            # zamiast przekreślenia: marker przesuwa się po słowie (13.12) — tekst gaśnie pod markerem do koloru tła
+            big = fit_tight(ev["main"], 900 if self.vertical else 1500, 250)
+            inner = (label + f'<div class="bt-main hl-main" style="font-size:{big}px"><span class="hl-box"><i class="hl-bar"></i>'
+                     f'<span class="hl-txt">{esc(ev["main"])}</span></span></div>'
+                     + '<div class="bt-sub">' + "".join(f'<span class="w">{esc(w)}</span>' for w in ev.get("sub", [])) + '</div>')
+        elif style == "meter":
+            # pasek „norma” wypełnia się do kreski limitu i przelewa za nią (13.12, pomysł z sesji --anim)
+            track = 940 if self.vertical else 1300
+            big = fit_tight(ev["title"], 900 if self.vertical else 1500, 220 if self.vertical else 160)
+            inner = (label + f'<div class="mt-title" style="font-size:{big}px">{esc(ev["title"])}</div>'
+                     f'<div class="mt" style="width:{track}px"><div class="mt-track"><i class="mt-fill"></i><i class="mt-over"></i></div>'
+                     f'<div class="mt-limit"><span>{esc(ev.get("limit_label", "norma"))}</span></div>'
+                     f'<div class="mt-val"><span class="mt-num">0</span>%</div></div>'
+                     + '<div class="bt-sub">' + "".join(f'<span class="w">{esc(w)}</span>' for w in ev.get("sub", [])) + '</div>')
+        elif style == "timeline":
+            # krótka oś czasu: linia się rysuje, przystanki zapalają się po kolei, znacznik (np. „PRZED”) spada na odcinek
+            stops = ev["stops"]
+            axis = 980 if self.vertical else 1400
+            big = fit_tight(ev.get("title", ""), 980 if self.vertical else 1500, 170 if self.vertical else 120, 2) if ev.get("title") else 0
+            pos = [round(14 + i * 72 / (len(stops) - 1), 2) for i in range(len(stops))]   # podpisy przystanków mieszczą się w kadrze
+            seg = ev.get("marker_between", [0, 1])
+            mpos = (pos[seg[0]] + pos[seg[1]]) / 2
+            inner = (label + (f'<div class="tl-title" style="font-size:{big}px">{self.words_html(ev["title"])}</div>' if big else "")
+                     + f'<div class="tl" style="width:{axis}px"><i class="tl-line"></i>'
+                     + "".join(f'<div class="tl-stop" style="left:{p}%"><i></i><span>{esc(s)}</span></div>' for p, s in zip(pos, stops))
+                     + f'<div class="tl-mark" style="left:{mpos}%"><span>{esc(ev["marker"])}</span><i></i></div></div>')
         else:   # slam
             l1, l2, l3 = ev["lines"]
             # 16:9: trzy linie o 30% mniejsze — pełny rozmiar łamał się na dwie linie i wychodził z kadru (Mateusz 12.10)
@@ -630,13 +738,62 @@ class Composition:
                 angle = i * 36
                 self.js.append(f'tl.fromTo("#{sid} .bt-burst i:nth-child({i + 1})",{{opacity:1,x:0,y:0}},'
                                f'{{opacity:0,x:Math.cos({angle}*Math.PI/180)*260,y:Math.sin({angle}*Math.PI/180)*260,duration:0.6,ease:"power2.out"}},{q(t + 0.75 + i * 0.03)});')
+        elif style == "count":
+            dur = ev.get("count_dur", 1.3)   # `dur` to czas całej planszy, nie liczenia
+            self.js.append(f'tl.fromTo("#{sid} .bt-count",{{opacity:0,scale:0.7}},{{opacity:1,scale:1,duration:0.4,ease:"back.out(1.6)"}},{q(t + 0.1)});')
+            self.js.append(f'tl.fromTo("#{sid} .bt-ring",{{strokeDashoffset:100}},{{strokeDashoffset:0,duration:{dur},ease:"power2.out"}},{q(t + 0.3)});')
+            self.js.append(f'(function(){{var o={{v:{ev.get("from", 0)}}};tl.to(o,{{v:{ev["to"]},duration:{dur},ease:"power2.out",onUpdate:function(){{'
+                           f'var e=document.querySelector("#{sid} .bt-val");if(e)e.textContent=Math.round(o.v)}}}},{q(t + 0.3)});}})();')
+            self.js.append(f'tl.fromTo("#{sid} .bt-num",{{scale:1}},{{scale:1.12,duration:0.12,yoyo:true,repeat:1,ease:"power2.out"}},{q(t + 0.3 + dur)});')
+            self.js.append(f'tl.fromTo("#{sid} .bt-bottom",{{opacity:0,y:25}},{{opacity:1,y:0,duration:0.4}},{q(t + 0.5 + dur)});')
+        elif style == "reveal":
+            anchors = ev.get("at_lines") or []
+            when = t + 0.15
+            for k, _ in enumerate(ev["lines"]):
+                if k < len(anchors) and anchors[k]:
+                    when = max(when, min(end - 0.8, self.clock.at(anchors[k], floor=start - 0.3)))
+                line = f'#{sid} .rv-line:nth-child({k + 1})'
+                self.js.append(f'tl.fromTo("{line} .rv-w",{{yPercent:110,opacity:0,filter:"blur(14px)"}},'
+                               f'{{yPercent:0,opacity:1,filter:"blur(0px)",duration:0.5,stagger:0.07,ease:"power3.out"}},{q(when)});')
+                self.js.append(f'tl.fromTo("{line} .rv-hl",{{scaleX:0}},{{scaleX:1,duration:0.35,ease:"power2.inOut"}},{q(when + 0.45)});')
+                self.js.append(f'tl.to("{line} .rv-acc b",{{color:"{self.pal["on_accent"]}",duration:0.12}},{q(when + 0.78)});')
+                when += 0.45
+        elif style == "highlight":
+            mark = self.clock.at(ev["mark_at"], floor=start - 0.3) if ev.get("mark_at") else t + 0.9
+            mark = min(max(mark, t + 0.6), end - 0.7)
+            self.js.append(f'tl.fromTo("#{sid} .hl-main",{{opacity:0,y:60,filter:"blur(12px)"}},{{opacity:1,y:0,filter:"blur(0px)",duration:0.45,ease:"power3.out"}},{q(t + 0.15)});')
+            self.js.append(f'tl.fromTo("#{sid} .hl-bar",{{scaleX:0}},{{scaleX:1,duration:0.45,ease:"power2.inOut"}},{q(mark)});')
+            self.js.append(f'tl.to("#{sid} .hl-txt",{{color:"{self.pal["on_accent"]}",duration:0.2}},{q(mark + 0.15)});')
+            self.js.append(f'tl.fromTo("#{sid} .bt-sub .w",{{opacity:0,y:15}},{{opacity:1,y:0,duration:0.35,stagger:0.08}},{q(mark + 0.4)});')
+        elif style == "meter":
+            over = ev.get("to", 140)
+            limit_at = 100 / over * 100   # kreska limitu w % szerokości toru
+            self.js.append(f'tl.set("#{sid} .mt-limit",{{left:"{limit_at:.2f}%"}},{q(start)});')
+            self.js.append(f'tl.fromTo("#{sid} .mt-title",{{opacity:0,y:40}},{{opacity:1,y:0,duration:0.4,ease:"power3.out"}},{q(t + 0.1)});')
+            self.js.append(f'tl.fromTo("#{sid} .mt-fill",{{width:"0%"}},{{width:"{limit_at:.2f}%",duration:1.0,ease:"power1.inOut"}},{q(t + 0.4)});')
+            self.js.append(f'tl.fromTo("#{sid} .mt-over",{{left:"{limit_at:.2f}%",width:"0%"}},{{width:"{100 - limit_at:.2f}%",duration:0.5,ease:"power2.in"}},{q(t + 1.45)});')
+            self.js.append(f'(function(){{var o={{v:0}};tl.to(o,{{v:100,duration:1.0,ease:"power1.inOut",onUpdate:function(){{var e=document.querySelector("#{sid} .mt-num");if(e)e.textContent=Math.round(o.v)}}}},{q(t + 0.4)});'
+                           f'tl.to(o,{{v:{over},duration:0.5,ease:"power2.in",onUpdate:function(){{var e=document.querySelector("#{sid} .mt-num");if(e)e.textContent=Math.round(o.v)}}}},{q(t + 1.45)});}})();')
+            for k, dx in enumerate((-8, 8, -4, 0)):
+                self.js.append(f'tl.to("#{sid} .mt",{{x:{dx},duration:0.05,ease:"none"}},{q(t + 1.95 + k * 0.05)});')
+            self.js.append(f'tl.to("#{sid} .mt-val",{{color:"{self.pal["accent2"]}",scale:1.15,duration:0.15}},{q(t + 1.95)});')
+            self.js.append(f'tl.fromTo("#{sid} .bt-sub .w",{{opacity:0,y:15}},{{opacity:1,y:0,duration:0.35,stagger:0.08}},{q(t + 2.2)});')
+        elif style == "timeline":
+            n = len(ev["stops"])
+            self.js.append(f'tl.fromTo("#{sid} .tl-title .w",{{opacity:0,y:40,filter:"blur(10px)"}},{{opacity:1,y:0,filter:"blur(0px)",duration:0.4,stagger:0.06,ease:"power3.out"}},{q(t + 0.1)});')
+            self.js.append(f'tl.fromTo("#{sid} .tl-line",{{scaleX:0}},{{scaleX:1,duration:0.8,ease:"power2.inOut"}},{q(t + 0.35)});')
+            self.js.append(f'tl.fromTo("#{sid} .tl-stop",{{opacity:0,y:20}},{{opacity:1,y:0,duration:0.3,stagger:{0.8 / max(n - 1, 1):.3f}}},{q(t + 0.35)});')
+            mark = self.clock.at(ev["marker_at"], floor=start - 0.3) if ev.get("marker_at") else t + 1.3
+            mark = min(max(mark, t + 1.2), end - 0.7)
+            self.js.append(f'tl.fromTo("#{sid} .tl-mark",{{opacity:0,y:-120}},{{opacity:1,y:0,duration:0.45,ease:"bounce.out"}},{q(mark)});')
         else:
             for k, line in enumerate(("l1", "l2", "l3")):
                 self.js.append(f'tl.fromTo("#{sid} .bt-{line}",{{opacity:0,x:-100}},{{opacity:1,x:0,duration:0.42,ease:"back.out(1.6)"}},{q(t + 0.15 + k * 0.2)});')
             self.js.append(f'tl.fromTo("#{sid} .bt-slam",{{opacity:0,scaleX:0}},{{opacity:1,scaleX:1,duration:0.2,ease:"power4.out"}},{q(t + 0.95)});')
             for k, dx in enumerate((-6, 6, -3, 0)):
                 self.js.append(f'tl.to("#{sid} .beat",{{x:{dx},duration:0.05,ease:"none"}},{q(t + 0.95 + k * 0.05)});')
-        self.flash(start)
+        if self.last_enter not in ENTER_LAYERED:   # wejście z warstwą samo jest przejściem — bez błysku na nim
+            self.flash(start)
 
     def pick_zone(self):
         if not hasattr(self, "zone_rng"):
@@ -1335,7 +1492,8 @@ class Composition:
                 ev = dict(ev, zone=self.pick_zone())
             self.card_w = 1000 if ev.get("zone") == "lower" else (888 if self.vertical else 700)
             self.sfx_cues.append((round(start, 3), ev["type"], ev.get("style") or ev.get("name") or ""))
-            self.next_enter = ev.get("enter", "auto") if self.vertical else ev.get("enter")
+            self.next_enter = ev.get("enter", "auto" if self.vertical or self.board.get("enters") == "auto" else None)
+            self.next_bg, self.last_enter = ev.get("bg"), None
             getattr(self, "broll" if ev["type"] == "broll" else f"card_{ev['type']}")(ev, start, end)
             self.next_enter = None
         self.fill_panel_gaps()
@@ -1399,6 +1557,13 @@ html,body{{width:100%;height:100%;overflow:hidden;background:{bg};color:{text};f
 .end-yt-big{{margin-bottom:-10px}} .end-ep{{font-size:38px;font-weight:700}}
 .end-yt-small{{font-size:30px;gap:16px;margin-top:22px;font-weight:700;opacity:.92}}
 .flash{{position:absolute;inset:0;background:#fff;opacity:0;z-index:10;pointer-events:none}}
+.slate-bg{{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}}
+.fx-swipe{{position:absolute;inset:0;z-index:10;pointer-events:none;overflow:hidden}} .fx-swipe i{{position:absolute;top:-20%;bottom:-20%;left:0;width:40%;background:linear-gradient(90deg,transparent,{accent} 30%,{accent} 70%,transparent);transform:skewX(-14deg);box-shadow:0 0 120px {accent}}}
+.fx-bars{{position:absolute;inset:0;z-index:10;pointer-events:none;overflow:hidden}} .fx-bars i{{position:absolute;top:0;width:20.5%;height:100%;background:{accent}}} .fx-bars i:nth-child(even){{background:{panel}}}
+.fx-glitch{{position:absolute;inset:0;z-index:10;pointer-events:none;mix-blend-mode:screen}} .fx-glitch i{{position:absolute;left:0;right:0;opacity:0}}
+.fx-glitch i:nth-child(1){{top:12%;height:9%;background:{accent}}} .fx-glitch i:nth-child(2){{top:47%;height:5%;background:{accent2}}} .fx-glitch i:nth-child(3){{top:71%;height:12%;background:{accent}}}
+.bt-count{{position:relative;display:flex;align-items:center;justify-content:center}} .bt-count svg{{position:absolute;inset:0;transform:rotate(-90deg)}}
+.bt-track{{fill:none;stroke:{line};stroke-width:3}} .bt-ring{{fill:none;stroke:{accent};stroke-width:3.4;stroke-linecap:round;stroke-dasharray:100;stroke-dashoffset:100;filter:drop-shadow(0 0 6px {accent})}}
 .broll-full{{position:absolute;inset:0;z-index:7;background:#000}} .broll-full video{{width:100%;height:100%;object-fit:cover}}
 .split{{position:absolute;inset:0;z-index:7;background:{bg}}}
 .split-top{{position:absolute;left:0;right:0;top:0;height:190px;display:flex;align-items:flex-end;gap:18px;padding:0 40px 14px}}
@@ -1425,6 +1590,23 @@ html,body{{width:100%;height:100%;overflow:hidden;background:{bg};color:{text};f
 .bt-bottom{{font-size:46px;font-weight:600;color:{text}}}
 .beat-slam{{align-items:flex-start;text-align:left;gap:10px}}
 .bt-slam{{width:100%;height:8px;background:{danger};transform-origin:left center}}
+.rv{{display:flex;flex-direction:column;align-items:center;gap:6px}} .rv-line{{font-weight:900;line-height:1.08;letter-spacing:-.03em;color:{text};white-space:nowrap}}
+.rv-m{{display:inline-block;overflow:hidden;vertical-align:bottom;padding:0 .04em .06em}} .rv-w{{display:inline-block;position:relative}}
+.rv-w b{{position:relative;font-weight:inherit}} .rv-acc{{color:{text}}} .rv-acc b{{padding:0 .08em}}
+.rv-hl{{position:absolute;left:0;right:0;top:12%;bottom:6%;background:{accent};border-radius:.08em;transform:scaleX(0);transform-origin:left center}}
+.hl-box{{position:relative;display:inline-block;padding:0 .12em}} .hl-bar{{position:absolute;left:0;right:-.1em;top:10%;bottom:4%;background:{accent};border-radius:.08em;transform:scaleX(0);transform-origin:left center}}
+.hl-txt{{position:relative;color:{text}}} .hl-main,.mt-title{{white-space:nowrap}}
+.mt-title{{font-weight:900;line-height:1;letter-spacing:-.03em;color:{text}}}
+.mt{{position:relative;padding-top:70px}} .mt-track{{position:relative;height:72px;border-radius:36px;background:{line};overflow:hidden}}
+.mt-fill{{position:absolute;left:0;top:0;bottom:0;width:0;background:{accent}}} .mt-over{{position:absolute;top:0;bottom:0;width:0;background:{accent2}}}
+.mt-limit{{position:absolute;top:0;bottom:-14px;width:0;border-left:5px dashed {text}}} .mt-limit span{{position:absolute;right:16px;white-space:nowrap;top:4px;text-align:right;font-family:'{mono}',sans-serif;font-size:30px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:{muted}}}
+.mt-val{{margin-top:22px;font-size:130px;font-weight:900;color:{accent};letter-spacing:-.03em}}
+.tl-title{{font-weight:900;line-height:1.05;letter-spacing:-.03em;color:{text};max-width:960px}} .tl-title .w{{display:inline-block}} .tl-title .acc{{color:{accent}}}
+.tl{{position:relative;height:300px;margin-top:40px}} .tl-line{{position:absolute;left:0;right:0;top:150px;height:8px;margin-top:-4px;border-radius:4px;background:{muted};transform:scaleX(0);transform-origin:left center}}
+.tl-stop{{position:absolute;top:150px;width:0}} .tl-stop i{{position:absolute;left:-18px;top:-18px;width:36px;height:36px;border-radius:50%;background:{bg};border:7px solid {muted};box-sizing:border-box}}
+.tl-stop span{{position:absolute;left:-170px;width:340px;top:44px;text-align:center;font-size:46px;font-weight:700;color:{text}}}
+.tl-mark{{position:absolute;top:0;width:0}} .tl-mark span{{position:absolute;left:-150px;width:300px;top:0;text-align:center;font-family:'{mono}',sans-serif;font-size:52px;font-weight:700;letter-spacing:.1em;padding:12px 0;border-radius:16px;background:{accent};color:{on_accent}}}
+.tl-mark i{{position:absolute;left:-14px;top:78px;width:0;height:0;border-left:14px solid transparent;border-right:14px solid transparent;border-top:22px solid {accent}}}
 .zone-lower{{left:70px;bottom:70px;width:1140px}}
 .zone-lower .card{{background:{bg}F0;padding:30px 40px 34px;border-radius:26px;border-left:8px solid {accent};box-shadow:0 18px 50px rgba(0,0,0,.45)}}
 .broll-head{{position:absolute;left:0;right:0;bottom:0;padding:180px 80px 70px;background:linear-gradient(180deg,rgba(0,0,0,0),rgba(0,0,0,.82))}}
@@ -1751,7 +1933,9 @@ SFX_DIR = PROJECT / "assets" / "sfx"
 # 21.11 (MK: „efekty, które zwrócą uwagę”; ElevenLabs Sound Effects, płatny plan): jeden efekt na wejście planszy.
 # Szczyt efektu w dBFS w surowym miksie (głos ~−2…−6 dBFS) — dyskretnie, efekt podbija ruch, nie zagłusza mowy.
 SFX_FOR = {("beat", "burst"): ("uderzenie-4.mp3", -14), ("beat", "slam"): ("puenta-4.mp3", -15),
-           ("beat", "strike"): ("glitch-4.mp3", -18), ("stat", ""): ("licznik-3.mp3", -18),
+           ("beat", "strike"): ("glitch-4.mp3", -18), ("beat", "count"): ("licznik-3.mp3", -18), ("stat", ""): ("licznik-3.mp3", -18),
+           ("beat", "reveal"): ("whoosh-2.mp3", -22), ("beat", "highlight"): ("whoosh-2.mp3", -22),
+           ("beat", "meter"): ("narastanie-1.mp3", -20), ("beat", "timeline"): ("pop-1.mp3", -20),
            ("chat", ""): ("powiadomienie-3.mp3", -16), ("list", ""): ("pop-1.mp3", -20),
            ("title", ""): ("pop-1.mp3", -20), ("quote", ""): ("pop-1.mp3", -20), ("logos", ""): ("pop-1.mp3", -20),
            ("mockup", "kinetic"): ("whoosh-2.mp3", -22), ("mockup", ""): ("przycisk-2.mp3", -20),
