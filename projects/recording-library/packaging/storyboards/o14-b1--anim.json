@@ -21,15 +21,9 @@
   ],
   "elements": [
    {
-    "type": "product_cover",
-    "until": "wyrób"
-   },
-   {
-    "type": "context_card",
-    "who": "Producent mebli tapicerowanych",
-    "lead": "Ta sama poduszka w 100 kolorach",
-    "main": "= 100 kartotek?",
-    "until": "którą"
+    "type": "cover_image",
+    "img": "packaging/covers/v3/okladka-tkanina-A.png",
+    "hold": 0.8
    },
    {
     "type": "icon_pops",

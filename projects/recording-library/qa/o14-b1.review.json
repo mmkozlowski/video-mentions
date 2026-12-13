@@ -2,20 +2,20 @@
  "id": "o14-b1",
  "file": "final/samples/o14-b1--anim__reels-F.mp4",
  "model": "opus",
- "checked_at": "2026-12-13T18:05:31",
+ "checked_at": "2026-12-13T19:11:25",
  "ok": true,
  "items": {
   "A": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Na żadnym cięciu nie słychać uciętego słowa. „kolorem.”, „tysięcy.” i „tkaninę,” wybrzmiewają do końca."
+   "note": "Przy cięciu 7 (28,98) okno 2 s przed nie pokazuje słowa „kolorem”, ale plansza ma „różni się tylko kolorem”, a koniec słowa (29,0) wypada praktycznie na cięciu. Wątpliwość, nie flaga: warto odsłuchać, czy „-rem” nie jest przycięte."
   },
   "B": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Rolka zaczyna się od pełnego „Tkanina”. Żaden start po cięciu nie łapie końcówki poprzedniego słowa."
+   "note": ""
   },
   "C": {
    "ok": true,
@@ -27,31 +27,31 @@
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Zapis ze słuchu nie pokazuje wypełniaczy ani powtórek. Ciąg „a, a, a…” przy cięciu 9 to halucynacja Whispera: w zapisie ze słuchu i na napisie jest płynne „tutaj kosztowała niecałe 8”."
+   "note": "Przy cięciu 9 (32,68) okno daje śmieciowe „a, a, a…”, co wygląda na halucynację Whispera. Napis „tutaj kosztowała niecałe 8” leci ciągle przez cięcie, a zapis ze słuchu nie pokazuje wypełniacza. Rozciągnięte „definiuje” (1,1 s) poprzedza pauza po „bo…” na końcu frazy. Brak dowodu na zająknięcie."
   },
   "E": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Przejście „…tylko kolorem. | No to powiedzmy…” do pokazu jest nagłe, ale zrozumiałe, bo ekran zmienia się na zapotrzebowanie na 200 szt."
+   "note": ""
   },
   "F": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "„Bill of Materials” tłumaczy następne zdanie („Wyrób wie tylko, ile metrów zużywa”) i ekran kartoteki z BOM."
+   "note": ""
   },
   "G": {
    "ok": true,
    "quote": "",
    "time": 19.79,
-   "note": "Uwaga: przy cięciu 6 (wyrób | a zamówienie) jest ten sam plan i ta sama plansza, a głowa lekko przesuwa się w górnej ramce. Rozstrzygnie kontrola deterministyczna."
+   "note": "Cięcie 6: twarz w tej samej pozie, kadr zmienia się minimalnie, a plansza „Kto odpowiada na co” stoi bez zmian przed i po. Zbliżenie (zoom-cut) jest słabo widoczne. Pozostałe cięcia są przykryte przejściem, zmianą układu albo ekranem."
   },
   "H": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Kwoty 7 946 zł i 4 961 zł to wyliczenie z demo zamówienia na 200 szt., a nie cennik produktu. Nie ma znaczników roboczych."
+   "note": "Kwoty 4 961 zł i 7 946 zł to wynik pokazu w systemie (demo), nie cennik produktu."
   },
   "I": {
    "ok": true,

@@ -320,6 +320,19 @@ class Sample:
 
 
     # ── partia rolek (13.12): elementy stylu D/A/B na całą rolkę ──
+    def cover_image(self, el):
+        """Okładka v3 (tools/reel_cover.py) jako klatka 0 rolki: pełny kadr przez `hold` s, potem szybkie przejście
+        w rolkę — okładka do wyboru w Reels i w Shorts (wybór klatki), głos hooka gra od początku pod spodem."""
+        cid = self.uid("ci")
+        src = Path(el["img"]) if Path(el["img"]).is_absolute() else PROJECT / el["img"]
+        name = f"{cid}{src.suffix}"
+        self.media[name] = src
+        hold = el.get("hold", 0.8)
+        self.html.append(f'<img class="coverimg" id="{cid}" src="media/{name}">')
+        self.js.append(f'tl.set("#{cid}",{{opacity:1}},0);'
+                       f'tl.to("#{cid}",{{opacity:0,scale:1.06,duration:.18,ease:"power2.in"}},{hold});')
+        self.cue(hold - .05, "whoosh-2.mp3", -21)
+
     def product_cover(self, el):
         """Okładka z wyrobem zamiast ekranu (MK 13.12: „grafika z produkcji albo danego wyrobu […] duży znak X, stop”):
         siatka tego samego wyrobu w różnych tkaninach + duży czerwony X. Pełna od klatki 0 (= okładka), schodzi na `until`."""
@@ -633,6 +646,7 @@ html,body{{width:{W}px;height:{H}px;overflow:hidden;background:#000;font-family:
 .chip i{{display:block;width:60%;height:10px;border-radius:5px;background:#9FB4AB;margin-bottom:8px}}
 .chip s{{display:block;height:14px;border-radius:5px;border:2px solid #C9D6D0;text-decoration:none}}
 .stamp.unused{{left:auto;right:30px;bottom:-34px;font-size:40px}}
+.coverimg{{position:absolute;left:0;top:0;width:{W}px;height:{H}px;z-index:9;opacity:0;object-fit:cover}}
 .pcov{{position:absolute;left:0;right:0;z-index:4;opacity:0;background:#071B15;overflow:hidden}}
 .pc-t{{position:absolute;border-radius:38% 42% 40% 44%;background-image:radial-gradient(circle at 34% 28%,rgba(255,255,255,.34),rgba(255,255,255,0) 58%),radial-gradient(circle at 70% 80%,rgba(0,0,0,.28),rgba(0,0,0,0) 60%);box-shadow:inset 0 -6px 10px rgba(0,0,0,.25),0 8px 16px rgba(0,0,0,.4)}}
 .pc-t::after{{content:"";position:absolute;left:50%;top:50%;width:12px;height:12px;margin:-6px;border-radius:50%;background:rgba(0,0,0,.28)}}

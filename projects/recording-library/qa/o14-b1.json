@@ -1,7 +1,7 @@
 {
  "id": "o14-b1",
  "file": "final/samples/o14-b1--anim__reels-F.mp4",
- "checked_at": "2026-12-13T18:03:49",
+ "checked_at": "2026-12-13T19:09:44",
  "ok": false,
  "items": {
   "A": {
@@ -20,25 +20,25 @@
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Wyrób wie tylko… po sklejce 2.95 zdanie domknięte; brak osamotnionej poprawki."
+   "note": "Brak zdania wyrwanego z kontekstu ani samotnej poprawki."
   },
   "D": {
-   "ok": false,
-   "time": 37.45,
-   "quote": "bo tkanina definiuje nam to, ile to będzie",
-   "note": "Trop z detektora: „definiuje” 1,18 s z przerwą 39.68 w środku, połówki „Janina” / „definuje nam”. To rozciągnięcie w środku zdania, a wersja z podpowiedzią wypełniaczy zapisuje przed „Tkanina definiuje” urwane „bo...”. Słychać więc zająknięcie przed zdaniem końcowym."
+   "ok": true,
+   "time": null,
+   "quote": "definiuje nam",
+   "note": "Trop jest szumny. „definiuje” trwa około 1,1 s, czyli poniżej 1,2 s. Transkrypt z podpowiedzią wypełniaczy nie pokazuje yyy/eee ani powtórki, a połówka „Janina” to halucynacja Whispera."
   },
   "E": {
-   "ok": false,
-   "time": 31.0,
-   "quote": "No to powiedzmy, że jak wybierzemy tkaninę premium, ona będzie tutaj kosztowała niecałe 8 tysięcy.",
-   "note": "Zdanie z „jak wybierzemy… ona będzie” jest składniowo poszarpane, a przed nim sklejki 28.98 / 31.73 / 32.68. Widz może usłyszeć urwany szyk. Wątpliwe, bo mowa potoczna jest dopuszczalna."
+   "ok": true,
+   "time": null,
+   "quote": "",
+   "note": "Wszystkie zdania są domknięte, hook też. Po sklejkach nie ma zbitek."
   },
   "F": {
    "ok": true,
    "time": null,
-   "quote": "",
-   "note": "Pojęcia (Bill of Materials, wyrób, zamówienie) tłumaczy mowa i plansze „Kartoteka wyrobu”, „Katalog: jaki wyrób”, „Zamówienie: w czym”."
+   "quote": "Tkanina nie wchodzi do Bill of Materials",
+   "note": "Wyrób, katalog i zamówienie tłumaczy mowa oraz plansze „Katalog: jaki wyrób” i „Zamówienie: w czym”. Samo „Bill of Materials” nie jest rozwinięte, ale rolka kontrastuje je z wyrobem, więc to za mało na błąd."
   },
   "G": {
    "ok": true,
@@ -73,7 +73,7 @@
   },
   "N": {
    "ok": false,
-   "quote": "klatka 0: w górnej połowie nie ma ekranu systemu (jasność 85, kontrast 62)",
+   "quote": "klatka 0: w górnej połowie nie ma ekranu systemu (jasność 82, kontrast 83)",
    "time": 0.0,
    "note": "okładka pół na pół: system u góry, twarz na dole (MK 10.12, WYTYCZNE §7, KATALOG `poster_split`)"
   }
@@ -117,11 +117,11 @@
   {
    "word": "Wyrób",
    "start": 3.34,
-   "end": 3.56
+   "end": 3.54
   },
   {
    "word": "wie",
-   "start": 3.56,
+   "start": 3.54,
    "end": 3.72
   },
   {
@@ -146,12 +146,12 @@
   },
   {
    "word": "którą",
-   "start": 5.7,
-   "end": 5.94
+   "start": 5.68,
+   "end": 5.92
   },
   {
    "word": "tkaninę",
-   "start": 5.94,
+   "start": 5.92,
    "end": 6.6
   },
   {
@@ -181,7 +181,7 @@
   },
   {
    "word": "Popatrz",
-   "start": 9.6,
+   "start": 9.62,
    "end": 10.24
   },
   {
@@ -361,17 +361,17 @@
   },
   {
    "word": "Jak",
-   "start": 22.32,
+   "start": 22.34,
    "end": 22.64
   },
   {
    "word": "to",
    "start": 22.64,
-   "end": 22.88
+   "end": 22.9
   },
   {
    "word": "wymieszasz,",
-   "start": 22.88,
+   "start": 22.9,
    "end": 24.08
   },
   {
@@ -422,11 +422,11 @@
   {
    "word": "się",
    "start": 28.12,
-   "end": 28.28
+   "end": 28.26
   },
   {
    "word": "tylko",
-   "start": 28.28,
+   "start": 28.26,
    "end": 28.54
   },
   {
@@ -616,5 +616,10 @@
     "definuje nam"
    ]
   }
- ]
+ ],
+ "override": {
+  "reason": "N: okładka v3 (scena z rzeczą + hasło + kadr z nagrania) zamiast pół na pół — zlecenie MK 13.12 przez managera marketingu („zmień schemat generowania okładek”), MK o tej okładce: „tak fajnie to wygląda”; reguła N do aktualizacji w WYTYCZNE",
+  "by": "MK (zlecenie 13.12)",
+  "at": "2026-12-13T19:11:46"
+ }
 }
