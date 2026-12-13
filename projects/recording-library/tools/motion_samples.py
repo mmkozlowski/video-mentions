@@ -39,7 +39,7 @@ PAL = PALETTES["F"]
 def reel_words(clip, src):
     """Słowa gotowego pliku (oś rolki). Transkrybujemy finał, nie surówkę — plansze i tempo 1,05× już są w nim."""
     cache = BUILD / "motion-samples" / f"{clip}.words.json"
-    if cache.exists():
+    if cache.exists() and cache.stat().st_mtime >= Path(src).stat().st_mtime:   # nowa baza po poprawce cięć → nowa transkrypcja
         return json.loads(cache.read_text())
     cache.parent.mkdir(parents=True, exist_ok=True)
     wav = cache.parent / f"{clip}-audio.wav"
@@ -176,12 +176,13 @@ class Sample:
     def count_row(self, el):
         n, y = len(el["words"]), el["y"]
         slot, gap = el.get("slot", 100), el.get("gap", 18)
-        x0 = (W - (n * slot + (n - 1) * gap)) / 2
+        x0 = el.get("x", (W - (n * slot + (n - 1) * gap)) / 2)
         out = self.clock.at(el["until"])
-        sid = self.uid("scr")
-        self.html.append(f'<div class="scrim" id="{sid}" style="top:{el.get("scrim_top", y - 330)}px;height:{el.get("scrim_h", 600)}px"></div>')
-        self.js.append(f'tl.fromTo("#{sid}",{{opacity:0}},{{opacity:1,duration:.3}},{self.clock.at(el["words"][0]) - .05});'
-                       f'tl.to("#{sid}",{{opacity:0,duration:.25}},{out - .25});')
+        if el.get("scrim", True):
+            sid = self.uid("scr")
+            self.html.append(f'<div class="scrim" id="{sid}" style="top:{el.get("scrim_top", y - 330)}px;height:{el.get("scrim_h", 600)}px"></div>')
+            self.js.append(f'tl.fromTo("#{sid}",{{opacity:0}},{{opacity:1,duration:.3}},{self.clock.at(el["words"][0]) - .05});'
+                           f'tl.to("#{sid}",{{opacity:0,duration:.25}},{out - .25});')
         for i, word in enumerate(el["words"]):
             cid, t = self.uid("ct"), self.clock.at(word)
             self.html.append(f'<div class="slot" id="{cid}" style="left:{x0 + i * (slot + gap)}px;top:{y}px;width:{slot}px;height:{slot}px">'
@@ -190,6 +191,8 @@ class Sample:
             self.js.append(f'tl.fromTo("#{cid}",{{opacity:0,scale:.2}},{{opacity:1,scale:1,duration:.28,ease:"back.out(3)"}},{t});'
                            f'tl.fromTo("#{cid} span",{{scale:1.9}},{{scale:1,duration:.3,ease:"power3.out"}},{t});'
                            f'tl.to("#{cid}",{{opacity:0,y:30,duration:.22,ease:"power2.in"}},{out - .25 + i * .01});')
+        if el.get("big") is False:
+            return
         # duża cyfra „licznik” nad rzędem zmienia się na każdym słowie
         big = self.uid("big")
         pos = el.get("big", {"left": 0, "top": y - 300, "width": W})
@@ -316,6 +319,26 @@ class Sample:
 
 
     # ── partia rolek (13.12): elementy stylu D/A/B na całą rolkę ──
+    def migrate(self, el):
+        """Plansza „migracja danych” nad oknem twarzy: wiersze lecą ze starej bazy do nowej struktury (styl D).
+        Przykrywa serię skoków obrazu w gotowym pliku (B3 G) — dlatego kryje twarz, a kończy się nad napisami."""
+        t0, out = self.clock.at(el["at"]), self.clock.at(el["until"])
+        top, h = el.get("top", 0), el.get("height", 1030)
+        mid = self.uid("mg")
+        rows = "".join(f'<i class="mg-row" style="top:{h / 2 - 70 + (k % 3) * 46}px"></i>' for k in range(6))
+        self.html.append(f'<div class="mgr" id="{mid}" style="top:{top}px;height:{h}px">'
+                         f'<div class="mg-ic mg-a">{icon("database", 170, PAL["accent"], 1.8)}</div>'
+                         f'<div class="mg-ic mg-b">{icon("layers", 170, PAL["accent"], 1.8)}</div>{rows}</div>')
+        self.cue(t0, "whoosh-2.mp3", -19)
+        self.cue(out - .35, "sukces-2.mp3", -21)
+        self.js.append(f'tl.fromTo("#{mid}",{{opacity:0}},{{opacity:1,duration:.18}},{t0 - .05});'
+                       f'tl.fromTo("#{mid} .mg-a",{{x:-60,opacity:0}},{{x:0,opacity:1,duration:.3,ease:"power3.out"}},{t0});'
+                       f'tl.fromTo("#{mid} .mg-b",{{x:60,opacity:0}},{{x:0,opacity:1,duration:.3,ease:"power3.out"}},{t0 + .12});'
+                       f'tl.fromTo("#{mid} .mg-row",{{left:250,opacity:0,scaleX:.4}},'
+                       f'{{left:690,opacity:1,scaleX:1,duration:.55,ease:"power2.inOut",stagger:{{each:.28,repeat:1,yoyo:false}}}},{t0 + .3});'
+                       f'tl.to("#{mid} .mg-b",{{scale:1.12,duration:.18,yoyo:true,repeat:1}},{out - .4});'
+                       f'tl.to("#{mid}",{{opacity:0,duration:.2}},{out - .2});')
+
     def cover(self, top, t_in, t_out):
         """Zasłona dolnego panelu gotowej rolki pod oknem — inaczej spod okna wystają litery planszy (MK 13.12 kontrola)."""
         cid = self.uid("cv")
@@ -574,6 +597,10 @@ html,body{{width:{W}px;height:{H}px;overflow:hidden;background:#000;font-family:
 .chip i{{display:block;width:60%;height:10px;border-radius:5px;background:#9FB4AB;margin-bottom:8px}}
 .chip s{{display:block;height:14px;border-radius:5px;border:2px solid #C9D6D0;text-decoration:none}}
 .stamp.unused{{left:auto;right:30px;bottom:-34px;font-size:40px}}
+.mgr{{position:absolute;left:0;right:0;z-index:4;opacity:0;background:#071B15;border-bottom:4px solid {PAL["accent"]}}}
+.mg-ic{{position:absolute;top:calc(50% - 125px);width:250px;height:250px;border-radius:44px;background:#0B231C;border:3px solid {PAL["accent"]};display:flex;align-items:center;justify-content:center}}
+.mg-a{{left:60px}} .mg-b{{right:60px}}
+.mg-row{{position:absolute;left:250px;width:140px;height:30px;border-radius:10px;background:{PAL["accent"]};opacity:0;transform-origin:left center}}
 .cover{{position:absolute;left:0;right:0;height:450px;z-index:3;opacity:0;background:#071B15}}
 .whip{{position:absolute;top:-300px;left:0;width:520px;height:2520px;z-index:9;opacity:0;transform:rotate(18deg);
   background:linear-gradient(90deg,rgba(47,211,160,0),rgba(47,211,160,.55) 35%,rgba(255,255,255,.95) 50%,rgba(47,211,160,.55) 65%,rgba(47,211,160,0))}}

@@ -22,12 +22,12 @@
   "elements": [
    {
     "type": "count_row",
-    "y": 1050,
-    "slot": 100,
-    "gap": 18,
-    "until": 3.62,
-    "scrim_top": 960,
-    "scrim_h": 330,
+    "y": 1040,
+    "slot": 50,
+    "gap": 7,
+    "until": "ty",
+    "scrim": false,
+    "big": false,
     "words": [
      "raz",
      "dwa",
@@ -38,17 +38,7 @@
      "siedem",
      "osiem"
     ],
-    "big": {
-     "left": 20,
-     "top": 330,
-     "width": 290
-    },
-    "slam": {
-     "at": "pól",
-     "text": "8 PÓL",
-     "top": 990,
-     "size": 150
-    }
+    "x": 582
    },
    {
     "type": "icon_pops",
@@ -58,15 +48,17 @@
       "icon": "layers",
       "label": "10 pól",
       "at": "dziesięć",
-      "x": 110,
-      "y": 1400
+      "x": 150,
+      "y": 800,
+      "size": 56
      },
      {
       "icon": "layers",
       "label": "15 pól",
       "at": "piętnaście",
-      "x": 420,
-      "y": 1400,
+      "x": 440,
+      "y": 800,
+      "size": 56,
       "rot": -8
      },
      {
@@ -74,7 +66,8 @@
       "label": "3 pola",
       "at": "trzy#2",
       "x": 730,
-      "y": 1400
+      "y": 800,
+      "size": 56
      }
     ]
    },
@@ -94,32 +87,10 @@
     ]
    },
    {
-    "type": "icon_pops",
-    "until": "kluczowe",
-    "items": [
-     {
-      "icon": "refresh",
-      "at": "migrację",
-      "x": 820,
-      "y": 300,
-      "size": 70
-     },
-     {
-      "icon": "database",
-      "at": "dane",
-      "x": 820,
-      "y": 510,
-      "size": 70,
-      "rot": -8
-     },
-     {
-      "icon": "layers",
-      "at": "architekturę",
-      "x": 820,
-      "y": 720,
-      "size": 70
-     }
-    ]
+    "type": "migrate",
+    "at": "zmienić",
+    "until": "tutaj",
+    "height": 1030
    },
    {
     "type": "overload",

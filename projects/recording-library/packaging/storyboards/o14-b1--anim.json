@@ -65,7 +65,8 @@
    {
     "type": "whip",
     "at": [
-     "popatrz"
+     "popatrz",
+     "no"
     ],
     "sfx": false
    },
