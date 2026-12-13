@@ -101,3 +101,4 @@ jednego klienta/produktu leżą w `projects/<nazwa>/ai/`, nie tutaj.
 - [Whisper skleja zająknięcia](memory/whisper-skleja-zajakniecia.md) — powtórki i falstarty znikają w jednym długim słowie; łap po długości i wycinku
 - [Wypełniacz rozstrzyga analiza głosu](memory/wypelniacz-rozstrzyga-analiza-glosu.md) — „yyy” z podpowiedzią Whispera sprawdzaj f0/ZCR i testem wycięcia; prawdziwe w zatwierdzonej rolce = wyjątek D, nie zmiana progu
 - [Bramka miniatur thumb_check](memory/bramka-miniatur-thumb-check.md) — <nazwa>.check.json z PASS (python3.13) albo miniatura nie idzie dalej; podglad.html tylko z thumb_preview.py; M4/M6 okiem
+- [Pokazuj w Studiu, nie w HTML](memory/pokazuj-w-studiu-nie-w-html.md) — MK 14.12: bez podglad.html, tailnet tylko na pliki

@@ -1,1 +1,2 @@
 - [Wariant --anim dziedziczy bramki oryginału](anim-dziedziczy-bramki-oryginalu.md) — rolki sprzed 08.12 bez B2/B3; najpierw poprawka cięć, potem animacje
+- [Pokazuj w Studiu, nie w HTML](pokazuj-w-studiu-nie-w-html.md) — MK 14.12: bez podglad.html, tailnet tylko na pliki
