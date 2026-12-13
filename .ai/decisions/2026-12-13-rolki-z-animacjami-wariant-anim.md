@@ -25,3 +25,7 @@ Powiązane: [[2026-12-10-eksport-studia-scala-spis]], skill `montaz-wideo` §4.
 ## Okładka rolki technicznej: karta kontekstu (propozycja 13.12, czeka na akceptację MK)
 
 MK 13.12 o „Tkaninie”: „nie wiadomo, od czego tu zaczynam, jaki jest problem, a tu jest konkretny problem dla konkretnej fabryki”, a o okładkach: „żeby zaciekawiły”. Element `context_card` (warstwa --anim) przykrywa nagłówek bazy na szwie od klatki 0 do końca hooka: **kto** (branża, bez nazwy firmy) + **problem jako pytanie z liczbą z nagrania**. Po akceptacji: do WYTYCZNE §7 (okładka) i do `hook.poster_split` bazy, żeby nowe rolki miały ją bez warstwy.
+
+## Okładki rolek v3: rzecz z transkryptu + hasło (zlecenie MK 13.12 przez managera marketingu, „drugi raz”)
+
+Zastępuje próbę z `context_card` i `product_cover` wyżej (te zostają jako elementy warstwy). `tools/reel_cover_scene.sh` (Codex image_gen, 0 kr) robi pionową scenę z RZECZĄ, o której MK mówi (produkt, materiał, hala, branża): bez ludzi, tekstu i logo. `tools/reel_cover.py` kładzie pigułkę branży, hasło w polach (opcjonalnie z dużym czerwonym przekreśleniem), podpis na podkładce, odznakę narzędzia i mniejszą twarz z `~/Youtube Projects/_miniatury/cut-*.png`. Paleta poza zielenią (grafit + bursztyn / papier + atrament). Wzory: `packaging/covers/v3/` (tkanina: produkt, pola: fabryka, kody: przekreślenie). Status: czeka na wybór MK, potem schemat dla wszystkich rolek i shortów. Reguła „pół na pół” z 10.12 (kontrola N) do zmiany po decyzji.
