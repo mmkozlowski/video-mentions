@@ -7,10 +7,16 @@
   "label": "Animacje + dźwięki (styl D bazowo)",
   "sound_layers": [
    {
-    "file": "assets/jingle/jingiel-a.mp3",
+    "name": "intro",
+    "file": "assets/jingle/intro-4-uruchomienie-systemu.mp3",
+    "at": 0.0,
+    "peak": -16
+   },
+   {
     "name": "jingiel",
-    "peak": -11,
-    "at": 45.47
+    "file": "assets/jingle/jingiel-odcinek.mp3",
+    "at": 45.47,
+    "peak": -11
    }
   ],
   "elements": [
