@@ -1675,7 +1675,8 @@ MUSIC_OFFSET = {"the-mountain-technology-562622.mp3": 1.5, "verclub-technology-5
                 "simon-herody-way-back-home.mp3": 17.0,
                 # 21.11 ElevenLabs (MK): cisza na starcie zmierzona silencedetect −40 dB
                 "tlo.mp3": 1.4, "tlo2.mp3": 0.2, "jingle-2.mp3": 0.25, "jingle-tlo.mp3": 0.35,
-                "jingle-przedstawienie.mp3": 0.0}   # Way Back Home: ~10 s ciszy, pełne brzmienie od ~17 s   # ciche intro utworów (zmierzone RMS)
+                "jingle-przedstawienie.mp3": 0.0,
+                "jingle-odcinek-startup.mp3": 1.6}   # ciąg dalszy po stopklatce (STING_LEN 1,6 s)   # Way Back Home: ~10 s ciszy, pełne brzmienie od ~17 s   # ciche intro utworów (zmierzone RMS)
 MUSIC_LUFS = -28.0        # poziom ścieżki muzycznej przed automatyką; 12.10 −22 → −28 (−6 dB): „za głośno, zagłusza mówienie”
 MUSIC_INTRO = (2.2, 1.0)  # (do której sekundy pełne wejście, czas zejścia do tła)
 MUSIC_INTRO_DB = -4.0     # 13.10 „początek mocno wjeżdża” — wejście −4 dB i narastanie 0,6 s

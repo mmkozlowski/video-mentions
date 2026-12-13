@@ -1,7 +1,7 @@
 {
  "id": "o14-b1",
  "file": "final/samples/o14-b1--anim__reels-F.mp4",
- "checked_at": "2026-12-13T17:36:51",
+ "checked_at": "2026-12-13T17:48:35",
  "ok": true,
  "items": {
   "A": {
@@ -19,26 +19,26 @@
   "C": {
    "ok": true,
    "time": null,
-   "quote": "Bill of Materials. | Wyrób wie tylko…",
-   "note": "Po sklejce 2.95 zostaje pełne zdanie „Wyrób wie tylko ile metrów zużywa”. Nie ma osieroconej poprawki po przejęzyczeniu."
+   "quote": "",
+   "note": "Brak zdania wyrwanego z kontekstu ani słowa-poprawki zostawionego samego. Przejście na 28,98 s („…tylko kolorem. No to powiedzmy…”) jest zrozumiałe."
   },
   "D": {
    "ok": true,
    "time": null,
-   "quote": "bo tkanina definiuje nam to, ile to będzie",
-   "note": "Trop z detektora to szum: „Janina” i „definuje nam” to halucynacje Whispera. „Definiuje” trwa ok. 1,1 s, czyli poniżej progu 1,2 s, a transkrypcja z podpowiedzią nie pokazuje żadnego yyy/eee ani powtórki."
+   "quote": "bo tkanina definiuje nam to",
+   "note": "Trop z detektora jest szumny. „Definiuje” trwa ok. 1,1 s, czyli poniżej progu 1,2 s. Transkrypt z podpowiedzią wypełniaczy nie pokazuje yyy/eee ani powtórzonej frazy, a połówka „Janina” to halucynacja Whispera."
   },
   "E": {
    "ok": true,
    "time": null,
-   "quote": "kolorem. | No to powiedzmy, że jak wybierzemy tkaninę premium",
-   "note": "Zdania są domknięte. Po sklejce przejście do pokazu wyceny jest zrozumiałe, a hook („Tkanina nie wchodzi do Bill of Materials”) kończy się pełnym zdaniem."
+   "quote": "",
+   "note": "Żadna sklejka nie zostawiła niezrozumiałej zbitki. Hook („Tkanina nie wchodzi do Bill of Materials.”) jest zdaniem domkniętym."
   },
   "F": {
    "ok": true,
    "time": null,
-   "quote": "Bill of Materials / Wyrób / katalog vs zamówienie",
-   "note": "Rolka sama tłumaczy rozróżnienie: katalog odpowiada na pytanie „co to za wyrób”, a zamówienie na „w czym i dla kogo”. Plansze „Kto odpowiada na co” i „Katalog: jaki wyrób / Zamówienie: w czym” to wspierają. Brak dowodu na nieobjaśniony etap."
+   "quote": "",
+   "note": "Rozróżnienie katalog/zamówienie tłumaczy mowa („co to za wyrób” / „w czym i dla kogo”), a plansze „Kartoteka wyrobu”, „Katalog: jaki wyrób” i „Zamówienie: w czym” je podpierają. Nie ma niewyjaśnionej wyliczanki."
   },
   "G": {
    "ok": true,
@@ -146,12 +146,12 @@
   },
   {
    "word": "którą",
-   "start": 5.68,
-   "end": 5.92
+   "start": 5.7,
+   "end": 5.94
   },
   {
    "word": "tkaninę",
-   "start": 5.92,
+   "start": 5.94,
    "end": 6.6
   },
   {
@@ -497,11 +497,11 @@
   {
    "word": "niecałe",
    "start": 32.72,
-   "end": 33.3
+   "end": 33.28
   },
   {
    "word": "8",
-   "start": 33.3,
+   "start": 33.28,
    "end": 33.58
   },
   {
@@ -526,7 +526,7 @@
   },
   {
    "word": "to",
-   "start": 35.34,
+   "start": 35.32,
    "end": 35.48
   },
   {
@@ -581,7 +581,7 @@
   },
   {
    "word": "ile",
-   "start": 39.18,
+   "start": 39.06,
    "end": 39.36
   },
   {

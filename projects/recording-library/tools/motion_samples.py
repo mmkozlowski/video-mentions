@@ -78,6 +78,7 @@ def logo_svg(name, color):
 
 
 ICONS = {   # obrysy w stylu lucide (24×24), bez znaków towarowych
+    "factory": '<path d="M2 20a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8l-7 5V8l-7 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/><path d="M17 18h1"/><path d="M12 18h1"/><path d="M7 18h1"/>',
     "question": '<circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3"/><path d="M12 17h.01"/>',
     "message": '<path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/>',
     "pointer": '<path d="M18 11V6a2 2 0 0 0-4 0v0"/><path d="M14 10V4a2 2 0 0 0-4 0v2"/><path d="M10 10.5V6a2 2 0 0 0-4 0v8"/>'
@@ -319,6 +320,21 @@ class Sample:
 
 
     # ── partia rolek (13.12): elementy stylu D/A/B na całą rolkę ──
+    def context_card(self, el):
+        """Okładka + pierwsze sekundy rolki technicznej (MK 13.12: „nie wiadomo, od czego zaczynam, jaki jest problem”):
+        na szwie zamiast nagłówka bazy — BRANŻA (kto) + PROBLEM jako pytanie, na które rolka odpowiada. Widoczna od
+        klatki 0, więc to ona jest okładką; schodzi na słowie `until`, odsłaniając panel bazy."""
+        out = self.clock.at(el["until"])
+        top, h = el.get("top", 885), el.get("height", 285)
+        cid = self.uid("cx")
+        self.html.append(f'<div class="ctx" id="{cid}" style="top:{top}px;height:{h}px">'
+                         f'<div class="ctx-tag">{icon(el.get("icon", "factory"), 34, PAL["accent"], 2.2)}<span>{html.escape(el["who"])}</span></div>'
+                         f'<div class="ctx-lead">{html.escape(el["lead"])}</div><div class="ctx-main">{html.escape(el["main"])}</div></div>')
+        self.js.append(f'tl.set("#{cid}",{{opacity:1}},0);'
+                       f'tl.fromTo("#{cid} .ctx-main",{{scale:1}},{{scale:1.06,duration:.35,yoyo:true,repeat:1,ease:"sine.inOut"}},{el.get("pulse_at", 0.6)});'
+                       f'tl.to("#{cid}",{{opacity:0,y:40,duration:.3,ease:"power2.in"}},{out - .3});')
+        self.cue(out - .3, "whoosh-2.mp3", -22)
+
     def migrate(self, el):
         """Plansza „migracja danych” nad oknem twarzy: wiersze lecą ze starej bazy do nowej struktury (styl D).
         Przykrywa serię skoków obrazu w gotowym pliku (B3 G) — dlatego kryje twarz, a kończy się nad napisami."""
@@ -597,6 +613,10 @@ html,body{{width:{W}px;height:{H}px;overflow:hidden;background:#000;font-family:
 .chip i{{display:block;width:60%;height:10px;border-radius:5px;background:#9FB4AB;margin-bottom:8px}}
 .chip s{{display:block;height:14px;border-radius:5px;border:2px solid #C9D6D0;text-decoration:none}}
 .stamp.unused{{left:auto;right:30px;bottom:-34px;font-size:40px}}
+.ctx{{position:absolute;left:0;right:0;z-index:4;opacity:0;background:#071B15;padding:22px 44px 0;box-sizing:border-box}}
+.ctx-tag{{display:flex;align-items:center;gap:12px;font:700 30px/1 "Space Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:{PAL["accent"]}}}
+.ctx-lead{{margin-top:18px;font:700 50px/1.1 "Plus Jakarta Sans",sans-serif;color:#fff}}
+.ctx-main{{margin-top:6px;font:800 118px/1.05 "Plus Jakarta Sans",sans-serif;color:{PAL["accent"]};transform-origin:left center;letter-spacing:-.02em}}
 .mgr{{position:absolute;left:0;right:0;z-index:4;opacity:0;background:#071B15;border-bottom:4px solid {PAL["accent"]}}}
 .mg-ic{{position:absolute;top:calc(50% - 125px);width:250px;height:250px;border-radius:44px;background:#0B231C;border:3px solid {PAL["accent"]};display:flex;align-items:center;justify-content:center}}
 .mg-a{{left:60px}} .mg-b{{right:60px}}

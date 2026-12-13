@@ -2,56 +2,56 @@
  "id": "o14-b1",
  "file": "final/samples/o14-b1--anim__reels-F.mp4",
  "model": "opus",
- "checked_at": "2026-12-13T17:30:01",
+ "checked_at": "2026-12-13T17:50:14",
  "ok": true,
  "items": {
   "A": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Końce przy cięciach brzmią do końca: „Materials.”, „zużywa,”, „zamówienia.”, „kolorem.”, „tysięcy.”, „tkaninę,”. Ostatnie słowo rolki „kosztować.” jest całe."
+   "note": "Słowa całe na wszystkich cięciach. Przy 32,68 s cięcie wypada tuż po „kosztowała”, ale napis i zapis ze słuchu mają pełne „kosztowała niecałe 8 tysięcy”."
   },
   "B": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Rolka zaczyna się od pełnego „Tkanina”. Urwane „Ty wie…”, „Prac jest…” i „Myślę, że…” w zapisach przy cięciach to tylko początki dwusekundowych okien odsłuchu, a nie starty w środku słowa."
+   "note": "Każdy start zaczyna się od pełnego słowa: „Wyrób”, „którą”, „Popatrz”, „Tkanina”, „Dlaczego”, „a zamówienie”, „No to”, „ona”, „Wybierzemy”, „to już”."
   },
   "C": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Przejście „…różniącej się tylko kolorem. | No to powiedzmy, że jak wybierzemy tkaninę premium” jest trochę nagłe, ale przykład z ceną domyka myśl o tkaninie, a plansza „8 → 5 tys. zł” to zapowiada."
+   "note": "Przejęzyczenie „wyboru, wyrobu” jest wycięte w całości, a „Wyrób wie tylko…” to pełne zdanie."
   },
   "D": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "W zapisie ze słuchu nie ma wypełniaczy ani powtórek. „Wymieszasz” jest rozciągnięte do 1,2 s, ale wypada przed pauzą na końcu zdania i ma dobrą końcówkę. Ciąg „a, a, a…” przy cięciu 9 to halucynacja odsłuchu: w transkrypcji i w zapisie ze słuchu w tym miejscu jest płynne „kosztowała niecałe 8 tysięcy”."
+   "note": "W zapisie ze słuchu nie ma yyy/eee ani powtórek. Żadne słowo w środku zdania nie jest podejrzanie rozciągnięte."
   },
   "E": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Wszystkie zdania są domknięte. Hook „Tkanina nie wchodzi do Bill of Materials” jest pełnym zdaniem i buduje napięcie, które spłaca przykład z ceną."
+   "note": "Hak „Ta sama poduszka w 100 kolorach = 100 kartotek?” ma odpowiedź w treści rolki. Przejście od teorii do pokazu („No to powiedzmy…”) jest zrozumiałe."
   },
   "F": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "„Bill of Materials” wyjaśnia następne zdanie: „Wyrób wie tylko, ile metrów zużywa”. Pomagają też plansze „Kartoteka wyrobu” i „Katalog: jaki wyrób / Zamówienie: w czym”."
+   "note": "Bill of Materials widać na ekranie (BOM), a mowa od razu tłumaczy, co jest w kartotece wyrobu, a co w zamówieniu."
   },
   "G": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Cięcia są przykryte przejściem split ↔ pełna twarz, planszą 100 poduszek z wipe'em albo przybliżeniem (cięcia 9 i 10). Przy cięciu 9 zmiana skali w dolnej ramce jest niewielka, ale widoczna."
+   "note": "uwaga w „uwagi” (G blokuje B2)"
   },
   "H": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Kwoty 7 946 zł i 4 961 zł pochodzą z pokazywanego na żywo ekranu z danymi demonstracyjnymi, a nie z cennika produktu. Na ekranie nie ma znaczników roboczych."
+   "note": "Kwoty 4 961 zł i 7 946 zł to dane z pokazu w systemie (zapotrzebowanie na 200 szt.), nie cennik ani licencja. Nie ma znaczników roboczych."
   },
   "I": {
    "ok": true,
@@ -90,6 +90,15 @@
    "note": ""
   }
  },
- "notatka_mk": "",
- "uwagi": []
+ "notatka_mk": "Rolka OK do publikacji. Jedna drobna uwaga: przy 11,6 s („poduszkę. | Tkanina idzie…”) zoom-cut w dolnej ramce jest prawie niewidoczny i głowa lekko skacze. Jeśli jest czas, daj tam mocniejsze przybliżenie albo zmień ekran u góry.",
+ "uwagi": [
+  {
+   "G": {
+    "ok": false,
+    "quote": "Popatrz na jedną poduszkę. | Tkanina idzie 0,55 metra.",
+    "time": 11.6,
+    "note": "Uwaga, nie blokuje: przy 11,60 s twarz w dolnej ramce split ma prawie ten sam kadr przed i po cięciu. Zoom-cut jest ledwo widoczny, a ekran u góry się nie zmienia, więc głowa lekko przeskakuje."
+   }
+  }
+ ]
 }

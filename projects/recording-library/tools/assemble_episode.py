@@ -111,7 +111,7 @@ SKIP_GREETING = {"ep-8-wdrozen": 1.34,   # „Cześć!” 0,68–1,28 → „Zro
                  "ep-marpasz": 0.76}     # urywek przed „Bardzo dużo czytam” (0,82) — słychać jak „Dobra, kolejny dzień”
 STING = "jingle-sting"
 STING_LEN = 1.6
-STING_FILE = P.MUSIC_DIR / "jingle-przedstawienie.mp3"
+STING_FILE = P.MUSIC_DIR / "jingle-odcinek-startup.mp3"   # MK 13.12: „Technology startup” (B) — jingiel odcinków i podcastu
 STING_DB = -3.0
 FADE = 0.012
 ABBREVIATIONS = {"np.", "tzn.", "itp.", "itd.", "m.in.", "ok.", "tj.", "pt.", "ul.", "nr.", "tzw."}

@@ -12,7 +12,7 @@ MK 13.12 o próbkach animacji (`tools/motion_samples.py`, gałąź `rolki-animac
 1. **Wariant to storyboard `<klip>--anim.json` z kluczem `motion` i `"variant": "anim"`.** `package.py <klip>--anim --render` robi B1 (edge_check klipu), potem `motion_samples.render_full()`. Bierze gotową rolkę ze Studia (`<klip>__reels-F.mp4`), nakłada ruch (HyperFrames) i efekty z `assets/sfx` w klatce pojawienia się elementu, a wynik zapisuje do `final/samples/<klip>--anim__reels-F.mp4`. Głos, cięcia, plansze i muzyka zostają 1:1, na końcu limiter −1,5 dBTP.
 2. **Bramki zostają przypięte do id klipu.** B2/B3 puszczamy z `--file` na plik wariantu (`qa/<klip>.json`). `studio_publish` liczy klip jako `variant.split("--")[0]`, więc przepuszcza wariant bez zmian w kodzie. Nowa karta wariantu wymaga pełnego eksportu (scalenie).
 3. **Scorecard:** wariant z `motion` dziedziczy hook, plansze i CTA po bazowym storyboardzie i liczy się jako rolka, nie reklama.
-4. **Jingiel i intro to wymienna warstwa** (✅ MK 13.12: intro 4 „uruchomienie systemu” na start, −16 dB; na planszy końcowej skrót `jingle-przedstawienie` z odcinków, −11 dB) (`sound_layers`). Zmiana pliku nie wymaga ponownego renderu obrazu: `package.py <wariant> --finalize-only`.
+4. **Jingiel i intro to wymienna warstwa** (✅ MK 13.12: intro 4 „uruchomienie systemu” na start, −16 dB; na planszy końcowej zakończenie jingla odcinków „Technology startup” (`jingiel-koniec-startup.mp3`, kotwica `end-N`). Ten sam utwór gra w odcinkach na stopklatce i pod przedstawieniem: `STING_FILE`, `ins-intro-b` z offsetem 1,6 s) (`sound_layers`). Zmiana pliku nie wymaga ponownego renderu obrazu: `package.py <wariant> --finalize-only`.
 5. Nowe elementy stylu D/A/B: `form_fill` (okno systemu z polami i przyciskiem w pasku), `pdf_counter` (PDF rośnie stronami, drukarka, etykieta na paczce), `icon_pops`, `slots`, `overload`, `sound`, `whip` bez dubla szumu. Okna mieszczą się między napisami a strefą Reels (y 1262–1660) i zakrywają panel planszą (`cover`), bo spod okna wystawały litery.
 
 ## Pułapki
@@ -21,3 +21,7 @@ MK 13.12 o próbkach animacji (`tools/motion_samples.py`, gałąź `rolki-animac
 - Elementy u góry kadru wchodzą dopiero po hooku (pamięć `pion-strefy-zakazane-reels`); okno na ekranie kalkulatora zasłaniało kwotę, dlatego zostały same dźwięki.
 
 Powiązane: [[2026-12-10-eksport-studia-scala-spis]], skill `montaz-wideo` §4.
+
+## Okładka rolki technicznej: karta kontekstu (propozycja 13.12, czeka na akceptację MK)
+
+MK 13.12 o „Tkaninie”: „nie wiadomo, od czego tu zaczynam, jaki jest problem, a tu jest konkretny problem dla konkretnej fabryki”, a o okładkach: „żeby zaciekawiły”. Element `context_card` (warstwa --anim) przykrywa nagłówek bazy na szwie od klatki 0 do końca hooka: **kto** (branża, bez nazwy firmy) + **problem jako pytanie z liczbą z nagrania**. Po akceptacji: do WYTYCZNE §7 (okładka) i do `hook.poster_split` bazy, żeby nowe rolki miały ją bez warstwy.
