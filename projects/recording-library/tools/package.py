@@ -681,7 +681,7 @@ class Composition:
         elif style == "reveal":
             # 13.12 (MK o o14-b3: „3 linie tekstu, przekreślenie… topornie… ciekawsze przejścia tekstowe”): słowa wychodzą
             # spod maski od dołu z rozmycia na ostrość, linia po linii na mowie (`at`), słowo z * dostaje marker
-            sizes = [fit_tight(ln, 980 if self.vertical else 1500, 230 if self.vertical else 160) for ln in ev["lines"]]
+            sizes = [fit_tight(ln, 900 if self.vertical else 1500, 230 if self.vertical else 160) for ln in ev["lines"]]
             rows = "".join(f'<div class="rv-line" style="font-size:{sz}px">'
                            + " ".join(f'<span class="rv-m"><span class="rv-w{" rv-acc" if w.startswith("*") else ""}">'
                                       + (f'<i class="rv-hl"></i>' if w.startswith("*") else "") + f'<b>{esc(w.lstrip("*"))}</b></span></span>'
@@ -690,14 +690,14 @@ class Composition:
             inner = label + f'<div class="rv">{rows}</div>'
         elif style == "highlight":
             # zamiast przekreślenia: marker przesuwa się po słowie (13.12) — tekst gaśnie pod markerem do koloru tła
-            big = fit_tight(ev["main"], 960 if self.vertical else 1500, 250)
+            big = fit_tight(ev["main"], 900 if self.vertical else 1500, 250)
             inner = (label + f'<div class="bt-main hl-main" style="font-size:{big}px"><span class="hl-box"><i class="hl-bar"></i>'
                      f'<span class="hl-txt">{esc(ev["main"])}</span></span></div>'
                      + '<div class="bt-sub">' + "".join(f'<span class="w">{esc(w)}</span>' for w in ev.get("sub", [])) + '</div>')
         elif style == "meter":
             # pasek „norma” wypełnia się do kreski limitu i przelewa za nią (13.12, pomysł z sesji --anim)
             track = 940 if self.vertical else 1300
-            big = fit_tight(ev["title"], 980 if self.vertical else 1500, 220 if self.vertical else 160)
+            big = fit_tight(ev["title"], 900 if self.vertical else 1500, 220 if self.vertical else 160)
             inner = (label + f'<div class="mt-title" style="font-size:{big}px">{esc(ev["title"])}</div>'
                      f'<div class="mt" style="width:{track}px"><div class="mt-track"><i class="mt-fill"></i><i class="mt-over"></i></div>'
                      f'<div class="mt-limit"><span>{esc(ev.get("limit_label", "norma"))}</span></div>'
@@ -1595,7 +1595,7 @@ html,body{{width:100%;height:100%;overflow:hidden;background:{bg};color:{text};f
 .rv-w b{{position:relative;font-weight:inherit}} .rv-acc{{color:{text}}} .rv-acc b{{padding:0 .08em}}
 .rv-hl{{position:absolute;left:0;right:0;top:12%;bottom:6%;background:{accent};border-radius:.08em;transform:scaleX(0);transform-origin:left center}}
 .hl-box{{position:relative;display:inline-block;padding:0 .12em}} .hl-bar{{position:absolute;left:0;right:-.1em;top:10%;bottom:4%;background:{accent};border-radius:.08em;transform:scaleX(0);transform-origin:left center}}
-.hl-txt{{position:relative;color:{text}}}
+.hl-txt{{position:relative;color:{text}}} .hl-main,.mt-title{{white-space:nowrap}}
 .mt-title{{font-weight:900;line-height:1;letter-spacing:-.03em;color:{text}}}
 .mt{{position:relative;padding-top:70px}} .mt-track{{position:relative;height:72px;border-radius:36px;background:{line};overflow:hidden}}
 .mt-fill{{position:absolute;left:0;top:0;bottom:0;width:0;background:{accent}}} .mt-over{{position:absolute;top:0;bottom:0;width:0;background:{accent2}}}
