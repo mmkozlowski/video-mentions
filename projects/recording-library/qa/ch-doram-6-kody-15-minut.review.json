@@ -1,57 +1,57 @@
 {
  "id": "ch-doram-6-kody-15-minut",
- "file": "final/samples/ch-doram-6-kody-15-minut__reels-F.mp4",
+ "file": "final/samples/ch-doram-6-kody-15-minut--anim__reels-F.mp4",
  "model": "opus",
- "checked_at": "2026-12-13T19:22:57",
+ "checked_at": "2026-12-13T19:27:47",
  "ok": true,
  "items": {
   "A": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Na cięciach 4,71 / 14,51 / 15,29 słowa całe („samych kodów”, „PDF-a”, „od razu”); koniec rolki „Dziękuje za oglądanie” domknięty"
+   "note": "Na cięciach i na końcu („15 minut pracy.”) słowa są całe. Cięcia 4,51 i 15,29 s wypadają w środku słów („PDF”, „od”), ale ze słuchu mowa idzie ciągle. To są zmiany kadru bez wycinania dźwięku."
   },
   "B": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Start od „Jeżeli chodzi…”, bez końcówki poprzedniego zdania"
+   "note": "Rolka zaczyna się od pełnego „Jeżeli chodzi…”, bez ogona poprzedniego słowa."
   },
   "C": {
    "ok": true,
-   "quote": "",
-   "time": null,
-   "note": "„tą część” w pierwszym zdaniu nawiązuje do wcześniejszej rozmowy, ale plansza „Etykiety do paczek” od razu mówi, o czym mowa. Wątpliwość, więc ok"
+   "quote": "Jeżeli chodzi o tą część, taką jeszcze bardzo czasochłoną",
+   "time": 0.0,
+   "note": "„Tą część” odsyła do czegoś sprzed fragmentu, ale od razu pada, o co chodzi („generowanie samych kodów kreskowych”), a pod spodem jest plansza „Etykiety do paczek”. Mam wątpliwość, więc nie flaguję."
   },
   "D": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Rozciągnięte „program” i „nagle” w zapisie ze słuchu czytają się czysto, bez yyy/eee i bez powtórek"
+   "note": "Słowa „program” (8,8–9,8) i „nagle” (24,5–25,3) są rozciągnięte, ale w zapisie ze słuchu nie ma przy nich wypełniacza ani powtórki: „Po prostu program, system bierze…” i „Przykleić i nagle z kilku dni…”. „Czasochłoną” to moja wymowa, a nie zająknięcie."
   },
   "E": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": ""
+   "note": "Każde zdanie jest domknięte. „Dziękuje za oglądanie” po 29 s to halucynacja Whispera na muzyce."
   },
   "F": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": ""
+   "note": "„Cztery numery” są pokazane na tej samej scenie na planszy „Etykiety do zamówienia”: Zamówienie, Produkt, Część, Paczka."
   },
   "G": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Cięcie 2 przykrywa przebitka z magazynu, a na cięciach 1, 3–7 jest zoom-cut z wyraźną zmianą kadru"
+   "note": "Przy cięciach 1 i 3–7 kadr zmienia skalę (zoom-cut), a cięcie 2 przechodzi z przebitki na planszę „Bez magii”. Głowa nigdzie nie skacze w tym samym kadrze."
   },
   "H": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Na planszach brak cen i licencji. Liczby (40 stron, 15 minut) pochodzą z historii klienta, nie z cennika"
+   "note": "Na planszach nie ma cen, licencji ani płatnych funkcji. „40 stron” i „15 minut” to liczby z case study, a nie fakty o produkcie. Nie ma też znaczników roboczych."
   },
   "I": {
    "ok": true,
