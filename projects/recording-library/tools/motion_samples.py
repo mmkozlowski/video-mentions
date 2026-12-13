@@ -55,13 +55,16 @@ def reel_words(clip, src):
 
 
 class Clock:
-    def __init__(self, words, offset):
-        self.words, self.offset = words, offset
+    def __init__(self, words, offset, duration=None):
+        self.words, self.offset, self.duration = words, offset, duration
 
     def at(self, value):
-        """Kotwica → sekunda osi PRÓBKI (fragment zaczyna się w 0)."""
+        """Kotwica → sekunda osi PRÓBKI (fragment zaczyna się w 0). `"end-3.53"` = 3,53 s przed końcem całej rolki
+        (start planszy końcowej) — przeżywa zmianę cięć oryginału, w przeciwieństwie do sekundy bezwzględnej."""
         if isinstance(value, (int, float)):
             return round(value - self.offset, 3)
+        if str(value).startswith("end-") and self.duration:
+            return round(self.duration - float(str(value)[4:]) - self.offset, 3)
         word, _, nth = str(value).lower().partition("#")
         hits = [w for w in self.words if w["w"] == word and w["start"] >= self.offset - 0.05]
         if len(hits) < int(nth or 1):
@@ -628,7 +631,7 @@ def render_full(spec, snapshot=None, reuse=False):
     base = folder / "media" / "base.mp4"
     if not base.exists() or base.stat().st_mtime < src.stat().st_mtime:
         shutil.copy(src, base)
-    sample = Sample(spec, Clock(reel_words(clip, src), 0.0), dur)
+    sample = Sample(spec, Clock(reel_words(clip, src), 0.0, dur), dur)
     (folder / "index.html").write_text(sample.build())
     for media_name, path in sample.media.items():
         shutil.copy(path, folder / "media" / media_name)
