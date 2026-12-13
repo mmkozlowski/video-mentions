@@ -132,6 +132,30 @@ def paste_screen(img, screen):
     img.paste(win, (screen["x"], screen["y"]), win)
 
 
+def paste_film(img, film):
+    """MK jako kawałek nagrania (MK 13.12: „pokazanie mnie jako kawałek nagrania (scena) z filmu”) zamiast wycinka:
+    kadr z kamery rolki w ramce akcentu, z paskiem odtwarzania, żeby czytało się jako fragment filmu."""
+    frame = Image.open(film["img"]).convert("RGB")
+    width = film.get("w", 420)
+    frame = frame.resize((width, round(frame.height * width / frame.width)), Image.LANCZOS)
+    pad = 8
+    card = Image.new("RGBA", (width + 2 * pad, frame.height + 2 * pad), AMBER + (255,))
+    card.paste(frame, (pad, pad))
+    draw = ImageDraw.Draw(card)
+    y_bar = card.height - pad - 26
+    draw.rectangle((pad + 22, y_bar, card.width - pad - 22, y_bar + 8), fill=(255, 255, 255, 120))
+    draw.rectangle((pad + 22, y_bar, pad + 22 + int((width - 44) * film.get("progress", .32)), y_bar + 8), fill=RED + (255,))
+    draw.ellipse((pad + 22 + int((width - 44) * film.get("progress", .32)) - 11, y_bar - 7, pad + 33 + int((width - 44) * film.get("progress", .32)), y_bar + 15), fill=(255, 255, 255))
+    mask = Image.new("L", card.size, 0)
+    ImageDraw.Draw(mask).rounded_rectangle((0, 0, *card.size), radius=28, fill=255)
+    card.putalpha(mask)
+    card = card.rotate(film.get("rot", 3), expand=True, resample=Image.BICUBIC)
+    shadow = Image.new("RGBA", card.size, (0, 0, 0, 0))
+    shadow.putalpha(card.getchannel("A").filter(ImageFilter.GaussianBlur(24)).point(lambda v: int(v * .65)))
+    img.paste(shadow, (film["x"] + 8, film["y"] + 20), shadow)
+    img.paste(card, (film["x"], film["y"]), card)
+
+
 def paste_person(img, person):
     cut = Image.open(CUTS / person["cut"]).convert("RGBA")
     height = person.get("height", 700)
@@ -158,6 +182,8 @@ def main():
         draw_badges(img, spec["badges"], y + 12)
     if spec.get("screen"):
         paste_screen(img, spec["screen"])
+    if spec.get("film"):
+        paste_film(img, spec["film"])
     if spec.get("person"):
         paste_person(img, spec["person"])
     img.save(spec["out"], quality=92)

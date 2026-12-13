@@ -1,0 +1,38 @@
+{
+ "scene": "packaging/covers/v3/tkanina-scena.png",
+ "out": "packaging/covers/v3/okladka-tkanina-A.png",
+ "palette": "grafit",
+ "label": "MEBLE TAPICEROWANE",
+ "lines": [
+  "100 KARTOTEK",
+  "1 PODUSZKA"
+ ],
+ "sub": "tkanina dopiero w zamówieniu",
+ "badges": [
+  "Open Mercato"
+ ],
+ "screen": {
+  "img": "packaging/covers/o14-b1-screen.png",
+  "crop": [
+   30,
+   322,
+   330,
+   398
+  ],
+  "x": 40,
+  "y": 960,
+  "w": 560,
+  "rot": -4,
+  "title": "Nowe zamówienie"
+ },
+ "strike": [
+  0
+ ],
+ "film": {
+  "img": "packaging/covers/v3/tkanina-kadr-z-filmu.png",
+  "x": 525,
+  "y": 1150,
+  "w": 400,
+  "rot": 3
+ }
+}
