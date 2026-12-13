@@ -35,13 +35,18 @@
    "kicker": "Kartoteka materiału"
   },
   {
-   "type": "mockup",
-   "name": "kinetic",
+   "type": "beat",
+   "style": "reveal",
    "at": "To",
    "until": "najlepiej",
+   "label": "Pola na start",
    "lines": [
     "Na początku trzy?",
     "*Rozbudujesz do sześciu."
+   ],
+   "at_lines": [
+    "To",
+    "rozbudować"
    ]
   },
   {
@@ -88,30 +93,39 @@
   },
   {
    "type": "beat",
-   "style": "slam",
+   "style": "timeline",
    "at": "kluczowe",
-   "until": "+3.6",
+   "until": "+4.2",
    "label": "Kluczowe",
-   "lines": [
-    "Wyciągnij",
-    "jak najwięcej informacji",
-    "PRZED"
-   ]
+   "title": "Wyciągnij jak najwięcej *informacji",
+   "stops": [
+    "Specyfikacja",
+    "Start systemu",
+    "Po roku"
+   ],
+   "marker": "PRZED",
+   "marker_between": [
+    0,
+    1
+   ],
+   "marker_at": "przed"
   },
   {
-   "type": "beat",
-   "style": "strike",
-   "at": "znaleźć",
-   "until": "+5.5",
-   "label": "Ale znajdź granicę",
-   "main": "Ponad normę",
+   "style": "meter",
+   "title": "Ponad normę",
+   "limit_label": "potrzebne pola",
+   "to": 150,
    "sub": [
     "danej",
     "wartości",
     "nigdy",
     "nie",
     "użyjemy"
-   ]
+   ],
+   "type": "beat",
+   "at": "znaleźć",
+   "until": "+5.5",
+   "label": "Ale znajdź granicę"
   }
  ],
  "cta": {

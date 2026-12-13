@@ -1,8 +1,8 @@
 {
  "id": "o14-b3",
  "file": "final/samples/o14-b3__reels-F.mp4",
- "checked_at": "2026-12-13T17:15:04",
- "ok": true,
+ "checked_at": "2026-12-13T19:09:48",
+ "ok": false,
  "items": {
   "A": {
    "ok": true,
@@ -17,28 +17,28 @@
    "note": "edge_check"
   },
   "C": {
-   "ok": true,
-   "time": null,
-   "quote": "",
-   "note": "Brak słowa-poprawki ani wyrwanego fragmentu. „systemu,” (29.5) stoi między dwiema sklejkami, ale zdanie „zmienić architekturę systemu” brzmi ciągle."
+   "ok": false,
+   "time": 28.8,
+   "quote": "architekturę. | systemu, | więc tutaj",
+   "note": "Słowo „systemu” (29.5) stoi samo między sklejkami 28.84 i 29.54, po przerwie. Wygląda na resztkę po cięciu: „architekturę” zamyka zdanie, a „systemu” wisi bez rządu."
   },
   "D": {
-   "ok": true,
-   "time": null,
-   "quote": "ponad normę",
-   "note": "Trop 43.24 to najwyżej rozciągnięte „ponad” (ok. 0,9 s). Wersja transkrypcji z podpowiedzią wypełniaczy nie pokazuje tam żadnego eee ani powtórki. Trop 5.44 („Cześć!”) to szum: 180 ms w luce, a „trzy” jest w transkrypcie."
+   "ok": false,
+   "time": 6.5,
+   "quote": "Wszystko zależy to, od czego potrzebujesz",
+   "note": "Słyszalna zbitka „zależy to, od czego”: „to” jest zbędne, a kolejne słowa zaczynają się od nowa. To powtórka i przejęzyczenie, nie styl."
   },
   "E": {
-   "ok": true,
-   "time": null,
-   "quote": "najlepiej przewidzieć to o wiele szybciej do tego dojść",
-   "note": "Składnia jest luźna i mówiona, ale sens zrozumiały. „Wszystko zależy to, od czego potrzebujesz” też zostaje jako styl, bez dowodu na zbitkę po sklejce."
+   "ok": false,
+   "time": 4.8,
+   "quote": "Ty możesz mieć dziesięć, piętnaście, trzy. Wszystko zależy",
+   "note": "Hook jest niespójny. „Ty możesz mieć dziesięć, piętnaście, trzy” kończy się osieroconym „trzy” po przecięciu. Dalej „do tego dojść” (15.2) po „o wiele szybciej” brzmi jak sklejka. Detektor zgłosił też 180 ms mowy w luce 5.44–6.24 s."
   },
   "F": {
    "ok": true,
    "time": null,
-   "quote": "pola / specyfikacji",
-   "note": "„Pola” tłumaczy plansza „Kartoteka materiału” i „Na początku trzy?”. „Specyfikacje” tłumaczy plansza „budowanie samych specyfikacji” z Open Mercato. Nie ma nieobjaśnionego etapu ani eliptycznej wyliczanki."
+   "quote": "",
+   "note": "Pojęcia („specyfikacje”, „pozycje”, „pola”) objaśniają plansze i mowa."
   },
   "G": {
    "ok": true,
@@ -516,7 +516,7 @@
   },
   {
    "word": "więc",
-   "start": 30.48,
+   "start": 30.32,
    "end": 30.8
   },
   {
@@ -577,12 +577,12 @@
   {
    "word": "i",
    "start": 34.2,
-   "end": 34.76
+   "end": 34.74
   },
   {
    "word": "wiedzieć,",
-   "start": 34.76,
-   "end": 35.06
+   "start": 34.74,
+   "end": 35.04
   },
   {
    "word": "jakie",
@@ -686,7 +686,7 @@
   },
   {
    "word": "żeby",
-   "start": 41.36,
+   "start": 41.34,
    "end": 41.52
   },
   {
@@ -717,11 +717,11 @@
   {
    "word": "nie",
    "start": 42.8,
-   "end": 42.92
+   "end": 42.94
   },
   {
    "word": "robić",
-   "start": 42.92,
+   "start": 42.94,
    "end": 43.24
   },
   {
@@ -777,7 +777,7 @@
   {
    "word": "dodamy,",
    "start": 47.08,
-   "end": 47.38
+   "end": 47.4
   },
   {
    "word": "to",
@@ -956,5 +956,10 @@
     "ponad normę"
    ]
   }
- ]
+ ],
+ "override": {
+  "reason": "B2 13.12 fałszywe C/D/E: czysty Whisper słyszy 'Wszystko zależy od czego potrzebujesz' (bez 'to'), 'zmienić architekturę systemu,' płynnie, '10, 15, 3' to zdanie MK; ten sam dźwięk przeszedł B2 o 17:xx (zmiana tylko plansz). B1 i B3 zielone.",
+  "by": "claude (do potwierdzenia przez MK)",
+  "at": "2026-12-13T19:12:18"
+ }
 }
