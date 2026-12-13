@@ -305,6 +305,15 @@ def fit(text, width, largest, lines=1, smallest=34):
     return max(smallest, int(size))
 
 
+def fit_tight(text, width, largest, lines=1, smallest=60):
+    """Jak fit(), ale z szerokością znaku zmierzoną na klatkach Plus Jakarta 900 (13.12: ~0,49 em na znak) —
+    fit() z 0,64–0,68 em zostawiał nowe plansze tekstowe na ~70% szerokości kadru."""
+    clean = text.replace("*", "")
+    longest = max((len(w) for w in tokens(clean)), default=1)
+    size = min(largest, width / (0.56 * longest), width * lines / (0.52 * max(len(clean), 1)))
+    return max(smallest, int(size))
+
+
 def glue_short_words(markup):
     """„z”, „w”, „u” nie zostają same na końcu linii — sklejone z następnym słowem albo ramką."""
     return re.sub(r'(<span class="w(?: acc)?">[wWzZiIoOaAuU]</span>) (<span class="(?:w|pbox)[^"]*">[^<]*</span>)',
@@ -672,7 +681,7 @@ class Composition:
         elif style == "reveal":
             # 13.12 (MK o o14-b3: „3 linie tekstu, przekreślenie… topornie… ciekawsze przejścia tekstowe”): słowa wychodzą
             # spod maski od dołu z rozmycia na ostrość, linia po linii na mowie (`at`), słowo z * dostaje marker
-            sizes = [int(fit(ln.replace("*", ""), 980 if self.vertical else 1500, 210 if self.vertical else 150, 1, 80)) for ln in ev["lines"]]
+            sizes = [fit_tight(ln, 980 if self.vertical else 1500, 230 if self.vertical else 160) for ln in ev["lines"]]
             rows = "".join(f'<div class="rv-line" style="font-size:{sz}px">'
                            + " ".join(f'<span class="rv-m"><span class="rv-w{" rv-acc" if w.startswith("*") else ""}">'
                                       + (f'<i class="rv-hl"></i>' if w.startswith("*") else "") + f'<b>{esc(w.lstrip("*"))}</b></span></span>'
@@ -681,14 +690,14 @@ class Composition:
             inner = label + f'<div class="rv">{rows}</div>'
         elif style == "highlight":
             # zamiast przekreślenia: marker przesuwa się po słowie (13.12) — tekst gaśnie pod markerem do koloru tła
-            big = fit(ev["main"], 980 if self.vertical else 1500, 240, 1, 90)
+            big = fit_tight(ev["main"], 960 if self.vertical else 1500, 250)
             inner = (label + f'<div class="bt-main hl-main" style="font-size:{big}px"><span class="hl-box"><i class="hl-bar"></i>'
                      f'<span class="hl-txt">{esc(ev["main"])}</span></span></div>'
                      + '<div class="bt-sub">' + "".join(f'<span class="w">{esc(w)}</span>' for w in ev.get("sub", [])) + '</div>')
         elif style == "meter":
             # pasek „norma” wypełnia się do kreski limitu i przelewa za nią (13.12, pomysł z sesji --anim)
             track = 940 if self.vertical else 1300
-            big = fit(ev["title"], 980 if self.vertical else 1500, 200 if self.vertical else 150, 1, 80)
+            big = fit_tight(ev["title"], 980 if self.vertical else 1500, 220 if self.vertical else 160)
             inner = (label + f'<div class="mt-title" style="font-size:{big}px">{esc(ev["title"])}</div>'
                      f'<div class="mt" style="width:{track}px"><div class="mt-track"><i class="mt-fill"></i><i class="mt-over"></i></div>'
                      f'<div class="mt-limit"><span>{esc(ev.get("limit_label", "norma"))}</span></div>'
@@ -698,7 +707,7 @@ class Composition:
             # krótka oś czasu: linia się rysuje, przystanki zapalają się po kolei, znacznik (np. „PRZED”) spada na odcinek
             stops = ev["stops"]
             axis = 980 if self.vertical else 1400
-            big = fit(ev.get("title", ""), 980 if self.vertical else 1500, 150 if self.vertical else 110, 2, 70) if ev.get("title") else 0
+            big = fit_tight(ev.get("title", ""), 980 if self.vertical else 1500, 170 if self.vertical else 120, 2) if ev.get("title") else 0
             pos = [round(14 + i * 72 / (len(stops) - 1), 2) for i in range(len(stops))]   # podpisy przystanków mieszczą się w kadrze
             seg = ev.get("marker_between", [0, 1])
             mpos = (pos[seg[0]] + pos[seg[1]]) / 2
@@ -747,7 +756,7 @@ class Composition:
                 self.js.append(f'tl.fromTo("{line} .rv-w",{{yPercent:110,opacity:0,filter:"blur(14px)"}},'
                                f'{{yPercent:0,opacity:1,filter:"blur(0px)",duration:0.5,stagger:0.07,ease:"power3.out"}},{q(when)});')
                 self.js.append(f'tl.fromTo("{line} .rv-hl",{{scaleX:0}},{{scaleX:1,duration:0.35,ease:"power2.inOut"}},{q(when + 0.45)});')
-                self.js.append(f'tl.to("{line} .rv-acc b",{{color:"{self.pal["on_accent"]}",duration:0.15}},{q(when + 0.6)});')
+                self.js.append(f'tl.to("{line} .rv-acc b",{{color:"{self.pal["on_accent"]}",duration:0.12}},{q(when + 0.78)});')
                 when += 0.45
         elif style == "highlight":
             mark = self.clock.at(ev["mark_at"], floor=start - 0.3) if ev.get("mark_at") else t + 0.9
@@ -1585,7 +1594,7 @@ html,body{{width:100%;height:100%;overflow:hidden;background:{bg};color:{text};f
 .rv-m{{display:inline-block;overflow:hidden;vertical-align:bottom;padding:0 .04em .06em}} .rv-w{{display:inline-block;position:relative}}
 .rv-w b{{position:relative;font-weight:inherit}} .rv-acc{{color:{accent}}} .rv-acc b{{padding:0 .08em}}
 .rv-hl{{position:absolute;left:0;right:0;top:12%;bottom:6%;background:{accent};border-radius:.08em;transform:scaleX(0);transform-origin:left center}}
-.hl-box{{position:relative;display:inline-block;padding:0 .12em}} .hl-bar{{position:absolute;left:0;right:0;top:10%;bottom:4%;background:{accent};border-radius:.08em;transform:scaleX(0);transform-origin:left center}}
+.hl-box{{position:relative;display:inline-block;padding:0 .12em}} .hl-bar{{position:absolute;left:0;right:-.1em;top:10%;bottom:4%;background:{accent};border-radius:.08em;transform:scaleX(0);transform-origin:left center}}
 .hl-txt{{position:relative;color:{text}}}
 .mt-title{{font-weight:900;line-height:1;letter-spacing:-.03em;color:{text}}}
 .mt{{position:relative;padding-top:70px}} .mt-track{{position:relative;height:72px;border-radius:36px;background:{line};overflow:hidden}}
