@@ -47,3 +47,18 @@ MK: „fajne te przejścia i dźwięki, zapisz je jako opcje do wdrożenia do od
 - **Aktualne odcinki:** 8 odcinków ze storyboardem ma już plik publikacyjny 1440p — YouTube nie podmienia pliku pod tym
   samym filmem, więc ich nie przerabiamy. Przejścia wchodzą od odcinka 14 (ep-bom, w toku) i każdego następnego:
   `"enters": "auto"` + `count` na mocnych liczbach.
+
+## Aktualizacja 13–14.12 — plansze tekstowe
+
+MK o planszy o14-b3 (trzy linie + przekreślenie): „topornie”, prośba o ciekawsze przejścia tekstowe. Nowe style `beat`:
+`reveal`, `highlight`, `meter`, `timeline`. Próbki A (reveal + oś czasu + pasek normy) i B (marker zamiast paska)
+zaakceptowane 13.12 („fajne przejscia jedno i drugie”); o14-b3 w Studiu ma wariant A.
+
+- **Rozmiar tekstu:** `fit()` zakłada 0,64–0,68 em na znak i przy wąskich literach dawał za mały napis. Nowe style
+  używają `fit_tight` (0,56 em na najdłuższe słowo, 0,6 em na linię) i szerokości 900 px w pionie / 1500 px w 16:9.
+- **16:9 sprawdzone 14.12** klatkami (`--snapshot`) na kopii storyboardu bez `split` (`split` jest tylko dla pionu,
+  a okładka 16:9 wymaga `cover.text`).
+- **Dźwięki:** reveal/highlight `whoosh-2` −22 dB, meter `narastanie-1` −20 dB, timeline `pop-1` −20 dB (`SFX_FOR`).
+
+Pułapki: tytuł paska i markera ma `white-space:nowrap` — „Ponad normę” łamał się na dwie linie. Słowo pod markerem
+zostaje białe, dopóki marker nie przejedzie (wcześniej znikało na tle markera od wejścia).

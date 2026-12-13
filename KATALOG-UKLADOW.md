@@ -36,8 +36,16 @@ nasze przejście na dużym przeskoku w nagraniu. Rytm: co 15–30 s inna forma.
 | **Liczba** `beat` / `burst` — duża liczba z poświatą i cząstkami | pada mocna liczba: „8 wdrożeń”, „40 minut” | <img src="projects/recording-library/final/catalog/beat-burst.jpg" width="300"> |
 | **Przekreślenie** `beat` / `strike` — stara wartość przekreślona na tekście | „było — jest”: kilkanaście godzin → minuty, stary sposób | <img src="projects/recording-library/final/catalog/beat-strike.jpg" width="300"> |
 | **Trzy linie** `beat` / `slam` — teza w trzech liniach z belką i wstrząsem | puenta, zwrot akcji: „jeden moment i wszystko się wywraca” | <img src="projects/recording-library/final/catalog/beat-slam.jpg" width="300"> |
+| **Wyjście spod maski** `beat` / `reveal` — linie (`lines`) wychodzą słowo po słowie z rozmycia; słowo z `*` dostaje marker | pytanie i odpowiedź, teza w dwóch krokach: „Na początku trzy? / Rozbudujesz do sześciu.”; `at_lines` = słowo, na którym wchodzi każda linia | — |
+| **Marker** `beat` / `highlight` — marker przejeżdża po słowie (`main`), pod spodem `sub` | zamiast `strike`, gdy coś trzeba podkreślić, a nie skreślić | — |
+| **Pasek normy** `beat` / `meter` — pasek wypełnia się do kreski `limit_label` i przelewa (`to`, np. 150) | „za dużo”, „ponad normę”, przekroczony limit | — |
+| **Oś czasu** `beat` / `timeline` — linia z przystankami (`stops`), znacznik `marker` spada między `marker_between` | kolejność, „przed/po”, etapy wdrożenia | — |
 | **Plansza rozdziału** `slate` — tytuł części na pełnym ekranie, twarz w okienku | początek nowej części odcinka; zmiana tematu | <img src="projects/recording-library/final/catalog/slate-youtube.jpg" width="300"> |
 | **Zmiana planu** (automatyczna) — przybliżenie/oddalenie twarzy | na każdej sklejce i co kilka zdań; nic nie trzeba zamawiać | — |
+
+Style `reveal`, `highlight`, `meter`, `timeline` (13.12) zastępują w rolkach planszę „trzy linie + przekreślenie”
+(MK o o14-b3: „topornie”). Pierwsze użycie: `o14-b3` (warianty A i B, ✅ MK 13.12). Szerokość tekstu liczy `fit_tight`
+(realna szerokość znaku), więc słowa nie łamią się i nie wychodzą z kadru w 9:16 ani w 16:9.
 
 ### Katalog przejść 12.12 — opcje do odcinków (✅ MK 13.12)
 
@@ -141,7 +149,8 @@ każdej rolki (pierwsze użycie: rolki `r2711-*`).
 ## Jak dobierać — skrót
 
 - **Pada liczba** → `burst` (mocna) albo `stat` (poboczna).
-- **Było/jest** → `strike`; dwie strony → `compare`.
+- **Było/jest** → `strike`; dwie strony → `compare`; podkreślenie zamiast skreślenia → `highlight`.
+- **Pytanie → odpowiedź** → `reveal`. **Etapy w czasie** → `timeline`. **Przekroczony limit** → `meter`.
 - **Puenta** → `slam`. **Nowa część odcinka** → `slate`.
 - **Wyliczenie** → `list`. **Nazwy narzędzi** → `logos`. **Rozmowa** → `chat`.
 - **Jak to działa** → `mockup`. **O czym mowa, a nie ma czego pokazać** → `broll`.
