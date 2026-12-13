@@ -1,5 +1,54 @@
 [
  {
+  "id": "ch-doram-6-kody-15-minut",
+  "kind": "chapter",
+  "source": "doram6m",
+  "code": "D6",
+  "title": "Kody kreskowe: z kilku dni do 15 minut",
+  "brand": "flowbiz",
+  "ranges": [
+   [
+    0.918,
+    5.86
+   ],
+   [
+    6.68,
+    7.7
+   ],
+   [
+    8.52,
+    16.128
+   ],
+   [
+    16.365,
+    18.028
+   ],
+   [
+    18.18,
+    19.006
+   ],
+   [
+    19.159,
+    24.737
+   ],
+   [
+    24.887,
+    28.661
+   ],
+   [
+    28.933,
+    33.437
+   ]
+  ],
+  "duration": 30.296,
+  "splices": 7,
+  "uses": [
+   "reels-organic"
+  ],
+  "origin": "Youtube Projects/27-11 (doram6_rolki.py, master biblioteki — surówki brak na dysku)",
+  "parent": "ch-doram-6-kody-15-minut (master v1, doram.mov 601,97–637,38)"
+ },
+ {
   "id": "ch-rezon-r1-ustka-rowy",
   "kind": "chapter",
   "source": "eprezon",
