@@ -1,0 +1,95 @@
+{
+ "id": "ch-om-5-erp-lat-90",
+ "file": "/Users/mac/Media/flowbiz-wideo/projects/recording-library/final/samples/ch-om-5-erp-lat-90__reels-F.mp4",
+ "model": "opus",
+ "checked_at": "2026-12-13T16:57:23",
+ "ok": false,
+ "items": {
+  "A": {
+   "ok": false,
+   "quote": "…bo to było po prostu udrę. | I więc, kiedy zobaczyłem…",
+   "time": 37.87,
+   "note": "Cięcie 2 wypada w środku słowa „udręka” (wg transkrypcji „udrę” 37,7–38,0). Obie transkrypcje słyszą samo „udrę”, a napis na ekranie pokazuje „udręka.”, więc końcówka „-ka” wypadła na sklejce."
+  },
+  "B": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "C": {
+   "ok": false,
+   "quote": "A drugą stroną były systemy klasy ERP i CRM…",
+   "time": 0.0,
+   "note": "Rolka zaczyna się od „A drugą stroną”, ale pierwszej strony w niej nie ma. Widz od pierwszego zdania słyszy kontynuację wątku, którego nie zna."
+  },
+  "D": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "„Za duże pieniądze i tak, a na finalnie i tak” brzmi trochę nieskładnie, ale zapis ze słuchu daje „a ona finalnie”, więc nie flaguję. „W końcu, w końcu” to powtórzenie celowe, retoryczne."
+  },
+  "E": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "F": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "G": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Przy obu cięciach (22,76 i 37,87) kadr się zmienia: inne przybliżenie i położenie głowy. Zoom-cut przykrywa sklejkę."
+  },
+  "H": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Na planszach („Dzięki AI”, „Jedna firma”, „Rynek zmienia zasady gry”) nie ma cen, licencji ani liczb. Brak znaczników roboczych."
+  },
+  "I": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "J": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "K": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "L": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "M": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "N": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  }
+ },
+ "notatka_mk": "Na 37,87 s cięcie zjada końcówkę „udręka”: słychać „udrę.”, a na napisie jest „udręka”. Przesuń koniec kawałka za wybrzmienie „-ka”. Start od „A drugą stroną” odwołuje się do pierwszej strony, której w rolce nie ma. Weź start od „Systemy klasy ERP i CRM…” albo dołóż zdanie o pierwszej stronie.",
+ "uwagi": []
+}

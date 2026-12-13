@@ -119,7 +119,9 @@ ex.SRC_CUTS.update({
     "B2": [dict(cut=(61.27, 61.78), why="potrzebujesz na to, żeby na to zamówienie → potrzebujesz na to zamówienie")],
     # 13.12 B2 C/E: „porobić pewnego sposobu migrację” = zbitka bez sensu → całe „trzeba porobić pełen… pewnego sposobu migrację,”
     # wypada (dołki 1270,90–1270,92 −49 dB po „bo” | 1275,12–1275,18 −56…−66 dB przed drugim „trzeba”); B3 D: wtrącone „tak,”
-    "B3": [dict(cut=(1253.22, 1253.78), why="do sześciu, tak, ale → do sześciu, ale (dołki −57,8 | −47,2 dB)"),
+    "B3": [dict(cut=(1266.72, 1267.02), why="bazę, która, albo system → bazę albo system (13.12 B3 D; połówki 1266,76–1267,02 „która”, dołki −54 | −34 dB)"),
+           dict(cut=(1262.02, 1262.48), why="specyfikacji… (cisza 0,5 s) wwww Open → specyfikacji w Open (13.12 B3 D: „w” 1,0 s; cisza −51…−66 dB, „w” bez dołka do „Open”, więc zostaje)"),
+           dict(cut=(1253.22, 1253.78), why="do sześciu, tak, ale → do sześciu, ale (dołki −57,8 | −47,2 dB)"),
            dict(cut=(1270.90, 1275.16), why="bo trzeba porobić pełen… pewnego sposobu migrację, trzeba te dane → bo trzeba te dane"),
            # 13.12 B1: cięcie 1276,60–1277,00 startowało w środku przeciągniętego „zzz” (−23,7 dB, bez dołka do „mienić”) — „zzzmienić” zostaje w całości
            # MK 08.12: „to »informacji« można uciąć, żeby było tylko »architektura systemu«” — autokorekta, tniemy 1. próbę;
@@ -186,6 +188,7 @@ AFTER_CUT_WORDS = {
     ("S1", 766.50): [dict(word="bo", start=766.52, end=766.58),
                         dict(word="widzimy,", start=766.59, end=767.03)],   # po wycięciu „eee” Whisper skleja „Tak, bo” w „bo”
     ("B3", 1280.54): [dict(word="systemu,", start=1280.64, end=1281.22)],
+    ("B3", 1267.02): [dict(word="albo", start=1267.04, end=1267.20), dict(word="system,", start=1267.20, end=1267.54)],   # 13.12: Whisper zaczął „albo” w wyciętym „która” (RMS)
     ("B3", 1277.00): [dict(word="zmienić", start=1277.02, end=1277.76)],
     ("B3", 1279.36): [dict(word="architekturę", start=1279.44, end=1280.08)],
     ("B3", 1273.22): [dict(word="pewnego", start=1273.24, end=1273.70), dict(word="sposobu", start=1273.70, end=1274.20)],
@@ -238,7 +241,7 @@ POST_FIX = {
            (("oczywiście", "to", "jest"), ("oczywiście", "tutaj to", "jest"))],
     "B3": [(("Raz,,", "dwa,,"), ("Raz,", "dwa,")), (("raz,", "dwa,"), ("Raz,", "dwa,")),
            (("potrzebujesz", "To,,"), ("potrzebujesz.", "To,")), (("potrzebujesz", "to,"), ("potrzebujesz.", "To,")),
-           (("rok,", "jest"), ("rok.", "Jest")), (("przed", "Oczywiście"), ("przed.", "I oczywiście")), (("przed.", "Oczywiście"), ("przed.", "I oczywiście")), (("i", "Oczywiście"), ("i", "oczywiście"))],
+           (("rok,", "jest"), ("rok.", "Jest")), (("przed", "Oczywiście"), ("przed.", "I oczywiście")), (("przed.", "Oczywiście"), ("przed.", "I oczywiście")), (("i", "Oczywiście"), ("i", "oczywiście")), (("bazę,", "albo"), ("bazę", "albo"))],
 }
 
 

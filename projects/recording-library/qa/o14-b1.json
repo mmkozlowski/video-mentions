@@ -1,8 +1,8 @@
 {
  "id": "o14-b1",
- "file": "final/samples/o14-b1--anim__reels-F.mp4",
- "checked_at": "2026-12-13T12:53:53",
- "ok": false,
+ "file": "final/samples/o14-b1__reels-F.mp4",
+ "checked_at": "2026-12-13T16:57:36",
+ "ok": true,
  "items": {
   "A": {
    "ok": true,
@@ -17,33 +17,33 @@
    "note": "edge_check"
   },
   "C": {
-   "ok": false,
-   "time": 2.6,
-   "quote": "bill of material wyrobu. | Wyrób wie tylko",
-   "note": "Detektor wskazuje na „wyrobu” po sklejce 2.74, a tropy połówek („Dziś, rad.”) i przerwa 3,02 s przy 1,14 s słowie sugerują, że to samotna poprawka po przejęzyczeniu („wyboru, wyrobu”). W transkrypcie 'wyrobu.' trwa 1,6 s i potem jest luka do 4,2 s. Ten sam błąd był już w r2711-z8 v2 i ep-bom v2f."
+   "ok": true,
+   "time": null,
+   "quote": "",
+   "note": "Nie widać zdania wyrwanego z kontekstu ani słowa-poprawki zostawionego samego."
   },
   "D": {
-   "ok": false,
-   "time": 30.1,
-   "quote": "Jeżeli np. dla 200 sztuk bez tkaniny mamy użyć tych materiałów, no to powiedzmy",
-   "note": "„np.” rozciągnięte i wskazane jako zbitka. Zdanie „mamy użyć tych materiałów,” zawisa, a po sklejce 33.76 zaczyna się „no to powiedzmy”. To raczej E/C, ale ślad zająknięcia przy „np.” jest. Pewność niska."
+   "ok": true,
+   "time": 37.5,
+   "quote": "bo tkanina definiuje nam to",
+   "note": "Trop z detektora (\"Janina\" / \"definuje nam\", słowo 1,18 s) jest szumny. Słowo nie przekracza 1,2 s, a w transkrypcie z podpowiedzią wypełniaczy nie widać yyy, eee ani powtórki. Wątpliwość bez dowodu, więc przepuszczam."
   },
   "E": {
-   "ok": false,
-   "time": 32.8,
-   "quote": "Jeżeli np. dla 200 sztuk bez tkaniny mamy użyć tych materiałów, | no to powiedzmy, że jak wybierzemy tkaninę premium",
-   "note": "Zdanie „Jeżeli dla 200 sztuk bez tkaniny mamy użyć tych materiałów” nie ma dokończenia (brak „to…”), a „no to powiedzmy, że jak wybierzemy” zaczyna nową myśl po sklejce. Warunek jest urwany. Widz traci sens, bo nie wie, co się stanie z materiałami."
+   "ok": true,
+   "time": null,
+   "quote": "",
+   "note": "Wszystkie zdania są domknięte. Sklejki nie zostawiły zbitki bez sensu."
   },
   "F": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Pojęcia (Bill of Materials, katalog vs zamówienie) wyjaśnia mowa i plansze „Katalog: jaki wyrób”, „Zamówienie: w czym”."
+   "note": "Wyrób, katalog i zamówienie tłumaczy mowa oraz plansze (\"Katalog: jaki wyrób\", \"Zamówienie: w czym\"). Nie widać pojęcia ani etapu bez wyjaśnienia."
   },
   "G": {
-   "ok": false,
-   "quote": "sklejki 6.83 i 7.07 s (master) — druga bez zmiany planu",
-   "time": 6.73,
+   "ok": true,
+   "quote": "",
+   "time": null,
    "note": "zoom-cut albo przebitka z rysunkiem (WYTYCZNE §2)"
   },
   "H": {
@@ -60,17 +60,14 @@
   },
   "J": {
    "ok": true,
-   "warn": [
-    "ekran od „Popatrz” (6.7 s) bez przybliżenia, a pada: 0, 55",
-    "ekran od „Jeżeli” (11.7 s) bez przybliżenia, a pada: 200, 8, 5"
-   ],
-   "quote": "ekran od „Popatrz” (6.7 s) bez przybliżenia, a pada: 0, 55; ekran od „Jeżeli” (11.7 s) bez przybliżenia, a pada: 200, 8, 5",
+   "warn": [],
+   "quote": "",
    "time": null,
    "note": "ostrzeżenie — przybliżenie na element, o którym mówię (MK 09.12)"
   },
   "M": {
-   "ok": false,
-   "quote": "ekran na cały pion bez twarzy: broll od „Popatrz” (o14-b1-poduszka.mp4) — użyj `split`; ekran na cały pion bez twarzy: broll od „Jeżeli” (o14-b1-kalkulator.mp4) — użyj `split`",
+   "ok": true,
+   "quote": "",
    "time": null,
    "note": "rolka z ekranem = ekran u góry, twarz na dole (MK 10.12, WYTYCZNE §7, KATALOG `split`)"
   },
@@ -85,605 +82,539 @@
   {
    "word": "Tkanina",
    "start": 0.0,
-   "end": 0.52
+   "end": 0.64
   },
   {
    "word": "nie",
-   "start": 0.52,
-   "end": 0.72
+   "start": 0.64,
+   "end": 0.86
   },
   {
    "word": "wchodzi",
-   "start": 0.72,
-   "end": 1.22
+   "start": 0.86,
+   "end": 1.36
   },
   {
    "word": "do",
-   "start": 1.22,
-   "end": 1.62
+   "start": 1.36,
+   "end": 1.76
   },
   {
-   "word": "bill",
-   "start": 1.62,
-   "end": 2.0
+   "word": "Bill",
+   "start": 1.76,
+   "end": 2.14
   },
   {
    "word": "of",
-   "start": 2.0,
-   "end": 2.28
+   "start": 2.14,
+   "end": 2.4
   },
   {
-   "word": "material",
-   "start": 2.28,
-   "end": 2.62
-  },
-  {
-   "word": "wyrobu.",
-   "start": 2.62,
-   "end": 3.72
+   "word": "Materials.",
+   "start": 2.4,
+   "end": 2.92
   },
   {
    "word": "Wyrób",
-   "start": 4.2,
-   "end": 4.46
+   "start": 3.34,
+   "end": 3.54
   },
   {
    "word": "wie",
-   "start": 4.46,
-   "end": 4.62
+   "start": 3.54,
+   "end": 3.72
   },
   {
    "word": "tylko",
-   "start": 4.62,
-   "end": 4.92
+   "start": 3.72,
+   "end": 4.02
   },
   {
    "word": "ile",
-   "start": 4.92,
-   "end": 5.22
+   "start": 4.02,
+   "end": 4.3
   },
   {
    "word": "metrów",
-   "start": 5.22,
-   "end": 5.8
+   "start": 4.3,
+   "end": 4.9
   },
   {
    "word": "zużywa,",
-   "start": 5.8,
-   "end": 6.32
+   "start": 4.9,
+   "end": 5.42
   },
   {
    "word": "którą",
-   "start": 6.8,
-   "end": 7.02
+   "start": 5.6,
+   "end": 5.92
   },
   {
    "word": "tkaninę",
-   "start": 7.02,
-   "end": 7.7
+   "start": 5.92,
+   "end": 6.6
   },
   {
    "word": "wybierasz",
-   "start": 7.7,
-   "end": 8.2
+   "start": 6.6,
+   "end": 7.1
   },
   {
    "word": "dopiero",
-   "start": 8.2,
-   "end": 8.62
+   "start": 7.1,
+   "end": 7.52
   },
   {
    "word": "przy",
-   "start": 8.62,
-   "end": 9.18
+   "start": 7.52,
+   "end": 8.1
   },
   {
    "word": "tworzeniu",
-   "start": 9.18,
-   "end": 9.9
+   "start": 8.1,
+   "end": 8.8
   },
   {
    "word": "zamówienia.",
-   "start": 9.9,
-   "end": 10.48
+   "start": 8.8,
+   "end": 9.38
   },
   {
    "word": "Popatrz",
-   "start": 10.74,
-   "end": 11.34
+   "start": 9.58,
+   "end": 10.22
   },
   {
    "word": "na",
-   "start": 11.34,
-   "end": 11.56
+   "start": 10.22,
+   "end": 10.46
   },
   {
    "word": "jedną",
-   "start": 11.56,
-   "end": 12.0
+   "start": 10.46,
+   "end": 10.92
   },
   {
    "word": "poduszkę.",
-   "start": 12.0,
-   "end": 12.62
+   "start": 10.92,
+   "end": 11.52
   },
   {
    "word": "Tkanina",
-   "start": 12.86,
-   "end": 13.16
+   "start": 11.62,
+   "end": 12.04
   },
   {
    "word": "idzie",
-   "start": 13.16,
-   "end": 13.46
+   "start": 12.04,
+   "end": 12.36
   },
   {
    "word": "0",
-   "start": 13.46,
-   "end": 13.76
+   "start": 12.36,
+   "end": 12.66
   },
   {
    "word": ",55",
-   "start": 13.76,
-   "end": 14.22
+   "start": 12.66,
+   "end": 13.12
   },
   {
    "word": "metra.",
-   "start": 14.22,
-   "end": 14.68
+   "start": 13.12,
+   "end": 13.58
   },
   {
    "word": "Czas",
-   "start": 15.0,
-   "end": 15.2
+   "start": 13.9,
+   "end": 14.1
   },
   {
    "word": "pracy",
-   "start": 15.2,
-   "end": 15.5
+   "start": 14.1,
+   "end": 14.42
   },
   {
    "word": "jest",
+   "start": 14.42,
+   "end": 14.58
+  },
+  {
+   "word": "wpisany",
+   "start": 14.58,
+   "end": 14.9
+  },
+  {
+   "word": "osobno",
+   "start": 14.9,
+   "end": 15.5
+  },
+  {
+   "word": "w",
    "start": 15.5,
    "end": 15.68
   },
   {
-   "word": "wpisany",
-   "start": 15.68,
-   "end": 16.0
-  },
-  {
-   "word": "osobno",
-   "start": 16.0,
-   "end": 16.6
-  },
-  {
-   "word": "w",
-   "start": 16.6,
-   "end": 16.78
-  },
-  {
    "word": "minutach.",
-   "start": 16.78,
-   "end": 17.2
+   "start": 15.68,
+   "end": 16.1
   },
   {
    "word": "Dlaczego",
-   "start": 17.46,
-   "end": 17.8
+   "start": 16.38,
+   "end": 16.7
   },
   {
    "word": "tak?",
-   "start": 17.8,
-   "end": 18.04
+   "start": 16.7,
+   "end": 16.94
   },
   {
    "word": "Bo",
-   "start": 18.24,
-   "end": 18.52
+   "start": 17.1,
+   "end": 17.4
   },
   {
    "word": "katalog",
-   "start": 18.52,
-   "end": 18.92
+   "start": 17.4,
+   "end": 17.82
   },
   {
    "word": "odpowiada",
-   "start": 18.92,
-   "end": 19.26
+   "start": 17.82,
+   "end": 18.16
   },
   {
    "word": "na",
-   "start": 19.26,
-   "end": 19.4
+   "start": 18.16,
+   "end": 18.3
   },
   {
    "word": "pytanie",
-   "start": 19.4,
-   "end": 19.68
+   "start": 18.3,
+   "end": 18.58
   },
   {
    "word": "co",
-   "start": 19.68,
-   "end": 19.98
+   "start": 18.58,
+   "end": 18.88
   },
   {
    "word": "to",
-   "start": 19.98,
-   "end": 20.14
+   "start": 18.88,
+   "end": 19.02
   },
   {
    "word": "za",
-   "start": 20.14,
-   "end": 20.32
+   "start": 19.02,
+   "end": 19.22
   },
   {
    "word": "wyrób,",
-   "start": 20.32,
-   "end": 20.76
+   "start": 19.22,
+   "end": 19.68
   },
   {
    "word": "a",
-   "start": 20.84,
-   "end": 20.98
+   "start": 19.78,
+   "end": 19.96
   },
   {
    "word": "zamówienie",
-   "start": 20.98,
-   "end": 21.42
+   "start": 19.96,
+   "end": 20.38
   },
   {
    "word": "na",
-   "start": 21.42,
-   "end": 21.56
+   "start": 20.38,
+   "end": 20.54
   },
   {
    "word": "pytanie",
-   "start": 21.56,
-   "end": 21.86
+   "start": 20.54,
+   "end": 20.84
   },
   {
    "word": "w",
-   "start": 21.86,
-   "end": 22.06
+   "start": 20.84,
+   "end": 21.02
   },
   {
    "word": "czym",
-   "start": 22.06,
-   "end": 22.3
+   "start": 21.02,
+   "end": 21.28
   },
   {
    "word": "i",
-   "start": 22.3,
-   "end": 22.6
+   "start": 21.28,
+   "end": 21.56
   },
   {
    "word": "dla",
-   "start": 22.6,
-   "end": 22.78
+   "start": 21.56,
+   "end": 21.74
   },
   {
    "word": "kogo.",
-   "start": 22.78,
-   "end": 23.04
+   "start": 21.74,
+   "end": 22.0
   },
   {
    "word": "Jak",
-   "start": 23.32,
-   "end": 23.68
+   "start": 22.3,
+   "end": 22.64
   },
   {
    "word": "to",
-   "start": 23.68,
-   "end": 23.92
+   "start": 22.64,
+   "end": 22.9
   },
   {
    "word": "wymieszasz,",
-   "start": 23.92,
-   "end": 25.12
+   "start": 22.9,
+   "end": 24.08
   },
   {
    "word": "po",
-   "start": 25.22,
-   "end": 25.84
+   "start": 24.18,
+   "end": 24.8
   },
   {
    "word": "miesiącu",
-   "start": 25.84,
-   "end": 26.26
+   "start": 24.8,
+   "end": 25.24
   },
   {
    "word": "masz",
-   "start": 26.26,
-   "end": 26.6
+   "start": 25.24,
+   "end": 25.56
   },
   {
    "word": "100",
-   "start": 26.6,
-   "end": 26.9
+   "start": 25.56,
+   "end": 25.86
   },
   {
    "word": "kopii",
-   "start": 26.9,
-   "end": 27.24
+   "start": 25.86,
+   "end": 26.22
   },
   {
    "word": "tej",
-   "start": 27.24,
-   "end": 27.38
+   "start": 26.22,
+   "end": 26.36
   },
   {
    "word": "samej",
-   "start": 27.38,
-   "end": 27.72
+   "start": 26.36,
+   "end": 26.68
   },
   {
    "word": "poduszki",
-   "start": 27.72,
-   "end": 28.16
+   "start": 26.68,
+   "end": 27.12
   },
   {
    "word": "różniącej",
-   "start": 28.16,
-   "end": 28.92
+   "start": 27.12,
+   "end": 28.12
   },
   {
    "word": "się",
-   "start": 28.92,
-   "end": 29.06
+   "start": 28.12,
+   "end": 28.26
   },
   {
    "word": "tylko",
-   "start": 29.06,
-   "end": 29.34
+   "start": 28.26,
+   "end": 28.54
   },
   {
    "word": "kolorem.",
-   "start": 29.34,
-   "end": 29.74
+   "start": 28.54,
+   "end": 28.96
   },
   {
-   "word": "Jeżeli",
-   "start": 29.74,
-   "end": 30.06
-  },
-  {
-   "word": "np.",
-   "start": 30.06,
-   "end": 30.26
-  },
-  {
-   "word": "dla",
-   "start": 30.4,
-   "end": 30.5
-  },
-  {
-   "word": "200",
-   "start": 30.5,
-   "end": 30.84
-  },
-  {
-   "word": "sztuk",
-   "start": 30.84,
-   "end": 31.26
-  },
-  {
-   "word": "bez",
-   "start": 31.26,
-   "end": 31.6
-  },
-  {
-   "word": "tkaniny",
-   "start": 31.6,
-   "end": 32.02
-  },
-  {
-   "word": "mamy",
-   "start": 32.02,
-   "end": 32.22
-  },
-  {
-   "word": "użyć",
-   "start": 32.22,
-   "end": 32.62
-  },
-  {
-   "word": "tych",
-   "start": 32.62,
-   "end": 32.8
-  },
-  {
-   "word": "materiałów,",
-   "start": 32.8,
-   "end": 33.52
-  },
-  {
-   "word": "no",
-   "start": 33.9,
-   "end": 33.94
+   "word": "No",
+   "start": 28.96,
+   "end": 29.1
   },
   {
    "word": "to",
-   "start": 33.94,
-   "end": 34.14
+   "start": 29.1,
+   "end": 29.28
   },
   {
    "word": "powiedzmy,",
-   "start": 34.14,
-   "end": 34.62
+   "start": 29.28,
+   "end": 29.78
   },
   {
    "word": "że",
-   "start": 34.66,
-   "end": 34.74
+   "start": 29.82,
+   "end": 29.9
   },
   {
    "word": "jak",
-   "start": 34.74,
-   "end": 34.84
+   "start": 29.9,
+   "end": 30.0
   },
   {
    "word": "wybierzemy",
-   "start": 34.84,
-   "end": 35.3
+   "start": 30.0,
+   "end": 30.46
   },
   {
    "word": "tkaninę",
-   "start": 35.3,
-   "end": 35.84
+   "start": 30.46,
+   "end": 30.98
   },
   {
    "word": "premium,",
-   "start": 35.84,
-   "end": 36.22
+   "start": 30.98,
+   "end": 31.4
   },
   {
    "word": "ona",
-   "start": 36.28,
-   "end": 36.42
+   "start": 31.64,
+   "end": 31.84
   },
   {
    "word": "będzie",
-   "start": 36.42,
-   "end": 36.6
+   "start": 31.84,
+   "end": 32.04
   },
   {
    "word": "tutaj",
-   "start": 36.6,
-   "end": 36.74
+   "start": 32.04,
+   "end": 32.2
   },
   {
    "word": "kosztowała",
-   "start": 36.74,
-   "end": 37.26
+   "start": 32.2,
+   "end": 32.72
   },
   {
    "word": "niecałe",
-   "start": 37.26,
-   "end": 37.84
+   "start": 32.72,
+   "end": 33.28
   },
   {
    "word": "8",
-   "start": 37.84,
-   "end": 38.12
+   "start": 33.28,
+   "end": 33.56
   },
   {
    "word": "tysięcy.",
-   "start": 38.12,
-   "end": 38.56
+   "start": 33.56,
+   "end": 34.02
   },
   {
    "word": "Wybierzemy",
-   "start": 38.66,
-   "end": 39.1
+   "start": 34.12,
+   "end": 34.56
   },
   {
    "word": "inną",
-   "start": 39.1,
-   "end": 39.36
+   "start": 34.56,
+   "end": 34.82
   },
   {
    "word": "tkaninę,",
-   "start": 39.36,
-   "end": 39.82
+   "start": 34.82,
+   "end": 35.28
   },
   {
    "word": "to",
-   "start": 39.94,
-   "end": 40.02
+   "start": 35.4,
+   "end": 35.48
   },
   {
    "word": "już",
-   "start": 40.02,
-   "end": 40.2
+   "start": 35.48,
+   "end": 35.64
   },
   {
    "word": "mamy",
-   "start": 40.2,
-   "end": 40.38
+   "start": 35.64,
+   "end": 35.82
   },
   {
    "word": "niecałe",
-   "start": 40.38,
-   "end": 40.72
+   "start": 35.82,
+   "end": 36.18
   },
   {
    "word": "5",
-   "start": 40.72,
-   "end": 40.9
+   "start": 36.18,
+   "end": 36.34
   },
   {
    "word": "tysięcy,",
-   "start": 40.9,
-   "end": 41.34
+   "start": 36.34,
+   "end": 36.78
   },
   {
    "word": "bo",
-   "start": 41.44,
-   "end": 41.54
+   "start": 36.88,
+   "end": 37.0
   },
   {
    "word": "tkanina",
-   "start": 41.54,
-   "end": 42.0
+   "start": 37.0,
+   "end": 37.46
   },
   {
    "word": "definiuje",
-   "start": 42.0,
-   "end": 42.86
+   "start": 37.46,
+   "end": 38.58
   },
   {
    "word": "nam",
-   "start": 42.86,
-   "end": 43.08
+   "start": 38.58,
+   "end": 38.8
   },
   {
    "word": "to,",
-   "start": 43.08,
-   "end": 43.32
+   "start": 38.8,
+   "end": 39.06
   },
   {
    "word": "ile",
-   "start": 43.34,
-   "end": 43.62
+   "start": 39.06,
+   "end": 39.36
   },
   {
    "word": "to",
-   "start": 43.62,
-   "end": 43.78
+   "start": 39.36,
+   "end": 39.5
   },
   {
    "word": "będzie",
-   "start": 43.78,
-   "end": 43.96
+   "start": 39.5,
+   "end": 39.7
   },
   {
    "word": "finalnie",
-   "start": 43.96,
-   "end": 44.5
+   "start": 39.7,
+   "end": 40.22
   },
   {
    "word": "kosztować.",
-   "start": 44.5,
-   "end": 45.06
+   "start": 40.22,
+   "end": 40.78
   }
  ],
  "hints": [
   {
-   "czas_master": 2.76,
-   "czas_rolka": 2.63,
+   "czas_master": 39.32,
+   "czas_rolka": 37.45,
    "rodzaj": "zająknięcie w słowie (przerwa w środku)",
-   "cytat": "wyrobu. 1.14 s, przerwa 3.02 s",
+   "cytat": "definiuje 1.18 s, przerwa 39.68 s",
    "połówki": [
-    "Dziś, rad.",
-    "wyrobu."
+    "Janina",
+    "definuje nam"
    ]
-  },
-  {
-   "czas_master": 31.56,
-   "czas_rolka": 30.06,
-   "rodzaj": "zbitka / urywek",
-   "cytat": "np."
   }
  ]
 }
