@@ -1,3 +1,33 @@
-{"scene":"packaging/covers/v3/tkanina-scena.png","out":"packaging/covers/v3/okladka-tkanina.png","palette":"grafit",
- "label":"MEBLE TAPICEROWANE","lines":["TA SAMA PODUSZKA","100 KOPII?"],"sub":"różni się tylko kolorem tkaniny",
- "badges":["Open Mercato"],"person":{"cut":"cut-denim.png","height":640,"cx":800}}
+{
+ "scene": "packaging/covers/v3/tkanina-scena.png",
+ "out": "packaging/covers/v3/okladka-tkanina.png",
+ "palette": "grafit",
+ "label": "MEBLE TAPICEROWANE",
+ "lines": [
+  "TA SAMA PODUSZKA",
+  "100 KOPII?"
+ ],
+ "sub": "różni się tylko kolorem tkaniny",
+ "badges": [
+  "Open Mercato"
+ ],
+ "person": {
+  "cut": "cut-denim.png",
+  "height": 640,
+  "cx": 800
+ },
+ "screen": {
+  "img": "packaging/covers/o14-b1-screen.png",
+  "crop": [
+   30,
+   322,
+   330,
+   398
+  ],
+  "x": 40,
+  "y": 1030,
+  "w": 560,
+  "rot": -4,
+  "title": "Nowe zamówienie"
+ }
+}

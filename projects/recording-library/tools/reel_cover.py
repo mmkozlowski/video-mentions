@@ -108,6 +108,30 @@ def draw_badges(img, names, y):
         x += plate.width + 14
 
 
+def paste_screen(img, screen):
+    """Kawałek systemu z nagrania jako małe okno (MK 13.12: „może tylko kawałek systemu pokazać”): pasek okna, cień, lekki obrót."""
+    shot = Image.open(screen["img"]).convert("RGB").crop(tuple(screen["crop"]))
+    width = screen.get("w", 620)
+    shot = shot.resize((width, round(shot.height * width / shot.width)), Image.LANCZOS)
+    bar = 46
+    win = Image.new("RGBA", (width, shot.height + bar), (255, 255, 255, 255))
+    draw = ImageDraw.Draw(win)
+    draw.rectangle((0, 0, width, bar), fill=(236, 238, 236))
+    for k, color in enumerate(((255, 95, 87), (254, 188, 46), (40, 200, 64))):
+        draw.ellipse((18 + k * 26, 16, 32 + k * 26, 30), fill=color)
+    if screen.get("title"):
+        draw.text((110, 10), screen["title"], font=ImageFont.truetype(FONT_BOLD, 24), fill=INK)
+    win.paste(shot, (0, bar))
+    mask = Image.new("L", win.size, 0)
+    ImageDraw.Draw(mask).rounded_rectangle((0, 0, *win.size), radius=18, fill=255)
+    win.putalpha(mask)
+    win = win.rotate(screen.get("rot", -3), expand=True, resample=Image.BICUBIC)
+    shadow = Image.new("RGBA", win.size, (0, 0, 0, 0))
+    shadow.putalpha(win.getchannel("A").filter(ImageFilter.GaussianBlur(22)).point(lambda v: int(v * .6)))
+    img.paste(shadow, (screen["x"] + 10, screen["y"] + 22), shadow)
+    img.paste(win, (screen["x"], screen["y"]), win)
+
+
 def paste_person(img, person):
     cut = Image.open(CUTS / person["cut"]).convert("RGBA")
     height = person.get("height", 700)
@@ -132,6 +156,8 @@ def main():
         y = draw_sub(img, spec["sub"], palette, y + 4)
     if spec.get("badges"):
         draw_badges(img, spec["badges"], y + 12)
+    if spec.get("screen"):
+        paste_screen(img, spec["screen"])
     if spec.get("person"):
         paste_person(img, spec["person"])
     img.save(spec["out"], quality=92)
