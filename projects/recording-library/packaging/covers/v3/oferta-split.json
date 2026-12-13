@@ -1,0 +1,22 @@
+{
+ "palette": "grafit",
+ "label": "MASZYNY SPORTOWE",
+ "lines": [
+  "KILKANAŚCIE GODZIN",
+  "5 MINUT"
+ ],
+ "strike": [
+  0
+ ],
+ "sub": "szkic oferty prosto z maila",
+ "text_top": 110,
+ "full_h": 1350,
+ "scene": "packaging/covers/v3/oferta-scena.png",
+ "out": "packaging/covers/v3/okladka-oferta-panel.png",
+ "panel_h": 800,
+ "bottom": {
+  "frame": "packaging/covers/v3/oferta-dol-z-filmu.png",
+  "src_y": 1370,
+  "out": "packaging/covers/v3/okladka-oferta-do-wgrania.png"
+ }
+}

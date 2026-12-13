@@ -713,7 +713,10 @@ def render_full(spec, snapshot=None, reuse=False):
     global H
     fmt = spec.get("format", "reels")
     H = {"reels": 1920, "feed": 1350}[fmt]
-    src = FINALS / spec.get("base", f"{clip}__{fmt}-F.mp4")
+    base_name = spec.get("base", f"{clip}__{fmt}-F.mp4")
+    # 14.12: baza zrobiona w tym worktree (np. rolka organiczna z reklamy) ma pierwszeństwo przed kopią w Studiu
+    local = PROJECT / "final" / "samples" / base_name
+    src = local if local.exists() else FINALS / base_name
     dur = round(float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
                                       str(src)], capture_output=True, text=True).stdout), 3)
     folder = BUILD / "motion" / variant

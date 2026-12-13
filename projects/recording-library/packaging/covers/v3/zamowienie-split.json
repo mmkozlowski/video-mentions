@@ -1,0 +1,20 @@
+{
+ "palette": "papier",
+ "label": "MEBLE OGRODOWE",
+ "lines": [
+  "11 STRON RĘCZNIE",
+  "SYSTEM WCZYTUJE SAM"
+ ],
+ "strike": [
+  0
+ ],
+ "sub": "zamówienie z Excela bez przepisywania",
+ "scene": "packaging/covers/v3/zamowienie-scena.png",
+ "out": "packaging/covers/v3/okladka-zamowienie-panel.png",
+ "panel_h": 1170,
+ "bottom": {
+  "frame": "packaging/covers/v3/zamowienie-dol-z-filmu.png",
+  "src_y": 1170,
+  "out": "packaging/covers/v3/okladka-zamowienie-do-wgrania.png"
+ }
+}

@@ -189,7 +189,7 @@ def main():
     palette = spec.get("palette", "grafit")
     img = cover_scene(spec["scene"], spec.get("scene_shift", 0))
     shade_top(img, PALETTES[palette]["shade"])
-    y = TEXT_TOP
+    y = spec.get("text_top", TEXT_TOP)   # 14.12: zajawka 4:5 ma panel ~800 px, hasło wyżej
     if spec.get("label"):
         y = draw_pill(img, spec["label"], palette, y) + 26
     y = draw_fields(img, spec["lines"], set(spec.get("strike", [])), palette, y)
@@ -216,8 +216,9 @@ def main():
         if bottom:
             frame = Image.open(bottom["frame"]).convert("RGB")
             src_y = bottom.get("src_y", panel_h)
-            full = Image.new("RGB", (W, H))
-            full.paste(frame.crop((0, src_y, W, src_y + H - panel_h)), (0, panel_h))
+            full_h = spec.get("full_h", H)   # 1350 dla 4:5
+            full = Image.new("RGB", (W, full_h))
+            full.paste(frame.crop((0, src_y, W, src_y + full_h - panel_h)), (0, panel_h))
             full.paste(img.convert("RGB"), (0, 0))
             full.save(bottom["out"], quality=92)
             print("✓", bottom["out"])

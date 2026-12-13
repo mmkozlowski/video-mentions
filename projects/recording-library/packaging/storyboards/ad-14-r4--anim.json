@@ -1,0 +1,84 @@
+{
+ "clip": "ad-14-r4--organiczna",
+ "formats": [
+  "reels"
+ ],
+ "_note": "MK 14.12: rolka organiczna z reklamy ad-14-r4 (bez CTA, bez „poromować”) + animacje; whip na sklejkach mastera (3,92 / 6,34 s osi rolki = master/1.05)",
+ "motion": {
+  "label": "Animacje + dźwięki",
+  "sound_layers": [
+   {
+    "name": "intro",
+    "file": "assets/jingle/intro-4-uruchomienie-systemu.mp3",
+    "at": 0.0,
+    "peak": -16
+   },
+   {
+    "name": "jingiel",
+    "file": "assets/jingle/jingiel-koniec-startup.mp3",
+    "at": "end-3.5",
+    "peak": -12
+   }
+  ],
+  "elements": [
+   {
+    "type": "cover_image",
+    "img": "packaging/covers/v3/okladka-erp-hala-do-wgrania.png",
+    "hold": 0.8
+   },
+   {
+    "type": "whip",
+    "at": [
+     3.92,
+     6.34
+    ],
+    "sfx": false
+   },
+   {
+    "type": "icon_pops",
+    "until": "nie#2",
+    "items": [
+     {
+      "icon": "database",
+      "label": "system: zgadza się",
+      "at": "systemie",
+      "x": 60,
+      "y": 420
+     },
+     {
+      "icon": "factory",
+      "label": "hala: inaczej",
+      "at": "hali",
+      "x": 760,
+      "y": 420,
+      "rot": -8
+     }
+    ]
+   },
+   {
+    "type": "icon_pops",
+    "until": "tak",
+    "items": [
+     {
+      "icon": "layers",
+      "label": "moduł po module",
+      "at": "moduły",
+      "x": 760,
+      "y": 420,
+      "rot": -8
+     }
+    ]
+   },
+   {
+    "type": "sound",
+    "items": [
+     {
+      "at": "zapisał",
+      "file": "uderzenie-4.mp3",
+      "peak": -20
+     }
+    ]
+   }
+  ]
+ }
+}

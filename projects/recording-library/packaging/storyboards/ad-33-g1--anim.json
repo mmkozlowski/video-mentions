@@ -1,0 +1,80 @@
+{
+ "clip": "ad-33-g1--organiczna",
+ "formats": [
+  "reels"
+ ],
+ "_note": "MK 14.12: rolka organiczna z reklamy ad-33-g1 (bez CTA, bez falstartu „daje”) + animacje; whip przykrywa sklejki 6,10/6,68 mastera (B2 G)",
+ "motion": {
+  "label": "Animacje + dźwięki",
+  "sound_layers": [
+   {
+    "name": "intro",
+    "file": "assets/jingle/intro-4-uruchomienie-systemu.mp3",
+    "at": 0.0,
+    "peak": -16
+   },
+   {
+    "name": "jingiel",
+    "file": "assets/jingle/jingiel-koniec-startup.mp3",
+    "at": "end-3.5",
+    "peak": -12
+   }
+  ],
+  "elements": [
+   {
+    "type": "cover_image",
+    "img": "packaging/covers/v3/okladka-programista-do-wgrania.png",
+    "hold": 0.8
+   },
+   {
+    "type": "whip",
+    "at": [
+     6.36
+    ],
+    "sfx": false
+   },
+   {
+    "type": "icon_pops",
+    "until": "uprawnienia",
+    "items": [
+     {
+      "icon": "code",
+      "label": "prototyp",
+      "at": "prototyp",
+      "x": 760,
+      "y": 420,
+      "rot": -8
+     }
+    ]
+   },
+   {
+    "type": "icon_pops",
+    "until": "ja",
+    "items": [
+     {
+      "icon": "calendar",
+      "label": "kilka miesięcy",
+      "at": "kilka",
+      "x": 60,
+      "y": 420
+     }
+    ]
+   },
+   {
+    "type": "sound",
+    "items": [
+     {
+      "at": "nikt",
+      "file": "uderzenie-4.mp3",
+      "peak": -20
+     },
+     {
+      "at": "house",
+      "file": "sukces-2.mp3",
+      "peak": -19
+     }
+    ]
+   }
+  ]
+ }
+}

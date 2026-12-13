@@ -1,0 +1,23 @@
+{
+ "palette": "grafit",
+ "label": "ERP I CRM",
+ "lines": [
+  "SYSTEM Z LAT 90.",
+  "JEDNO POLE = DUŻE PIENIĄDZE"
+ ],
+ "strike": [
+  0
+ ],
+ "sub": "nowe pole? custom za duże pieniądze",
+ "badges": [
+  "Open Mercato"
+ ],
+ "scene": "packaging/covers/v3/erp-lat-90-scena.png",
+ "out": "packaging/covers/v3/okladka-erp-lat-90-panel.png",
+ "panel_h": 1170,
+ "bottom": {
+  "frame": "packaging/covers/v3/erp-lat-90-dol-z-filmu.png",
+  "src_y": 1170,
+  "out": "packaging/covers/v3/okladka-erp-lat-90-do-wgrania.png"
+ }
+}

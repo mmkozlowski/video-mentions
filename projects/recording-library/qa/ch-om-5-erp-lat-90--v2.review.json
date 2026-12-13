@@ -1,0 +1,95 @@
+{
+ "id": "ch-om-5-erp-lat-90--v2",
+ "file": "final/samples/ch-om-5-erp-lat-90--v2__reels-F.mp4",
+ "model": "opus",
+ "checked_at": "2026-12-14T00:35:03",
+ "ok": false,
+ "items": {
+  "A": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Na obu cięciach słowa są całe („projekt z | Symfonią”, „programisty. | …kiedy”). Rolka kończy się pełnym „rynku.”, a „Dziękuje za oglądanie” to halucynacja Whispera na ciszy."
+  },
+  "B": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Start „A drugą stroną” jest pełnym słowem, nie końcówką poprzedniego."
+  },
+  "C": {
+   "ok": false,
+   "quote": "A drugą stroną były systemy klasy ERP i CRM",
+   "time": 0.0,
+   "note": "Rolka otwiera się drugą połową porównania: „A z drugiej strony” bez pierwszej strony. Widz nie wie, do czego ERP i CRM są przeciwstawione. Trzeba zacząć od „Systemy klasy ERP i CRM często wyglądają jak z lat 90.” albo dołożyć pierwszą stronę."
+  },
+  "D": {
+   "ok": false,
+   "quote": "koszmar dla programisty. I więc, kiedy zobaczyłem Open Mercato",
+   "time": 36.67,
+   "note": "Tuż za cięciem 2 słychać „I więc”. Whisper daje temu „I” zerową długość (36,8–36,8), a zapis ze słuchu go nie ma. Wygląda to na resztkę porzuconego „I” przyklejoną do „więc” albo ogon sprzed sklejki. Do odsłuchu i ewentualnie start od „Kiedy zobaczyłem”."
+  },
+  "E": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "„Za duże pieniądze i tak, a na finalnie i tak coś dalej nie gra” jest chropowate, ale zrozumiałe w mowie potocznej."
+  },
+  "F": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Symfonia i ERP/CRM to znane pojęcia, a Open Mercato jest w tytule planszy."
+  },
+  "G": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Oba cięcia mają zmianę kadru (zoom-cut): cięcie 1 z bliższego na szerszy, cięcie 2 z szerszego na bliższy."
+  },
+  "H": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Na planszach nie ma cen, licencji ani znaczników roboczych. Gwiazdka w „Rynek *zmienia zasady gry” to pewnie znacznik wyróżnienia; warto sprawdzić, czy nie wyświetla się dosłownie."
+  },
+  "I": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "J": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "K": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "L": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "M": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "N": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  }
+ },
+ "notatka_mk": "Początek „A drugą stroną…” wisi bez pierwszej strony porównania. Zacznijcie od „Systemy klasy ERP i CRM…”. Na cięciu 36,7 s słychać „I więc” – wytnijcie to „I” albo startujcie od „Kiedy zobaczyłem Open Mercato”.",
+ "uwagi": []
+}

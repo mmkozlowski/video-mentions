@@ -1,9 +1,9 @@
 {
  "id": "ch-offers-1-oferta-5-minut",
- "file": "final/samples/ch-offers-1-oferta-5-minut--zajawka__feed-F--with-dubs.mp4",
+ "file": "final/samples/ch-offers-1-oferta-5-minut--anim__feed-F.mp4",
  "model": "opus",
- "checked_at": "2026-12-13T19:43:06",
- "ok": true,
+ "checked_at": "2026-12-14T00:36:22",
+ "ok": false,
  "items": {
   "A": {
    "ok": true,
@@ -12,10 +12,10 @@
    "note": ""
   },
   "B": {
-   "ok": true,
-   "quote": "",
-   "time": null,
-   "note": ""
+   "ok": false,
+   "quote": "…czyta mail[e]. Biera z nich informacje na temat wycen.",
+   "time": 14.5,
+   "note": "„Biera” to „zbiera” bez nagłosu „z”. Wcześniej wycinaliśmy z mastera „czyta maile, eee, z” i cięcie poszło za daleko, przez „z”. Wyszło słowo, które nie istnieje. Zapis ze słuchu też słyszy „biera”, więc to nie wina Whispera. Trzeba sprawdzić też koniec „maile”, bo Whisper kończy „mail” na 14,4."
   },
   "C": {
    "ok": true,
@@ -27,13 +27,13 @@
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Three words are marked as stretched: „Zobacz” 0–1.1 s, „AI,” 11.0–11.8 s and „szkic” 20.2–21.1 s. The hint-assisted transcript shows no filler at any of them, and none of the nine cuts falls on them."
+   "note": ""
   },
   "E": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "The hook closes cleanly: „Zobacz, jak to wygląda przed, a jak po. A jak to działa w praktyce?”. The sentence „zanim się do niej zabraliśmy, zanim odkopaliśmy…, powoduje, że…” is loose but follows the way I speak and is clear. The cut at 40.40 s does not break it."
+   "note": ""
   },
   "F": {
    "ok": true,
@@ -51,7 +51,7 @@
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "The boards show demo data from the case study (12 ławek, Hamburg, 5% rabatu, kilkanaście h → 5 min). There is no price list, licence or paid feature that would need checking for today."
+   "note": ""
   },
   "I": {
    "ok": true,
@@ -90,14 +90,14 @@
    "note": ""
   }
  },
- "notatka_mk": "Sound is clean, the sentences are complete and the hook is closed. For a future pass: at 47.62 s (and more softly at 10.42 and 18.09) the head jumps on the same framing. Add a zoom-cut there.",
+ "notatka_mk": "W 14,5 s słychać „biera z nich informacje”, bo przy wycinaniu „eee, z” przed „zbiera” zjedliście „z”. Przywróćcie nagłos „z” albo zacznijcie od „zbiera”, a przy okazji sprawdźcie, czy „maile” brzmi do końca. Przy cięciach 10,4 / 23,4 / 37,0 / 40,4 s głowa skacze bez zoomu, dajcie tam zoom-cut.",
  "uwagi": [
   {
    "G": {
     "ok": false,
-    "quote": "…tworzenie tej oferty",
-    "time": 47.62,
-    "note": "Cuts 1 (10.42 s), 2 (18.09 s) and 9 (47.62 s) are on the camera shot with the same framing and no zoom-cut. At 9 the head and hands jump visibly (gesturing hands → hands clasped). The board in the lower part does not cover the top frame. This is a note only, not a blocker."
+    "quote": "cięcia @10.42, @23.40, @37.03, @40.40",
+    "time": 10.42,
+    "note": "Przy tych cięciach kadr jest identyczny przed i po, nie ma ani zoom-cut, ani zmiany planszy. Głowa skacze. Przy @37.03 kadr jest przybliżony z obu stron cięcia, więc przybliżenie nie zmienia się na cięciu. Pozostałe cięcia są przykryte: @18.09 ma zoom, @31.39 nową kartę PRZED, @41.97 i @43.55 przebitkę AI, @47.62 zoom. To tylko uwaga, nie blokuje."
    }
   }
  ]

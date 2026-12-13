@@ -1,0 +1,20 @@
+{
+ "palette": "papier",
+ "label": "PROGRAMISTA vs CHATGPT",
+ "lines": [
+  "SYSTEM W 3 DNI",
+  "PROTOTYP W 3 DNI"
+ ],
+ "strike": [
+  0
+ ],
+ "sub": "uprawnienia, dane, historia zmian",
+ "scene": "packaging/covers/v3/programista-scena.png",
+ "out": "packaging/covers/v3/okladka-programista-panel.png",
+ "panel_h": 1170,
+ "bottom": {
+  "frame": "packaging/covers/v3/programista-dol-z-filmu.png",
+  "src_y": 1170,
+  "out": "packaging/covers/v3/okladka-programista-do-wgrania.png"
+ }
+}

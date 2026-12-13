@@ -1,0 +1,89 @@
+{
+ "clip": "ad-11-r1--organiczna",
+ "formats": [
+  "reels"
+ ],
+ "_note": "MK 14.12: rolka organiczna z reklamy ad-11-r1 (bez CTA) + animacje; whip na cięciu 3,6 s (B3)",
+ "motion": {
+  "label": "Animacje + dźwięki",
+  "sound_layers": [
+   {
+    "name": "intro",
+    "file": "assets/jingle/intro-4-uruchomienie-systemu.mp3",
+    "at": 0.0,
+    "peak": -16
+   },
+   {
+    "name": "jingiel",
+    "file": "assets/jingle/jingiel-koniec-startup.mp3",
+    "at": "end-3.5",
+    "peak": -12
+   }
+  ],
+  "elements": [
+   {
+    "type": "cover_image",
+    "img": "packaging/covers/v3/okladka-zamowienie-do-wgrania.png",
+    "hold": 0.8
+   },
+   {
+    "type": "whip",
+    "at": [
+     3.61
+    ],
+    "sfx": false
+   },
+   {
+    "type": "icon_pops",
+    "until": "tak",
+    "items": [
+     {
+      "icon": "clock",
+      "label": "6 godzin",
+      "at": "godzin",
+      "x": 760,
+      "y": 420,
+      "rot": -8
+     }
+    ]
+   },
+   {
+    "type": "icon_pops",
+    "until": "nie",
+    "items": [
+     {
+      "icon": "refresh",
+      "label": "wczytuje sam",
+      "at": "wczytuje",
+      "x": 60,
+      "y": 420
+     }
+    ]
+   },
+   {
+    "type": "icon_pops",
+    "until": "pracownicy",
+    "items": [
+     {
+      "icon": "layers",
+      "label": "moduł po module",
+      "at": "moduły",
+      "x": 760,
+      "y": 420,
+      "rot": -8
+     }
+    ]
+   },
+   {
+    "type": "sound",
+    "items": [
+     {
+      "at": "sam",
+      "file": "sukces-2.mp3",
+      "peak": -19
+     }
+    ]
+   }
+  ]
+ }
+}

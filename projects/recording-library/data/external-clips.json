@@ -35,7 +35,7 @@
    ]
   ],
   "duration": 25.54,
-  "splices": 0,
+  "splices": 1,
   "start": 730.45,
   "end": 758.41,
   "origin": "tools/library_trim.py z mastera ad-11-r1 (surówki brak na dysku), oś mastera [(0.0, 25.14)]",
@@ -81,7 +81,7 @@
    ]
   ],
   "duration": 23.4,
-  "splices": 0,
+  "splices": 2,
   "start": 956.95,
   "end": 986.89,
   "origin": "tools/library_trim.py z mastera ad-14-r4 (surówki brak na dysku), oś mastera [(0.0, 23.0)]",
@@ -138,7 +138,7 @@
    ]
   ],
   "duration": 27.72,
-  "splices": 1,
+  "splices": 5,
   "start": 2225.79,
   "end": 2260.91,
   "origin": "tools/library_trim.py z mastera ad-33-g1 (surówki brak na dysku), oś mastera [(0.0, 14.6), (14.94, 27.66)]",
@@ -206,7 +206,7 @@
     10.94
    ],
    [
-    13.68,
+    13.6,
     21.739
    ],
    [
@@ -242,13 +242,107 @@
     59.22
    ]
   ],
-  "duration": 53.231,
+  "duration": 53.311,
   "splices": 9,
   "uses": [
    "reels-organic"
   ],
   "origin": "Youtube Projects/27-11 (master_recut.py, master biblioteki — surówki brak na dysku)",
   "parent": "ch-offers-1-oferta-5-minut (master v1, sesja 2703,56–2768,20)"
+ },
+ {
+  "id": "ch-om-5-erp-lat-90--v2",
+  "kind": "chapter",
+  "source": "om-intro",
+  "n": null,
+  "code": null,
+  "block": null,
+  "parent": "ch-om-5-erp-lat-90",
+  "client": null,
+  "title": "ERP z lat 90. i jedno pole za duże pieniądze",
+  "brand": "flowbiz",
+  "hook_line": "drugą stroną były systemy klasy ERP i CRM które powiem szczerze często wyglądają jak",
+  "transcript": "drugą stroną były systemy klasy ERP i CRM które powiem szczerze często wyglądają jak z lat 90 i w których dodanie jednego pola bo akurat tego pola potrzebujesz wymaga napisania customowego rozwiązania przez tą firmę, za duże pieniądze i tak, a na finalnie i tak coś dalej nie gra, nie działa tak jak powinno. Miałem kiedyś projekt z Symfonią, gdzie było kilkanaście wersji API napisaną pod tą jedną firmę. W jednym miejscu musieliśmy używać jednej wersji, w innym miejscu drugiej wersji, po prostu koszmar. No ciężko to nazwać inaczej niż koszmar dla programisty, bo to było po prostu udręka. więc kiedy zobaczyłem Open Mercato, pomyślałem, no w końcu, w końcu rynek jest w tym miejscu i dostał te zasoby dzięki AI, żeby właśnie zmienić te zasady gry na tym zastałym już rynku.",
+  "scores": {
+   "hook": 4,
+   "delivery": 3,
+   "total": 11
+  },
+  "priority": "B",
+  "cta": "none",
+  "uses": [
+   "reels-organic"
+  ],
+  "notes": " 13.12 B2/B3 partii 03: koniec 2. zakresu za „udręka.” (połówki 508,0–509,68 „udręka.”, dołek 509,68 −53 dB; „Więc” od 509,66 to porzucone 1. podejście), 3. zakres od „Więc” bez „I” (dołek 520,00 −42,8 dB). Napisy przy cięciach z sygnału.",
+  "caption_words": [
+   [
+    468.5,
+    469.3,
+    [
+     [
+      "A",
+      469.06,
+      469.24
+     ],
+     [
+      "drugą",
+      469.24,
+      469.48
+     ]
+    ]
+   ],
+   [
+    508.85,
+    509.7,
+    [
+     [
+      "udręka.",
+      508.9,
+      509.62
+     ]
+    ]
+   ],
+   [
+    519.8,
+    520.8,
+    [
+     [
+      "Więc",
+      520.04,
+      520.3
+     ],
+     [
+      "kiedy",
+      520.3,
+      520.74
+     ],
+     [
+      "zobaczyłem",
+      520.74,
+      521.14
+     ]
+    ]
+   ]
+  ],
+  "ranges": [
+   [
+    469.58,
+    492.96
+   ],
+   [
+    493.48,
+    508.02
+   ],
+   [
+    520.4,
+    534.16
+   ]
+  ],
+  "duration": 51.68,
+  "splices": 2,
+  "start": 469.58,
+  "end": 534.16,
+  "origin": "tools/library_trim.py z mastera ch-om-5-erp-lat-90 (surówki brak na dysku), oś mastera [(0.52, 38.44), (40.5, 54.26)]"
  },
  {
   "id": "ch-rezon-r1-ustka-rowy",
@@ -407,6 +501,80 @@
   ],
   "origin": "Youtube Projects/27-11 (pamiatki_rolki.py, master biblioteki ep-rezon)",
   "parent": "ep-rezon"
+ },
+ {
+  "id": "ch-vacu-1-chatgpt-zapomina--pion",
+  "kind": "chapter",
+  "source": "vacuactiv",
+  "n": null,
+  "code": null,
+  "block": null,
+  "parent": "ch-vacu-1-chatgpt-zapomina",
+  "client": null,
+  "title": "ChatGPT przestaje pamiętać Twoje wytyczne",
+  "brand": "flowbiz",
+  "hook_line": "Jaki był problem? Problem był taki, że właściciel tutaj korzystając z tych narzędzi najbardziej",
+  "transcript": "Jaki był problem? Problem był taki, że właściciel tutaj korzystając z tych narzędzi najbardziej popularnych jak ChatGPT po prostu miał dosyć dużo frustracji do tego, że ten Chat w pewnym momencie przestaje pamiętać moje wcześniej się wytyczne. Ten Chat przestaje rozumieć i zaczyna haucynować i to jest bardzo frustrujące, zdaję sobie z tego sprawę i powodował, że często to AI było naszym wrogiem, a nie sprzymierzęcym w tym wszystkim i żeby nam pomagało w pracy, a nie utrudniało. I niestety to jest ten syndrom tego, że te narzędzia mają po prostu ograniczony kontekst. Kontekst to możemy powiedzieć w takim mniej więcej języku potocznym, że to jest po prostu pamięć, która po prostu się kończy. I przypuśćmy narzędzia, część narzędzi, duża część narzędzi ma to powiedzmy milion kontekstu samego w sobie albo duże liczby, które wydają się wręcz nieosiągalne, żeby to wypełnić to wszystko. Jednak siedząc nad danym czatem powiedzmy kilkanaście miesięcy, ten czat zaczyna nam się zacinać, ten czat zaczyna nam halucynować, ten czat zaczyna wymyślać i powoduje jeszcze większą frustrację.",
+  "scores": {
+   "hook": 5,
+   "delivery": 3,
+   "total": 13
+  },
+  "priority": "A",
+  "cta": null,
+  "uses": [
+   "reels-organic",
+   "needs-cutdown"
+  ],
+  "notes": "",
+  "ranges": [
+   [
+    38.62,
+    49.8
+   ],
+   [
+    50.12,
+    50.86
+   ],
+   [
+    51.34,
+    59.78
+   ],
+   [
+    72.6,
+    73.1
+   ],
+   [
+    73.6,
+    79.1
+   ],
+   [
+    80.64,
+    84.76
+   ],
+   [
+    85.54,
+    90.14
+   ],
+   [
+    110.66,
+    112.32
+   ],
+   [
+    113.94,
+    120.06
+   ],
+   [
+    120.38,
+    124.66
+   ]
+  ],
+  "duration": 47.58,
+  "splices": 9,
+  "start": 38.62,
+  "end": 124.66,
+  "origin": "tools/library_trim.py z mastera ch-vacu-1-chatgpt-zapomina (surówki brak na dysku), oś mastera [(0.22, 20.58), (33.4, 39.4), (40.5, 44.62), (45.4, 50.0), (69.6, 71.26), (72.88, 83.32)]",
+  "tail_pad": 0.4
  },
  {
   "id": "o14-b1",

@@ -1,0 +1,20 @@
+{
+ "palette": "grafit",
+ "label": "PRODUKCJA",
+ "lines": [
+  "W SYSTEMIE SIĘ ZGADZA",
+  "NA HALI NIE"
+ ],
+ "strike": [
+  0
+ ],
+ "sub": "zrobiono inaczej i nikt tego nie zapisał",
+ "scene": "packaging/covers/v3/erp-hala-scena.png",
+ "out": "packaging/covers/v3/okladka-erp-hala-panel.png",
+ "panel_h": 1170,
+ "bottom": {
+  "frame": "packaging/covers/v3/erp-hala-dol-z-filmu.png",
+  "src_y": 1170,
+  "out": "packaging/covers/v3/okladka-erp-hala-do-wgrania.png"
+ }
+}

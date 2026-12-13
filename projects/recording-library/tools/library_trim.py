@@ -70,7 +70,16 @@ def main():
                     str(out / "master.mp4")], check=True)
     words = cut.words_in(base_words, [list(k) for k in keep])
     json.dump(words, open(out / "words.json", "w"), ensure_ascii=False, indent=0)
-    joins = [round(sum(y - x for x, y in keep[:i]), 3) for i in range(1, len(keep))]
+    # sklejki: własne (między zakresami keep) + sklejki mastera bazowego, które leżą wewnątrz zachowanych zakresów —
+    # package.py maskuje na nich skok obrazu zoomem, qa_review (G) je sprawdza
+    base_joins = json.load(open(base_dir / "splices.json"))
+    joins, acc = [], 0.0
+    for i, (x, y) in enumerate(keep):
+        if i:
+            joins.append(round(acc, 3))
+        joins += [round(acc + j - x, 3) for j in base_joins if x + 0.05 < j < y - 0.05]
+        acc += y - x
+    joins = sorted(set(joins))
     json.dump(joins, open(out / "splices.json", "w"))
     ranges = source_ranges(base_recipe["ranges"], keep)
     recipe = {"source": base_recipe["source"], "ranges": ranges, **({"tail_pad": a.tail} if a.tail else {})}
@@ -81,7 +90,7 @@ def main():
     base_clip = next(c for c in load_clips() if c["id"] == a.base)
     entry = {k: v for k, v in base_clip.items() if k not in ("ranges", "duration", "splices", "start", "end")}
     entry.update(id=a.new_id, ranges=ranges, duration=round(sum(y - x for x, y in keep) + a.tail, 3),
-                 splices=len(keep) - 1, start=ranges[0][0], end=ranges[-1][1], parent=a.base,
+                 splices=len(joins), start=ranges[0][0], end=ranges[-1][1], parent=a.base,
                  origin=f"tools/library_trim.py z mastera {a.base} (surówki brak na dysku), oś mastera {keep}")
     if a.tail:
         entry["tail_pad"] = a.tail

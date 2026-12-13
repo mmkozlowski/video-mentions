@@ -1,0 +1,95 @@
+{
+ "id": "ad-33-g1--organiczna",
+ "file": "final/samples/ad-33-g1--anim__reels-F.mp4",
+ "model": "opus",
+ "checked_at": "2026-12-14T00:46:33",
+ "ok": true,
+ "items": {
+  "A": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Słowa przy cięciach są całe: „Nikt.” (5,81), „rzeczach.” (6,36), „klientów,” (13,90), „pracy.” (18,93 i 20,16). Ostatnie słowo „house” też jest całe."
+  },
+  "B": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Rolka zaczyna się od „Programista” na 0,7 s, bez końcówki poprzedniego zdania. „Mówią”, „Ale” i „Ja” startują czysto. „Tak wygląda” i „I czas pracy” w podglądzie cięć to tylko obcięte okno 2 s, nie start w środku słowa w rolce."
+  },
+  "C": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Nie ma słowa wyrwanego z kontekstu ani samotnej poprawki. „To drugie” odnosi się do „dwóch różnych rzeczy”: prototypu i działającego systemu."
+  },
+  "D": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "W zapisie ze słuchu jest „to, że… Żeby działało”, ale tam kończy się okno transkrypcji (16,3 s), które przecina „żeby” (16,2–16,5). Według słów Whispera to płynne „to, żeby działało”. Nie ma wypełniaczy ani rozciągniętych słów. Dwa razy „to jest … pracy” to celowe wzmocnienie, nie powtórka."
+  },
+  "E": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Hook jest domknięty: pytanie „Kto kłamie?” dostaje od razu odpowiedź „Nikt”, a dalej rolka ją rozwija. Żadne zdanie nie jest porzucone."
+  },
+  "F": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "„Prototyp” jest wyjaśniony od razu („coś, co wygląda jak system”). „Software house” to pojęcie zrozumiałe dla widza."
+  },
+  "G": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Cięcie 1 (5,81): kadr pełny przed i po w niemal tej samej skali, więc zbliżenie słabo widać. Po 0,55 s rolka przechodzi w układ z planszą, więc skok głowy jest krótki. Cięcia 2–5 są przykryte zmianą zbliżenia albo planszą."
+  },
+  "H": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Na planszach nie ma cen, licencji ani płatnych funkcji. „3 dni” i „kilka miesięcy” to teza z mowy, nie fakt o produkcie. Nie ma też znaczników roboczych."
+  },
+  "I": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "J": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "K": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "L": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "M": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "N": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  }
+ },
+ "notatka_mk": "",
+ "uwagi": []
+}

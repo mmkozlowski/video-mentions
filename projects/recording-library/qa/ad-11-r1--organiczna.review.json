@@ -1,0 +1,104 @@
+{
+ "id": "ad-11-r1--organiczna",
+ "file": "final/samples/ad-11-r1--organiczna__reels-F.mp4",
+ "model": "opus",
+ "checked_at": "2026-12-14T00:26:11",
+ "ok": true,
+ "items": {
+  "A": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Na cięciu 3,61 s „w Excelu.” słychać w całości, „6 godzin” startuje czysto. Koniec rolki „żeby się tego uczyć.” jest domknięty."
+  },
+  "B": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Rolka zaczyna się od pełnego „11 stron”. „Wyjście stron” w zapisie wokół cięcia to błąd Whispera w oknie 2 s, nie urwany nagłos."
+  },
+  "C": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "D": {
+   "ok": true,
+   "quote": "w tempie firmy tak... Tak, aby",
+   "time": 21.4,
+   "note": "Możliwe zdublowane „tak” w zapisie ze słuchu, ale główny transkrypt ma jedno „tak” (21,4–21,6), więc pewnie to podwojenie na granicy segmentu. Do przesłuchania, nie blokuje."
+  },
+  "E": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Hook „Ile trwa przepisanie 11 stron zamówienia?” to pytanie, a mowa je spłaca."
+  },
+  "F": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Skrót „ERP” jest w kontekście „wielkiego systemu ERP” i planszy „Zamiast wielkiego ERP”. Dla odbiorcy B2B to wystarczy."
+  },
+  "G": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "uwaga w „uwagi” (G blokuje B2)"
+  },
+  "H": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Na planszach nie ma cen, licencji ani znaczników roboczych. „6 godzin” i „11 stron” to fakty z wdrożenia u klienta, nie szybko zmieniające się dane."
+  },
+  "I": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "J": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "K": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "L": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "M": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "N": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  }
+ },
+ "notatka_mk": "Cięcie na 3,6 s po „w Excelu.” to ta sama poza bez przybliżenia, głowa skacze. Daj tam zoom-cut. Przesłuchaj jeszcze 21,4 s, czy nie ma podwójnego „tak… tak, aby”.",
+ "uwagi": [
+  {
+   "G": {
+    "ok": false,
+    "quote": "w Excelu. | 6 godzin",
+    "time": 3.61,
+    "note": "Uwaga, nie blokuje. Klatki przed i po cięciu mają ten sam plan i tę samą pozę, bez zoom-cutu. Głowa lekko się przesuwa i obraca, więc przeskok jest widoczny. Plansza hooka w dolnej połowie go nie przykrywa."
+   }
+  }
+ ]
+}
