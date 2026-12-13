@@ -21,6 +21,11 @@
   ],
   "elements": [
    {
+    "type": "cover_image",
+    "img": "packaging/covers/v3/okladka-pola-A.png",
+    "hold": 0.8
+   },
+   {
     "type": "count_row",
     "y": 1040,
     "slot": 50,
@@ -91,20 +96,6 @@
     "at": "zmienić",
     "until": "tutaj",
     "height": 1030
-   },
-   {
-    "type": "overload",
-    "top": 1262,
-    "title": "Kartoteka materiału",
-    "at": "dodamy",
-    "from": 6,
-    "to": 24,
-    "cols": 6,
-    "grow_until": "pogubić",
-    "glitch_at": "pogubić",
-    "unused_at": "nigdy",
-    "unused_index": 20,
-    "until": "więc#2"
    }
   ]
  },

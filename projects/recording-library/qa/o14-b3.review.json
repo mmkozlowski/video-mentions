@@ -1,15 +1,15 @@
 {
  "id": "o14-b3",
- "file": "/Users/mac/orca/workspaces/video-mentions/rolki-anim-partia-03/projects/recording-library/final/samples/o14-b3__reels-F.mp4",
+ "file": "final/samples/o14-b3--anim__reels-F.mp4",
  "model": "opus",
- "checked_at": "2026-12-13T19:11:55",
+ "checked_at": "2026-12-13T19:16:56",
  "ok": true,
  "items": {
   "A": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Końce przy cięciach są ciasne, ale w oknach słychać całe słowa: „potrzebujesz.” (8.14), „sześciu.” (12.01), „rok.” (24.35). Ostatnie „Dziękuję” (59.5) i „Dzień dobry” w drugim zapisie to różne słowa w tym samym miejscu, czyli Whisper zmyśla je na ciszy lub outro, a nie mowa."
+   "note": ""
   },
   "B": {
    "ok": true,
@@ -21,19 +21,19 @@
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Otwarcie odliczaniem „Raz, dwa… osiem pól” ma kontekst z planszy „Pola na start / Na początku trzy?”."
+   "note": ""
   },
   "D": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "„zmienić” (1,0 s) i „ponad” (0,9 s) są rozciągnięte, ale zapis ze słuchu jest czysty i nie widać złej końcówki ani wypełniacza. Przejęzyczenie „zależy to, od czego” brzmi jak naturalna mowa."
+   "note": "„ponad” (43,2–44,1) jest rozciągnięte, ale zapis ze słuchu nie pokazuje tam wypełniacza ani powtórki, a w pobliżu nie ma cięcia. Gramatyka „ponad normę” jest poprawna."
   },
   "E": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "„najlepiej przewidzieć to | o wiele szybciej do tego dojść” (cięcie 13.76) to mówiony przeskok konstrukcji, ale sens jest czytelny."
+   "note": "„Wszystko zależy to, od czego potrzebujesz” to naturalna mowa i nie jest skutkiem sklejki. Sens jest czytelny."
   },
   "F": {
    "ok": true,
@@ -43,15 +43,15 @@
   },
   "G": {
    "ok": true,
-   "quote": "zmienić | architekturę | systemu | więc",
-   "time": 28.84,
-   "note": "Cięcia 7–10 mają zmianę zbliżenia, więc są przykryte. Trzy cięcia w 1,4 s (28.84 / 29.54 / 30.23), a samo „systemu” trwa 0,7 s między dwoma cięciami, więc kadr skacze nerwowo. Na 30.23 dolny panel znika na chwilę."
+   "quote": "",
+   "time": null,
+   "note": "Cięcia 1–5 oraz 8–10 leżą pod planszami i animacją. Cięcie 6 przechodzi z planszy na kamerę. Cięcie 7 (26,35) to kamera na kamerę ze zbliżeniem, więc jest przykryte."
   },
   "H": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Na planszach nie ma cen, licencji ani znaczników roboczych."
+   "note": ""
   },
   "I": {
    "ok": true,

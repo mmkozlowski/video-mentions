@@ -1,0 +1,38 @@
+{
+ "scene": "packaging/covers/v3/pola-scena.png",
+ "out": "packaging/covers/v3/okladka-pola-A.png",
+ "palette": "papier",
+ "label": "FABRYKA MEBLI",
+ "lines": [
+  "PO ROKU",
+  "NA STARCIE"
+ ],
+ "strike": [
+  0
+ ],
+ "sub": "ile pól w kartotece materiału?",
+ "badges": [
+  "Open Mercato"
+ ],
+ "film_band": {
+  "img": "packaging/covers/v3/pola-scena-z-filmu.png",
+  "w": 780,
+  "y": 1290,
+  "fade": 130,
+  "fade_left": 200
+ },
+ "screen": {
+  "img": "packaging/covers/o14-b3-screen.png",
+  "crop": [
+   505,
+   178,
+   840,
+   232
+  ],
+  "x": 40,
+  "y": 1040,
+  "w": 480,
+  "rot": -4,
+  "title": "Kartoteka materiału"
+ }
+}
