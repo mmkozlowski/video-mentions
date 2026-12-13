@@ -5435,16 +5435,16 @@
    ],
    [
     493.48,
-    509.34
+    509.68
    ],
    [
-    519.94,
+    520.0,
     534.16
    ]
   ],
   "start": 469.06,
   "end": 534.16,
-  "duration": 53.98,
+  "duration": 54.26,
   "splices": 2,
   "hook_line": "drugą stroną były systemy klasy ERP i CRM które powiem szczerze często wyglądają jak",
   "transcript": "drugą stroną były systemy klasy ERP i CRM które powiem szczerze często wyglądają jak z lat 90 i w których dodanie jednego pola bo akurat tego pola potrzebujesz wymaga napisania customowego rozwiązania przez tą firmę, za duże pieniądze i tak, a na finalnie i tak coś dalej nie gra, nie działa tak jak powinno. Miałem kiedyś projekt z Symfonią, gdzie było kilkanaście wersji API napisaną pod tą jedną firmę. W jednym miejscu musieliśmy używać jednej wersji, w innym miejscu drugiej wersji, po prostu koszmar. No ciężko to nazwać inaczej niż koszmar dla programisty, bo to było po prostu udręka. więc kiedy zobaczyłem Open Mercato, pomyślałem, no w końcu, w końcu rynek jest w tym miejscu i dostał te zasoby dzięki AI, żeby właśnie zmienić te zasady gry na tym zastałym już rynku.",
@@ -5458,7 +5458,7 @@
   "uses": [
    "reels-organic"
   ],
-  "notes": "",
+  "notes": " 13.12 B2/B3 partii 03: koniec 2. zakresu za „udręka.” (połówki 508,0–509,68 „udręka.”, dołek 509,68 −53 dB; „Więc” od 509,66 to porzucone 1. podejście), 3. zakres od „Więc” bez „I” (dołek 520,00 −42,8 dB). Napisy przy cięciach z sygnału.",
   "caption_words": [
    [
     468.5,
@@ -5473,6 +5473,38 @@
       "drugą",
       469.24,
       469.48
+     ]
+    ]
+   ],
+   [
+    508.85,
+    509.7,
+    [
+     [
+      "udręka.",
+      508.9,
+      509.62
+     ]
+    ]
+   ],
+   [
+    519.8,
+    520.8,
+    [
+     [
+      "Więc",
+      520.04,
+      520.3
+     ],
+     [
+      "kiedy",
+      520.3,
+      520.74
+     ],
+     [
+      "zobaczyłem",
+      520.74,
+      521.14
      ]
     ]
    ]

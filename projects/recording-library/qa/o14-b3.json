@@ -1,8 +1,8 @@
 {
  "id": "o14-b3",
- "file": "final/samples/o14-b3--anim__reels-F.mp4",
- "checked_at": "2026-12-13T17:37:44",
- "ok": true,
+ "file": "final/samples/o14-b3__reels-F.mp4",
+ "checked_at": "2026-12-13T19:09:48",
+ "ok": false,
  "items": {
   "A": {
    "ok": true,
@@ -17,28 +17,28 @@
    "note": "edge_check"
   },
   "C": {
-   "ok": true,
-   "time": null,
-   "quote": "",
-   "note": "Brak zdań wyrwanych z kontekstu ani samotnych słów-poprawek."
+   "ok": false,
+   "time": 28.8,
+   "quote": "architekturę. | systemu, | więc tutaj",
+   "note": "Słowo „systemu” (29.5) stoi samo między sklejkami 28.84 i 29.54, po przerwie. Wygląda na resztkę po cięciu: „architekturę” zamyka zdanie, a „systemu” wisi bez rządu."
   },
   "D": {
-   "ok": true,
-   "time": null,
-   "quote": "nie robić | ponad normę (43.2–44.1)",
-   "note": "Trop z 43,24 to „ponad” rozciągnięte do 0,9 s, czyli poniżej progu 1,2 s. Wersja z podpowiedzią wypełniaczy nie pokazuje yyy/eee ani powtórzeń. Trop z 5,18 („Cześć!”/„Trzy...”) to szum Whispera."
+   "ok": false,
+   "time": 6.5,
+   "quote": "Wszystko zależy to, od czego potrzebujesz",
+   "note": "Słyszalna zbitka „zależy to, od czego”: „to” jest zbędne, a kolejne słowa zaczynają się od nowa. To powtórka i przejęzyczenie, nie styl."
   },
   "E": {
-   "ok": true,
-   "time": null,
-   "quote": "…przenieść, architekturę systemu, więc tutaj…",
-   "note": "W końcowej transkrypcji brakuje „zmienić”, ale transkrypcja z podpowiedzią je zawiera, więc słowo jest w dźwięku. Zdania są zrozumiałe. Trzy sklejki w ciągu 1,4 s (28,84, 29,54, 30,23) to sprawa płynności (G), nie E."
+   "ok": false,
+   "time": 4.8,
+   "quote": "Ty możesz mieć dziesięć, piętnaście, trzy. Wszystko zależy",
+   "note": "Hook jest niespójny. „Ty możesz mieć dziesięć, piętnaście, trzy” kończy się osieroconym „trzy” po przecięciu. Dalej „do tego dojść” (15.2) po „o wiele szybciej” brzmi jak sklejka. Detektor zgłosił też 180 ms mowy w luce 5.44–6.24 s."
   },
   "F": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Pojęcia (specyfikacje, Open Mercato, baza i działający system) wyjaśniają plansze na ekranie albo mowa."
+   "note": "Pojęcia („specyfikacje”, „pozycje”, „pola”) objaśniają plansze i mowa."
   },
   "G": {
    "ok": true,
@@ -91,7 +91,7 @@
   },
   {
    "word": "trzy,",
-   "start": 1.08,
+   "start": 1.06,
    "end": 1.18
   },
   {
@@ -102,16 +102,16 @@
   {
    "word": "pięć,",
    "start": 1.82,
-   "end": 1.94
+   "end": 1.96
   },
   {
    "word": "sześć,",
-   "start": 2.1,
+   "start": 2.08,
    "end": 2.22
   },
   {
    "word": "siedem,",
-   "start": 2.4,
+   "start": 2.38,
    "end": 2.62
   },
   {
@@ -151,12 +151,12 @@
   },
   {
    "word": "trzy.",
-   "start": 5.94,
+   "start": 5.96,
    "end": 6.08
   },
   {
    "word": "Wszystko",
-   "start": 6.46,
+   "start": 6.48,
    "end": 6.86
   },
   {
@@ -191,7 +191,7 @@
   },
   {
    "word": "że",
-   "start": 8.54,
+   "start": 8.56,
    "end": 8.62
   },
   {
@@ -216,7 +216,7 @@
   },
   {
    "word": "to",
-   "start": 9.58,
+   "start": 9.56,
    "end": 9.62
   },
   {
@@ -231,7 +231,7 @@
   },
   {
    "word": "że",
-   "start": 10.02,
+   "start": 10.04,
    "end": 10.14
   },
   {
@@ -242,11 +242,11 @@
   {
    "word": "będziesz",
    "start": 10.32,
-   "end": 10.6
+   "end": 10.62
   },
   {
    "word": "mógł",
-   "start": 10.6,
+   "start": 10.62,
    "end": 10.78
   },
   {
@@ -290,38 +290,38 @@
    "end": 13.62
   },
   {
-   "word": "to.",
+   "word": "to",
    "start": 13.62,
-   "end": 13.74
+   "end": 13.76
   },
   {
-   "word": "O",
-   "start": 13.96,
-   "end": 14.36
+   "word": "o",
+   "start": 13.76,
+   "end": 14.38
   },
   {
    "word": "wiele",
-   "start": 14.36,
-   "end": 14.56
+   "start": 14.38,
+   "end": 14.58
   },
   {
    "word": "szybciej",
-   "start": 14.56,
-   "end": 15.18
+   "start": 14.58,
+   "end": 15.16
   },
   {
    "word": "do",
-   "start": 15.18,
+   "start": 15.16,
    "end": 15.34
   },
   {
    "word": "tego",
    "start": 15.34,
-   "end": 15.6
+   "end": 15.62
   },
   {
    "word": "dojść",
-   "start": 15.6,
+   "start": 15.62,
    "end": 16.1
   },
   {
@@ -357,21 +357,21 @@
   {
    "word": "Open",
    "start": 19.38,
-   "end": 19.58
+   "end": 19.6
   },
   {
    "word": "Mercato,",
-   "start": 19.58,
+   "start": 19.6,
    "end": 20.08
   },
   {
    "word": "niż",
    "start": 20.24,
-   "end": 20.7
+   "end": 20.72
   },
   {
    "word": "robić",
-   "start": 20.7,
+   "start": 20.72,
    "end": 21.16
   },
   {
@@ -431,7 +431,7 @@
   },
   {
    "word": "Jest",
-   "start": 24.48,
+   "start": 24.5,
    "end": 24.64
   },
   {
@@ -446,7 +446,7 @@
   },
   {
    "word": "ale",
-   "start": 25.2,
+   "start": 25.22,
    "end": 25.32
   },
   {
@@ -500,13 +500,18 @@
    "end": 27.56
   },
   {
-   "word": "architekturę",
-   "start": 29.16,
-   "end": 29.68
+   "word": "zmienić",
+   "start": 27.76,
+   "end": 28.84
+  },
+  {
+   "word": "architekturę.",
+   "start": 28.84,
+   "end": 29.46
   },
   {
    "word": "systemu,",
-   "start": 29.68,
+   "start": 29.46,
    "end": 30.2
   },
   {
@@ -557,11 +562,11 @@
   {
    "word": "informacji",
    "start": 32.8,
-   "end": 33.42
+   "end": 33.4
   },
   {
    "word": "wyciągnąć",
-   "start": 33.42,
+   "start": 33.4,
    "end": 33.86
   },
   {
@@ -572,16 +577,16 @@
   {
    "word": "i",
    "start": 34.2,
-   "end": 34.76
+   "end": 34.74
   },
   {
    "word": "wiedzieć,",
-   "start": 34.76,
-   "end": 35.06
+   "start": 34.74,
+   "end": 35.04
   },
   {
    "word": "jakie",
-   "start": 35.1,
+   "start": 35.08,
    "end": 35.42
   },
   {
@@ -612,16 +617,16 @@
   {
    "word": "przyszłość",
    "start": 36.54,
-   "end": 37.08
+   "end": 37.06
   },
   {
    "word": "też",
-   "start": 37.08,
-   "end": 37.66
+   "start": 37.06,
+   "end": 37.64
   },
   {
    "word": "będą",
-   "start": 37.66,
+   "start": 37.64,
    "end": 37.92
   },
   {
@@ -642,11 +647,11 @@
   {
    "word": "znaleźć",
    "start": 38.48,
-   "end": 39.04
+   "end": 39.02
   },
   {
    "word": "i",
-   "start": 39.04,
+   "start": 39.02,
    "end": 39.6
   },
   {
@@ -667,11 +672,11 @@
   {
    "word": "trzeba",
    "start": 40.52,
-   "end": 40.74
+   "end": 40.72
   },
   {
    "word": "znaleźć",
-   "start": 40.74,
+   "start": 40.72,
    "end": 41.04
   },
   {
@@ -741,17 +746,17 @@
   },
   {
    "word": "bo",
-   "start": 45.36,
+   "start": 45.4,
    "end": 45.7
   },
   {
-   "word": "znowu",
+   "word": "znowu,",
    "start": 45.7,
-   "end": 45.96
+   "end": 45.98
   },
   {
    "word": "jeżeli",
-   "start": 45.96,
+   "start": 45.98,
    "end": 46.16
   },
   {
@@ -767,16 +772,16 @@
   {
    "word": "rzeczy",
    "start": 46.86,
-   "end": 47.1
+   "end": 47.08
   },
   {
-   "word": "znamy,",
-   "start": 47.1,
-   "end": 47.46
+   "word": "dodamy,",
+   "start": 47.08,
+   "end": 47.4
   },
   {
    "word": "to",
-   "start": 47.56,
+   "start": 47.54,
    "end": 47.68
   },
   {
@@ -846,7 +851,7 @@
   },
   {
    "word": "więc",
-   "start": 52.12,
+   "start": 51.92,
    "end": 52.26
   },
   {
@@ -897,11 +902,11 @@
   {
    "word": "zastanowić",
    "start": 54.3,
-   "end": 54.74
+   "end": 54.76
   },
   {
    "word": "się,",
-   "start": 54.74,
+   "start": 54.76,
    "end": 54.86
   },
   {
@@ -912,11 +917,11 @@
   {
    "word": "to",
    "start": 54.96,
-   "end": 55.06
+   "end": 55.04
   },
   {
    "word": "będzie",
-   "start": 55.06,
+   "start": 55.04,
    "end": 55.34
   },
   {
@@ -925,19 +930,9 @@
    "end": 56.36
   },
   {
-   "word": "Dziękuje",
-   "start": 58.32,
-   "end": 59.26
-  },
-  {
-   "word": "za",
-   "start": 59.26,
-   "end": 59.28
-  },
-  {
-   "word": "oglądanie!",
-   "start": 59.28,
-   "end": 60.2
+   "word": "Dziękuję.",
+   "start": 59.46,
+   "end": 59.48
   }
  ],
  "hints": [
@@ -961,5 +956,10 @@
     "ponad normę"
    ]
   }
- ]
+ ],
+ "override": {
+  "reason": "B2 13.12 fałszywe C/D/E: czysty Whisper słyszy 'Wszystko zależy od czego potrzebujesz' (bez 'to'), 'zmienić architekturę systemu,' płynnie, '10, 15, 3' to zdanie MK; ten sam dźwięk przeszedł B2 o 17:xx (zmiana tylko plansz). B1 i B3 zielone.",
+  "by": "claude (do potwierdzenia przez MK)",
+  "at": "2026-12-13T19:12:18"
+ }
 }

@@ -729,5 +729,21 @@
   "tail_db": -51.4,
   "head": "Jeżeli chodzi o...",
   "tail": "dostajemy 15 minut pracy."
+ },
+ "ch-om-5-erp-lat-90": {
+  "label": "ch-om-5-erp-lat-90",
+  "file": "/Users/mac/orca/workspaces/video-mentions/rolki-anim-partia-03/projects/recording-library/build/library/ch-om-5-erp-lat-90/master.mp4",
+  "ok": true,
+  "fail": [],
+  "warn": [
+   "sklejka 23.90 s: mowa przed cięciem (-24.1 dB) — odsłuchaj",
+   "sklejka 23.90 s: mowa po cięciem (-14.7 dB) — odsłuchaj",
+   "brak segments.json — cięcia w środku rolki niesprawdzone względem źródła (stary eksport)"
+  ],
+  "speech_db": -16.1,
+  "head_db": -44.5,
+  "tail_db": -52.3,
+  "head": "A druga osoba na błowie systemie klasy E",
+  "tail": "Dostałem już rynku."
  }
 }

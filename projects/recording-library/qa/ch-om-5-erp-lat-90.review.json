@@ -1,57 +1,57 @@
 {
  "id": "ch-om-5-erp-lat-90",
- "file": "/Users/mac/Media/flowbiz-wideo/projects/recording-library/final/samples/ch-om-5-erp-lat-90__reels-F.mp4",
+ "file": "final/samples/ch-om-5-erp-lat-90__reels-F.mp4",
  "model": "opus",
- "checked_at": "2026-12-13T16:57:23",
+ "checked_at": "2026-12-13T17:24:59",
  "ok": false,
  "items": {
   "A": {
-   "ok": false,
-   "quote": "…bo to było po prostu udrę. | I więc, kiedy zobaczyłem…",
-   "time": 37.87,
-   "note": "Cięcie 2 wypada w środku słowa „udręka” (wg transkrypcji „udrę” 37,7–38,0). Obie transkrypcje słyszą samo „udrę”, a napis na ekranie pokazuje „udręka.”, więc końcówka „-ka” wypadła na sklejce."
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Na cięciach słowa są całe: „projekt z | Symfonią” i „udręka. | I więc”. Ostatnie słowo „rynku.” też jest pełne. „Dziękuje za oglądanie” przy 54 s to przywidzenie Whispera na muzyce końcowej, nie moja mowa."
   },
   "B": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": ""
+   "note": "Rolka zaczyna się od pełnego „A”. Po cięciu 2 pada pełne „I więc”, napis pokazuje „Więc”."
   },
   "C": {
    "ok": false,
-   "quote": "A drugą stroną były systemy klasy ERP i CRM…",
+   "quote": "A drugą stroną były systemy klasy ERP i CRM",
    "time": 0.0,
-   "note": "Rolka zaczyna się od „A drugą stroną”, ale pierwszej strony w niej nie ma. Widz od pierwszego zdania słyszy kontynuację wątku, którego nie zna."
+   "note": "Pierwsze zdanie odwołuje się do „pierwszej strony”, której w rolce nie ma. Widz wchodzi w środek porównania, które nie ma pierwszej połowy. Start powinien być od „systemy klasy ERP i CRM…” (0,7 s) albo trzeba dokleić zdanie o pierwszej stronie."
   },
   "D": {
    "ok": true,
-   "quote": "",
-   "time": null,
-   "note": "„Za duże pieniądze i tak, a na finalnie i tak” brzmi trochę nieskładnie, ale zapis ze słuchu daje „a ona finalnie”, więc nie flaguję. „W końcu, w końcu” to powtórzenie celowe, retoryczne."
+   "quote": "no w końcu, w końcu rynek",
+   "time": 40.7,
+   "note": "Powtórzone „w końcu, w końcu” brzmi jak celowe podkreślenie, a nie zająknięcie, więc tego nie blokuję. „I tak, a ona finalnie” jest lekko nieczyste, ale zrozumiałe."
   },
   "E": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": ""
+   "note": "Każde zdanie jest domknięte. Cięcia nie robią przeskoku w sensie."
   },
   "F": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": ""
+   "note": "ERP i CRM to pojęcia ogólne dla tej grupy odbiorców. Z kontekstu wiadomo, że Symfonia to system, pod który pisaliśmy API."
   },
   "G": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Przy obu cięciach (22,76 i 37,87) kadr się zmienia: inne przybliżenie i położenie głowy. Zoom-cut przykrywa sklejkę."
+   "note": "Oba cięcia (22,76 s i 38,19 s) są przykryte zoom-cutem: przed cięciem kadr jest ciaśniejszy, po nim szerszy."
   },
   "H": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Na planszach („Dzięki AI”, „Jedna firma”, „Rynek zmienia zasady gry”) nie ma cen, licencji ani liczb. Brak znaczników roboczych."
+   "note": "Plansze („Dzięki AI”, „Jedna firma”, „Rynek *zmienia zasady gry”) nie podają cen, licencji ani limitów. Gwiazdka przy „zmienia” to pewnie znacznik wyróżnienia. Warto sprawdzić, czy w renderze nie widać jej dosłownie."
   },
   "I": {
    "ok": true,
@@ -90,6 +90,6 @@
    "note": ""
   }
  },
- "notatka_mk": "Na 37,87 s cięcie zjada końcówkę „udręka”: słychać „udrę.”, a na napisie jest „udręka”. Przesuń koniec kawałka za wybrzmienie „-ka”. Start od „A drugą stroną” odwołuje się do pierwszej strony, której w rolce nie ma. Weź start od „Systemy klasy ERP i CRM…” albo dołóż zdanie o pierwszej stronie.",
+ "notatka_mk": "Rolka zaczyna się od „A drugą stroną były systemy…”, a pierwszej strony w rolce nie ma. Zacznij od „Systemy klasy ERP i CRM…” albo dołóż zdanie z pierwszą stroną porównania. Sprawdź też, czy na planszy „Rynek *zmienia zasady gry” nie widać dosłownie gwiazdki.",
  "uwagi": []
 }
