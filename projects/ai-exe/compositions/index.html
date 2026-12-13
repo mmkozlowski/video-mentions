@@ -1,0 +1,459 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>AI.EXE — agent przygotowuje, Ty zatwierdzasz (próbka 01)</title>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      /* Styl C2 „Pulpit” (cmo, 12.12): niebieski pulpit z siatką, okna z kropkami,
+         linia poleceń DOS (VT323, żółty prompt), nagłówki Inter Display ExtraBold,
+         żółty zakreślacz, pikselowe ikony na jasnych kafelkach. */
+      @font-face { font-family: "Inter Display"; src: url("fonts/InterDisplay-ExtraBold.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "Inter UI"; src: url("fonts/Inter-SemiBold.woff2") format("woff2"); font-weight: 600; }
+      @font-face { font-family: "Inter UI"; src: url("fonts/Inter-Bold.woff2") format("woff2"); font-weight: 700; }
+      @font-face { font-family: "VT323"; src: url("fonts/VT323-Regular.ttf") format("truetype"); font-weight: 400; }
+      @font-face { font-family: "JetBrains Mono"; src: url("fonts/JetBrainsMono.ttf") format("truetype"); font-weight: 400 800; }
+
+      :root {
+        --blue: #1a2fd6;
+        --blue-deep: #0a14a8;
+        --blue-ink: #1b2bc4;
+        --ink: #0b0f2e;
+        --ink2: #3a3f6b;
+        --paper: #f4f5fe;
+        --bar: #e3e5fb;
+        --tile: #eceefd;
+        --yellow: #ffe14d;
+        --mark: #ffe066;
+        --orange: #d4500a;
+        --orange-dk: #8a3300;
+        --ok: #12805c;
+      }
+      body { margin: 0; background: var(--blue); font-family: "Inter UI", sans-serif; color: var(--ink); }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; background: var(--blue); }
+
+      /* ── Pulpit (stały) ── */
+      #desk { position: absolute; inset: 0; }
+      .desk-bg {
+        position: absolute; inset: 0;
+        background:
+          linear-gradient(rgba(255,255,255,.07) 2px, transparent 2px) 0 0 / 54px 54px,
+          linear-gradient(90deg, rgba(255,255,255,.07) 2px, transparent 2px) 0 0 / 54px 54px,
+          radial-gradient(120% 70% at 85% 30%, #3350f0 0%, #1a2fd6 45%, #1424b8 100%);
+      }
+      .menubar {
+        position: absolute; left: 0; right: 0; top: 0; height: 84px;
+        background: var(--bar); display: flex; align-items: center; gap: 34px; padding: 0 36px;
+        box-shadow: 0 2px 0 rgba(10,20,168,.25);
+      }
+      .menubar .logo { font-family: "VT323"; font-size: 58px; color: var(--blue); letter-spacing: 1px; line-height: 1; }
+      .menubar .m { font-weight: 700; font-size: 32px; color: var(--ink); }
+      .menubar .r { margin-left: auto; font-family: "JetBrains Mono"; font-weight: 700; font-size: 30px; color: var(--ink); }
+
+      /* ── Okno ── */
+      .win {
+        position: absolute; left: 60px; width: 960px;
+        background: var(--paper); border-radius: 26px; overflow: hidden;
+        box-shadow: 0 10px 0 rgba(8,14,120,.55), 0 40px 90px rgba(5,10,90,.45);
+      }
+      .titlebar { height: 66px; display: flex; align-items: center; gap: 14px; padding: 0 28px; background: #eceefc; }
+      .dot { width: 18px; height: 18px; border-radius: 50%; }
+      .d1 { background: #ff5f57; } .d2 { background: #febc2e; } .d3 { background: #28c840; }
+      .wtitle { margin-left: 22px; font-family: "JetBrains Mono"; font-size: 27px; color: #33386a; }
+      .cmd {
+        background: var(--blue-deep); padding: 22px 36px; font-family: "VT323"; font-size: 58px; line-height: 1;
+        color: #fff; white-space: nowrap; height: 58px; font-variant-ligatures: none; font-feature-settings: "liga" 0;
+      }
+      .cmd .p { color: var(--yellow); }
+      .caret { display: inline-block; width: 26px; height: 50px; background: #c9cbe0; vertical-align: -6px; margin-left: 4px; }
+      .wbody { padding: 44px 48px 48px; }
+
+      .h1 { font-family: "Inter Display"; font-weight: 800; font-size: 104px; line-height: 1.02; letter-spacing: -3px; color: var(--ink); margin: 0; }
+      .h1 .w { display: inline-block; }
+      .mk { position: relative; display: inline-block; z-index: 0; isolation: isolate; --mk: 0; }
+      .mk::before { content: ""; position: absolute; left: -6px; right: -6px; bottom: 6px; height: 42%; background: var(--mark); z-index: -1; transform-origin: 0 50%; transform: scaleX(var(--mk, 1)); }
+      .sub { font-weight: 700; font-size: 44px; color: var(--ink2); margin-top: 26px; letter-spacing: -0.5px; }
+
+      /* ── Kafelki z ikonami pikselowymi ── */
+      .tile {
+        width: 128px; height: 128px; border-radius: 30px; background: linear-gradient(#ffffff, var(--tile));
+        box-shadow: 0 7px 0 #a9b0ee, 0 18px 30px rgba(5,10,90,.35); display: grid; place-items: center; flex: none;
+      }
+      .tile svg { width: 80px; height: 80px; shape-rendering: crispEdges; }
+      .tile.sm { width: 104px; height: 104px; border-radius: 26px; }
+      .tile.sm svg { width: 64px; height: 64px; }
+
+      /* ── S1 hak ── */
+      #s1-win { top: 330px; }
+      #s1-answer { margin-top: 40px; font-family: "Inter Display"; font-weight: 800; font-size: 76px; letter-spacing: -2px; line-height: 1.05; color: var(--ink); }
+      #s1-tiles { position: absolute; left: 60px; top: 1300px; display: flex; gap: 40px; }
+      .tl-lbl { color: #fff; font-weight: 700; font-size: 30px; text-align: center; margin-top: 18px; }
+
+      /* ── S2 problem ── */
+      #s2-head { position: absolute; left: 60px; right: 60px; top: 250px; color: #fff; font-family: "Inter Display"; font-weight: 800; font-size: 84px; letter-spacing: -2px; line-height: 1.05; }
+      #s2-win { top: 490px; }
+      .sheet { position: relative; height: 640px; overflow: hidden; background: #fff; }
+      .sheet-rows { position: absolute; left: 0; right: 0; top: 0; }
+      .srow { box-sizing: border-box; display: flex; height: 64px; align-items: center; border-bottom: 2px solid #e4e7f7; font-size: 32px; font-weight: 600; color: var(--ink); }
+      .srow .c0 { width: 92px; text-align: center; color: #7a80ad; font-family: "JetBrains Mono"; font-size: 26px; border-right: 2px solid #e4e7f7; height: 100%; display: grid; place-items: center; }
+      .srow .c1 { flex: 1; padding-left: 26px; }
+      .srow .c2 { width: 150px; text-align: right; padding-right: 30px; font-family: "JetBrains Mono"; font-size: 28px; }
+      .shead { display: flex; height: 62px; align-items: center; background: #e9ecfb; font-weight: 700; font-size: 26px; color: #4a5088; text-transform: uppercase; letter-spacing: 1px; }
+      .shead .c0 { width: 92px; text-align: center; } .shead .c1 { flex: 1; padding-left: 26px; } .shead .c2 { width: 150px; text-align: right; padding-right: 30px; }
+      .sfoot { display: flex; justify-content: space-between; padding: 18px 30px; background: #e9ecfb; font-family: "JetBrains Mono"; font-size: 28px; color: #2b3170; font-weight: 700; }
+      #s2-badge {
+        position: absolute; right: 70px; top: 420px; background: var(--yellow); color: var(--ink); font-family: "Inter Display"; font-weight: 800;
+        font-size: 58px; padding: 16px 30px; border-radius: 20px; box-shadow: 0 8px 0 #b89a00; letter-spacing: -1px;
+      }
+      #s2-time { position: absolute; left: 60px; right: 60px; top: 1380px; color: #fff; }
+      #s2-time .big { font-family: "Inter Display"; font-weight: 800; font-size: 82px; letter-spacing: -2px; line-height: 1.04; }
+      #s2-time .big .y { color: var(--yellow); }
+      #s2-time .src { font-size: 28px; font-weight: 600; opacity: .8; margin-top: 18px; }
+
+      /* ── S3 schemat ── */
+      #s3-win { top: 210px; }
+      #s3-win .wbody { padding: 0; height: 1240px; position: relative; }
+      .node { position: absolute; left: 56px; right: 56px; display: flex; align-items: center; gap: 34px; }
+      .node .t { font-family: "Inter Display"; font-weight: 800; font-size: 56px; letter-spacing: -1.5px; line-height: 1.05; color: var(--ink); }
+      .node .d { font-size: 32px; font-weight: 600; color: var(--ink2); margin-top: 6px; }
+      #n1 { top: 50px; } #n2 { top: 300px; } #n3 { top: 820px; } #n4 { top: 1060px; }
+      .wire { position: absolute; left: 106px; width: 8px; background: var(--blue-ink); border-radius: 4px; transform-origin: 50% 0; }
+      #w1 { top: 186px; height: 106px; } #w2 { top: 436px; height: 376px; } #w3 { top: 956px; height: 96px; }
+      .packet { position: absolute; left: 96px; width: 28px; height: 28px; background: var(--yellow); border: 4px solid var(--blue-ink); border-radius: 6px; }
+      #chk { position: absolute; left: 218px; top: 470px; right: 56px; }
+      .ck { display: flex; align-items: center; gap: 20px; font-size: 36px; font-weight: 700; color: var(--ink); height: 92px; }
+      .ck .b { width: 50px; height: 50px; border-radius: 12px; background: var(--blue-ink); color: #fff; display: grid; place-items: center; font-size: 34px; flex: none; }
+      #n3 .tile { box-shadow: 0 7px 0 #b89a00, 0 0 0 8px var(--yellow), 0 18px 30px rgba(5,10,90,.35); }
+      #n4 { opacity: .45; }
+      #n4-lock { font-family: "VT323"; font-size: 40px; color: var(--blue-ink); margin-top: 4px; }
+
+      /* ── S4 akceptacja ── */
+      #s4-head { position: absolute; left: 60px; right: 60px; top: 250px; color: #fff; }
+      #s4-head .a { font-family: "Inter Display"; font-weight: 800; font-size: 92px; letter-spacing: -2.5px; line-height: 1.02; }
+      #s4-head .b { font-size: 42px; font-weight: 700; margin-top: 16px; opacity: .92; }
+      #s4-win { top: 610px; }
+      #s4-win .wbody { padding: 26px 40px 40px; position: relative; }
+      .orow { display: flex; align-items: center; height: 92px; border-bottom: 2px solid #e4e7f7; font-size: 34px; font-weight: 600; gap: 18px; position: relative; }
+      .orow .nm { flex: 1; }
+      .orow .ok { width: 48px; height: 48px; border-radius: 12px; background: #dff3ea; color: var(--ok); display: grid; place-items: center; font-weight: 800; font-size: 32px; }
+      #r-bad { padding: 0 14px; margin: 0 -14px; border-radius: 14px; }
+      #r-bad-bg { position: absolute; inset: 6px 0; background: #fff3b0; border: 3px solid #e6b800; border-radius: 14px; }
+      #r-bad .nm, #r-bad .ok, #r-bad .fix { position: relative; }
+      .warn { font-family: "VT323"; font-size: 40px; color: #8a5a00; }
+      .fix { font-weight: 700; font-size: 28px; color: var(--blue-ink); background: #fff; border: 3px solid var(--blue-ink); border-radius: 12px; padding: 6px 16px; }
+      .stack { position: relative; display: grid; justify-items: start; }
+      #r-bad > .stack:last-child { justify-items: end; }
+      .stack > * { grid-area: 1 / 1; }
+      #approve {
+        margin-top: 34px; height: 104px; border-radius: 22px; background: var(--orange); color: #fff; font-weight: 700; font-size: 42px;
+        display: grid; place-items: center; box-shadow: 0 9px 0 var(--orange-dk); position: relative;
+      }
+      #stamp {
+        position: absolute; left: 140px; top: 210px; width: 680px; text-align: center; font-family: "VT323"; font-size: 120px; color: var(--ok);
+        border: 10px solid var(--ok); border-radius: 22px; background: rgba(244,245,254,.92); padding: 10px 0 4px;
+      }
+      #cursor { position: absolute; left: 0; top: 0; width: 64px; height: 64px; }
+      #cursor svg { width: 64px; height: 64px; shape-rendering: crispEdges; filter: drop-shadow(0 4px 0 rgba(0,0,0,.35)); }
+
+      /* ── S5 zasada ── */
+      #s5-win { top: 440px; }
+      #s5-flow { display: flex; align-items: center; gap: 30px; margin-bottom: 46px; }
+      .arrow-px { font-family: "VT323"; font-size: 90px; color: var(--blue-ink); line-height: 1; }
+      #s5-note { position: absolute; left: 60px; right: 60px; top: 1160px; color: #fff; font-size: 46px; font-weight: 700; line-height: 1.25; }
+
+      /* ── S6 domknięcie ── */
+      #s6-win { top: 380px; }
+      #s6-cta {
+        position: absolute; left: 60px; right: 60px; top: 1250px; height: 132px; border-radius: 26px; background: var(--orange);
+        box-shadow: 0 11px 0 var(--orange-dk); color: #fff; display: flex; align-items: center; justify-content: center; gap: 18px;
+        font-weight: 700; font-size: 46px;
+      }
+      #s6-foot { position: absolute; left: 60px; right: 60px; top: 1450px; color: #fff; text-align: center; font-family: "VT323"; font-size: 52px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-width="1080" data-height="1920" data-duration="38">
+      <!-- Pulpit: cały film -->
+      <div id="desk" class="clip" data-start="0" data-duration="38" data-track-index="0">
+        <div class="desk-bg"></div>
+        <div class="menubar">
+          <div class="logo">AI.EXE</div>
+          <div class="m">Plik</div>
+          <div class="m">Lekcje</div>
+          <div class="r">01/30</div>
+        </div>
+      </div>
+
+      <!-- S1: hak 0–4,2 s -->
+      <section id="s1" class="clip" data-start="0" data-duration="4.2" data-track-index="1">
+        <div id="s1-in">
+          <div class="win" id="s1-win">
+            <div class="titlebar"><i class="dot d1"></i><i class="dot d2"></i><i class="dot d3"></i><span class="wtitle">oferta.exe</span></div>
+            <div class="cmd"><span class="p">C:\FIRMA&gt;</span> <span id="s1-typed"></span><span class="caret" id="s1-caret"></span></div>
+            <div class="wbody">
+              <h1 class="h1"><span class="w s1w">AI</span> <span class="w s1w">wyśle</span> <span class="w s1w">ofertę</span></h1><h1 class="h1"><span class="w s1w">za</span> <span class="w s1w">Ciebie?</span></h1>
+              <div id="s1-answer"><span id="s1-a1">Może.</span> <span id="s1-a2">Ale </span><span class="mk" id="s1-mk">nie powinno.</span></div>
+            </div>
+          </div>
+          <div id="s1-tiles">
+            <div class="s1t"><div class="tile" data-icon="sheet"></div><div class="tl-lbl">Zapytanie</div></div>
+            <div class="s1t"><div class="tile" data-icon="robot"></div><div class="tl-lbl">Agent</div></div>
+            <div class="s1t"><div class="tile" data-icon="user"></div><div class="tl-lbl">Ty</div></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- S2: problem 4,2–10,6 s -->
+      <section id="s2" class="clip" data-start="4.2" data-duration="6.4" data-track-index="1">
+        <div id="s2-in">
+          <div id="s2-head">Klient przysyła zapytanie…</div>
+          <div class="win" id="s2-win">
+            <div class="titlebar"><i class="dot d1"></i><i class="dot d2"></i><i class="dot d3"></i><span class="wtitle">zapytanie_klienta.xlsx</span></div>
+            <div class="shead"><div class="c0">#</div><div class="c1">Pozycja</div><div class="c2">Ilość</div></div>
+            <div class="sheet"><div class="sheet-rows" id="s2-rows"></div></div>
+            <div class="sfoot"><span>wiersz <span id="s2-count">1</span> / 300</span><span>Arkusz1</span></div>
+          </div>
+          <div id="s2-badge">300 pozycji</div>
+          <div id="s2-time">
+            <div class="big">Ręczna wycena: <span class="y">1–3 godziny.</span></div>
+            <div class="src">Magazyn, sklepy dostawców, marża, mail. Każda pozycja osobno.</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- S3: schemat 10,6–18,4 s -->
+      <section id="s3" class="clip" data-start="10.6" data-duration="7.8" data-track-index="1">
+        <div id="s3-in">
+          <div class="win" id="s3-win">
+            <div class="titlebar"><i class="dot d1"></i><i class="dot d2"></i><i class="dot d3"></i><span class="wtitle">agent.exe</span></div>
+            <div class="cmd"><span class="p">C:\FIRMA&gt;</span> <span id="s3-typed"></span><span class="caret"></span></div>
+            <div class="wbody">
+              <div class="wire" id="w1"></div><div class="wire" id="w2"></div><div class="wire" id="w3"></div>
+              <div class="packet" id="pk"></div>
+              <div class="node" id="n1"><div class="tile" data-icon="sheet"></div><div><div class="t">Zapytanie</div><div class="d">300 pozycji w Excelu</div></div></div>
+              <div class="node" id="n2"><div class="tile" data-icon="robot"></div><div><div class="t">Agent przygotowuje</div></div></div>
+              <div id="chk">
+                <div class="ck" id="ck1"><span class="b">✓</span>dopasowuje pozycje do magazynu</div>
+                <div class="ck" id="ck2"><span class="b">✓</span>liczy ceny z Twojego cennika</div>
+                <div class="ck" id="ck3"><span class="b">✓</span>pisze szkic oferty i maila</div>
+              </div>
+              <div class="node" id="n3"><div class="tile" data-icon="user"></div><div><div class="t">Ty zatwierdzasz</div><div class="d">czytasz, poprawiasz, klikasz</div></div></div>
+              <div class="node" id="n4"><div class="tile" data-icon="mail"></div><div><div class="t">Klient</div><div id="n4-lock">[czeka na Twoje OK]</div></div></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- S4: akceptacja 18,4–26,2 s -->
+      <section id="s4" class="clip" data-start="18.4" data-duration="7.8" data-track-index="1">
+        <div id="s4-in">
+          <div id="s4-head"><div class="a">Agent też się myli.</div><div class="b">Dlatego ostatnie słowo masz Ty.</div></div>
+          <div class="win" id="s4-win">
+            <div class="titlebar"><i class="dot d1"></i><i class="dot d2"></i><i class="dot d3"></i><span class="wtitle">szkic_oferty.pdf · do akceptacji</span></div>
+            <div class="wbody">
+              <div class="orow"><span class="nm">Mleko UHT 1 l × 48</span><span class="ok">✓</span></div>
+              <div class="orow"><span class="nm">Ryż długoziarnisty 5 kg × 12</span><span class="ok">✓</span></div>
+              <div class="orow" id="r-bad">
+                <div id="r-bad-bg"></div>
+                <span class="nm stack"><span id="bad-a">Dżem morelowy → <b>morele świeże</b></span><span id="bad-b" data-layout-allow-overlap>Dżem morelowy 340 g × 24</span></span>
+                <span class="stack"><span class="fix" id="fixbtn">Popraw</span><span class="ok" id="fixok">✓</span></span>
+              </div>
+              <div class="orow"><span class="nm">Kawa ziarnista 1 kg × 10</span><span class="ok">✓</span></div>
+              <div class="orow"><span class="nm">Mąka pszenna 1 kg × 40</span><span class="ok">✓</span></div>
+              <div id="approve">Zatwierdź i wyślij</div>
+              <div id="stamp">WYSŁANE ✓</div>
+            </div>
+          </div>
+          <div id="cursor"></div>
+        </div>
+      </section>
+
+      <!-- S5: zasada 26,2–31,8 s -->
+      <section id="s5" class="clip" data-start="26.2" data-duration="5.6" data-track-index="1">
+        <div id="s5-in">
+          <div class="win" id="s5-win">
+            <div class="titlebar"><i class="dot d1"></i><i class="dot d2"></i><i class="dot d3"></i><span class="wtitle">zasada.txt</span></div>
+            <div class="wbody">
+              <div id="s5-flow">
+                <div class="tile sm" data-icon="robot"></div><div class="arrow-px">→</div>
+                <div class="tile sm" data-icon="user"></div><div class="arrow-px">→</div>
+                <div class="tile sm" data-icon="mail"></div>
+              </div>
+              <h1 class="h1"><span class="w s5w">Agent</span> <span class="w s5w">przygotowuje.</span></h1>
+              <h1 class="h1" style="margin-top:8px"><span class="mk" id="s5-mk"><span class="w s5w">Ty</span> <span class="w s5w">zatwierdzasz.</span></span></h1>
+            </div>
+          </div>
+          <div id="s5-note">Bez Twojego kliknięcia nic nie wychodzi do klienta.</div>
+        </div>
+      </section>
+
+      <!-- S6: co z tego dla firmy + CTA 31,8–38 s -->
+      <section id="s6" class="clip" data-start="31.8" data-duration="6.2" data-track-index="1">
+        <div id="s6-in">
+          <div class="win" id="s6-win">
+            <div class="titlebar"><i class="dot d1"></i><i class="dot d2"></i><i class="dot d3"></i><span class="wtitle">dla_firmy.exe</span></div>
+            <div class="cmd"><span class="p">C:\FIRMA&gt;</span> <span id="s6-typed"></span><span class="caret"></span></div>
+            <div class="wbody">
+              <h1 class="h1" style="font-size:92px"><span class="w s6w">Twój</span> <span class="w s6w">czas</span> <span class="w s6w">idzie</span> <span class="w s6w">na</span> <span class="mk w s6w" id="s6-mk">decyzję,</span></h1>
+              <div class="sub" id="s6-sub">nie na przepisywanie 300 wierszy.</div>
+            </div>
+          </div>
+          <div id="s6-cta">Agent w Twoim procesie · asystent-ai.pl</div>
+          <div id="s6-foot">AI.EXE · obserwuj, będzie lekcja 02</div>
+        </div>
+      </section>
+
+      <!-- Dźwięki (paczka sfx z projektu youtube) -->
+      <audio id="sx-pop1" src="sfx/pop.wav" data-start="0.05" data-duration="0.28" data-track-index="11" data-volume="0.5"></audio>
+      <audio id="sx-tick1" src="sfx/tick.wav" data-start="0.5" data-duration="0.035" data-track-index="12" data-volume="0.35"></audio>
+      <audio id="sx-tick2" src="sfx/tick.wav" data-start="1.0" data-duration="0.035" data-track-index="13" data-volume="0.35"></audio>
+      <audio id="sx-tick3" src="sfx/tick.wav" data-start="1.5" data-duration="0.035" data-track-index="14" data-volume="0.35"></audio>
+      <audio id="sx-thud1" src="sfx/thud.wav" data-start="2.85" data-duration="0.55" data-track-index="15" data-volume="0.55"></audio>
+      <audio id="sx-wh1" src="sfx/whoosh.wav" data-start="4.15" data-duration="0.55" data-track-index="16" data-volume="0.45"></audio>
+      <audio id="sx-pop2" src="sfx/pop.wav" data-start="6.6" data-duration="0.28" data-track-index="17" data-volume="0.5"></audio>
+      <audio id="sx-thud2" src="sfx/thud.wav" data-start="7.9" data-duration="0.55" data-track-index="18" data-volume="0.5"></audio>
+      <audio id="sx-wh2" src="sfx/whoosh.wav" data-start="10.55" data-duration="0.55" data-track-index="19" data-volume="0.45"></audio>
+      <audio id="sx-line1" src="sfx/line.wav" data-start="11.6" data-duration="0.9" data-track-index="20" data-volume="0.35"></audio>
+      <audio id="sx-tick4" src="sfx/tick.wav" data-start="13.2" data-duration="0.035" data-track-index="21" data-volume="0.4"></audio>
+      <audio id="sx-tick5" src="sfx/tick.wav" data-start="13.9" data-duration="0.035" data-track-index="22" data-volume="0.4"></audio>
+      <audio id="sx-tick6" src="sfx/tick.wav" data-start="14.6" data-duration="0.035" data-track-index="23" data-volume="0.4"></audio>
+      <audio id="sx-pop3" src="sfx/pop.wav" data-start="15.8" data-duration="0.28" data-track-index="24" data-volume="0.5"></audio>
+      <audio id="sx-wh3" src="sfx/whoosh.wav" data-start="18.35" data-duration="0.55" data-track-index="25" data-volume="0.45"></audio>
+      <audio id="sx-klik1" src="sfx/klik.wav" data-start="21.35" data-duration="0.06" data-track-index="26" data-volume="0.7"></audio>
+      <audio id="sx-klik2" src="sfx/klik.wav" data-start="23.55" data-duration="0.06" data-track-index="27" data-volume="0.7"></audio>
+      <audio id="sx-thud3" src="sfx/thud.wav" data-start="23.75" data-duration="0.55" data-track-index="28" data-volume="0.6"></audio>
+      <audio id="sx-wh4" src="sfx/whoosh.wav" data-start="26.15" data-duration="0.55" data-track-index="29" data-volume="0.45"></audio>
+      <audio id="sx-pop4" src="sfx/pop.wav" data-start="28.0" data-duration="0.28" data-track-index="30" data-volume="0.5"></audio>
+      <audio id="sx-wh5" src="sfx/whoosh.wav" data-start="31.75" data-duration="0.55" data-track-index="31" data-volume="0.45"></audio>
+      <audio id="sx-pop5" src="sfx/pop.wav" data-start="35.0" data-duration="0.28" data-track-index="32" data-volume="0.5"></audio>
+    </div>
+
+    <script>
+      /* Ikony pikselowe: mapy znaków → SVG z kwadratów (deterministycznie, bez plików). */
+      const ICONS = {
+        sheet: ["############", "#..#.......#", "############", "#..#.......#", "############", "#..#.......#", "############", "#..#.......#", "############"],
+        robot: [".....##.....", ".....##.....", "..########..", "..#......#..", "###.#..#.###", "###......###", "..#.####.#..", "..#......#..", "..########.."],
+        user: ["....####....", "...######...", "...######...", "...######...", "....####....", "............", "..########..", ".##########.", ".##########.", ".##########."],
+        mail: ["############", "##........##", "#.#......#.#", "#..#....#..#", "#...#..#...#", "#....##....#", "#..........#", "############"],
+      };
+      function iconSvg(rows) {
+        const h = rows.length, w = rows[0].length, size = Math.max(w, h);
+        const ox = (size - w) / 2, oy = (size - h) / 2;
+        let rects = "";
+        rows.forEach((r, y) => [...r].forEach((c, x) => { if (c === "#") rects += `<rect x="${x + ox}" y="${y + oy}" width="1.02" height="1.02"/>`; }));
+        return `<svg viewBox="0 0 ${size} ${size}" fill="#1b2bc4">${rects}</svg>`;
+      }
+      document.querySelectorAll("[data-icon]").forEach((el) => { el.innerHTML = iconSvg(ICONS[el.dataset.icon]); });
+      document.getElementById("cursor").innerHTML = iconSvg([
+        "#.........", "##........", "#.#.......", "#..#......", "#...#.....", "#....#....", "#.....#...", "#......#..", "#....####.", "#..#.#....", "##..#.#...", "#....#.#..", ".....#.#..", "......#...",
+      ]).replace('fill="#1b2bc4"', 'fill="#0b0f2e"');
+
+      /* Arkusz: 300 pozycji to powtarzany zestaw (przewijamy, liczy licznik). */
+      const ITEMS = [["Mleko UHT 1 l", 48], ["Ryż długoziarnisty 5 kg", 12], ["Dżem morelowy 340 g", 24], ["Kawa ziarnista 1 kg", 10], ["Jajka L", 360], ["Mąka pszenna 1 kg", 40], ["Pomidory krojone 400 g", 60], ["Olej rzepakowy 5 l", 8], ["Cukier 1 kg", 30], ["Masło 200 g", 50], ["Ziemniaki 15 kg", 6], ["Herbata czarna 100 szt.", 20], ["Makaron penne 1 kg", 25], ["Sól 1 kg", 12], ["Woda 1,5 l", 120], ["Sok pomarańczowy 1 l", 36]];
+      /* 10 widocznych wierszy; przewijanie = podmiana treści (skok jak w starym arkuszu), bez tekstu poza kadrem. */
+      const ROWS = 10, rowsEl = document.getElementById("s2-rows");
+      rowsEl.innerHTML = Array.from({ length: ROWS }, () => '<div class="srow"><div class="c0"></div><div class="c1"></div><div class="c2"></div></div>').join("");
+      function showRows(first) {
+        [...rowsEl.children].forEach((r, i) => {
+          const k = first + i, [n, q] = ITEMS[k % ITEMS.length];
+          r.children[0].textContent = k + 1; r.children[1].textContent = n; r.children[2].textContent = q;
+        });
+      }
+      showRows(0);
+
+      function typer(tl, id, text, at, dur) {
+        const el = document.getElementById(id);
+        const o = { n: 0 };
+        tl.fromTo(o, { n: 0 }, { n: text.length, duration: dur, ease: "none", immediateRender: false, onUpdate: () => { el.textContent = text.slice(0, Math.round(o.n)); } }, at);
+      }
+
+      const tl = gsap.timeline({ paused: true });
+
+      /* S1 — hak */
+      tl.fromTo("#s1-win", { y: 60, scale: 0.94, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.35, ease: "back.out(1.6)" }, 0.05);
+      typer(tl, "s1-typed", "czy AI wyśle ofertę?", 0.35, 1.25);
+      tl.fromTo(".s1w", { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, stagger: 0.12, ease: "power3.out" }, 1.45);
+      tl.fromTo("#s1-a1", { opacity: 0 }, { opacity: 1, duration: 0.2 }, 2.55);
+      tl.fromTo("#s1-a2", { opacity: 0 }, { opacity: 1, duration: 0.2 }, 2.85);
+      tl.fromTo("#s1-mk", { opacity: 0, scale: 1.25 }, { opacity: 1, scale: 1, duration: 0.25, ease: "back.out(2)" }, 2.85);
+      tl.to("#s1-mk", { "--mk": 1, duration: 0.3, ease: "power2.out" }, 3.05);
+      tl.fromTo(".s1t", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, stagger: 0.1, ease: "back.out(1.7)" }, 1.0);
+
+      /* S2 — problem (czas sceny od 4,2) */
+      const t2 = 4.2;
+      tl.fromTo("#s2-head", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, t2 + 0.05);
+      tl.fromTo("#s2-win", { y: 120, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, ease: "power3.out" }, t2 + 0.2);
+      const cnt = { n: 1 }, cEl = document.getElementById("s2-count");
+      tl.fromTo(cnt, { n: 1 }, { n: 300, duration: 4.6, ease: "power1.in", immediateRender: false, onUpdate: () => { const c = Math.round(cnt.n); cEl.textContent = c; showRows(Math.max(0, c - ROWS)); } }, t2 + 0.9);
+      tl.fromTo("#s2-badge", { scale: 0, rotation: -12, opacity: 0 }, { scale: 1, rotation: -4, opacity: 1, duration: 0.35, ease: "back.out(2.2)" }, t2 + 2.4);
+      tl.fromTo("#s2-time", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, t2 + 3.7);
+
+      /* S3 — schemat składa się na oczach (od 10,6) */
+      const t3 = 10.6;
+      tl.fromTo("#s3-win", { y: 80, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, t3 + 0.0);
+      typer(tl, "s3-typed", "agent.exe --tryb=szkic", t3 + 0.3, 0.9);
+      tl.fromTo("#n1", { x: -60, opacity: 0 }, { x: 0, opacity: 1, duration: 0.35, ease: "back.out(1.6)" }, t3 + 0.6);
+      tl.fromTo("#w1", { scaleY: 0 }, { scaleY: 1, duration: 0.3, ease: "power2.inOut" }, t3 + 1.0);
+      tl.fromTo("#n2", { x: -60, opacity: 0 }, { x: 0, opacity: 1, duration: 0.35, ease: "back.out(1.6)" }, t3 + 1.3);
+      tl.fromTo("#w2", { scaleY: 0 }, { scaleY: 1, duration: 2.4, ease: "none" }, t3 + 1.9);
+      tl.fromTo("#ck1", { x: 40, opacity: 0 }, { x: 0, opacity: 1, duration: 0.3, ease: "power3.out" }, t3 + 2.6);
+      tl.fromTo("#ck2", { x: 40, opacity: 0 }, { x: 0, opacity: 1, duration: 0.3, ease: "power3.out" }, t3 + 3.3);
+      tl.fromTo("#ck3", { x: 40, opacity: 0 }, { x: 0, opacity: 1, duration: 0.3, ease: "power3.out" }, t3 + 4.0);
+      tl.fromTo("#n3", { scale: 0.85, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.4, ease: "back.out(2)" }, t3 + 5.2);
+      tl.fromTo("#w3", { scaleY: 0 }, { scaleY: 0.35, duration: 0.3, ease: "power2.out" }, t3 + 5.7);
+      tl.fromTo("#n4", { opacity: 0 }, { opacity: 0.45, duration: 0.3 }, t3 + 5.9);
+      tl.fromTo("#pk", { y: 186, opacity: 0 }, { y: 186, opacity: 1, duration: 0.15 }, t3 + 1.0);
+      tl.to("#pk", { y: 420, duration: 0.5, ease: "power2.inOut" }, t3 + 1.3);
+      tl.to("#pk", { y: 790, duration: 2.6, ease: "none" }, t3 + 1.9);
+      tl.to("#pk", { y: 870, duration: 0.5, ease: "power2.inOut" }, t3 + 5.0);
+      tl.to("#pk", { opacity: 0, scale: 0.4, duration: 0.2 }, t3 + 5.5);
+      tl.to("#n4-lock", { opacity: 0.35, duration: 0.25, yoyo: true, repeat: 3 }, t3 + 6.2);
+
+      /* S4 — akceptacja: agent się pomylił, Ty poprawiasz i zatwierdzasz (od 18,4) */
+      const t4 = 18.4;
+      tl.fromTo("#s4-head .a", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, t4 + 0.05);
+      tl.fromTo("#s4-win", { y: 120, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, ease: "power3.out" }, t4 + 0.15);
+      tl.fromTo("#s4-head .b", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, t4 + 1.0);
+      tl.set("#bad-b, #fixok", { opacity: 0 }, t4);
+      tl.set("#stamp", { opacity: 0 }, t4);
+      tl.fromTo("#r-bad-bg", { opacity: 0 }, { opacity: 1, duration: 0.2, repeat: 3, yoyo: true }, t4 + 0.9);
+      tl.set("#r-bad-bg", { opacity: 1 }, t4 + 1.8);
+      // kursor → „Popraw”
+      tl.fromTo("#cursor", { x: 980, y: 1700, opacity: 0 }, { x: 980, y: 1700, opacity: 1, duration: 0.2 }, t4 + 1.6);
+      tl.to("#cursor", { x: 900, y: 925, duration: 1.1, ease: "power2.inOut" }, t4 + 1.8);
+      tl.to("#cursor", { scale: 0.85, duration: 0.08, yoyo: true, repeat: 1 }, t4 + 2.95);
+      tl.to("#bad-a, #fixbtn", { opacity: 0, duration: 0.15 }, t4 + 3.05);
+      tl.to("#bad-b, #fixok", { opacity: 1, duration: 0.2 }, t4 + 3.1);
+      tl.to("#r-bad-bg", { opacity: 0, duration: 0.3 }, t4 + 3.3);
+      // kursor → „Zatwierdź i wyślij”
+      tl.to("#cursor", { x: 540, y: 1245, duration: 1.0, ease: "power2.inOut" }, t4 + 4.0);
+      tl.to("#cursor", { scale: 0.85, duration: 0.08, yoyo: true, repeat: 1 }, t4 + 5.15);
+      tl.to("#approve", { y: 6, duration: 0.08, yoyo: true, repeat: 1 }, t4 + 5.15);
+      tl.fromTo("#stamp", { opacity: 0, scale: 1.6, rotation: -14 }, { opacity: 1, scale: 1, rotation: -6, duration: 0.25, ease: "power4.in" }, t4 + 5.35);
+
+      /* S5 — zasada (od 26,2) */
+      const t5 = 26.2;
+      tl.fromTo("#s5-win", { y: 80, opacity: 0, scale: 0.96 }, { y: 0, opacity: 1, scale: 1, duration: 0.35, ease: "back.out(1.5)" }, t5 + 0.05);
+      tl.fromTo("#s5-flow > *", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.25, stagger: 0.1, ease: "back.out(1.8)" }, t5 + 0.3);
+      tl.fromTo(".s5w", { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, stagger: 0.25, ease: "power3.out" }, t5 + 0.9);
+      tl.to("#s5-mk", { "--mk": 1, duration: 0.35, ease: "power2.out" }, t5 + 2.0);
+      tl.fromTo("#s5-note", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, t5 + 2.8);
+
+      /* S6 — co z tego dla firmy + CTA (od 31,8) */
+      const t6 = 31.8;
+      tl.fromTo("#s6-win", { y: 80, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, t6 + 0.05);
+      typer(tl, "s6-typed", "co z tego dla firmy?", t6 + 0.3, 1.1);
+      tl.fromTo(".s6w", { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, stagger: 0.12, ease: "power3.out" }, t6 + 1.5);
+      tl.to("#s6-mk", { "--mk": 1, duration: 0.3, ease: "power2.out" }, t6 + 2.2);
+      tl.fromTo("#s6-sub", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, t6 + 2.4);
+      tl.fromTo("#s6-cta", { y: 60, opacity: 0, scale: 0.9 }, { y: 0, opacity: 1, scale: 1, duration: 0.4, ease: "back.out(1.8)" }, t6 + 3.2);
+      tl.fromTo("#s6-foot", { opacity: 0 }, { opacity: 1, duration: 0.3 }, t6 + 3.8);
+
+      /* Migający kursor w linii poleceń S1 (skończona liczba powtórzeń) */
+      tl.fromTo("#s1-caret", { opacity: 1 }, { opacity: 0, duration: 0.25, yoyo: true, repeat: 7, ease: "steps(1)" }, 1.7);
+
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

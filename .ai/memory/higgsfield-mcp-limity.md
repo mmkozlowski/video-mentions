@@ -59,6 +59,8 @@ Szczegóły: [[morf-z-pary-zdjec]].
 
 **`get_cost` bywa niewiarygodny** — przy obrazach `nano_banana` pokazywał 2 kredyty, a partia 4 obrazów plus 8 linii lektora zjadła 58. Licz po `balance` przed i po, nie po preflight.
 
+**Odbiór wyników przez MCP (12.12.2026):** w jednej sesji cmo `jobs_wait`/`show_generation_by_ids` padały na „must NOT have additional properties” (plik nie do pobrania, kredyty zjedzone). W sesji AI.EXE tego samego dnia `jobs_wait` zwrócił `result_url` bez błędu. Zasada: przed partią puść **jeden** tani obraz (gpt_image_2_6, 1 kr) i pobierz go `curl`; dopiero potem resztę.
+
 **Limity planu Plus:** 2 równoległe zadania (trzecie zwraca „Rate limit reached"), `virality_predictor` przyjmuje **wideo maks. 16 s**.
 
 **`seedance_2_0` z `audio_references` dolicza osobną pozycję `Dubbing`** — jeden render potrafi wygenerować dwie linie na wyciągu.
