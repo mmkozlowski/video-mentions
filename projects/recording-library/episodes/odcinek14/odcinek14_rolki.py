@@ -30,12 +30,16 @@ BOM4_HOOK = [("Klient", 28.18, 29.14), ("przysyła", 29.14, 29.50), ("Excela", 2
 
 CLIPS = {
     "B1": dict(title="Tkanina nie wchodzi do BOM-u: 200 poduszek za niecałe 8 czy 5 tys.", parts=[
-        ("bom3", 447.60, 452.90),     # Tkanina nie wchodzi do bill of materials (wyboru,) wyrobu.
+        # 13.12 B2/B3 C: samotne „wyrobu.” po wyciętym „wyboru,” (połówki: 449,4–451,62 „…Materials wyboru.”, 451,66–452,9 „wyrobu”)
+        # → koniec na „materials”, dołek 450,68–450,72 −49 dB
+        ("bom3", 447.60, 450.70),     # Tkanina nie wchodzi do bill of materials.
         ("bom3", 454.10, 461.62),     # Wyrób wie tylko… przy tworzeniu zamówienia.
         ("bom3", 470.30, 472.52),     # Popatrz na jedną poduszkę.   (bez „Materiał… kosztuje 23 zł”)
         ("bom3", 475.56, 480.36),     # Tkanina idzie 0,55 metra. Czas pracy…
         ("bom3", 480.40, 494.02),     # Dlaczego tak? … różniącej się tylko kolorem.
-        ("bom3", 1447.42, 1454.62),   # jeżeli np. dla 200 sztuk… no to powiedzmy, że jak wybierzemy tkaninę premium,
+        # 13.12 B2 E/D: urwany warunek „jeżeli np. dla 200 sztuk bez tkaniny mamy użyć tych materiałów,” wypada;
+        # start w ciszy 1451,50–1452,08 (dołek −61,6 dB przy 1452,04)
+        ("bom3", 1452.06, 1454.94),   # No to powiedzmy, że jak wybierzemy tkaninę premium,   (13.12 B1: koniec w ciszy 1454,94 −69,6 dB; 1454,62 −20 dB i 1454,72 ogon −48 dB)
         ("bom3", 1457.24, 1460.22),   # ona będzie tutaj kosztowała (ponad) niecałe 8 tysięcy.
         ("bom3", 1460.22, 1461.56),   # Wybierzemy inną tkaninę,
         ("bom3", 1465.60, 1471.40),   # tu już mamy niecałe 5 tysięcy, bo tkanina definiuje…
@@ -57,8 +61,8 @@ CLIPS = {
         ("bom3", 1249.16, 1255.62),   # to, że masz na początku trzy… najlepiej przewidzieć to
         ("bom3", 1256.62, 1268.50),   # o wiele szybciej do tego dojść… system, który funkcjonuje rok,   (bez pierwszego „o wiele szybciej”)
         ("bom3", 1268.80, 1281.26),   # jest to możliwe… architekturę systemu,
-        ("bom3", 1281.28, 1285.44),   # więc tutaj to jest to kluczowe, żeby jak najwięcej informacji wyciągnąć przed
-        ("bom3", 1291.00, 1308.70),   # 08.12: koniec w dołku po „potrzebne” (1308,66), przed wdechem „I teraz tak”   # oczywiście też tu trzeba znaleźć granice… czy to będzie potrzebne.
+        # 13.12 B2 E: „wyciągnąć przed.” urwane → zdanie z dokończeniem „i wiedzieć, jakie pozycje… będą się miały znaleźć”
+        ("bom3", 1281.28, 1308.70),   # więc tutaj to jest to kluczowe… wyciągnąć przed i wiedzieć… znaleźć, i oczywiście   # 08.12: koniec w dołku po „potrzebne” (1308,66), przed wdechem „I teraz tak”   # oczywiście też tu trzeba znaleźć granice… czy to będzie potrzebne.
     ]),
     # 10.12 (MK): rolki w układzie ekran-góra / MK-dół, kąt „łatwość budowy, gotowe 80%, POKAZUJĘ” — granice w dołkach RMS
     "S1": dict(title="Pokazuję: Excel klienta po niemiecku, 16 na 16 dopasowanych", parts=None),   # = części B2 (zweryfikowane)
@@ -111,15 +115,19 @@ def fresh(src, a, b):
 
 # zająknięcia: granice z obwiedni RMS + transkrypcji wycinka w połówkach (wpisy po weryfikacji)
 ex.SRC_CUTS.update({
-    "B1": [dict(cut=(450.62, 451.72), why="bill of materials wyboru, wyrobu → bill of materials wyrobu"),
-           dict(cut=(1458.24, 1458.78), why="kosztowała ponad niecałe → kosztowała niecałe")],
+    "B1": [dict(cut=(1458.24, 1458.78), why="kosztowała ponad niecałe → kosztowała niecałe")],
     "B2": [dict(cut=(61.27, 61.78), why="potrzebujesz na to, żeby na to zamówienie → potrzebujesz na to zamówienie")],
-    "B3": [dict(cut=(1271.88, 1273.22), why="porobić pewnego… pewnego sposobu → porobić pewnego sposobu"),
-           dict(cut=(1276.60, 1277.00), why="przenieść, zzz… zmienić → przenieść, zmienić (przeciągnięte „z”)"),
+    # 13.12 B2 C/E: „porobić pewnego sposobu migrację” = zbitka bez sensu → całe „trzeba porobić pełen… pewnego sposobu migrację,”
+    # wypada (dołki 1270,90–1270,92 −49 dB po „bo” | 1275,12–1275,18 −56…−66 dB przed drugim „trzeba”); B3 D: wtrącone „tak,”
+    "B3": [dict(cut=(1266.72, 1267.02), why="bazę, która, albo system → bazę albo system (13.12 B3 D; połówki 1266,76–1267,02 „która”, dołki −54 | −34 dB)"),
+           dict(cut=(1262.02, 1262.48), why="specyfikacji… (cisza 0,5 s) wwww Open → specyfikacji w Open (13.12 B3 D: „w” 1,0 s; cisza −51…−66 dB, „w” bez dołka do „Open”, więc zostaje)"),
+           dict(cut=(1253.22, 1253.78), why="do sześciu, tak, ale → do sześciu, ale (dołki −57,8 | −47,2 dB)"),
+           dict(cut=(1270.90, 1275.16), why="bo trzeba porobić pełen… pewnego sposobu migrację, trzeba te dane → bo trzeba te dane"),
+           # 13.12 B1: cięcie 1276,60–1277,00 startowało w środku przeciągniętego „zzz” (−23,7 dB, bez dołka do „mienić”) — „zzzmienić” zostaje w całości
            # MK 08.12: „to »informacji« można uciąć, żeby było tylko »architektura systemu«” — autokorekta, tniemy 1. próbę;
            # granice: „zmienić” | „architekturę” = 1277,77 (dołek RMS −42 dB, transkrypcja w połówkach), cisza 1279,02–1279,42
            dict(cut=(1277.77, 1279.36), why="zmienić architekturę informacji, architekturę systemu → zmienić architekturę systemu"),
-           dict(cut=(1280.10, 1280.60), why="architekturę, przepraszam, systemu → architekturę systemu")],
+           dict(cut=(1280.10, 1280.54), why="architekturę, przepraszam, systemu → architekturę systemu (13.12 B1: start w dołku 1280,54 −38,6 dB, nie 1280,60 −24,5 dB)")],
 })
 # S1 = B2, ale falstart w dołkach z odcinka v3 (MK v2j [1:06] „urywa nagle”: 61,78 nie było w dołku → 61,45 | 62,08)
 ex.SRC_CUTS["S1"] = [dict(cut=(61.45, 62.08), why="potrzebujesz na to, żeby na to zamówienie → potrzebujesz na to zamówienie (dołki z odcinka v3)"),
@@ -156,6 +164,10 @@ WORD_TIME_FIX = {("bom3", 1280.02): dict(start=1279.44, end=1280.08),   # „arc
                  ("bom3", 1971.36): dict(start=1972.00, end=1972.44),
                  ("bom3", 1019.5): dict(start=1019.48, end=1020.10), ("bom3", 1020.56): dict(start=1021.02, end=1021.58),   # S2 „zwroty” / „historie” wokół wyciętego „tak” (RMS)   # S3 „chciałbym” po pauzie (RMS: głos od 1972,00)
                  ("bom3", 1752.44): dict(start=1752.58, end=1752.70),
+                 # 13.12 B1 start „No to powiedzmy” (Whisper wciągnął ciszę 1451,50–1452,08 w „no”) — czasy z RMS
+                 ("bom3", 1451.64): dict(start=1452.10, end=1452.22), ("bom3", 1452.18): dict(start=1452.28, end=1452.46),
+                 ("bom3", 1452.36): dict(start=1452.56, end=1452.92),
+                 ("bom3", 450.58): dict(start=450.76, end=451.50),   # 13.12 „wyboru,” za końcem części B1 (głos od 450,76) — nie wchodzi do napisów
                  # 10.12 rolki S2/S3: Whisper doklejał ciszę przed pierwszym słowem części — start z obwiedni RMS
                  ("bom3", 1013.82): dict(start=1014.12, end=1014.72), ("bom3", 1584.62): dict(start=1584.80, end=1585.22),
                  ("bom3", 1927.36): dict(start=1927.77, end=1927.92), ("bom3", 1173.48): dict(start=1173.80, end=1173.96), ("bom3", 1173.5): dict(start=1173.80, end=1173.96),
@@ -175,7 +187,8 @@ AFTER_CUT_WORDS = {
     ("S2", 1217.97): [dict(word="całej", start=1218.00, end=1218.36)],
     ("S1", 766.50): [dict(word="bo", start=766.52, end=766.58),
                         dict(word="widzimy,", start=766.59, end=767.03)],   # po wycięciu „eee” Whisper skleja „Tak, bo” w „bo”
-    ("B3", 1280.60): [dict(word="systemu,", start=1280.64, end=1281.22)],
+    ("B3", 1280.54): [dict(word="systemu,", start=1280.64, end=1281.22)],
+    ("B3", 1267.02): [dict(word="albo", start=1267.04, end=1267.20), dict(word="system,", start=1267.20, end=1267.54)],   # 13.12: Whisper zaczął „albo” w wyciętym „która” (RMS)
     ("B3", 1277.00): [dict(word="zmienić", start=1277.02, end=1277.76)],
     ("B3", 1279.36): [dict(word="architekturę", start=1279.44, end=1280.08)],
     ("B3", 1273.22): [dict(word="pewnego", start=1273.24, end=1273.70), dict(word="sposobu", start=1273.70, end=1274.20)],
@@ -222,13 +235,13 @@ POST_FIX = {
            (("perspektywy.", "dostajemy"), ("perspektywy.", "Dostajemy")), (("zapisywane", "Tutaj"), ("zapisywane.", "Tutaj"))],
     "S3": [(("chciałbym,",), ("Chciałbym,",)), (("miesięcy,",), ("miesięcy.",)), (("od", "was,"), ("od", "Was,")),
            (("zrealizował.", "zlecam"), ("zrealizował.", "Zlecam")), (("wykonać", "Już"), ("wykonać.", "Już"))],
-    "B1": [(("Jeżeli", "np.."), ("Jeżeli", "np.")), (("jeżeli", "np."), ("Jeżeli", "np.")), (("tkaninę,", "Tu"), ("tkaninę,", "tu"))],
+    "B1": [(("Jeżeli", "np.."), ("Jeżeli", "np.")), (("jeżeli", "np."), ("Jeżeli", "np.")), (("tkaninę,", "Tu"), ("tkaninę,", "tu")), (("no", "to", "powiedzmy,"), ("No", "to", "powiedzmy,")), (("of", "materials"), ("of", "materials."))],
     "B2": [(("że", "System"), ("że", "system")), (("wybrana", "Tutaj"), ("wybrana.", "Tutaj")),
            (("tu", "inny", "klient", "wie", "pozycję"), ("Tu", "inny", "klient,", "dwie", "pozycje")),
            (("oczywiście", "to", "jest"), ("oczywiście", "tutaj to", "jest"))],
     "B3": [(("Raz,,", "dwa,,"), ("Raz,", "dwa,")), (("raz,", "dwa,"), ("Raz,", "dwa,")),
            (("potrzebujesz", "To,,"), ("potrzebujesz.", "To,")), (("potrzebujesz", "to,"), ("potrzebujesz.", "To,")),
-           (("rok,", "jest"), ("rok.", "Jest")), (("przed", "Oczywiście"), ("przed.", "I oczywiście")), (("przed.", "Oczywiście"), ("przed.", "I oczywiście"))],
+           (("rok,", "jest"), ("rok.", "Jest")), (("przed", "Oczywiście"), ("przed.", "I oczywiście")), (("przed.", "Oczywiście"), ("przed.", "I oczywiście")), (("i", "Oczywiście"), ("i", "oczywiście")), (("bazę,", "albo"), ("bazę", "albo"))],
 }
 
 
@@ -256,7 +269,7 @@ def main():
             print(f"== {c}"); scan(c)
         return
     if mode == "export":
-        if all(c.startswith("S") for c in codes):
+        if True:   # 13.12: B1/B3 (partia --anim) — ten sam ogon słowa przy pauzach 1467,97 / 1290,61 co w rolkach S 10.12
             # 10.12 rolki S: przy −33 dB skracanie pauz cięło w ogonie słowa (edge_check: −46…−53 dB za końcem zakresu,
             # S1 693,34 / 729,30, S2 1019,09) — pauzy liczone od −38 dB
             ex.SILENCE_DB = -38

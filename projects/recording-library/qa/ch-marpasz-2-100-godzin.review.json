@@ -1,0 +1,104 @@
+{
+ "id": "ch-marpasz-2-100-godzin",
+ "file": "/Users/mac/Media/flowbiz-wideo/projects/recording-library/final/samples/ch-marpasz-2-100-godzin__reels-F.mp4",
+ "model": "opus",
+ "checked_at": "2026-12-13T17:01:25",
+ "ok": false,
+ "items": {
+  "A": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Na żadnym cięciu nie słychać uciętego słowa. „zamiar.”, „drukarki ety.” i „miesięcy” w zapisach przy cięciach to koniec 2-sekundowego okna, a nie urwane słowo: w zapisie ze słuchu „zamówienia”, „etykiet” i „miesięcznie” brzmią do końca."
+  },
+  "B": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "C": {
+   "ok": false,
+   "quote": "Więc zaostrzycziliśmy bardzo dużo czasu",
+   "time": 67.5,
+   "note": "Przejęzyczenie zamiast „zaoszczędziliśmy” zostało bez poprawki; zapis przy cięciu 17 też słyszy „zaoszczyliliście”. Do tego „łatwą pomyłkę” (57.8 s) ma złą końcówkę zamiast „łatwo o pomyłkę”."
+  },
+  "D": {
+   "ok": false,
+   "quote": "opierasz się też… o, o tutaj, o AI i pomaga znajdywać podobne, eee, podobne, eee, zamówienia",
+   "time": 4.5,
+   "note": "Za dużo wypełniaczy i powtórek. „o, o tutaj, o AI” (4.8–6.4, cięcia 2–3). „podobne, eee, podobne, eee” (9.1–12.5, Whisper wchłonął to w rozciągnięte „zamówienia” 2,7 s). „Wszystkie etykiety. Etykiety generują…” (~17 s). „bardzo, bardzo obciążająca” (~54 s). „łatwą pomyłkę, eee, i” (58.7–59.8, rozciągnięte „i”). „to jest, są rzeczy” (~61 s). „Tak, eee, więc” (66.8–68, cięcie 17)."
+  },
+  "E": {
+   "ok": false,
+   "quote": "i zaoszczędził klient z tego, co tutaj jakby od informacji i mierzyliśmy około 100 godzin miesięcznie",
+   "time": 27.8,
+   "note": "Zdanie się rozsypuje: „z tego, co tutaj jakby od informacji” nic nie znaczy dla widza. Wystarczy zostawić „Zaoszczędził klient… mierzyliśmy około 100 godzin miesięcznie” bez środka."
+  },
+  "F": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "G": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "uwaga w „uwagi” (G blokuje B2)"
+  },
+  "H": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "„100 h zmierzone u klienta” to wynik case study, a nie cena czy licencja, więc nie trzeba go sprawdzać na dziś."
+  },
+  "I": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "J": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "K": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "L": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "M": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "N": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  }
+ },
+ "notatka_mk": "Za dużo „eee” i powtórek w pierwszych 12 s („o, o tutaj, o AI”, „podobne, eee, podobne”) i dalej („Wszystkie etykiety. Etykiety”, „bardzo, bardzo”, „Tak, eee, więc”) — trzeba je wyciąć. Wyrzuć bełkot „z tego, co tutaj jakby od informacji” i przejęzyczenie „zaostrzycziliśmy”; jeśli nie ma czystej powtórki, utnij zdanie przed „więc”. Przy 27,5–28 s dwa skoki obrazu w 0,6 s, pierwszy bez zbliżenia.",
+ "uwagi": [
+  {
+   "G": {
+    "ok": false,
+    "quote": "Etykiety są drukowane i zaoszczędził klient",
+    "time": 27.45,
+    "note": "Uwaga, nie blokuje. Cięcia 8 (27.45) i 9 (28.04) dzieli 0,6 s. Przy cięciu 8 kadr przed i po ma tę samą skalę i głowa przeskakuje bez zbliżenia. To dwa skoki w obrazie tuż po sobie."
+   }
+  }
+ ]
+}

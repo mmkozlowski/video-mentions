@@ -1,0 +1,39 @@
+{
+ "_note": "13.12 (partia --anim, B2/B3 M): ekran u góry zamiast pełnego pionu. Poduszka: kartoteka wyrobu z E2 od 703 s (mowa nagrana przed ekranem); kalkulator: E2 = kamera − 665 s (jak o14-s1).",
+ "screens": [
+  {
+   "camera": "bom3.mov",
+   "from": 470,
+   "to": 481,
+   "file": "/Users/mac/Youtube Projects/27-11/BOM moduł w firmie produkujacej meble/Ekran nagrany/cursorful-video-1795983395344.mp4",
+   "t0": 703.0,
+   "at": 470.3
+  },
+  {
+   "camera": "bom3.mov",
+   "from": 1447,
+   "to": 1472,
+   "file": "/Users/mac/Youtube Projects/27-11/BOM moduł w firmie produkujacej meble/Ekran nagrany/cursorful-video-1795983395344.mp4",
+   "offset": 665
+  }
+ ],
+ "zooms": [
+  {
+   "t": 1458.8,
+   "cx": 1420,
+   "cy": 820,
+   "z": 2.0,
+   "hold": 1.6,
+   "what": "koszt tkaniny premium"
+  },
+  {
+   "t": 1465.6,
+   "cx": 1420,
+   "cy": 820,
+   "z": 2.0,
+   "hold": 3.2,
+   "what": "4961 zł"
+  }
+ ],
+ "tempo": 1.05
+}

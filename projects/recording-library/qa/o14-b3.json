@@ -1,8 +1,8 @@
 {
  "id": "o14-b3",
- "file": "final/samples/o14-b3--anim__reels-F.mp4",
- "checked_at": "2026-12-13T12:56:07",
- "ok": false,
+ "file": "final/samples/o14-b3__reels-F.mp4",
+ "checked_at": "2026-12-13T17:15:04",
+ "ok": true,
  "items": {
   "A": {
    "ok": true,
@@ -17,33 +17,33 @@
    "note": "edge_check"
   },
   "C": {
-   "ok": false,
-   "time": 28.8,
-   "quote": "porobić pewnego sposobu migrację. | trzeba te dane przenieść",
-   "note": "Zdanie „trzeba porobić pewnego sposobu migrację” jest zbitką bez sensu (Whisper zmyślił „pewnego sposobu”), a po sklejce 27.84/31.06 leży urwane „trzeba te dane przenieść” bez wprowadzenia."
+   "ok": true,
+   "time": null,
+   "quote": "",
+   "note": "Brak słowa-poprawki ani wyrwanego fragmentu. „systemu,” (29.5) stoi między dwiema sklejkami, ale zdanie „zmienić architekturę systemu” brzmi ciągle."
   },
   "D": {
    "ok": true,
    "time": null,
-   "quote": "",
-   "note": "Brak konkretnego wypełniacza ani powtórzonej frazy w transkrypcie; tropy detektora szumne („Cześć”, „KONIEC”, „670.”)."
+   "quote": "ponad normę",
+   "note": "Trop 43.24 to najwyżej rozciągnięte „ponad” (ok. 0,9 s). Wersja transkrypcji z podpowiedzią wypełniaczy nie pokazuje tam żadnego eee ani powtórki. Trop 5.44 („Cześć!”) to szum: 180 ms w luce, a „trzy” jest w transkrypcie."
   },
   "E": {
-   "ok": false,
-   "time": 27.2,
-   "quote": "bo trzeba porobić pewnego sposobu migrację.",
-   "note": "Niezrozumiała zbitka po sklejce („porobić pewnego sposobu migrację”) — widz nie wyłapie sensu. Dodatkowo ok. 36.8 „wyciągnąć przed.” kończy się urwanym „przed”, a w wersji z podpowiedzią po nim pada „i...”, co sugeruje ścisk sklejki."
+   "ok": true,
+   "time": null,
+   "quote": "najlepiej przewidzieć to o wiele szybciej do tego dojść",
+   "note": "Składnia jest luźna i mówiona, ale sens zrozumiały. „Wszystko zależy to, od czego potrzebujesz” też zostaje jako styl, bez dowodu na zbitkę po sklejce."
   },
   "F": {
    "ok": true,
    "time": null,
-   "quote": "",
-   "note": "Pojęcia (specyfikacje, migracja, architektura) są rozwinięte w mowie lub na planszach („Migracja”, „Przeniesienie danych”, „Nowa architektura”)."
+   "quote": "pola / specyfikacji",
+   "note": "„Pola” tłumaczy plansza „Kartoteka materiału” i „Na początku trzy?”. „Specyfikacje” tłumaczy plansza „budowanie samych specyfikacji” z Open Mercato. Nie ma nieobjaśnionego etapu ani eliptycznej wyliczanki."
   },
   "G": {
-   "ok": false,
-   "quote": "sklejki 14.69 i 14.96 s (master) — druga bez zmiany planu",
-   "time": 14.25,
+   "ok": true,
+   "quote": "",
+   "time": null,
    "note": "zoom-cut albo przebitka z rysunkiem (WYTYCZNE §2)"
   },
   "H": {
@@ -66,8 +66,8 @@
    "note": "ostrzeżenie — przybliżenie na element, o którym mówię (MK 09.12)"
   },
   "M": {
-   "ok": false,
-   "quote": "ekran na cały pion bez twarzy: broll od „Ty” (o14-b3-formularz.mp4) — użyj `split`",
+   "ok": true,
+   "quote": "",
    "time": null,
    "note": "rolka z ekranem = ekran u góry, twarz na dole (MK 10.12, WYTYCZNE §7, KATALOG `split`)"
   },
@@ -80,847 +80,881 @@
  },
  "transcript": [
   {
-   "word": "raz,",
+   "word": "Raz,",
    "start": 0.0,
    "end": 0.5
   },
   {
    "word": "dwa,",
-   "start": 0.74,
-   "end": 0.86
+   "start": 0.72,
+   "end": 0.84
   },
   {
    "word": "trzy,",
-   "start": 1.1,
-   "end": 1.2
+   "start": 1.06,
+   "end": 1.18
   },
   {
    "word": "cztery,",
-   "start": 1.42,
+   "start": 1.44,
    "end": 1.64
   },
   {
    "word": "pięć,",
    "start": 1.82,
-   "end": 1.98
+   "end": 1.96
   },
   {
    "word": "sześć,",
    "start": 2.08,
-   "end": 2.24
+   "end": 2.22
   },
   {
    "word": "siedem,",
-   "start": 2.4,
-   "end": 2.64
+   "start": 2.38,
+   "end": 2.62
   },
   {
    "word": "osiem",
-   "start": 2.86,
-   "end": 3.02
+   "start": 2.84,
+   "end": 3.0
   },
   {
    "word": "pól.",
-   "start": 3.02,
-   "end": 3.32
+   "start": 3.0,
+   "end": 3.3
   },
   {
    "word": "Ty",
-   "start": 3.76,
-   "end": 3.82
+   "start": 3.74,
+   "end": 3.8
   },
   {
    "word": "możesz",
-   "start": 3.82,
-   "end": 4.1
+   "start": 3.8,
+   "end": 4.08
   },
   {
    "word": "mieć",
-   "start": 4.1,
-   "end": 4.26
+   "start": 4.08,
+   "end": 4.24
   },
   {
    "word": "dziesięć,",
-   "start": 4.26,
-   "end": 4.64
+   "start": 4.24,
+   "end": 4.62
   },
   {
    "word": "piętnaście,",
-   "start": 4.78,
-   "end": 5.2
+   "start": 4.76,
+   "end": 5.18
   },
   {
    "word": "trzy.",
-   "start": 5.98,
-   "end": 6.1
+   "start": 5.96,
+   "end": 6.08
   },
   {
    "word": "Wszystko",
-   "start": 6.34,
-   "end": 6.76
+   "start": 6.48,
+   "end": 6.86
   },
   {
    "word": "zależy",
-   "start": 6.76,
-   "end": 7.02
+   "start": 6.86,
+   "end": 7.14
+  },
+  {
+   "word": "to,",
+   "start": 7.14,
+   "end": 7.3
   },
   {
    "word": "od",
-   "start": 7.02,
-   "end": 7.16
+   "start": 7.34,
+   "end": 7.46
   },
   {
    "word": "czego",
-   "start": 7.16,
-   "end": 7.42
+   "start": 7.46,
+   "end": 7.58
   },
   {
    "word": "potrzebujesz.",
-   "start": 7.42,
-   "end": 8.02
+   "start": 7.58,
+   "end": 8.12
   },
   {
    "word": "To,",
-   "start": 8.32,
-   "end": 8.38
-  },
-  {
-   "word": "że",
-   "start": 8.42,
+   "start": 8.44,
    "end": 8.5
   },
   {
+   "word": "że",
+   "start": 8.56,
+   "end": 8.62
+  },
+  {
    "word": "masz",
-   "start": 8.5,
-   "end": 8.7
+   "start": 8.62,
+   "end": 8.8
   },
   {
    "word": "na",
-   "start": 8.7,
-   "end": 8.78
+   "start": 8.8,
+   "end": 8.9
   },
   {
    "word": "początku",
-   "start": 8.78,
-   "end": 9.1
+   "start": 8.9,
+   "end": 9.22
   },
   {
    "word": "trzy,",
-   "start": 9.1,
-   "end": 9.36
+   "start": 9.22,
+   "end": 9.46
   },
   {
    "word": "to",
-   "start": 9.46,
-   "end": 9.52
-  },
-  {
-   "word": "nie",
-   "start": 9.52,
+   "start": 9.56,
    "end": 9.62
   },
   {
-   "word": "znaczy,",
+   "word": "nie",
    "start": 9.62,
-   "end": 9.86
+   "end": 9.74
+  },
+  {
+   "word": "znaczy,",
+   "start": 9.74,
+   "end": 9.98
   },
   {
    "word": "że",
-   "start": 9.94,
-   "end": 10.04
+   "start": 10.04,
+   "end": 10.14
   },
   {
    "word": "nie",
-   "start": 10.04,
-   "end": 10.2
+   "start": 10.14,
+   "end": 10.32
   },
   {
    "word": "będziesz",
-   "start": 10.2,
-   "end": 10.5
+   "start": 10.32,
+   "end": 10.62
   },
   {
    "word": "mógł",
-   "start": 10.5,
-   "end": 10.66
+   "start": 10.62,
+   "end": 10.78
   },
   {
    "word": "ich",
-   "start": 10.66,
-   "end": 10.84
+   "start": 10.78,
+   "end": 10.96
   },
   {
    "word": "rozbudować",
-   "start": 10.84,
-   "end": 11.28
+   "start": 10.96,
+   "end": 11.4
   },
   {
    "word": "do",
-   "start": 11.28,
-   "end": 11.42
+   "start": 11.4,
+   "end": 11.54
   },
   {
    "word": "sześciu.",
-   "start": 11.42,
-   "end": 11.86
+   "start": 11.54,
+   "end": 11.96
   },
   {
    "word": "Ale",
-   "start": 12.08,
-   "end": 12.38
+   "start": 12.1,
+   "end": 12.18
   },
   {
    "word": "oczywiście",
-   "start": 12.38,
-   "end": 12.76
+   "start": 12.18,
+   "end": 12.54
   },
   {
    "word": "najlepiej",
-   "start": 12.76,
-   "end": 13.3
+   "start": 12.54,
+   "end": 13.08
   },
   {
    "word": "przewidzieć",
-   "start": 13.3,
-   "end": 13.84
+   "start": 13.08,
+   "end": 13.62
   },
   {
-   "word": "to.",
-   "start": 13.84,
-   "end": 13.98
+   "word": "to",
+   "start": 13.62,
+   "end": 13.76
   },
   {
-   "word": "O",
-   "start": 14.12,
-   "end": 14.44
+   "word": "o",
+   "start": 13.76,
+   "end": 14.38
   },
   {
    "word": "wiele",
-   "start": 14.44,
-   "end": 14.62
+   "start": 14.38,
+   "end": 14.58
   },
   {
    "word": "szybciej",
-   "start": 14.62,
-   "end": 15.24
+   "start": 14.58,
+   "end": 15.16
   },
   {
    "word": "do",
-   "start": 15.24,
-   "end": 15.4
+   "start": 15.16,
+   "end": 15.34
   },
   {
    "word": "tego",
-   "start": 15.4,
-   "end": 15.66
+   "start": 15.34,
+   "end": 15.62
   },
   {
    "word": "dojść",
-   "start": 15.66,
-   "end": 16.18
+   "start": 15.62,
+   "end": 16.1
   },
   {
    "word": "na",
-   "start": 16.18,
-   "end": 16.5
+   "start": 16.1,
+   "end": 16.42
   },
   {
    "word": "podstawie",
-   "start": 16.5,
-   "end": 17.04
+   "start": 16.42,
+   "end": 16.98
   },
   {
    "word": "budowania",
-   "start": 17.04,
-   "end": 17.66
+   "start": 16.98,
+   "end": 17.58
   },
   {
    "word": "samych",
-   "start": 17.66,
-   "end": 18.1
+   "start": 17.58,
+   "end": 18.02
   },
   {
    "word": "specyfikacji",
-   "start": 18.1,
-   "end": 18.9
+   "start": 18.02,
+   "end": 18.84
   },
   {
    "word": "w",
-   "start": 18.9,
-   "end": 19.66
+   "start": 18.84,
+   "end": 19.38
   },
   {
    "word": "Open",
-   "start": 19.66,
-   "end": 19.86
+   "start": 19.38,
+   "end": 19.6
   },
   {
    "word": "Mercato,",
-   "start": 19.86,
-   "end": 20.34
+   "start": 19.6,
+   "end": 20.08
   },
   {
    "word": "niż",
-   "start": 20.5,
-   "end": 20.98
+   "start": 20.24,
+   "end": 20.72
   },
   {
    "word": "robić",
-   "start": 20.98,
-   "end": 21.44
+   "start": 20.72,
+   "end": 21.16
   },
   {
    "word": "to",
-   "start": 21.44,
-   "end": 21.66
+   "start": 21.16,
+   "end": 21.38
   },
   {
    "word": "dopiero",
-   "start": 21.66,
-   "end": 22.08
+   "start": 21.38,
+   "end": 21.82
   },
   {
    "word": "jak",
-   "start": 22.08,
-   "end": 22.3
+   "start": 21.82,
+   "end": 22.02
   },
   {
    "word": "mamy",
-   "start": 22.3,
-   "end": 22.54
+   "start": 22.02,
+   "end": 22.28
   },
   {
    "word": "już",
-   "start": 22.54,
-   "end": 22.74
+   "start": 22.28,
+   "end": 22.46
   },
   {
    "word": "bazę",
-   "start": 22.74,
-   "end": 23.14
+   "start": 22.46,
+   "end": 22.88
   },
   {
    "word": "albo",
-   "start": 23.14,
-   "end": 23.66
+   "start": 22.88,
+   "end": 23.16
   },
   {
    "word": "system,",
-   "start": 23.66,
-   "end": 24.0
+   "start": 23.16,
+   "end": 23.46
   },
   {
    "word": "który",
-   "start": 24.1,
-   "end": 24.2
+   "start": 23.54,
+   "end": 23.66
   },
   {
    "word": "funkcjonuje",
-   "start": 24.2,
-   "end": 24.66
+   "start": 23.66,
+   "end": 24.1
   },
   {
    "word": "rok.",
-   "start": 24.66,
-   "end": 24.84
+   "start": 24.1,
+   "end": 24.28
   },
   {
    "word": "Jest",
-   "start": 25.02,
-   "end": 25.18
+   "start": 24.5,
+   "end": 24.64
   },
   {
    "word": "to",
-   "start": 25.18,
-   "end": 25.3
+   "start": 24.64,
+   "end": 24.76
   },
   {
    "word": "możliwe,",
-   "start": 25.3,
-   "end": 25.66
+   "start": 24.76,
+   "end": 25.12
   },
   {
    "word": "ale",
-   "start": 25.76,
-   "end": 25.88
+   "start": 25.22,
+   "end": 25.32
   },
   {
    "word": "na",
-   "start": 25.88,
-   "end": 25.98
+   "start": 25.32,
+   "end": 25.42
   },
   {
    "word": "pewno",
-   "start": 25.98,
-   "end": 26.1
+   "start": 25.42,
+   "end": 25.54
   },
   {
    "word": "to",
-   "start": 26.1,
-   "end": 26.24
+   "start": 25.54,
+   "end": 25.68
   },
   {
    "word": "jest",
-   "start": 26.24,
-   "end": 26.34
+   "start": 25.68,
+   "end": 25.78
   },
   {
    "word": "trudniejsze,",
-   "start": 26.34,
-   "end": 26.72
+   "start": 25.78,
+   "end": 26.16
   },
   {
    "word": "bo",
-   "start": 26.82,
-   "end": 26.88
+   "start": 26.28,
+   "end": 26.34
   },
   {
    "word": "trzeba",
-   "start": 26.88,
-   "end": 27.16
-  },
-  {
-   "word": "porobić",
-   "start": 27.16,
-   "end": 27.8
-  },
-  {
-   "word": "pewnego",
-   "start": 27.8,
-   "end": 28.3
-  },
-  {
-   "word": "sposobu",
-   "start": 28.3,
-   "end": 28.78
-  },
-  {
-   "word": "migrację.",
-   "start": 28.78,
-   "end": 29.3
-  },
-  {
-   "word": "trzeba",
-   "start": 29.3,
-   "end": 29.9
+   "start": 26.34,
+   "end": 26.58
   },
   {
    "word": "te",
-   "start": 29.9,
-   "end": 30.12
+   "start": 26.58,
+   "end": 26.8
   },
   {
    "word": "dane",
-   "start": 30.12,
-   "end": 30.38
+   "start": 26.8,
+   "end": 27.04
   },
   {
    "word": "przenieść,",
-   "start": 30.38,
-   "end": 30.9
+   "start": 27.04,
+   "end": 27.56
   },
   {
    "word": "zmienić",
-   "start": 31.18,
-   "end": 31.8
+   "start": 27.76,
+   "end": 28.84
   },
   {
-   "word": "architekturę",
-   "start": 31.8,
-   "end": 32.42
+   "word": "architekturę.",
+   "start": 28.84,
+   "end": 29.46
   },
   {
    "word": "systemu,",
-   "start": 32.42,
-   "end": 33.12
+   "start": 29.46,
+   "end": 30.2
   },
   {
    "word": "więc",
-   "start": 33.22,
-   "end": 33.7
+   "start": 30.48,
+   "end": 30.8
   },
   {
    "word": "tutaj",
-   "start": 33.7,
-   "end": 33.9
+   "start": 30.8,
+   "end": 31.0
   },
   {
    "word": "to",
-   "start": 33.9,
-   "end": 34.04
+   "start": 31.0,
+   "end": 31.14
   },
   {
    "word": "jest",
-   "start": 34.04,
-   "end": 34.16
+   "start": 31.14,
+   "end": 31.26
   },
   {
    "word": "to",
-   "start": 34.16,
-   "end": 34.3
+   "start": 31.26,
+   "end": 31.4
   },
   {
    "word": "kluczowe,",
-   "start": 34.3,
-   "end": 34.68
+   "start": 31.4,
+   "end": 31.8
   },
   {
    "word": "żeby",
-   "start": 34.8,
-   "end": 34.9
+   "start": 31.88,
+   "end": 32.02
   },
   {
    "word": "jak",
-   "start": 34.9,
-   "end": 35.24
+   "start": 32.02,
+   "end": 32.36
   },
   {
    "word": "najwięcej",
-   "start": 35.24,
-   "end": 35.72
+   "start": 32.36,
+   "end": 32.8
   },
   {
    "word": "informacji",
-   "start": 35.72,
-   "end": 36.3
+   "start": 32.8,
+   "end": 33.4
   },
   {
    "word": "wyciągnąć",
-   "start": 36.3,
-   "end": 36.76
+   "start": 33.4,
+   "end": 33.86
   },
   {
-   "word": "przed.",
-   "start": 36.76,
-   "end": 37.02
-  },
-  {
-   "word": "I",
-   "start": 37.14,
-   "end": 37.26
-  },
-  {
-   "word": "oczywiście",
-   "start": 37.26,
-   "end": 37.66
-  },
-  {
-   "word": "też",
-   "start": 37.66,
-   "end": 37.96
-  },
-  {
-   "word": "tu",
-   "start": 37.96,
-   "end": 38.12
-  },
-  {
-   "word": "trzeba",
-   "start": 38.12,
-   "end": 38.34
-  },
-  {
-   "word": "znaleźć",
-   "start": 38.34,
-   "end": 38.64
-  },
-  {
-   "word": "granice,",
-   "start": 38.64,
-   "end": 38.9
-  },
-  {
-   "word": "żeby",
-   "start": 38.94,
-   "end": 39.12
-  },
-  {
-   "word": "nie",
-   "start": 39.12,
-   "end": 39.26
-  },
-  {
-   "word": "wybiegać",
-   "start": 39.26,
-   "end": 39.66
-  },
-  {
-   "word": "zbyt",
-   "start": 39.66,
-   "end": 39.9
-  },
-  {
-   "word": "daleko",
-   "start": 39.9,
-   "end": 40.26
+   "word": "przed",
+   "start": 33.86,
+   "end": 34.2
   },
   {
    "word": "i",
-   "start": 40.26,
-   "end": 40.4
+   "start": 34.2,
+   "end": 34.76
   },
   {
-   "word": "nie",
-   "start": 40.4,
-   "end": 40.52
+   "word": "wiedzieć,",
+   "start": 34.76,
+   "end": 35.06
   },
   {
-   "word": "robić",
-   "start": 40.52,
-   "end": 40.84
+   "word": "jakie",
+   "start": 35.08,
+   "end": 35.42
   },
   {
-   "word": "ponad",
-   "start": 40.84,
-   "end": 41.4
+   "word": "te",
+   "start": 35.42,
+   "end": 35.58
   },
   {
-   "word": "normę",
-   "start": 41.4,
-   "end": 41.94
+   "word": "pozycje",
+   "start": 35.58,
+   "end": 35.96
   },
   {
-   "word": "tych",
-   "start": 41.94,
-   "end": 42.16
+   "word": "nawet",
+   "start": 35.96,
+   "end": 36.2
   },
   {
-   "word": "rzeczy,",
-   "start": 42.16,
-   "end": 42.5
-  },
-  {
-   "word": "bo",
-   "start": 42.76,
-   "end": 43.0
-  },
-  {
-   "word": "znowu",
-   "start": 43.0,
-   "end": 43.3
-  },
-  {
-   "word": "jeżeli",
-   "start": 43.3,
-   "end": 43.48
-  },
-  {
-   "word": "zbyt",
-   "start": 43.48,
-   "end": 43.94
-  },
-  {
-   "word": "dużo",
-   "start": 43.94,
-   "end": 44.18
-  },
-  {
-   "word": "rzeczy",
-   "start": 44.18,
-   "end": 44.42
-  },
-  {
-   "word": "zdamy,",
-   "start": 44.42,
-   "end": 44.7
-  },
-  {
-   "word": "to",
-   "start": 44.86,
-   "end": 45.0
-  },
-  {
-   "word": "możemy",
-   "start": 45.0,
-   "end": 45.44
-  },
-  {
-   "word": "się",
-   "start": 45.44,
-   "end": 45.6
-  },
-  {
-   "word": "w",
-   "start": 45.6,
-   "end": 45.68
-  },
-  {
-   "word": "tym",
-   "start": 45.68,
-   "end": 45.72
-  },
-  {
-   "word": "pogubić,",
-   "start": 45.72,
-   "end": 46.26
-  },
-  {
-   "word": "a",
-   "start": 46.42,
-   "end": 46.7
+   "word": "już",
+   "start": 36.2,
+   "end": 36.4
   },
   {
    "word": "na",
-   "start": 46.7,
-   "end": 47.16
+   "start": 36.4,
+   "end": 36.54
   },
   {
-   "word": "przykład",
-   "start": 47.16,
-   "end": 47.32
-  },
-  {
-   "word": "danej",
-   "start": 47.32,
-   "end": 47.72
-  },
-  {
-   "word": "wartości",
-   "start": 47.72,
-   "end": 48.16
-  },
-  {
-   "word": "nigdy",
-   "start": 48.16,
-   "end": 48.5
-  },
-  {
-   "word": "nie",
-   "start": 48.5,
-   "end": 48.6
-  },
-  {
-   "word": "użyjemy,",
-   "start": 48.6,
-   "end": 49.04
-  },
-  {
-   "word": "więc",
-   "start": 49.36,
-   "end": 49.58
+   "word": "przyszłość",
+   "start": 36.54,
+   "end": 37.06
   },
   {
    "word": "też",
-   "start": 49.58,
-   "end": 49.78
+   "start": 37.06,
+   "end": 37.64
   },
   {
-   "word": "trzeba",
-   "start": 49.78,
-   "end": 50.06
+   "word": "będą",
+   "start": 37.64,
+   "end": 37.92
   },
   {
-   "word": "to",
-   "start": 50.06,
-   "end": 50.26
+   "word": "tutaj",
+   "start": 37.92,
+   "end": 38.12
   },
   {
-   "word": "robić",
-   "start": 50.26,
-   "end": 50.62
+   "word": "się",
+   "start": 38.12,
+   "end": 38.26
   },
   {
-   "word": "w",
-   "start": 50.62,
-   "end": 50.82
+   "word": "miały",
+   "start": 38.26,
+   "end": 38.48
   },
   {
-   "word": "miarę",
-   "start": 50.82,
-   "end": 51.06
-  },
-  {
-   "word": "z",
-   "start": 51.06,
-   "end": 51.18
-  },
-  {
-   "word": "głową",
-   "start": 51.18,
-   "end": 51.44
+   "word": "znaleźć",
+   "start": 38.48,
+   "end": 39.02
   },
   {
    "word": "i",
-   "start": 51.44,
-   "end": 51.64
+   "start": 39.02,
+   "end": 39.6
   },
   {
-   "word": "zastanowić",
-   "start": 51.64,
-   "end": 52.08
+   "word": "oczywiście",
+   "start": 39.6,
+   "end": 40.04
   },
   {
-   "word": "się,",
-   "start": 52.08,
-   "end": 52.18
+   "word": "też",
+   "start": 40.04,
+   "end": 40.36
   },
   {
-   "word": "czy",
-   "start": 52.2,
-   "end": 52.28
+   "word": "tu",
+   "start": 40.36,
+   "end": 40.52
+  },
+  {
+   "word": "trzeba",
+   "start": 40.52,
+   "end": 40.72
+  },
+  {
+   "word": "znaleźć",
+   "start": 40.72,
+   "end": 41.04
+  },
+  {
+   "word": "granice,",
+   "start": 41.04,
+   "end": 41.3
+  },
+  {
+   "word": "żeby",
+   "start": 41.36,
+   "end": 41.52
+  },
+  {
+   "word": "nie",
+   "start": 41.52,
+   "end": 41.66
+  },
+  {
+   "word": "wybiegać",
+   "start": 41.66,
+   "end": 42.04
+  },
+  {
+   "word": "zbyt",
+   "start": 42.04,
+   "end": 42.3
+  },
+  {
+   "word": "daleko",
+   "start": 42.3,
+   "end": 42.66
+  },
+  {
+   "word": "i",
+   "start": 42.66,
+   "end": 42.8
+  },
+  {
+   "word": "nie",
+   "start": 42.8,
+   "end": 42.92
+  },
+  {
+   "word": "robić",
+   "start": 42.92,
+   "end": 43.24
+  },
+  {
+   "word": "ponad",
+   "start": 43.24,
+   "end": 44.06
+  },
+  {
+   "word": "normę",
+   "start": 44.06,
+   "end": 44.6
+  },
+  {
+   "word": "tych",
+   "start": 44.6,
+   "end": 44.82
+  },
+  {
+   "word": "rzeczy,",
+   "start": 44.82,
+   "end": 45.18
+  },
+  {
+   "word": "bo",
+   "start": 45.4,
+   "end": 45.7
+  },
+  {
+   "word": "znowu,",
+   "start": 45.7,
+   "end": 45.98
+  },
+  {
+   "word": "jeżeli",
+   "start": 45.98,
+   "end": 46.16
+  },
+  {
+   "word": "zbyt",
+   "start": 46.16,
+   "end": 46.62
+  },
+  {
+   "word": "dużo",
+   "start": 46.62,
+   "end": 46.86
+  },
+  {
+   "word": "rzeczy",
+   "start": 46.86,
+   "end": 47.08
+  },
+  {
+   "word": "dodamy,",
+   "start": 47.08,
+   "end": 47.38
   },
   {
    "word": "to",
-   "start": 52.28,
-   "end": 52.36
+   "start": 47.54,
+   "end": 47.68
+  },
+  {
+   "word": "możemy",
+   "start": 47.68,
+   "end": 48.12
+  },
+  {
+   "word": "się",
+   "start": 48.12,
+   "end": 48.26
+  },
+  {
+   "word": "w",
+   "start": 48.26,
+   "end": 48.34
+  },
+  {
+   "word": "tym",
+   "start": 48.34,
+   "end": 48.42
+  },
+  {
+   "word": "pogubić,",
+   "start": 48.42,
+   "end": 48.94
+  },
+  {
+   "word": "a",
+   "start": 49.04,
+   "end": 49.34
+  },
+  {
+   "word": "na",
+   "start": 49.34,
+   "end": 49.84
+  },
+  {
+   "word": "przykład",
+   "start": 49.84,
+   "end": 50.0
+  },
+  {
+   "word": "danej",
+   "start": 50.0,
+   "end": 50.4
+  },
+  {
+   "word": "wartości",
+   "start": 50.4,
+   "end": 50.84
+  },
+  {
+   "word": "nigdy",
+   "start": 50.84,
+   "end": 51.16
+  },
+  {
+   "word": "nie",
+   "start": 51.16,
+   "end": 51.28
+  },
+  {
+   "word": "użyjemy,",
+   "start": 51.28,
+   "end": 51.72
+  },
+  {
+   "word": "więc",
+   "start": 51.92,
+   "end": 52.26
+  },
+  {
+   "word": "też",
+   "start": 52.26,
+   "end": 52.46
+  },
+  {
+   "word": "trzeba",
+   "start": 52.46,
+   "end": 52.74
+  },
+  {
+   "word": "to",
+   "start": 52.74,
+   "end": 52.94
+  },
+  {
+   "word": "robić",
+   "start": 52.94,
+   "end": 53.3
+  },
+  {
+   "word": "w",
+   "start": 53.3,
+   "end": 53.5
+  },
+  {
+   "word": "miarę",
+   "start": 53.5,
+   "end": 53.74
+  },
+  {
+   "word": "z",
+   "start": 53.74,
+   "end": 53.86
+  },
+  {
+   "word": "głową",
+   "start": 53.86,
+   "end": 54.12
+  },
+  {
+   "word": "i",
+   "start": 54.12,
+   "end": 54.3
+  },
+  {
+   "word": "zastanowić",
+   "start": 54.3,
+   "end": 54.76
+  },
+  {
+   "word": "się,",
+   "start": 54.76,
+   "end": 54.86
+  },
+  {
+   "word": "czy",
+   "start": 54.86,
+   "end": 54.96
+  },
+  {
+   "word": "to",
+   "start": 54.96,
+   "end": 55.04
   },
   {
    "word": "będzie",
-   "start": 52.36,
-   "end": 52.64
+   "start": 55.04,
+   "end": 55.34
   },
   {
    "word": "potrzebne.",
-   "start": 52.64,
-   "end": 53.66
+   "start": 55.34,
+   "end": 56.36
+  },
+  {
+   "word": "Dziękuję.",
+   "start": 59.46,
+   "end": 59.48
   }
  ],
  "hints": [
   {
-   "czas_master": 2.34,
-   "czas_rolka": 2.23,
+   "czas_master": 5.44,
+   "czas_rolka": 5.18,
    "rodzaj": "dźwięk bez słowa",
-   "cytat": "140 ms mowy w luce 2.34–2.60 s",
-   "połówki": [
-    "670.",
-    "8 pól."
-   ]
-  },
-  {
-   "czas_master": 5.46,
-   "czas_rolka": 5.2,
-   "rodzaj": "dźwięk bez słowa",
-   "cytat": "180 ms mowy w luce 5.46–6.26 s",
+   "cytat": "180 ms mowy w luce 5.44–6.24 s",
    "połówki": [
     "Cześć!",
-    "trzy. Wszystko"
+    "Trzy..."
    ]
   },
   {
-   "czas_master": 6.38,
-   "czas_rolka": 6.08,
-   "rodzaj": "dźwięk bez słowa",
-   "cytat": "120 ms mowy w luce 6.38–6.64 s",
-   "połówki": [
-    "trzy. Wszystko,",
-    "KONIEC"
-   ]
-  },
-  {
-   "czas_master": 19.84,
-   "czas_rolka": 18.9,
+   "czas_master": 45.4,
+   "czas_rolka": 43.24,
    "rodzaj": "zająknięcie w słowie (przerwa w środku)",
-   "cytat": "w 0.80 s, przerwa 19.92 s",
+   "cytat": "ponad 0.86 s, przerwa 45.70 s",
    "połówki": [
-    "z",
-    "w open mercado"
+    "robić",
+    "ponad normę"
    ]
-  },
-  {
-   "czas_master": 49.0,
-   "czas_rolka": 46.67,
-   "rodzaj": "zbitka / urywek",
-   "cytat": "np."
   }
  ]
 }

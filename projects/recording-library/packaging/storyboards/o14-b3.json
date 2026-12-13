@@ -11,7 +11,12 @@
   "until": "Ty",
   "poster_logos": [
    "openmercato"
-  ]
+  ],
+  "poster_split": {
+   "img": "packaging/covers/o14-b3-screen.png",
+   "lead": "Kartoteka materiału:",
+   "main": "8 pól"
+  }
  },
  "cover": {
   "kicker": "Case study · producent mebli"
@@ -23,14 +28,11 @@
  },
  "events": [
   {
-   "type": "broll",
+   "type": "split",
    "at": "Ty",
    "until": "To",
-   "src": "build/screens/o14-b3-formularz.mp4",
-   "src_v": "build/screens/o14-b3-formularz.mp4",
-   "full": true,
-   "ai": false,
-   "from": 0
+   "src": "build/screens/o14-b3-split.mp4",
+   "kicker": "Kartoteka materiału"
   },
   {
    "type": "mockup",
@@ -74,10 +76,6 @@
    "until": "więc",
    "kicker": "Pole dodane po roku to",
    "items": [
-    {
-     "text": "Migracja",
-     "at": "migrację"
-    },
     {
      "text": "Przeniesienie danych",
      "at": "dane"

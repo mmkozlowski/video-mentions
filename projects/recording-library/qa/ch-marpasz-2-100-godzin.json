@@ -1,0 +1,1120 @@
+{
+ "id": "ch-marpasz-2-100-godzin",
+ "file": "/Users/mac/Media/flowbiz-wideo/projects/recording-library/final/samples/ch-marpasz-2-100-godzin__reels-F.mp4",
+ "checked_at": "2026-12-13T16:58:59",
+ "ok": false,
+ "items": {
+  "A": {
+   "ok": false,
+   "quote": "koniec w mowie (urwane słowo): -44.2 dB w ostatnich 80 ms (mowa -30.7 dB, cisza < -45.0)",
+   "time": null,
+   "note": "edge_check"
+  },
+  "B": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "edge_check"
+  },
+  "C": {
+   "ok": true,
+   "time": null,
+   "quote": "",
+   "note": "Brak słowa-poprawki ani zdania wyrwanego z kontekstu."
+  },
+  "D": {
+   "ok": false,
+   "time": 9.1,
+   "quote": "znajdywać podobne, eee, podobne eee, zamówienia",
+   "note": "Transkrypt z podpowiedzią wypełniaczy pokazuje powtórzone „podobne” i dwa „eee”, które zwykły transkrypt wygładził. Drugie „eee” jest też przy 58.7 s: „łatwą pomyłkę, eee, i tak naprawdę”."
+  },
+  "E": {
+   "ok": false,
+   "time": 57.8,
+   "quote": "bardzo monotonna, łatwą pomyłkę i tak naprawdę to są rzeczy, które klienci powodują dużo nerwów",
+   "note": "Zdanie rozsypane po sklejce. „łatwą pomyłkę” wisi bez składni, a dalej „to są rzeczy, które klienci powodują” nie ma sensu. Podobnie niezrozumiałe jest „zaoszczędził klient z tego, co tutaj jakby od informacji i mierzyliśmy” przy 27.8 s."
+  },
+  "F": {
+   "ok": true,
+   "time": null,
+   "quote": "",
+   "note": "Pojęcia są wyjaśnione mową albo planszami (koszyk, etykiety, drukarka etykiet)."
+  },
+  "G": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "zoom-cut albo przebitka z rysunkiem (WYTYCZNE §2)"
+  },
+  "H": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "fakt na planszy → storyboard „facts” z datą weryfikacji ≤ 14 dni; zero znaczników roboczych (MK 09.12)"
+  },
+  "I": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "punkt listy pojawia się, gdy o nim mówię; reszta rozmyta (MK 09.12)"
+  },
+  "J": {
+   "ok": true,
+   "warn": [],
+   "quote": "",
+   "time": null,
+   "note": "ostrzeżenie — przybliżenie na element, o którym mówię (MK 09.12)"
+  },
+  "M": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "rolka z ekranem = ekran u góry, twarz na dole (MK 10.12, WYTYCZNE §7, KATALOG `split`)"
+  },
+  "N": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "okładka pół na pół: system u góry, twarz na dole (MK 10.12, WYTYCZNE §7, KATALOG `poster_split`)"
+  }
+ },
+ "transcript": [
+  {
+   "word": "Teraz",
+   "start": 0.0,
+   "end": 0.74
+  },
+  {
+   "word": "klient",
+   "start": 0.74,
+   "end": 1.34
+  },
+  {
+   "word": "widzi,",
+   "start": 1.34,
+   "end": 1.82
+  },
+  {
+   "word": "dostał",
+   "start": 1.98,
+   "end": 2.58
+  },
+  {
+   "word": "system,",
+   "start": 2.58,
+   "end": 2.94
+  },
+  {
+   "word": "w",
+   "start": 3.2,
+   "end": 3.36
+  },
+  {
+   "word": "którym",
+   "start": 3.36,
+   "end": 3.58
+  },
+  {
+   "word": "opiera",
+   "start": 3.58,
+   "end": 4.48
+  },
+  {
+   "word": "się",
+   "start": 4.48,
+   "end": 4.62
+  },
+  {
+   "word": "też",
+   "start": 4.62,
+   "end": 4.84
+  },
+  {
+   "word": "o",
+   "start": 4.84,
+   "end": 5.12
+  },
+  {
+   "word": "AI",
+   "start": 5.12,
+   "end": 6.38
+  },
+  {
+   "word": "i",
+   "start": 6.38,
+   "end": 7.16
+  },
+  {
+   "word": "pomaga",
+   "start": 7.16,
+   "end": 8.1
+  },
+  {
+   "word": "znajdywać",
+   "start": 8.1,
+   "end": 9.1
+  },
+  {
+   "word": "podobne",
+   "start": 9.1,
+   "end": 9.84
+  },
+  {
+   "word": "zamówienia.",
+   "start": 9.84,
+   "end": 12.52
+  },
+  {
+   "word": "Łączy",
+   "start": 12.9,
+   "end": 13.5
+  },
+  {
+   "word": "to",
+   "start": 13.5,
+   "end": 13.62
+  },
+  {
+   "word": "wszystko",
+   "start": 13.62,
+   "end": 13.94
+  },
+  {
+   "word": "w",
+   "start": 13.94,
+   "end": 14.2
+  },
+  {
+   "word": "jeden",
+   "start": 14.2,
+   "end": 14.38
+  },
+  {
+   "word": "koszyk",
+   "start": 14.38,
+   "end": 14.94
+  },
+  {
+   "word": "i",
+   "start": 14.94,
+   "end": 15.28
+  },
+  {
+   "word": "klikasz",
+   "start": 15.28,
+   "end": 15.78
+  },
+  {
+   "word": "w",
+   "start": 15.78,
+   "end": 16.06
+  },
+  {
+   "word": "generuj",
+   "start": 16.06,
+   "end": 16.44
+  },
+  {
+   "word": "etykiety.",
+   "start": 16.44,
+   "end": 16.94
+  },
+  {
+   "word": "Wszystkie",
+   "start": 17.22,
+   "end": 17.58
+  },
+  {
+   "word": "etykiety",
+   "start": 17.58,
+   "end": 18.04
+  },
+  {
+   "word": "generują",
+   "start": 18.04,
+   "end": 18.88
+  },
+  {
+   "word": "się",
+   "start": 18.88,
+   "end": 19.2
+  },
+  {
+   "word": "w",
+   "start": 19.2,
+   "end": 19.92
+  },
+  {
+   "word": "ciągu",
+   "start": 19.92,
+   "end": 20.36
+  },
+  {
+   "word": "kilku",
+   "start": 20.36,
+   "end": 21.04
+  },
+  {
+   "word": "minut",
+   "start": 21.04,
+   "end": 21.38
+  },
+  {
+   "word": "i",
+   "start": 21.38,
+   "end": 21.82
+  },
+  {
+   "word": "masz",
+   "start": 21.82,
+   "end": 22.08
+  },
+  {
+   "word": "je",
+   "start": 22.08,
+   "end": 22.14
+  },
+  {
+   "word": "od",
+   "start": 22.14,
+   "end": 22.3
+  },
+  {
+   "word": "razu",
+   "start": 22.3,
+   "end": 22.4
+  },
+  {
+   "word": "do",
+   "start": 22.4,
+   "end": 22.5
+  },
+  {
+   "word": "wydrukowania.",
+   "start": 22.5,
+   "end": 23.04
+  },
+  {
+   "word": "Od",
+   "start": 23.04,
+   "end": 23.58
+  },
+  {
+   "word": "razu",
+   "start": 23.58,
+   "end": 23.78
+  },
+  {
+   "word": "idą",
+   "start": 23.78,
+   "end": 24.04
+  },
+  {
+   "word": "do",
+   "start": 24.04,
+   "end": 24.16
+  },
+  {
+   "word": "drukarki",
+   "start": 24.16,
+   "end": 24.8
+  },
+  {
+   "word": "etykiet,",
+   "start": 24.8,
+   "end": 25.54
+  },
+  {
+   "word": "etykiety",
+   "start": 26.08,
+   "end": 26.54
+  },
+  {
+   "word": "są",
+   "start": 26.54,
+   "end": 26.7
+  },
+  {
+   "word": "drukowane",
+   "start": 26.7,
+   "end": 27.2
+  },
+  {
+   "word": "i",
+   "start": 27.2,
+   "end": 27.8
+  },
+  {
+   "word": "zaoszczędził",
+   "start": 27.8,
+   "end": 29.18
+  },
+  {
+   "word": "klient",
+   "start": 29.18,
+   "end": 29.8
+  },
+  {
+   "word": "z",
+   "start": 29.8,
+   "end": 30.06
+  },
+  {
+   "word": "tego,",
+   "start": 30.06,
+   "end": 30.3
+  },
+  {
+   "word": "co",
+   "start": 30.3,
+   "end": 30.56
+  },
+  {
+   "word": "tutaj",
+   "start": 30.56,
+   "end": 30.92
+  },
+  {
+   "word": "jakby",
+   "start": 30.92,
+   "end": 31.16
+  },
+  {
+   "word": "od",
+   "start": 31.16,
+   "end": 31.52
+  },
+  {
+   "word": "informacji",
+   "start": 31.52,
+   "end": 32.14
+  },
+  {
+   "word": "i",
+   "start": 32.14,
+   "end": 32.32
+  },
+  {
+   "word": "mierzyliśmy",
+   "start": 32.32,
+   "end": 33.1
+  },
+  {
+   "word": "około",
+   "start": 33.1,
+   "end": 34.18
+  },
+  {
+   "word": "100",
+   "start": 34.18,
+   "end": 34.8
+  },
+  {
+   "word": "godzin",
+   "start": 34.8,
+   "end": 35.56
+  },
+  {
+   "word": "miesięcznie.",
+   "start": 35.56,
+   "end": 36.04
+  },
+  {
+   "word": "Wyobraź",
+   "start": 36.74,
+   "end": 37.12
+  },
+  {
+   "word": "sobie,",
+   "start": 37.12,
+   "end": 37.32
+  },
+  {
+   "word": "że",
+   "start": 37.56,
+   "end": 37.74
+  },
+  {
+   "word": "ściąga",
+   "start": 37.74,
+   "end": 38.52
+  },
+  {
+   "word": "ktoś",
+   "start": 38.52,
+   "end": 39.18
+  },
+  {
+   "word": "z",
+   "start": 39.18,
+   "end": 39.34
+  },
+  {
+   "word": "Ciebie",
+   "start": 39.34,
+   "end": 39.58
+  },
+  {
+   "word": "100",
+   "start": 39.58,
+   "end": 40.0
+  },
+  {
+   "word": "godzin",
+   "start": 40.0,
+   "end": 40.48
+  },
+  {
+   "word": "miesięcznie",
+   "start": 40.48,
+   "end": 41.18
+  },
+  {
+   "word": "ręcznej,",
+   "start": 41.18,
+   "end": 42.28
+  },
+  {
+   "word": "frustrującej,",
+   "start": 42.5,
+   "end": 43.48
+  },
+  {
+   "word": "wkurzającej",
+   "start": 43.78,
+   "end": 44.52
+  },
+  {
+   "word": "pracy,",
+   "start": 44.52,
+   "end": 44.92
+  },
+  {
+   "word": "która",
+   "start": 45.48,
+   "end": 45.72
+  },
+  {
+   "word": "jest",
+   "start": 45.72,
+   "end": 46.7
+  },
+  {
+   "word": "niechętnie",
+   "start": 46.7,
+   "end": 48.06
+  },
+  {
+   "word": "rybona",
+   "start": 48.06,
+   "end": 48.34
+  },
+  {
+   "word": "przez",
+   "start": 48.34,
+   "end": 48.64
+  },
+  {
+   "word": "nikogo.",
+   "start": 48.64,
+   "end": 49.0
+  },
+  {
+   "word": "Nikt",
+   "start": 49.0,
+   "end": 49.7
+  },
+  {
+   "word": "nie",
+   "start": 49.7,
+   "end": 49.82
+  },
+  {
+   "word": "chce",
+   "start": 49.82,
+   "end": 49.94
+  },
+  {
+   "word": "takiej",
+   "start": 49.94,
+   "end": 50.14
+  },
+  {
+   "word": "pracy",
+   "start": 50.14,
+   "end": 50.46
+  },
+  {
+   "word": "robić,",
+   "start": 50.46,
+   "end": 50.72
+  },
+  {
+   "word": "bo",
+   "start": 50.84,
+   "end": 50.92
+  },
+  {
+   "word": "to",
+   "start": 50.92,
+   "end": 51.04
+  },
+  {
+   "word": "jest",
+   "start": 51.04,
+   "end": 51.16
+  },
+  {
+   "word": "po",
+   "start": 51.16,
+   "end": 51.26
+  },
+  {
+   "word": "prostu",
+   "start": 51.26,
+   "end": 51.5
+  },
+  {
+   "word": "praca,",
+   "start": 51.5,
+   "end": 51.9
+  },
+  {
+   "word": "która",
+   "start": 52.06,
+   "end": 52.22
+  },
+  {
+   "word": "jest",
+   "start": 52.22,
+   "end": 52.98
+  },
+  {
+   "word": "też",
+   "start": 52.98,
+   "end": 53.12
+  },
+  {
+   "word": "energetycznie",
+   "start": 53.12,
+   "end": 53.86
+  },
+  {
+   "word": "bardzo",
+   "start": 53.86,
+   "end": 54.64
+  },
+  {
+   "word": "obciążająca,",
+   "start": 54.64,
+   "end": 55.98
+  },
+  {
+   "word": "bardzo",
+   "start": 56.44,
+   "end": 56.78
+  },
+  {
+   "word": "monotonna,",
+   "start": 56.78,
+   "end": 57.4
+  },
+  {
+   "word": "łatwą",
+   "start": 57.8,
+   "end": 58.12
+  },
+  {
+   "word": "pomyłkę",
+   "start": 58.12,
+   "end": 58.7
+  },
+  {
+   "word": "i",
+   "start": 58.7,
+   "end": 59.76
+  },
+  {
+   "word": "tak",
+   "start": 59.76,
+   "end": 60.4
+  },
+  {
+   "word": "naprawdę",
+   "start": 60.4,
+   "end": 60.76
+  },
+  {
+   "word": "to",
+   "start": 60.76,
+   "end": 61.04
+  },
+  {
+   "word": "są",
+   "start": 61.04,
+   "end": 61.42
+  },
+  {
+   "word": "rzeczy,",
+   "start": 61.42,
+   "end": 61.8
+  },
+  {
+   "word": "które",
+   "start": 61.84,
+   "end": 62.24
+  },
+  {
+   "word": "klienci",
+   "start": 62.24,
+   "end": 63.32
+  },
+  {
+   "word": "powodują",
+   "start": 63.32,
+   "end": 64.22
+  },
+  {
+   "word": "dużo",
+   "start": 64.22,
+   "end": 64.96
+  },
+  {
+   "word": "nerwów",
+   "start": 64.96,
+   "end": 65.4
+  },
+  {
+   "word": "i",
+   "start": 65.4,
+   "end": 65.48
+  },
+  {
+   "word": "dużo",
+   "start": 65.48,
+   "end": 65.66
+  },
+  {
+   "word": "gaszenia",
+   "start": 65.66,
+   "end": 65.98
+  },
+  {
+   "word": "pożarów.",
+   "start": 65.98,
+   "end": 66.54
+  },
+  {
+   "word": "Więc",
+   "start": 67.54,
+   "end": 68.1
+  },
+  {
+   "word": "zaostrzegliśmy",
+   "start": 68.1,
+   "end": 68.66
+  },
+  {
+   "word": "bardzo",
+   "start": 68.66,
+   "end": 68.96
+  },
+  {
+   "word": "dużo",
+   "start": 68.96,
+   "end": 69.14
+  },
+  {
+   "word": "czasu",
+   "start": 69.14,
+   "end": 69.42
+  },
+  {
+   "word": "I",
+   "start": 69.42,
+   "end": 70.12
+  },
+  {
+   "word": "dzięki",
+   "start": 70.12,
+   "end": 70.4
+  },
+  {
+   "word": "temu",
+   "start": 70.4,
+   "end": 70.74
+  },
+  {
+   "word": "pojawiła",
+   "start": 70.74,
+   "end": 71.42
+  },
+  {
+   "word": "się",
+   "start": 71.42,
+   "end": 71.56
+  },
+  {
+   "word": "przestrzeń",
+   "start": 71.56,
+   "end": 72.14
+  },
+  {
+   "word": "na",
+   "start": 72.14,
+   "end": 72.32
+  },
+  {
+   "word": "to",
+   "start": 72.32,
+   "end": 72.54
+  },
+  {
+   "word": "Żeby",
+   "start": 72.54,
+   "end": 73.16
+  },
+  {
+   "word": "osobę,",
+   "start": 73.16,
+   "end": 73.68
+  },
+  {
+   "word": "która",
+   "start": 73.74,
+   "end": 73.88
+  },
+  {
+   "word": "wcześniej",
+   "start": 73.88,
+   "end": 74.06
+  },
+  {
+   "word": "to",
+   "start": 74.06,
+   "end": 74.22
+  },
+  {
+   "word": "robiła",
+   "start": 74.22,
+   "end": 74.52
+  },
+  {
+   "word": "Dać",
+   "start": 74.52,
+   "end": 74.84
+  },
+  {
+   "word": "ją",
+   "start": 74.84,
+   "end": 74.92
+  },
+  {
+   "word": "do",
+   "start": 74.92,
+   "end": 75.06
+  },
+  {
+   "word": "innych",
+   "start": 75.06,
+   "end": 75.38
+  },
+  {
+   "word": "zadań",
+   "start": 75.38,
+   "end": 75.8
+  },
+  {
+   "word": "Dać",
+   "start": 75.8,
+   "end": 76.42
+  },
+  {
+   "word": "ją",
+   "start": 76.42,
+   "end": 76.52
+  },
+  {
+   "word": "do",
+   "start": 76.52,
+   "end": 76.7
+  },
+  {
+   "word": "rzeczy,",
+   "start": 76.7,
+   "end": 77.02
+  },
+  {
+   "word": "gdzie",
+   "start": 77.14,
+   "end": 77.58
+  },
+  {
+   "word": "bardziej",
+   "start": 77.58,
+   "end": 78.04
+  },
+  {
+   "word": "potrzebujemy",
+   "start": 78.04,
+   "end": 78.62
+  },
+  {
+   "word": "W",
+   "start": 78.62,
+   "end": 78.72
+  },
+  {
+   "word": "tym",
+   "start": 78.72,
+   "end": 78.8
+  },
+  {
+   "word": "wszystkim",
+   "start": 78.8,
+   "end": 79.2
+  },
+  {
+   "word": "człowieka",
+   "start": 79.2,
+   "end": 80.58
+  },
+  {
+   "word": "Do",
+   "start": 80.58,
+   "end": 80.92
+  },
+  {
+   "word": "rzeczy,",
+   "start": 80.92,
+   "end": 81.12
+  },
+  {
+   "word": "które",
+   "start": 81.26,
+   "end": 81.42
+  },
+  {
+   "word": "nie",
+   "start": 81.42,
+   "end": 81.88
+  },
+  {
+   "word": "są",
+   "start": 81.88,
+   "end": 82.12
+  },
+  {
+   "word": "po",
+   "start": 82.12,
+   "end": 82.34
+  },
+  {
+   "word": "prostu",
+   "start": 82.34,
+   "end": 82.6
+  },
+  {
+   "word": "łatwe",
+   "start": 82.6,
+   "end": 83.1
+  },
+  {
+   "word": "do",
+   "start": 83.1,
+   "end": 83.34
+  },
+  {
+   "word": "zautomatyzowania",
+   "start": 83.34,
+   "end": 84.36
+  },
+  {
+   "word": "Albo",
+   "start": 84.36,
+   "end": 85.1
+  },
+  {
+   "word": "to,",
+   "start": 85.1,
+   "end": 85.48
+  },
+  {
+   "word": "co",
+   "start": 85.5,
+   "end": 85.62
+  },
+  {
+   "word": "zawsze",
+   "start": 85.62,
+   "end": 85.96
+  },
+  {
+   "word": "dla",
+   "start": 85.96,
+   "end": 86.62
+  },
+  {
+   "word": "firmy",
+   "start": 86.62,
+   "end": 86.88
+  },
+  {
+   "word": "było",
+   "start": 86.88,
+   "end": 87.08
+  },
+  {
+   "word": "ważne",
+   "start": 87.08,
+   "end": 87.4
+  },
+  {
+   "word": "Ale",
+   "start": 87.4,
+   "end": 87.58
+  },
+  {
+   "word": "nigdy",
+   "start": 87.58,
+   "end": 87.76
+  },
+  {
+   "word": "nie",
+   "start": 87.76,
+   "end": 87.88
+  },
+  {
+   "word": "było",
+   "start": 87.88,
+   "end": 88.06
+  },
+  {
+   "word": "czasu",
+   "start": 88.06,
+   "end": 88.34
+  }
+ ],
+ "hints": [
+  {
+   "czas_master": 3.08,
+   "czas_rolka": 2.93,
+   "rodzaj": "dźwięk bez słowa",
+   "cytat": "120 ms mowy w luce 3.08–3.44 s",
+   "połówki": [
+    "system, który",
+    "Obydne."
+   ]
+  },
+  {
+   "czas_master": 7.52,
+   "czas_rolka": 7.16,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "pomaga 0.98 s, przerwa 7.68 s",
+   "połówki": [
+    "i po",
+    "Maga"
+   ]
+  },
+  {
+   "czas_master": 13.12,
+   "czas_rolka": 12.5,
+   "rodzaj": "dźwięk bez słowa",
+   "cytat": "120 ms mowy w luce 13.12–13.74 s",
+   "połówki": [
+    "Uczyszczajmy do tego, że",
+    "Łączy to wszystko."
+   ]
+  },
+  {
+   "czas_master": 29.2,
+   "czas_rolka": 27.81,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "zaoszczędził 1.48 s, przerwa 29.30 s",
+   "połówki": [
+    "I za...",
+    "oszczędził."
+   ]
+  },
+  {
+   "czas_master": 34.74,
+   "czas_rolka": 33.09,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "około 1.12 s, przerwa 34.84 s",
+   "połówki": [
+    "mieliśmy",
+    "około"
+   ]
+  },
+  {
+   "czas_master": 43.22,
+   "czas_rolka": 41.16,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "ręcznej, 1.16 s, przerwa 43.36 s",
+   "połówki": [
+    "nie",
+    "Ręcznej..."
+   ]
+  },
+  {
+   "czas_master": 47.16,
+   "czas_rolka": 44.91,
+   "rodzaj": "dźwięk bez słowa",
+   "cytat": "160 ms mowy w luce 47.16–47.78 s",
+   "połówki": [
+    "pracy.",
+    "która..."
+   ]
+  },
+  {
+   "czas_master": 48.0,
+   "czas_rolka": 45.71,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "jest 1.02 s, przerwa 48.20 s",
+   "połówki": [
+    "która...",
+    "jest"
+   ]
+  },
+  {
+   "czas_master": 60.26,
+   "czas_rolka": 57.39,
+   "rodzaj": "dźwięk bez słowa",
+   "cytat": "260 ms mowy w luce 60.26–60.66 s",
+   "połówki": [
+    "Now what",
+    "Twą pomyłkę."
+   ]
+  },
+  {
+   "czas_master": 61.62,
+   "czas_rolka": 58.69,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "i 1.12 s, przerwa 61.82 s",
+   "połówki": [
+    "że...",
+    "i"
+   ]
+  },
+  {
+   "czas_master": 65.36,
+   "czas_rolka": 62.25,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "klienci 1.14 s, przerwa 65.72 s",
+   "połówki": [
+    "które...",
+    "klienci"
+   ]
+  },
+  {
+   "czas_master": 83.12,
+   "czas_rolka": 79.16,
+   "rodzaj": "dźwięk bez słowa",
+   "cytat": "280 ms mowy w luce 83.12–84.12 s",
+   "połówki": [
+    "wszystkim.",
+    "człowieka."
+   ]
+  }
+ ]
+}

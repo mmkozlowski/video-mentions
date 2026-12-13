@@ -11,7 +11,12 @@
   "until": "którą",
   "poster_logos": [
    "openmercato"
-  ]
+  ],
+  "poster_split": {
+   "img": "packaging/covers/o14-b1-screen.png",
+   "lead": "Ta sama poduszka, inna tkanina:",
+   "main": "8 → 5 tys. zł"
+  }
  },
  "cover": {
   "kicker": "Case study · producent mebli"
@@ -23,14 +28,11 @@
  },
  "events": [
   {
-   "type": "broll",
+   "type": "split",
    "at": "Popatrz",
    "until": "Dlaczego",
-   "src": "build/screens/o14-b1-poduszka.mp4",
-   "src_v": "build/screens/o14-b1-poduszka.mp4",
-   "full": true,
-   "ai": false,
-   "from": 0
+   "src": "build/screens/o14-b1-split.mp4",
+   "kicker": "Kartoteka wyrobu"
   },
   {
    "type": "list",
@@ -52,20 +54,17 @@
    "type": "mockup",
    "name": "pile_grid",
    "at": "Jak",
-   "until": "Jeżeli",
+   "until": "No",
    "label": "Poduszka 45×45",
    "count": 100,
    "foot": "ta sama poduszka, różni się tylko kolorem"
   },
   {
-   "type": "broll",
-   "at": "Jeżeli",
+   "type": "split",
+   "at": "No",
    "until": "bo",
-   "src": "build/screens/o14-b1-kalkulator.mp4",
-   "src_v": "build/screens/o14-b1-kalkulator.mp4",
-   "full": true,
-   "ai": false,
-   "from": 0
+   "src": "build/screens/o14-b1-split.mp4",
+   "kicker": "Zapotrzebowanie · 200 szt."
   },
   {
    "type": "beat",

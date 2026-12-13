@@ -1,0 +1,24 @@
+{
+ "_note": "13.12 (partia --anim, B2/B3 M): formularz materiału z E2 od 600 s pod liczeniem pól (mowa nagrana przed ekranem).",
+ "screens": [
+  {
+   "camera": "bom3.mov",
+   "from": 1240,
+   "to": 1249.2,
+   "file": "/Users/mac/Youtube Projects/27-11/BOM moduł w firmie produkujacej meble/Ekran nagrany/cursorful-video-1795983395344.mp4",
+   "t0": 600.0,
+   "at": 1240.1
+  }
+ ],
+ "zooms": [
+  {
+   "t": 1240.1,
+   "cx": 820,
+   "cy": 480,
+   "z": 1.8,
+   "hold": 8.5,
+   "what": "pola kartoteki materiału"
+  }
+ ],
+ "tempo": 1.05
+}
