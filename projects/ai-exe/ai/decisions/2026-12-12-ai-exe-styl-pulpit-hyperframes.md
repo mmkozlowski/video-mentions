@@ -1,7 +1,7 @@
 # AI.EXE: styl „Pulpit” w HyperFrames, Higgsfield tylko na próbę
 
 **Data:** 2026-12-12
-**Status:** plan (próbka 01 gotowa, seria czeka na decyzję MK)
+**Status:** plan (próbka 01 gotowa; 13.12 MK wybrał temat A i zaakceptował kierunek próbki, pozostałe decyzje otwarte)
 
 ## Problem
 

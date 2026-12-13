@@ -81,7 +81,7 @@ Uwagi do pomysłów:
 
 ## 5. Decyzje dla MK
 
-1. **Temat 1. shorta AI.EXE:** A „agent przygotowuje, Ty zatwierdzasz” (rekomendacja, próbka gotowa) / B MCP / inny.
+1. ~~**Temat 1. shorta AI.EXE:**~~ ✅ **13.12 MK: A „agent przygotowuje, Ty zatwierdzasz”** (o próbce 01: „fajny pomysł, całkiem spoko to wygląda”).
 2. **Nazwa serii:** AI.EXE (robocza) czy inna z listy cmo.
 3. **Głos:** próbka jest bez lektora. Docelowo głosówka MK pod animację (tor 7) czy sam tekst + muzyka?
 4. **Pierwsza klatka / okładka:** dziś w klatce 0 jest tylko okno. Proponuję okładkę C2 z wycinkiem MK (jak `c2-short.png`).
