@@ -1,0 +1,21 @@
+{
+ "scene": "packaging/covers/v3/kody-scena.png",
+ "out": "packaging/covers/v3/okladka-kody-A.png",
+ "palette": "grafit",
+ "label": "MEBLE OGRODOWE",
+ "lines": [
+  "KILKA DNI",
+  "15 MINUT"
+ ],
+ "strike": [
+  0
+ ],
+ "sub": "40 stron etykiet po jednym kliknięciu",
+ "film_band": {
+  "img": "packaging/covers/v3/kody-scena-z-filmu.png",
+  "w": 780,
+  "y": 1350,
+  "fade": 100,
+  "fade_left": 200
+ }
+}

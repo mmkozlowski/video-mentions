@@ -21,6 +21,11 @@
   ],
   "elements": [
    {
+    "type": "cover_image",
+    "img": "packaging/covers/v3/okladka-kody-A.png",
+    "hold": 0.8
+   },
+   {
     "type": "icon_pops",
     "until": "system",
     "items": [
