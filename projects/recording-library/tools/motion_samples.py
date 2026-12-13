@@ -38,11 +38,13 @@ PAL = PALETTES["F"]
 
 def reel_words(clip, src):
     """Słowa gotowego pliku (oś rolki). Transkrybujemy finał, nie surówkę — plansze i tempo 1,05× już są w nim."""
-    cache = BUILD / "motion-samples" / f"{clip}.words.json"
+    # 14.12: klucz = plik bazy, nie id klipu — pion i zajawka 4:5 tego samego klipu mają inne osie czasu
+    stem = Path(src).name.split(".mp4")[0]
+    cache = BUILD / "motion-samples" / (f"{clip}.words.json" if stem == f"{clip}__reels-F" else f"{stem}.words.json")
     if cache.exists() and cache.stat().st_mtime >= Path(src).stat().st_mtime:   # nowa baza po poprawce cięć → nowa transkrypcja
         return json.loads(cache.read_text())
     cache.parent.mkdir(parents=True, exist_ok=True)
-    wav = cache.parent / f"{clip}-audio.wav"
+    wav = cache.parent / f"{cache.name[:-len('.words.json')]}-audio.wav"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(src), "-ac", "1", "-ar", "16000", str(wav)], check=True)
     subprocess.run(["mlx_whisper", str(wav), "--model", "mlx-community/whisper-large-v3-turbo", "--language", "pl",
                     "--word-timestamps", "True", "--output-format", "json", "--output-dir", str(cache.parent)],
@@ -707,7 +709,11 @@ def render_full(spec, snapshot=None, reuse=False):
     Zapis przez plik tymczasowy i podmianę jednym ruchem (WYTYCZNE: render nadpisujący plik podlinkowany w Studiu).
     """
     clip, variant = spec["clip"], spec["variant"]
-    src = FINALS / f"{clip}__reels-F.mp4"
+    # 14.12: zajawka 4:5 (`"format": "feed"`, baza z pola `base`) — ta sama warstwa ruchu na kadrze 1080×1350
+    global H
+    fmt = spec.get("format", "reels")
+    H = {"reels": 1920, "feed": 1350}[fmt]
+    src = FINALS / spec.get("base", f"{clip}__{fmt}-F.mp4")
     dur = round(float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
                                       str(src)], capture_output=True, text=True).stdout), 3)
     folder = BUILD / "motion" / variant
@@ -738,7 +744,7 @@ def render_full(spec, snapshot=None, reuse=False):
     (folder / "sfx-plan.json").write_text(json.dumps(plan, indent=0))
     final_dir = PROJECT / "final" / "samples"
     final_dir.mkdir(parents=True, exist_ok=True)
-    out = final_dir / f"{variant}__reels-F.mp4"
+    out = final_dir / f"{variant}__{fmt}-F.mp4"
     tmp = out.with_name(f".{out.name}.tmp.mp4")
     mux(raw, wav, tmp)
     os.replace(tmp, out)

@@ -1,5 +1,150 @@
 [
  {
+  "id": "ad-11-r1--organiczna",
+  "kind": "ad",
+  "source": "session",
+  "n": 11,
+  "code": "R1",
+  "block": "production",
+  "parent": "ad-11-r1",
+  "client": null,
+  "title": "Zamówienie na 11 stron",
+  "brand": "flowbiz",
+  "hook_line": "11 stron zamówienia w Excelu.",
+  "transcript": "11 stron zamówienia w Excelu. 6 godzin ręcznego przepisywania. u producenta mebli ogrodowych, z którym pracuję. Dziś system wczytuje takie zamówienie sam. Nie zaczynaliśmy od wielkiego systemu ERP. Zaczęliśmy od jednego bólu zamówień. Kolejne moduły dokładamy etapami w tempie firmy, tak aby pracownicy też mieli czas się tego uczyć. Jestem Mateusz Kozowski i prowadzę firmę Flobi ze Słupska, gdzie budujemy systemy i automatyzacje dla firm produkcyjnych. Ciebie na konsultacje i porozmawiamy o Twoich największych bolączkach.",
+  "scores": {
+   "hook": 5,
+   "delivery": 4,
+   "total": 14
+  },
+  "priority": "A",
+  "cta": "none",
+  "uses": [
+   "meta-ads",
+   "reels-organic"
+  ],
+  "notes": "Mateusz poprawił się na nagraniu: 6 godzin, nie 3 — zostawiony dubel z 6 h. Zaproszenie bez telefonu. 16.10 (Agata): koniec 1. przedziału po sygnale — Whisper kończył „Excelu” 0,25 s za wcześnie i cięcie urywało końcówkę „-lu” (zamknięcie „trzy” od 734,21).",
+  "ranges": [
+   [
+    730.45,
+    734.24
+   ],
+   [
+    737.06,
+    758.41
+   ]
+  ],
+  "duration": 25.54,
+  "splices": 0,
+  "start": 730.45,
+  "end": 758.41,
+  "origin": "tools/library_trim.py z mastera ad-11-r1 (surówki brak na dysku), oś mastera [(0.0, 25.14)]",
+  "tail_pad": 0.4
+ },
+ {
+  "id": "ad-14-r4--organiczna",
+  "kind": "ad",
+  "source": "session",
+  "n": 14,
+  "code": "R4",
+  "block": "production",
+  "parent": "ad-14-r4",
+  "client": null,
+  "title": "ERP kontra hala",
+  "brand": "flowbiz",
+  "hook_line": "Twój ERP mówi jedną, hala robi drugie W systemie wszystko się zgadza",
+  "transcript": "Twój ERP mówi jedną, hala robi drugie W systemie wszystko się zgadza Zrzutu więcej materiału niż zakładano Zrobiono inaczej i nikt tego nie zapisał Nie naprawiasz tego wielkim wdrożeniem na rok Ja zaczynam od jednego bólu i dokładamy moduły etapami w tempie firmy, tak aby ludzie też się nie przestraszyli całego wzrożenia. Jestem ze Słupska i przyjadę do Twojej firmy porozmawiać o tym procesach, od zamówienia do wysyłki i powiem od czego warto zacząć i gdzie jest największa dźwignia dla Twojego biznesu. Wejdź na flowbiz .pl i umów bezpłatną konsultację. Do zobaczenia u Ciebie w firmie.",
+  "scores": {
+   "hook": 5,
+   "delivery": 3,
+   "total": 13
+  },
+  "priority": "A",
+  "cta": "web",
+  "uses": [
+   "meta-ads",
+   "reels-organic"
+  ],
+  "notes": "Czasy słów Whispera przesunięte w 964–971 s (trzy próby „A na hali”) — sklejka ustawiona po transkrypcji samego wycinka i ciszy w sygnale (970,55 s).",
+  "ranges": [
+   [
+    956.95,
+    961.07
+   ],
+   [
+    962.31,
+    964.85
+   ],
+   [
+    970.55,
+    986.89
+   ]
+  ],
+  "duration": 23.4,
+  "splices": 0,
+  "start": 956.95,
+  "end": 986.89,
+  "origin": "tools/library_trim.py z mastera ad-14-r4 (surówki brak na dysku), oś mastera [(0.0, 23.0)]",
+  "tail_pad": 0.4
+ },
+ {
+  "id": "ad-33-g1--organiczna",
+  "kind": "ad",
+  "source": "session",
+  "n": 33,
+  "code": "G1",
+  "block": "extra",
+  "parent": "ad-33-g1",
+  "client": null,
+  "title": "Programista kontra ChatGPT",
+  "brand": "flowbiz",
+  "hook_line": "Programista mówi 3 miesiące, chat GPT mówi 3 dni. Kto kłamie? Nikt. Mówią o",
+  "transcript": "Programista mówi 3 miesiące, chat GPT mówi 3 dni. Kto kłamie? Nikt. Mówią o dwóch różnych rzeczach. 3 dni AI zrobi Ci prototyp, coś co wygląda jak system, ale uprawnienia daje dane klientów, historia zmian, To jest długi czas pracy. To jest kilka miesięcy pracy. Ja robię to drugie, tylko z AI w ręku, więc szybciej niż tradycyjny software house. Jeżeli chcesz zobaczyć, co można uzyskać w swojej firmie po kilku tygodniach pracy, daj znać, wejdź na flobis .pl i zostaw do siebie kontakt.",
+  "scores": {
+   "hook": 5,
+   "delivery": 3,
+   "total": 13
+  },
+  "priority": "A",
+  "cta": "web",
+  "uses": [
+   "reels-organic"
+  ],
+  "notes": "16.10 (Agata, 0:30–0:34): wycięta powtórka „co można uzyskać po kilku tygodniach z nas z nami” — zostaje „…po kilku tygodniach pracy, daj znać”. Granice po ciszy w sygnale (Whisper dokleja „daj” do pauzy). 02.11 (Mateusz, studio 0:21 „nagle się ucina”): „…kilka miesięcy pracy.” kończyło się 2249,62, a głos trwa do 2249,78 — koniec w ciszy 2249,92 (przed falstartem „Ja robię to…” od 2250,06).",
+  "ranges": [
+   [
+    2225.79,
+    2231.89
+   ],
+   [
+    2233.19,
+    2233.77
+   ],
+   [
+    2234.35,
+    2242.27
+   ],
+   [
+    2242.61,
+    2247.89
+   ],
+   [
+    2248.33,
+    2249.62
+   ],
+   [
+    2254.76,
+    2260.91
+   ]
+  ],
+  "duration": 27.72,
+  "splices": 1,
+  "start": 2225.79,
+  "end": 2260.91,
+  "origin": "tools/library_trim.py z mastera ad-33-g1 (surówki brak na dysku), oś mastera [(0.0, 14.6), (14.94, 27.66)]",
+  "tail_pad": 0.4
+ },
+ {
   "id": "ch-doram-6-kody-15-minut",
   "kind": "chapter",
   "source": "doram6m",

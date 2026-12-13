@@ -1,0 +1,124 @@
+{
+ "clip": "ad-11-r1--organiczna",
+ "brand": "flowbiz",
+ "hook": {
+  "text": "*11 stron zamówienia. *6 godzin przepisywania",
+  "until": "u",
+  "visual": {
+   "kind": "versus",
+   "sign": "→",
+   "left": {
+    "art": "h-paper-stack",
+    "label": "11 stron"
+   },
+   "right": {
+    "art": "h-hourglass",
+    "label": "6 godzin",
+    "accent": true
+   }
+  },
+  "poster": "Ile trwa przepisanie [11 stron] zamówienia?",
+  "poster_sub": "U nas 6 godzin ręcznie. Dziś system wczytuje je sam.",
+  "kicker": "Case study · producent mebli ogrodowych"
+ },
+ "topic": {
+  "kicker": "Producent mebli ogrodowych",
+  "text": "Zamówienia bez *przepisywania",
+  "sub": "Excel od kontrahenta → system"
+ },
+ "cta": {
+  "chip": "Case study · flowbiz.pl",
+  "reels": {
+   "kicker": "Chcesz to zobaczyć?",
+   "title": "Napisz *ZAMÓWIENIE w komentarzu",
+   "sub": "Pokażę Ci, jak wygląda takie wczytywanie"
+  }
+ },
+ "events": [
+  {
+   "type": "broll",
+   "at": "11",
+   "until": "6",
+   "src": "../youtube/Animation flowbiz youtube/assets/veo/02-drukarka-zamowienie.mp4",
+   "from": 0.5
+  },
+  {
+   "type": "stat",
+   "at": "11",
+   "until": "6",
+   "kicker": "Jedno zamówienie",
+   "from": 1,
+   "to": 11,
+   "suffix": "stron",
+   "label": "Excel od kontrahenta z Niemiec"
+  },
+  {
+   "type": "compare",
+   "at": "6",
+   "until": "Nie",
+   "kicker": "Przepisywanie zamówienia",
+   "before": {
+    "value": "6 h",
+    "label": "ręcznie, pozycja po pozycji"
+   },
+   "after": {
+    "value": "sam",
+    "label": "system wczytuje"
+   },
+   "after_at": "Dziś"
+  },
+  {
+   "type": "broll",
+   "at": "przepisywania",
+   "until": "+1.9",
+   "src": "assets/broll/hf/video/h01-biuro-przeciazenie.mp4",
+   "label": "Ręczne przepisywanie do Excela",
+   "ai": true
+  },
+  {
+   "type": "logos",
+   "at": "Nie",
+   "until": "Kolejne",
+   "kicker": "Zamiast wielkiego ERP",
+   "items": [
+    {
+     "logo": "gmail",
+     "name": "Mail"
+    },
+    {
+     "logo": "excel",
+     "name": "Excel"
+    },
+    {
+     "logo": "openmercato",
+     "name": ""
+    }
+   ],
+   "sub": "Zaczęliśmy od jednego bólu: zamówień"
+  },
+  {
+   "type": "list",
+   "at": "Kolejne",
+   "until": 25.2,
+   "kicker": "Etapami, w tempie firmy",
+   "items": [
+    {
+     "text": "Zamówienia",
+     "at": "Kolejne"
+    },
+    {
+     "text": "Produkcja",
+     "at": "dokładamy"
+    },
+    {
+     "text": "Wysyłka",
+     "at": "tempie"
+    }
+   ]
+  }
+ ],
+ "formats": [
+  "reels"
+ ],
+ "_note": "MK 14.12: rolka organiczna z reklamy — bez końcowego CTA (tools/library_trim.py), plansza końcowa reels z CTA komentarzowym"
+}
