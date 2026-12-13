@@ -40,6 +40,9 @@ SOURCES = {
     "eprezon": YT_DIR / "27-11",
     # ch-doram-6 (13.12): master biblioteki v1 jako źródło poprawek cięć, skrypt _robocze/doram6_rolki.py
     "doram6m": YT_DIR / "27-11",
+    # ep-vacuactiv (14.12): master biblioteki v1 (23.11, już z korektą koloru) jako źródło przeróbki odcinka —
+    # surówki vacuactiv.mov nie ma na dysku; tools/episode_recut.py
+    "vacum": YT_DIR / "27-11" / "_robocze" / "zrodla" / "ep-vacuactiv-master-v1.mp4",
 }
 
 # Kadr źródła: 1280×720, kamera statyczna, twarz w okolicy x≈700–720.
@@ -72,6 +75,7 @@ FACE_CENTER_X = {
     "o14": 640,
     "eprezon": 640,
     "doram6m": 700,   # master v1 bez kadrowania — twarz jak w doram.mov
+    "vacum": 720,
 }
 
 
