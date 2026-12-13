@@ -21,6 +21,10 @@
   ],
   "elements": [
    {
+    "type": "product_cover",
+    "until": "wyrób"
+   },
+   {
     "type": "context_card",
     "who": "Producent mebli tapicerowanych",
     "lead": "Ta sama poduszka w 100 kolorach",

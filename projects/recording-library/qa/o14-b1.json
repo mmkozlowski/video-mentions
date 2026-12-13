@@ -1,8 +1,8 @@
 {
  "id": "o14-b1",
  "file": "final/samples/o14-b1--anim__reels-F.mp4",
- "checked_at": "2026-12-13T17:48:35",
- "ok": true,
+ "checked_at": "2026-12-13T18:03:49",
+ "ok": false,
  "items": {
   "A": {
    "ok": true,
@@ -20,25 +20,25 @@
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Brak zdania wyrwanego z kontekstu ani słowa-poprawki zostawionego samego. Przejście na 28,98 s („…tylko kolorem. No to powiedzmy…”) jest zrozumiałe."
+   "note": "Wyrób wie tylko… po sklejce 2.95 zdanie domknięte; brak osamotnionej poprawki."
   },
   "D": {
-   "ok": true,
-   "time": null,
-   "quote": "bo tkanina definiuje nam to",
-   "note": "Trop z detektora jest szumny. „Definiuje” trwa ok. 1,1 s, czyli poniżej progu 1,2 s. Transkrypt z podpowiedzią wypełniaczy nie pokazuje yyy/eee ani powtórzonej frazy, a połówka „Janina” to halucynacja Whispera."
+   "ok": false,
+   "time": 37.45,
+   "quote": "bo tkanina definiuje nam to, ile to będzie",
+   "note": "Trop z detektora: „definiuje” 1,18 s z przerwą 39.68 w środku, połówki „Janina” / „definuje nam”. To rozciągnięcie w środku zdania, a wersja z podpowiedzią wypełniaczy zapisuje przed „Tkanina definiuje” urwane „bo...”. Słychać więc zająknięcie przed zdaniem końcowym."
   },
   "E": {
-   "ok": true,
-   "time": null,
-   "quote": "",
-   "note": "Żadna sklejka nie zostawiła niezrozumiałej zbitki. Hook („Tkanina nie wchodzi do Bill of Materials.”) jest zdaniem domkniętym."
+   "ok": false,
+   "time": 31.0,
+   "quote": "No to powiedzmy, że jak wybierzemy tkaninę premium, ona będzie tutaj kosztowała niecałe 8 tysięcy.",
+   "note": "Zdanie z „jak wybierzemy… ona będzie” jest składniowo poszarpane, a przed nim sklejki 28.98 / 31.73 / 32.68. Widz może usłyszeć urwany szyk. Wątpliwe, bo mowa potoczna jest dopuszczalna."
   },
   "F": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Rozróżnienie katalog/zamówienie tłumaczy mowa („co to za wyrób” / „w czym i dla kogo”), a plansze „Kartoteka wyrobu”, „Katalog: jaki wyrób” i „Zamówienie: w czym” je podpierają. Nie ma niewyjaśnionej wyliczanki."
+   "note": "Pojęcia (Bill of Materials, wyrób, zamówienie) tłumaczy mowa i plansze „Kartoteka wyrobu”, „Katalog: jaki wyrób”, „Zamówienie: w czym”."
   },
   "G": {
    "ok": true,
@@ -72,9 +72,9 @@
    "note": "rolka z ekranem = ekran u góry, twarz na dole (MK 10.12, WYTYCZNE §7, KATALOG `split`)"
   },
   "N": {
-   "ok": true,
-   "quote": "",
-   "time": null,
+   "ok": false,
+   "quote": "klatka 0: w górnej połowie nie ma ekranu systemu (jasność 85, kontrast 62)",
+   "time": 0.0,
    "note": "okładka pół na pół: system u góry, twarz na dole (MK 10.12, WYTYCZNE §7, KATALOG `poster_split`)"
   }
  },
@@ -117,11 +117,11 @@
   {
    "word": "Wyrób",
    "start": 3.34,
-   "end": 3.54
+   "end": 3.56
   },
   {
    "word": "wie",
-   "start": 3.54,
+   "start": 3.56,
    "end": 3.72
   },
   {
@@ -181,7 +181,7 @@
   },
   {
    "word": "Popatrz",
-   "start": 9.62,
+   "start": 9.6,
    "end": 10.24
   },
   {
@@ -361,17 +361,17 @@
   },
   {
    "word": "Jak",
-   "start": 22.34,
+   "start": 22.32,
    "end": 22.64
   },
   {
    "word": "to",
    "start": 22.64,
-   "end": 22.9
+   "end": 22.88
   },
   {
    "word": "wymieszasz,",
-   "start": 22.9,
+   "start": 22.88,
    "end": 24.08
   },
   {
@@ -422,11 +422,11 @@
   {
    "word": "się",
    "start": 28.12,
-   "end": 28.26
+   "end": 28.28
   },
   {
    "word": "tylko",
-   "start": 28.26,
+   "start": 28.28,
    "end": 28.54
   },
   {

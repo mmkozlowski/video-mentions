@@ -320,6 +320,26 @@ class Sample:
 
 
     # ── partia rolek (13.12): elementy stylu D/A/B na całą rolkę ──
+    def product_cover(self, el):
+        """Okładka z wyrobem zamiast ekranu (MK 13.12: „grafika z produkcji albo danego wyrobu […] duży znak X, stop”):
+        siatka tego samego wyrobu w różnych tkaninach + duży czerwony X. Pełna od klatki 0 (= okładka), schodzi na `until`."""
+        out = self.clock.at(el["until"])
+        top, h = el.get("top", 118), el.get("height", 767)
+        cols, rows = el.get("cols", 9), el.get("rows", 6)
+        fabrics = el.get("fabrics", ["#CDB79E", "#3E4A57", "#2F4B6E", "#6F8FAF", "#C9A15B", "#7C8A55", "#4E7A5E", "#D9D4CC", "#EFE6D6", "#A8453F"])
+        cell, gap = el.get("cell", 96), 14
+        x0 = (W - (cols * cell + (cols - 1) * gap)) / 2
+        y0 = (h - (rows * cell + (rows - 1) * gap)) / 2
+        pid = self.uid("pc")
+        tiles = "".join(f'<i class="pc-t" style="left:{x0 + c * (cell + gap)}px;top:{y0 + r * (cell + gap)}px;width:{cell}px;height:{cell}px;'
+                        f'background-color:{fabrics[(r * 3 + c * 7) % len(fabrics)]}"></i>' for r in range(rows) for c in range(cols))
+        self.html.append(f'<div class="pcov" id="{pid}" style="top:{top}px;height:{h}px">{tiles}'
+                         f'<b class="pc-x pc-x1"></b><b class="pc-x pc-x2"></b></div>')
+        self.js.append(f'tl.set("#{pid}",{{opacity:1}},0);'
+                       f'tl.fromTo("#{pid} .pc-x",{{scale:1}},{{scale:1.08,duration:.18,yoyo:true,repeat:1,ease:"power2.out"}},{el.get("pulse_at", 0.9)});'
+                       f'tl.to("#{pid}",{{yPercent:-100,duration:.45,ease:"power3.in"}},{out - .45});')
+        self.cue(out - .45, "whoosh-2.mp3", -20)
+
     def context_card(self, el):
         """Okładka + pierwsze sekundy rolki technicznej (MK 13.12: „nie wiadomo, od czego zaczynam, jaki jest problem”):
         na szwie zamiast nagłówka bazy — BRANŻA (kto) + PROBLEM jako pytanie, na które rolka odpowiada. Widoczna od
@@ -613,6 +633,11 @@ html,body{{width:{W}px;height:{H}px;overflow:hidden;background:#000;font-family:
 .chip i{{display:block;width:60%;height:10px;border-radius:5px;background:#9FB4AB;margin-bottom:8px}}
 .chip s{{display:block;height:14px;border-radius:5px;border:2px solid #C9D6D0;text-decoration:none}}
 .stamp.unused{{left:auto;right:30px;bottom:-34px;font-size:40px}}
+.pcov{{position:absolute;left:0;right:0;z-index:4;opacity:0;background:#071B15;overflow:hidden}}
+.pc-t{{position:absolute;border-radius:38% 42% 40% 44%;background-image:radial-gradient(circle at 34% 28%,rgba(255,255,255,.34),rgba(255,255,255,0) 58%),radial-gradient(circle at 70% 80%,rgba(0,0,0,.28),rgba(0,0,0,0) 60%);box-shadow:inset 0 -6px 10px rgba(0,0,0,.25),0 8px 16px rgba(0,0,0,.4)}}
+.pc-t::after{{content:"";position:absolute;left:50%;top:50%;width:12px;height:12px;margin:-6px;border-radius:50%;background:rgba(0,0,0,.28)}}
+.pc-x{{position:absolute;left:50%;top:50%;width:1000px;height:96px;margin:-48px 0 0 -500px;border-radius:48px;background:#E5484D;box-shadow:0 0 0 10px #071B15,0 18px 40px rgba(0,0,0,.5)}}
+.pc-x1{{transform:rotate(36deg)}} .pc-x2{{transform:rotate(-36deg)}}
 .ctx{{position:absolute;left:0;right:0;z-index:4;opacity:0;background:#071B15;padding:22px 44px 0;box-sizing:border-box}}
 .ctx-tag{{display:flex;align-items:center;gap:12px;font:700 30px/1 "Space Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:{PAL["accent"]}}}
 .ctx-lead{{margin-top:18px;font:700 50px/1.1 "Plus Jakarta Sans",sans-serif;color:#fff}}
