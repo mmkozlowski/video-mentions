@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="pl" class="__HTMLCLASS__">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=__W__, height=__H__" />
+    <title>flowbiz — nazwy modułów Open Mercato na klockach</title>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <link rel="stylesheet" href="assets/flowbiz.css" />
+    <style>
+      /* ── Klocek 8: nakładka na ujęcie Higgsfield `shot3` (wieża modułów na fundamencie) ──
+         Wariant 9x16-alpha: same podpisy, kładzione na ścianach klocków. Współrzędne zmierzone
+         z klatki 4,5 s ujęcia przeskalowanego do 1080×1920 (BLOCKS niżej). Wieża stoi od ~3,6 s,
+         w montażu ostatnia klatka ujęcia jest zamrażana, żeby podpisy dało się przeczytać.
+         Wariant bez alfy (i poziom) to tylko podgląd układu na ciemnym tle. */
+      #ml-canvas {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 1080px;
+        height: 1920px;
+        transform-origin: 0 0;
+      }
+      .fmt-land #ml-canvas {
+        left: 657px;
+        transform: scale(0.5625);
+      }
+      .face {
+        position: absolute;
+        left: 372px;
+        width: 316px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        font-size: 30px;
+        font-weight: 800;
+        letter-spacing: -0.01em;
+        color: #ffd2b3;
+        text-shadow: 0 0 18px rgba(255, 106, 26, 0.9), 0 0 4px rgba(255, 106, 26, 0.8);
+        white-space: nowrap;
+      }
+      .face .ico {
+        font-size: 30px;
+        color: var(--acc2);
+        filter: drop-shadow(0 0 8px rgba(255, 106, 26, 0.9));
+      }
+      #ml-found {
+        position: absolute;
+        left: 345px;
+        width: 370px;
+        top: 1626px;
+        height: 54px;
+        border-radius: 12px;
+        background: linear-gradient(180deg, #ff8a3d, #ff6a1a);
+        box-shadow: 0 0 24px rgba(255, 106, 26, 0.6);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 32px;
+        font-weight: 800;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: var(--ink);
+      }
+      .ml-head {
+        position: absolute;
+        left: 60px;
+        right: 60px;
+        top: 200px;
+        text-align: center;
+      }
+      .ml-head .eyebrow-tx {
+        font-size: 26px;
+        font-weight: 700;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: var(--acc2);
+      }
+      .ml-head h2 {
+        margin: 14px 0 0;
+        font-size: 68px;
+        font-weight: 800;
+        line-height: 1.05;
+        letter-spacing: -0.02em;
+        color: var(--tx);
+        text-shadow: 0 4px 30px rgba(0, 0, 0, 0.9);
+      }
+      .ml-head h2 em {
+        font-style: normal;
+        color: var(--acc);
+      }
+      #ml-sweep {
+        position: absolute;
+        left: 372px;
+        width: 316px;
+        height: 110px;
+        background: linear-gradient(180deg, transparent, rgba(255, 138, 61, 0.35), transparent);
+        mix-blend-mode: screen;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root" class="fmt-__FMT__" data-composition-id="__ID__" data-start="0" data-duration="7.5" data-width="__W__" data-height="__H__" data-fps="30" style="width: __W__px; height: __H__px">
+      <div class="stage" data-layout-ignore></div>
+      <section id="ml-clip" class="clip" data-start="0" data-duration="7.5" data-track-index="1" style="position: absolute; inset: 0">
+        <div id="ml-canvas">
+          <div class="ml-head" id="ml-head">
+            <div class="eyebrow-tx">Moduły Open Mercato</div>
+            <h2>Każdy klocek to moduł.<br /><em>Jeden fundament.</em></h2>
+          </div>
+          <div id="ml-faces"></div>
+          <div id="ml-sweep" style="opacity: 0" data-layout-ignore></div>
+          <div id="ml-found" style="opacity: 0">Open Mercato</div>
+        </div>
+      </section>
+    </div>
+
+    <script src="assets/kit.js"></script>
+    <script>
+      const { icon } = window.FB;
+
+      // Od dołu wieży: [nazwa, ikona, środek klocka w osi Y]
+      const BLOCKS = [
+        ["Klienci", "user", 1565],
+        ["Oferty", "file", 1462],
+        ["Zamówienia", "cart", 1360],
+        ["Magazyn", "package", 1258],
+        ["Portal klienta", "globe", 1153],
+        ["Asystent AI", "sparkles", 1050],
+      ];
+      document.getElementById("ml-faces").innerHTML = BLOCKS.map(
+        ([name, ico, cy], i) => `<div class="face" id="ml-f${i}" style="top:${cy - 22}px;height:44px;opacity:0">${icon(ico)}${name}</div>`,
+      ).join("");
+
+      const tl = gsap.timeline({ paused: true });
+
+      // Fundament podpisany od razu, gdy wieża stoi; potem moduły od dołu w górę
+      tl.fromTo("#ml-found", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, 3.7);
+      BLOCKS.forEach(([, , cy], i) => {
+        const at = 3.95 + i * 0.2;
+        tl.set("#ml-sweep", { y: cy - 55 }, at);
+        tl.fromTo("#ml-sweep", { opacity: 0 }, { opacity: 1, duration: 0.08, ease: "none", immediateRender: false }, at);
+        tl.to("#ml-sweep", { opacity: 0, duration: 0.2, ease: "power2.out" }, at + 0.1);
+        tl.fromTo(`#ml-f${i}`, { opacity: 0, scale: 0.85 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2)" }, at);
+      });
+      tl.fromTo("#ml-head", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.5, ease: "expo.out" }, 5.1);
+
+      window.__timelines["__ID__"] = tl;
+    </script>
+  </body>
+</html>
