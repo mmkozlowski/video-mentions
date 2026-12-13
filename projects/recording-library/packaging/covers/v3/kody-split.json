@@ -1,0 +1,20 @@
+{
+ "scene": "packaging/covers/v3/kody-scena.png",
+ "out": "packaging/covers/v3/okladka-kody-panel.png",
+ "palette": "grafit",
+ "label": "MEBLE OGRODOWE",
+ "lines": [
+  "KILKA DNI",
+  "15 MINUT"
+ ],
+ "strike": [
+  0
+ ],
+ "sub": "40 stron etykiet po jednym kliknięciu",
+ "panel_h": 1170,
+ "bottom": {
+  "frame": "/private/tmp/claude-501/s/062593942270/scratchpad/kl/full0-ch-doram-6-kody-15-minut.png",
+  "out": "packaging/covers/v3/okladka-kody-do-wgrania.png",
+  "src_y": 60
+ }
+}

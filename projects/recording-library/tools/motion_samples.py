@@ -328,7 +328,9 @@ class Sample:
         name = f"{cid}{src.suffix}"
         self.media[name] = src
         hold = el.get("hold", 0.8)
-        self.html.append(f'<img class="coverimg" id="{cid}" src="media/{name}">')
+        # MK 13.12: okładka jako górny panel nad żywym nagraniem (jak podział rolki), `h` = wysokość panelu
+        style = f' style="height:{el["h"]}px"' if el.get("h") else ""
+        self.html.append(f'<img class="coverimg" id="{cid}" src="media/{name}"{style}>')
         self.js.append(f'tl.set("#{cid}",{{opacity:1}},0);'
                        f'tl.to("#{cid}",{{opacity:0,scale:1.06,duration:.18,ease:"power2.in"}},{hold});')
         self.cue(hold - .05, "whoosh-2.mp3", -21)

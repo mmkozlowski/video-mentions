@@ -1,7 +1,7 @@
 {
  "id": "ch-doram-6-kody-15-minut",
  "file": "final/samples/ch-doram-6-kody-15-minut--anim__reels-F.mp4",
- "checked_at": "2026-12-13T19:26:48",
+ "checked_at": "2026-12-13T19:56:26",
  "ok": true,
  "items": {
   "A": {
@@ -20,25 +20,25 @@
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Brak zdania wyrwanego z kontekstu ani samotnej poprawki po przejęzyczeniu."
+   "note": "Brak zdań wyrwanych z kontekstu. „Etykiet, które…” po sklejce 20.61 dopowiada „PDF z 40 stronami etykiet”."
   },
   "D": {
    "ok": true,
    "time": null,
-   "quote": "program, system bierze",
-   "note": "Tropy (program 1,06 s, nagle 0,88 s, 200 ms w luce) nie mają potwierdzenia. W żadnej transkrypcji nie ma yyy/eee ani powtórzonej frazy. Przerwa przy „program” to prawdopodobnie zwykła pauza."
+   "quote": "",
+   "note": "Tropy z detektora niejednoznaczne. „program” trwa ok. 1,06 s, czyli poniżej 1,2 s, a „nagle” ok. 0,88 s. Transkrypcja z podpowiedzią wypełniaczy nie pokazuje yyy ani eee. „Po prostu program, system bierze” to zwykłe doprecyzowanie w mowie."
   },
   "E": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Zdania są domknięte, a sklejki nie zostawiły zbitek ani urwanych zdań."
+   "note": "Zdania są domknięte, hook jest pełny („…żadnej magii, żadnego AI”). Sklejki nie dały zbitek."
   },
   "F": {
    "ok": true,
    "time": null,
-   "quote": "cztery numery",
-   "note": "Plansze „Cztery numery”, „PDF po minucie” i „40 stron etykiet” tłumaczą wszystkie pojęcia."
+   "quote": "",
+   "note": "Pojęcia (kody kreskowe, PDF, etykiety) tłumaczy mowa albo plansze („Cztery numery”, „PDF po minucie”, „40 stron etykiet”)."
   },
   "G": {
    "ok": true,

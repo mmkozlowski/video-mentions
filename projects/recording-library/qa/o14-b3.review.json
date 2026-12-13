@@ -2,56 +2,56 @@
  "id": "o14-b3",
  "file": "final/samples/o14-b3--anim__reels-F.mp4",
  "model": "opus",
- "checked_at": "2026-12-13T19:16:56",
+ "checked_at": "2026-12-13T19:55:19",
  "ok": true,
  "items": {
   "A": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": ""
+   "note": "Końcówki na cięciach całe: „potrzebujesz.” (8,14), „sześciu.” (12,01), „to.” (13,76), „rok.” (24,35). W zapisie ze słuchu każde słowo jest pełne."
   },
   "B": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": ""
+   "note": "Rolka zaczyna się od „Raz, dwa, trzy…”, a nagłosy po cięciach są całe („O wiele”, „Jest”, „bo trzeba”)."
   },
   "C": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": ""
+   "note": "„Wszystko zależy to, od czego potrzebujesz” to mój naturalny skrót w mowie, nie zostawiona poprawka."
   },
   "D": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "„ponad” (43,2–44,1) jest rozciągnięte, ale zapis ze słuchu nie pokazuje tam wypełniacza ani powtórki, a w pobliżu nie ma cięcia. Gramatyka „ponad normę” jest poprawna."
+   "note": "Whisper rozciągnął „ponad” na 0,9 s (43,2–44,1), ale w zapisie ze słuchu nie ma tam wypełniacza ani powtórki, a w pobliżu nie ma cięcia. Przeciągnięte „Dziękuję” to ostatnie słowo rolki, więc to nie jest D."
   },
   "E": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "„Wszystko zależy to, od czego potrzebujesz” to naturalna mowa i nie jest skutkiem sklejki. Sens jest czytelny."
+   "note": "Hook z liczeniem pól („osiem pól. Ty możesz mieć dziesięć, piętnaście, trzy”) jest domknięty i wraca w „Na początku trzy?”."
   },
   "F": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": ""
+   "note": "O jakie pola chodzi, mówią plansze w tej samej scenie: „Pola na start”, „Kiedy ustalić pola”. Etapy „Specyfikacja” i „Po roku” mają podpisy."
   },
   "G": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Cięcia 1–5 oraz 8–10 leżą pod planszami i animacją. Cięcie 6 przechodzi z planszy na kamerę. Cięcie 7 (26,35) to kamera na kamerę ze zbliżeniem, więc jest przykryte."
+   "note": "Cięcia 1–6 i 8–10 przykrywają plansze. Cięcie 7 (26,35) to ujęcie z kamery z wyraźnym zoom-cutem (twarz większa po cięciu)."
   },
   "H": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": ""
+   "note": "Na planszach nie ma cen, licencji ani płatnych funkcji. Nie ma też znaczników roboczych."
   },
   "I": {
    "ok": true,

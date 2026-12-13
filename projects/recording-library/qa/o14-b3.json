@@ -1,7 +1,7 @@
 {
  "id": "o14-b3",
  "file": "final/samples/o14-b3--anim__reels-F.mp4",
- "checked_at": "2026-12-13T19:15:27",
+ "checked_at": "2026-12-13T19:53:55",
  "ok": true,
  "items": {
   "A": {
@@ -20,25 +20,25 @@
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Nie widzę zdania wyrwanego z kontekstu ani samotnej poprawki po przejęzyczeniu."
+   "note": "Nie widać fragmentu wyrwanego z kontekstu ani słowa-poprawki, które zostało samo."
   },
   "D": {
    "ok": true,
    "time": null,
-   "quote": "robić | ponad normę",
-   "note": "Trop z 43,24 s to szum detektora. „ponad” trwa około 0,9 s, czyli poniżej progu 1,2 s, a w transkrypcie z podpowiedzią wypełniaczy nie ma yyy ani eee. „Cześć!” w tropie z 5,18 s to halucynacja Whispera."
+   "quote": "",
+   "note": "Trop 43,24 s („robić | ponad normę”) to szum: przerwa przy „ponad” trwa około 0,9 s, a transkrypt z podpowiedzią nie pokazuje wypełniacza ani powtórki. „Cześć!/Trzy...” przy 5,18 s też nie ma potwierdzenia w tekście. Przerwa 27,0–29,2 s po „przenieść” wygląda na sklejkę, bo w drugim transkrypcie stoi tam „zmienić”, a nie na zająknięcie."
   },
   "E": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "W transkrypcie bez podpowiedzi brakuje słowa „zmienić” (przenieść, [zmienić] architekturę), ale wersja z podpowiedzią je słyszy, więc to wada samego zapisu. „Zależy to, od czego” to zwykła potoczna składnia, a nie zbitka po sklejce."
+   "note": "Hook z odliczaniem jest domknięty. Zdania o szybszym dojściu w Open Mercato i o granicach da się zrozumieć. Brak dowodu na zbitkę po sklejce."
   },
   "F": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "„Specyfikacje”, „ponad normę”, „po roku” i „kluczowe” mają plansze na ekranie albo tłumaczą się w mowie. Nie ma eliptycznego etapu bez wyjaśnienia."
+   "note": "„Specyfikacje”, „Open Mercato”, „pola” i „architekturę” tłumaczą mowa i plansze („Kartoteka materiału”, „Nowa architektura”, „Ponad normę”)."
   },
   "G": {
    "ok": true,

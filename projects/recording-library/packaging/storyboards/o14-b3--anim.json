@@ -22,8 +22,9 @@
   "elements": [
    {
     "type": "cover_image",
-    "img": "packaging/covers/v3/okladka-pola-A.png",
-    "hold": 0.8
+    "img": "packaging/covers/v3/okladka-pola-panel.png",
+    "hold": 0.8,
+    "h": 1170
    },
    {
     "type": "count_row",

@@ -1,7 +1,7 @@
 {
  "id": "o14-b1",
  "file": "final/samples/o14-b1--anim__reels-F.mp4",
- "checked_at": "2026-12-13T19:09:44",
+ "checked_at": "2026-12-13T19:51:14",
  "ok": false,
  "items": {
   "A": {
@@ -20,25 +20,25 @@
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Brak zdania wyrwanego z kontekstu ani samotnej poprawki."
+   "note": "Brak zdań wyrwanych z kontekstu ani samotnych słów-poprawek."
   },
   "D": {
    "ok": true,
    "time": null,
-   "quote": "definiuje nam",
-   "note": "Trop jest szumny. „definiuje” trwa około 1,1 s, czyli poniżej 1,2 s. Transkrypt z podpowiedzią wypełniaczy nie pokazuje yyy/eee ani powtórki, a połówka „Janina” to halucynacja Whispera."
+   "quote": "bo tkanina definiuje nam to",
+   "note": "„definiuje” trwa 1,1 s, czyli poniżej progu 1,2 s. Trop z detektora to szum: połówka „Janina” to halucynacja Whispera, a transkrypt z podpowiedzią wypełniaczy nie pokazuje yyy/eee ani powtórki. „wymieszasz” (1,3 s) wygląda na naturalną pauzę, bez dowodu na wypełniacz."
   },
   "E": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Wszystkie zdania są domknięte, hook też. Po sklejkach nie ma zbitek."
+   "note": "Hook jest domknięty. Żadna sklejka nie zostawiła zbitki ani niezrozumiałego fragmentu."
   },
   "F": {
    "ok": true,
    "time": null,
-   "quote": "Tkanina nie wchodzi do Bill of Materials",
-   "note": "Wyrób, katalog i zamówienie tłumaczy mowa oraz plansze „Katalog: jaki wyrób” i „Zamówienie: w czym”. Samo „Bill of Materials” nie jest rozwinięte, ale rolka kontrastuje je z wyrobem, więc to za mało na błąd."
+   "quote": "",
+   "note": "Pojęcia są wyjaśnione w mowie albo na planszach: katalog a zamówienie („co to za wyrób” / „w czym i dla kogo”) oraz plansze „Kartoteka wyrobu” i „Kto odpowiada na co”. Bill of Materials jest nazwą, o której cały film mówi, więc nie wymaga osobnego wyjaśnienia."
   },
   "G": {
    "ok": true,
@@ -618,8 +618,8 @@
   }
  ],
  "override": {
-  "reason": "N: okładka v3 (scena z rzeczą + hasło + kadr z nagrania) zamiast pół na pół — zlecenie MK 13.12 przez managera marketingu („zmień schemat generowania okładek”), MK o tej okładce: „tak fajnie to wygląda”; reguła N do aktualizacji w WYTYCZNE",
-  "by": "MK (zlecenie 13.12)",
-  "at": "2026-12-13T19:11:46"
+  "reason": "N: klatka 0 pół na pół wg MK 13.12 („jak ekran na pół jest dzielony to u góry po prostu to zdjęcie”) — u góry okładka v3 (rzecz + hasło + okno systemu), na dole MK z nagrania; kontrola N szuka pełnego ekranu systemu u góry",
+  "by": "MK (13.12)",
+  "at": "2026-12-13T19:57:46"
  }
 }

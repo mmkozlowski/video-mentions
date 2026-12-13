@@ -2,20 +2,20 @@
  "id": "o14-b1",
  "file": "final/samples/o14-b1--anim__reels-F.mp4",
  "model": "opus",
- "checked_at": "2026-12-13T19:11:25",
+ "checked_at": "2026-12-13T19:52:39",
  "ok": true,
  "items": {
   "A": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Przy cięciu 7 (28,98) okno 2 s przed nie pokazuje słowa „kolorem”, ale plansza ma „różni się tylko kolorem”, a koniec słowa (29,0) wypada praktycznie na cięciu. Wątpliwość, nie flaga: warto odsłuchać, czy „-rem” nie jest przycięte."
+   "note": "Na żadnym cięciu nie ma urwanego słowa. Przy 28,98 s koniec „kolorem.” jest blisko cięcia, ale okno go nie urywa."
   },
   "B": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": ""
+   "note": "Rolka zaczyna się od pełnego „Tkanina”. Przy 31,73 s „ona” stoi tuż przy cięciu, ale w zapisie okna słowo jest całe."
   },
   "C": {
    "ok": true,
@@ -27,31 +27,31 @@
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Przy cięciu 9 (32,68) okno daje śmieciowe „a, a, a…”, co wygląda na halucynację Whispera. Napis „tutaj kosztowała niecałe 8” leci ciągle przez cięcie, a zapis ze słuchu nie pokazuje wypełniacza. Rozciągnięte „definiuje” (1,1 s) poprzedza pauza po „bo…” na końcu frazy. Brak dowodu na zająknięcie."
+   "note": "„bo… Tkanina definiuje” to krótka pauza myślowa, a nie wypełniacz."
   },
   "E": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": ""
+   "note": "Zapis okna przy cięciu 9 (32,68 s) to halucynacja Whispera („a, a, a…”). W głównej transkrypcji fraza „kosztowała niecałe 8 tysięcy” jest ciągła, więc to wątpliwość, nie błąd."
   },
   "F": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": ""
+   "note": "„Bill of Materials” od razu wyjaśnia następne zdanie („Wyrób wie tylko, ile metrów zużywa”) i plansza „Kartoteka wyrobu”."
   },
   "G": {
    "ok": true,
    "quote": "",
-   "time": 19.79,
-   "note": "Cięcie 6: twarz w tej samej pozie, kadr zmienia się minimalnie, a plansza „Kto odpowiada na co” stoi bez zmian przed i po. Zbliżenie (zoom-cut) jest słabo widoczne. Pozostałe cięcia są przykryte przejściem, zmianą układu albo ekranem."
+   "time": null,
+   "note": "uwaga w „uwagi” (G blokuje B2)"
   },
   "H": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Kwoty 4 961 zł i 7 946 zł to wynik pokazu w systemie (demo), nie cennik produktu."
+   "note": "Kwoty 4 961 zł i 7 946 zł pochodzą z danych pokazowych w systemie, a nie z cennika produktu."
   },
   "I": {
    "ok": true,
@@ -90,6 +90,15 @@
    "note": ""
   }
  },
- "notatka_mk": "",
- "uwagi": []
+ "notatka_mk": "Merytorycznie i dźwiękowo rolka jest ok. Do poprawy dwa cięcia bez przykrycia w układzie split: przy 2,95 s (ta sama plansza i ta sama poza) i przy 32,68 s (cięcie w środku „kosztowała | niecałe”). Dałbym tam zmianę ekranu albo przebitkę. Przy okazji odsłuchaj 32,68 s, bo Whisper zgłupiał w tym oknie.",
+ "uwagi": [
+  {
+   "G": {
+    "ok": false,
+    "quote": "Bill of Materials. | Wyrób wie… / tutaj kosztowała | niecałe 8",
+    "time": 2.95,
+    "note": "Uwaga, nie blokuje. Przy 2,95 s klatki przed i po cięciu są w układzie split z tą samą planszą „8→5 tys. zł” i tą samą pozą, więc głowa skacze w dolnej ramce. Podobnie przy 32,68 s: ekran się nie zmienia, napis też nie, a cięcie wypada w środku frazy."
+   }
+  }
+ ]
 }

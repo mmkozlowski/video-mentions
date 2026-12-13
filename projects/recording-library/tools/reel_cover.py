@@ -205,6 +205,23 @@ def main():
         paste_film(img, spec["film"])
     if spec.get("person"):
         paste_person(img, spec["person"])
+    if spec.get("panel_h"):
+        # MK 13.12: klatka 0 dzielona jak rolka — u góry zdjęcie okładki, na dole MK z nagrania
+        panel_h = spec["panel_h"]
+        img = img.crop((0, 0, W, panel_h))
+        ImageDraw.Draw(img).rectangle((0, panel_h - 6, W, panel_h), fill=PALETTES[palette]["fields"][1][0])
+        img.save(spec["out"], quality=92)
+        print("✓", spec["out"])
+        bottom = spec.get("bottom")
+        if bottom:
+            frame = Image.open(bottom["frame"]).convert("RGB")
+            src_y = bottom.get("src_y", panel_h)
+            full = Image.new("RGB", (W, H))
+            full.paste(frame.crop((0, src_y, W, src_y + H - panel_h)), (0, panel_h))
+            full.paste(img.convert("RGB"), (0, 0))
+            full.save(bottom["out"], quality=92)
+            print("✓", bottom["out"])
+        return
     img.save(spec["out"], quality=92)
     print("✓", spec["out"])
 

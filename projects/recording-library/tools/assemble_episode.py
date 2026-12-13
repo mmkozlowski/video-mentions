@@ -171,7 +171,8 @@ PLAN = {
                  ("END", "ins-a4"), ("END", "ins-outro"), ("END", "ins-yt-sub"), ("END", "ins-bye")],
     "ep-marpasz": [("START", STING), ("START", "ins-intro"), ("START", "ins-back"), ("Katalog AI: faktura → produkty → opisy", "ins-mid"), ("END", "ins-outro")],
     "ep-vacuactiv": [("START", STING), ("START", "ins-intro"), ("START", "ins-back"), ("Obsidian + Hermes + Codex", "ins-mid"),
-                     ("before:No dobra", "gag-przymiotnik"), ("before:No dobra", "ins-outro")],
+                     # MK 13.12: gag „przymiotnik” (18:18, 3 s) usunięty
+                     ("before:No dobra", "ins-outro")],
     "ep-module": [("START", STING), ("START", "ins-intro"), ("START", "ins-back"), ("Słownik pojęć", "ins-mid-long"), ("END", "ins-outro")],
 }
 
