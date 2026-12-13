@@ -49,6 +49,63 @@
   "parent": "ch-doram-6-kody-15-minut (master v1, doram.mov 601,97–637,38)"
  },
  {
+  "id": "ch-offers-1-oferta-5-minut",
+  "kind": "chapter",
+  "source": "offers1m",
+  "code": "O1",
+  "title": "Oferta w 5 minut zamiast kilkunastu godzin",
+  "brand": "flowbiz",
+  "ranges": [
+   [
+    0.0,
+    10.94
+   ],
+   [
+    13.68,
+    21.739
+   ],
+   [
+    22.039,
+    27.609
+   ],
+   [
+    27.868,
+    36.262
+   ],
+   [
+    36.501,
+    42.42
+   ],
+   [
+    43.72,
+    47.26
+   ],
+   [
+    47.94,
+    49.592
+   ],
+   [
+    49.795,
+    51.45
+   ],
+   [
+    51.742,
+    56.012
+   ],
+   [
+    56.317,
+    59.22
+   ]
+  ],
+  "duration": 53.231,
+  "splices": 9,
+  "uses": [
+   "reels-organic"
+  ],
+  "origin": "Youtube Projects/27-11 (master_recut.py, master biblioteki — surówki brak na dysku)",
+  "parent": "ch-offers-1-oferta-5-minut (master v1, sesja 2703,56–2768,20)"
+ },
+ {
   "id": "ch-rezon-r1-ustka-rowy",
   "kind": "chapter",
   "source": "eprezon",

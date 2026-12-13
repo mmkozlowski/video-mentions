@@ -718,17 +718,19 @@
  },
  "ch-doram-6-kody-15-minut": {
   "label": "ch-doram-6-kody-15-minut",
-  "file": "/Users/mac/orca/workspaces/video-mentions/cmo-produkcja-wideo/projects/recording-library/build/library/ch-doram-6-kody-15-minut/master.mp4",
+  "file": "/Users/mac/orca/workspaces/video-mentions/rolki-anim-partia-03/projects/recording-library/build/library/ch-doram-6-kody-15-minut/master.mp4",
   "ok": true,
   "fail": [],
   "warn": [
-   "brak segments.json — cięcia w środku rolki niesprawdzone względem źródła (stary eksport)"
+   "sklejka 4.94 s: mowa przed cięciem (-21.0 dB) — odsłuchaj",
+   "sklejka 4.94 s: mowa po cięciem (-13.9 dB) — odsłuchaj",
+   "sklejka 5.96 s: mowa przed cięciem (-19.5 dB) — odsłuchaj"
   ],
-  "speech_db": -29.5,
-  "head_db": -79.3,
-  "tail_db": -51.4,
-  "head": "Jeżeli chodzi o...",
-  "tail": "dostajemy 15 minut pracy."
+  "speech_db": -15.6,
+  "head_db": -89.3,
+  "tail_db": -180.0,
+  "head": "Jeżeli chodzi o tą część",
+  "tail": "pozostajemy 15 minut pracy."
  },
  "ch-om-5-erp-lat-90": {
   "label": "ch-om-5-erp-lat-90",
@@ -745,5 +747,49 @@
   "tail_db": -52.3,
   "head": "A druga osoba na błowie systemie klasy E",
   "tail": "Dostałem już rynku."
+ },
+ "ch-offers-1-oferta-5-minut": {
+  "label": "ch-offers-1-oferta-5-minut",
+  "file": "/Users/mac/orca/workspaces/video-mentions/rolki-anim-partia-03/projects/recording-library/build/library/ch-offers-1-oferta-5-minut/master.mp4",
+  "ok": true,
+  "fail": [],
+  "warn": [
+   "sklejka 10.94 s: mowa przed cięciem (-24.1 dB) — odsłuchaj",
+   "sklejka 10.94 s: mowa po cięciem (-18.6 dB) — odsłuchaj",
+   "sklejka 38.88 s: mowa przed cięciem (-22.5 dB) — odsłuchaj"
+  ],
+  "speech_db": -15.7,
+  "head_db": -74.5,
+  "tail_db": -180.0,
+  "head": "A jak to działa w praktyce?",
+  "tail": "o ile wszystko dobrze pójdzie."
+ },
+ "ins-g29": {
+  "label": "ins-g29",
+  "file": "/Users/mac/orca/workspaces/video-mentions/rolki-anim-partia-03/projects/recording-library/build/library/ins-g29/master.mp4",
+  "ok": true,
+  "fail": [],
+  "warn": [
+   "brak segments.json — cięcia w środku rolki niesprawdzone względem źródła (stary eksport)"
+  ],
+  "speech_db": -15.2,
+  "head_db": -68.0,
+  "tail_db": -63.0,
+  "head": "Zobacz jak to wygląda.",
+  "tail": "przed, a jak po."
+ },
+ "ins-h32": {
+  "label": "ins-h32",
+  "file": "/Users/mac/orca/workspaces/video-mentions/rolki-anim-partia-03/projects/recording-library/build/library/ins-h32/master.mp4",
+  "ok": true,
+  "fail": [],
+  "warn": [
+   "brak segments.json — cięcia w środku rolki niesprawdzone względem źródła (stary eksport)"
+  ],
+  "speech_db": -15.4,
+  "head_db": -49.2,
+  "tail_db": -53.6,
+  "head": "Pełna historia w odcinku",
+  "tail": "Historia w odcinku na YouTube."
  }
 }

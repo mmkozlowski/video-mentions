@@ -38,8 +38,9 @@ SOURCES = {
     # rolki z odcinka o pamiątkach (03.12) — cięte z czystego mastera biblioteki ep-rezon (surówka sesji poza dyskiem),
     # skrypt _robocze/pamiatki_rolki.py
     "eprezon": YT_DIR / "27-11",
-    # ch-doram-6 (13.12): master biblioteki v1 jako źródło poprawek cięć, skrypt _robocze/doram6_rolki.py
+    # ch-doram-6, ch-offers-1 (13.12): master biblioteki v1 jako źródło poprawek cięć, skrypt _robocze/master_recut.py
     "doram6m": YT_DIR / "27-11",
+    "offers1m": YT_DIR / "27-11",
 }
 
 # Kadr źródła: 1280×720, kamera statyczna, twarz w okolicy x≈700–720.
@@ -72,6 +73,7 @@ FACE_CENTER_X = {
     "o14": 640,
     "eprezon": 640,
     "doram6m": 700,   # master v1 bez kadrowania — twarz jak w doram.mov
+    "offers1m": 720,  # jak „session”
 }
 
 
