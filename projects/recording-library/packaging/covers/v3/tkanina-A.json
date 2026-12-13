@@ -20,19 +20,19 @@
    398
   ],
   "x": 40,
-  "y": 960,
-  "w": 560,
+  "y": 1040,
+  "w": 500,
   "rot": -4,
   "title": "Nowe zamówienie"
  },
  "strike": [
   0
  ],
- "film": {
-  "img": "packaging/covers/v3/tkanina-kadr-z-filmu.png",
-  "x": 525,
-  "y": 1150,
-  "w": 400,
-  "rot": 3
+ "film_band": {
+  "img": "packaging/covers/v3/tkanina-scena-z-filmu.png",
+  "w": 780,
+  "y": 1290,
+  "fade": 130,
+  "fade_left": 200
  }
 }

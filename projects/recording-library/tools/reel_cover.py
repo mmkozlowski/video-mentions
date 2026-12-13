@@ -18,7 +18,7 @@ import json
 import sys
 from pathlib import Path
 
-from PIL import Image, ImageDraw, ImageFilter, ImageFont
+from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
 
 W, H = 1080, 1920
 CUTS = Path.home() / "Youtube Projects" / "_miniatury"
@@ -132,6 +132,23 @@ def paste_screen(img, screen):
     img.paste(win, (screen["x"], screen["y"]), win)
 
 
+def paste_film_band(img, band):
+    """Kadr ze sceny nagrania (MK 13.12: portret w ramce „wygląda jak zdjęcie z dowodu”): szeroki kadr z gestem i studiem
+    w prawym dolnym rogu, górna i lewa krawędź wtopione w scenę — czyta się jak ujęcie z filmu, a rzecz zostaje widoczna."""
+    frame = Image.open(band["img"]).convert("RGB")
+    width = band.get("w", W)
+    frame = frame.resize((width, round(frame.height * width / frame.width)), Image.LANCZOS)
+    x, y = W - width, band.get("y", H - frame.height)
+    fade_top, fade_left = band.get("fade", 220), band.get("fade_left", 0 if width == W else 200)
+    top_ramp = Image.new("L", frame.size, 255)
+    top_ramp.paste(Image.linear_gradient("L").resize((frame.width, fade_top)), (0, 0))
+    left_ramp = Image.new("L", frame.size, 255)
+    if fade_left:
+        left_ramp.paste(Image.linear_gradient("L").rotate(90, expand=True).resize((fade_left, frame.height)), (0, 0))
+    mask = ImageChops.darker(top_ramp, left_ramp)
+    img.paste(frame, (x, y), mask)
+
+
 def paste_film(img, film):
     """MK jako kawałek nagrania (MK 13.12: „pokazanie mnie jako kawałek nagrania (scena) z filmu”) zamiast wycinka:
     kadr z kamery rolki w ramce akcentu, z paskiem odtwarzania, żeby czytało się jako fragment filmu."""
@@ -180,6 +197,8 @@ def main():
         y = draw_sub(img, spec["sub"], palette, y + 4)
     if spec.get("badges"):
         draw_badges(img, spec["badges"], y + 12)
+    if spec.get("film_band"):
+        paste_film_band(img, spec["film_band"])
     if spec.get("screen"):
         paste_screen(img, spec["screen"])
     if spec.get("film"):
