@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="pl" class="__HTMLCLASS__">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=__W__, height=__H__" />
+    <title>flowbiz — nagłówki na ujęcia AI rolki klocki 2027</title>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <link rel="stylesheet" href="assets/flowbiz.css" />
+    <style>
+      /* ── Klocek 9: nagłówki na ujęcia z makietą firmy (wariant 9x16-alpha) ──
+         Trzy karty po 5 s jedna po drugiej: 0–5 s, 5–10 s, 10–15 s. W montażu każdy odcinek
+         nakładki tniemy pod swoje ujęcie (trim 0–5 / 5–10 / 10–15). Krój i układ jak w
+         `company-chaos`, żeby nagłówki AI i HTML czytały się jako jedna seria. */
+      #cp-canvas {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 1080px;
+        height: 1920px;
+        transform-origin: 0 0;
+      }
+      .fmt-land #cp-canvas {
+        left: 657px;
+        transform: scale(0.5625);
+      }
+      .card {
+        position: absolute;
+        left: 60px;
+        right: 60px;
+        top: 86px;
+      }
+      .card .pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 12px;
+        font-size: 24px;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        text-shadow: 0 2px 14px rgba(0, 0, 0, 0.9);
+      }
+      .card .pill i {
+        display: block;
+        width: 14px;
+        height: 14px;
+        border-radius: 50%;
+      }
+      .card.bad .pill {
+        color: var(--red-tx);
+      }
+      .card.bad .pill i {
+        background: var(--red);
+        box-shadow: 0 0 14px var(--red);
+      }
+      .card.good .pill {
+        color: var(--acc2);
+      }
+      .card.good .pill i {
+        background: var(--acc);
+        box-shadow: 0 0 14px var(--acc);
+      }
+      .card h2 {
+        margin: 26px 0 0;
+        font-size: 76px;
+        font-weight: 800;
+        line-height: 1.02;
+        letter-spacing: -0.02em;
+        color: var(--tx);
+        text-shadow: 0 4px 34px rgba(0, 0, 0, 0.95), 0 0 2px rgba(0, 0, 0, 0.9);
+      }
+      .card.bad h2 em {
+        font-style: normal;
+        color: var(--red-tx);
+      }
+      .card.good h2 em {
+        font-style: normal;
+        color: var(--acc);
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root" class="fmt-__FMT__" data-composition-id="__ID__" data-start="0" data-duration="15" data-width="__W__" data-height="__H__" data-fps="30" style="width: __W__px; height: __H__px">
+      <div class="stage" data-layout-ignore></div>
+      <section id="cp-clip" class="clip" data-start="0" data-duration="15" data-track-index="1" style="position: absolute; inset: 0">
+        <div id="cp-canvas">
+          <div class="card bad" id="cp-c0" style="opacity: 0">
+            <div class="pill"><i></i>Twoja firma dziś</div>
+            <h2>Chaos w&nbsp;<em>firmie.</em></h2>
+          </div>
+          <div class="card bad" id="cp-c1" style="opacity: 0">
+            <div class="pill"><i></i>Twoja firma dziś</div>
+            <h2>Chaos u&nbsp;<em>ludzi.</em></h2>
+          </div>
+          <div class="card good" id="cp-c2" style="opacity: 0">
+            <div class="pill"><i></i>Po wdrożeniu</div>
+            <h2>Cała firma<br /><em>na jednym fundamencie.</em></h2>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <script src="assets/kit.js"></script>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      // Każda karta: wejście na początku swojego odcinka 5 s, wyjście tuż przed jego końcem
+      [0, 1, 2].forEach((i) => {
+        const t0 = i * 5;
+        const enter = i === 2 ? t0 + 1.6 : t0 + 0.25; // w przemianie nagłówek dopiero, gdy zapala się fundament
+        tl.fromTo(`#cp-c${i}`, { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.5, ease: "expo.out", immediateRender: false }, enter);
+        if (i < 2) tl.to(`#cp-c${i}`, { opacity: 0, duration: 0.2, ease: "power2.in" }, t0 + 4.75);
+      });
+      window.__timelines["__ID__"] = tl;
+    </script>
+  </body>
+</html>

@@ -3,15 +3,15 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=__W__, height=__H__" />
-    <title>flowbiz — nazwy modułów Open Mercato na klockach</title>
+    <title>flowbiz — nazwy modułów Open Mercato przy klockach</title>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
     <link rel="stylesheet" href="assets/flowbiz.css" />
     <style>
-      /* ── Klocek 8: nakładka na ujęcie Higgsfield `shot3` (wieża modułów na fundamencie) ──
-         Wariant 9x16-alpha: same podpisy, kładzione na ścianach klocków. Współrzędne zmierzone
-         z klatki 4,5 s ujęcia przeskalowanego do 1080×1920 (BLOCKS niżej). Wieża stoi od ~3,6 s,
-         w montażu ostatnia klatka ujęcia jest zamrażana, żeby podpisy dało się przeczytać.
-         Wariant bez alfy (i poziom) to tylko podgląd układu na ciemnym tle. */
+      /* ── Klocek 8: nakładka na ujęcie Higgsfield `e1-modules` (moduły z ikonami na fundamencie) ──
+         Wariant 9x16-alpha: etykiety obok klocków. Kamera w ujęciu jedzie do końca, więc w montażu
+         ostatnia klatka (5,04 s) jest zamrażana na 2,5 s i dopiero na niej wchodzą podpisy.
+         Współrzędne (BLOCKS) zmierzone z ostatniej klatki przeskalowanej do 1080×1920.
+         Poprzednia wersja (podpisy na ścianach klocków z `shot3`) jest w historii gita. */
       #ml-canvas {
         position: absolute;
         left: 0;
@@ -24,39 +24,54 @@
         left: 657px;
         transform: scale(0.5625);
       }
-      .face {
+      .tag {
         position: absolute;
-        left: 372px;
-        width: 316px;
+        left: 690px;
+        height: 64px;
         display: flex;
         align-items: center;
-        justify-content: center;
-        gap: 12px;
-        font-size: 30px;
-        font-weight: 800;
-        letter-spacing: -0.01em;
-        color: #ffd2b3;
-        text-shadow: 0 0 18px rgba(255, 106, 26, 0.9), 0 0 4px rgba(255, 106, 26, 0.8);
+        gap: 14px;
         white-space: nowrap;
       }
-      .face .ico {
+      .tag .lead {
+        width: 44px;
+        height: 3px;
+        border-radius: 2px;
+        background: var(--acc);
+        box-shadow: 0 0 10px rgba(255, 106, 26, 0.9);
+        transform-origin: 0 50%;
+      }
+      .tag .chip {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        height: 60px;
+        padding: 0 20px;
+        border-radius: 14px;
+        background: rgba(22, 22, 26, 0.92);
+        border: 1px solid rgba(255, 138, 61, 0.6);
+        box-shadow: 0 0 26px rgba(255, 106, 26, 0.35);
         font-size: 30px;
+        font-weight: 800;
+        color: var(--tx);
+      }
+      .tag .chip .ico {
+        font-size: 28px;
         color: var(--acc2);
-        filter: drop-shadow(0 0 8px rgba(255, 106, 26, 0.9));
       }
       #ml-found {
         position: absolute;
         left: 345px;
-        width: 370px;
-        top: 1626px;
-        height: 54px;
+        width: 360px;
+        top: 1690px;
+        height: 56px;
         border-radius: 12px;
         background: linear-gradient(180deg, #ff8a3d, #ff6a1a);
         box-shadow: 0 0 24px rgba(255, 106, 26, 0.6);
         display: flex;
         align-items: center;
         justify-content: center;
-        font-size: 32px;
+        font-size: 30px;
         font-weight: 800;
         letter-spacing: 0.12em;
         text-transform: uppercase;
@@ -89,14 +104,6 @@
         font-style: normal;
         color: var(--acc);
       }
-      #ml-sweep {
-        position: absolute;
-        left: 372px;
-        width: 316px;
-        height: 110px;
-        background: linear-gradient(180deg, transparent, rgba(255, 138, 61, 0.35), transparent);
-        mix-blend-mode: screen;
-      }
     </style>
   </head>
   <body>
@@ -104,12 +111,11 @@
       <div class="stage" data-layout-ignore></div>
       <section id="ml-clip" class="clip" data-start="0" data-duration="7.5" data-track-index="1" style="position: absolute; inset: 0">
         <div id="ml-canvas">
-          <div class="ml-head" id="ml-head">
+          <div class="ml-head" id="ml-head" style="opacity: 0">
             <div class="eyebrow-tx">Moduły Open Mercato</div>
             <h2>Każdy klocek to moduł.<br /><em>Jeden fundament.</em></h2>
           </div>
-          <div id="ml-faces"></div>
-          <div id="ml-sweep" style="opacity: 0" data-layout-ignore></div>
+          <div id="ml-tags"></div>
           <div id="ml-found" style="opacity: 0">Open Mercato</div>
         </div>
       </section>
@@ -119,31 +125,29 @@
     <script>
       const { icon } = window.FB;
 
-      // Od dołu wieży: [nazwa, ikona, środek klocka w osi Y]
+      // Od dołu wieży: [nazwa, ikona, środek klocka w osi Y] — ikony zgodne z tymi na klockach
       const BLOCKS = [
-        ["Klienci", "user", 1565],
-        ["Oferty", "file", 1462],
-        ["Zamówienia", "cart", 1360],
-        ["Magazyn", "package", 1258],
-        ["Portal klienta", "globe", 1153],
-        ["Asystent AI", "sparkles", 1050],
+        ["Klienci", "user", 1530],
+        ["Oferty", "file", 1356],
+        ["Magazyn", "package", 1196],
+        ["Portal klienta", "globe", 1030],
+        ["Asystent AI", "sparkles", 870],
       ];
-      document.getElementById("ml-faces").innerHTML = BLOCKS.map(
-        ([name, ico, cy], i) => `<div class="face" id="ml-f${i}" style="top:${cy - 22}px;height:44px;opacity:0">${icon(ico)}${name}</div>`,
+      document.getElementById("ml-tags").innerHTML = BLOCKS.map(
+        ([name, ico, cy], i) =>
+          `<div class="tag" id="ml-t${i}" style="top:${cy - 32}px;opacity:0"><span class="lead" id="ml-l${i}"></span><span class="chip">${icon(ico)}${name}</span></div>`,
       ).join("");
 
+      const FREEZE = 5.04; // od tej chwili w montażu stoi zamrożona ostatnia klatka
       const tl = gsap.timeline({ paused: true });
 
-      // Fundament podpisany od razu, gdy wieża stoi; potem moduły od dołu w górę
-      tl.fromTo("#ml-found", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, 3.7);
-      BLOCKS.forEach(([, , cy], i) => {
-        const at = 3.95 + i * 0.2;
-        tl.set("#ml-sweep", { y: cy - 55 }, at);
-        tl.fromTo("#ml-sweep", { opacity: 0 }, { opacity: 1, duration: 0.08, ease: "none", immediateRender: false }, at);
-        tl.to("#ml-sweep", { opacity: 0, duration: 0.2, ease: "power2.out" }, at + 0.1);
-        tl.fromTo(`#ml-f${i}`, { opacity: 0, scale: 0.85 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2)" }, at);
+      tl.fromTo("#ml-found", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, FREEZE);
+      BLOCKS.forEach((_, i) => {
+        const at = FREEZE + 0.1 + i * 0.14;
+        tl.fromTo(`#ml-t${i}`, { opacity: 0, x: -16 }, { opacity: 1, x: 0, duration: 0.3, ease: "back.out(1.8)" }, at);
+        tl.fromTo(`#ml-l${i}`, { scaleX: 0 }, { scaleX: 1, duration: 0.25, ease: "power2.out" }, at);
       });
-      tl.fromTo("#ml-head", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.5, ease: "expo.out" }, 5.1);
+      tl.fromTo("#ml-head", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.5, ease: "expo.out" }, FREEZE + 0.3);
 
       window.__timelines["__ID__"] = tl;
     </script>

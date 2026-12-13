@@ -31,6 +31,7 @@ export const ALPHA = {
   "stoper-40-do-5": ["16x9", "9x16"],
   "block-tower": ["9x16"],
   "module-labels": ["9x16"],
+  "caption-cards": ["9x16"],
 };
 
 export function scenes() {

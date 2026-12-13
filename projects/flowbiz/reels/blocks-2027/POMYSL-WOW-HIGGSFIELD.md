@@ -1,6 +1,6 @@
 # „System z klocków" — wersja wow (pomysł, Higgsfield)
 
-**Data:** 2026-12-10 · **Status:** v2 (13.12.2026): klocki z Higgsfield + ekrany z danymi i excelami z HTML, 36 s z dźwiękiem; finał 1080p czeka na akceptację.
+**Data:** 2026-12-10 · **Status:** v3 (13.12.2026): firma jako makieta 3D (chaos → porządek), ludzie, dane z HTML, moduły Open Mercato podpisane; 46 s z dźwiękiem; finał 1080p czeka na akceptację.
 **Skąd:** Mateusz po obejrzeniu wieży z HTML (`screens/block-tower`): „bardzo proste animacje,
 chcę coś dużo mocniejszego, bardziej konkretnego". Wieża z HTML zostaje jako tania wersja
 i wizualizacja na stronę. Ta karta opisuje rolkę reklamową, która ma zatrzymać kciuk.
@@ -110,3 +110,24 @@ rozpozna jako swojej. Dlatego między ujęcia AI weszły ekrany z HTML (dane fik
 Dźwięk części HTML: syntetyczne efekty z `screens/company-chaos/sound_design.py` (deterministyczne,
 bez bibliotek i bez AI), zsynchronizowane z osiami czasu scen. Podgląd: `blocks-hf-v2.mp4`
 w tailnecie. Nagrania Mateusza (ujęcia 3 i 7 z tabeli wyżej) jeszcze nie wpięte.
+
+## v3 — firma 3D, ludzie, moduły OM podpisane (13.12.2026, 60 kr.)
+
+Uwagi Mateusza po v2: moduły-klocki mają pokazywać, że to moduły Open Mercato; chaos także
+inaczej — ludzie i cała firma fizycznie w 3D; kolorystyka flowbiz. Kadry startowe z GPT
+(`gpt/generate-company.sh`, figurki makiety bez twarzy, paleta #0B0B0D / #FF6A1A / #1D1D22,
+czerwień #B8443C tylko dla problemów), szkice Seedance 2.5 480p z dźwiękiem:
+
+| # | Sek. | Co | Źródło | Job ID |
+|---|---|---|---|---|
+| 1 | 0–5 | „Chaos w firmie." — przelot nad makietą firmy (biuro, magazyn, szwalnia, rampa) | HF `d1-company` + `caption-cards` | `12b2b2ca-2705-4208-8e56-f71442b081a2` |
+| 2 | 5–10 | „Chaos u ludzi." — biurko, segregatory, telefon, kłótnia o wydruki | HF `d2-people` + `caption-cards` | `b089af7b-b299-464a-8da6-dede5ea85dff` |
+| 3 | 10–17 | „Chaos w infrastrukturze." → „Chaos w danych." | HTML `company-chaos` | — |
+| 4 | 17–21,4 | wybuch | HF `shot2` | `98d1f16e-…` (wyżej) |
+| 5 | 21,4–28,9 | moduły z ikonami zatrzaskują się; zamrożenie + podpisy Klienci / Oferty / Magazyn / Portal klienta / Asystent AI na fundamencie „Open Mercato" | HF `e1-modules` + `module-labels` | `92cf6aec-dbb7-49c4-accb-e80b77e0a65f` |
+| 6 | 28,9–33,8 | aplikacja: moduły | HTML `system-moduly-przelot` | — |
+| 7 | 33,8–39,8 | excele → konfigurator, 40 → 5–10 min | HTML `oferta-chaos-do-systemu` | — |
+| 8 | 39,8–46,3 | „Cała firma na jednym fundamencie." — przemiana chaosu w porządek | HF `d3-transform` (start d1, koniec d3) + `caption-cards` | `92d94a7d-d068-468c-926f-8e4395424f89` |
+
+Znak AI w v3 na dole kadru (y 1700), bo górę zajmują nagłówki. Podgląd: `blocks-hf-v3.mp4`.
+Za długa na rolkę (46 s) — do skrócenia po wyborze ujęć.
