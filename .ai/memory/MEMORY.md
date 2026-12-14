@@ -2,3 +2,6 @@
 - [Pokazuj w Studiu, nie w HTML](pokazuj-w-studiu-nie-w-html.md) — MK 14.12: bez podglad.html, tailnet tylko na pliki
 - [Rolki IG bez muzyki](rolki-ig-bez-muzyki.md) — MK 14.12: wariant --ig z music_bed false, MK dodaje utwór w IG
 - [Kontrola sklejek przed renderem](kontrola-sklejek-przed-renderem.md) — splice_guard --check przed każdym renderem; Whisper pomija urwane słowo
+- [Studio aktualizuj od razu](studio-aktualizuj-od-razu.md) — po zielonych bramkach od razu studio_publish, nie partią na końcu
+- [Okładki: pytanie w kontekście](okladki-pytanie-w-kontekscie.md) — pełny kadr + pytanie z kontekstem rolki + element systemu; Higgsfield z prawdziwej klatki
+- [Poprawka słowa w bibliotece rolki](poprawka-slowa-w-bibliotece-rolki.md) — library_cut.py po teście słuchu; Whisper rozciąga słowa, wypełniacz bez ciszy → odsłuch MK
