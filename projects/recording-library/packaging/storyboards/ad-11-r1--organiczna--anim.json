@@ -1,9 +1,9 @@
 {
- "clip": "ad-33-g1--organiczna",
+ "clip": "ad-11-r1--organiczna",
  "formats": [
   "reels"
  ],
- "_note": "MK 14.12: rolka organiczna z reklamy ad-33-g1 (bez CTA, bez falstartu „daje”) + animacje; whip przykrywa sklejki 6,10/6,68 mastera (B2 G)",
+ "_note": "MK 14.12: rolka organiczna z reklamy ad-11-r1 (bez CTA) + animacje; whip na cięciu 3,6 s (B3)",
  "motion": {
   "label": "Animacje + dźwięki",
   "sound_layers": [
@@ -23,24 +23,24 @@
   "elements": [
    {
     "type": "cover_image",
-    "img": "packaging/covers/v3/okladka-programista-do-wgrania.png",
+    "img": "packaging/covers/v3/okladka-zamowienie-do-wgrania.png",
     "hold": 0.8
    },
    {
     "type": "whip",
     "at": [
-     6.36
+     3.61
     ],
     "sfx": false
    },
    {
     "type": "icon_pops",
-    "until": "uprawnienia",
+    "until": "tak",
     "items": [
      {
-      "icon": "code",
-      "label": "prototyp",
-      "at": "prototyp",
+      "icon": "clock",
+      "label": "6 godzin",
+      "at": "godzin",
       "x": 760,
       "y": 420,
       "rot": -8
@@ -49,14 +49,28 @@
    },
    {
     "type": "icon_pops",
-    "until": "ja",
+    "until": "nie",
     "items": [
      {
-      "icon": "calendar",
-      "label": "kilka miesięcy",
-      "at": "kilka",
+      "icon": "refresh",
+      "label": "wczytuje sam",
+      "at": "wczytuje",
       "x": 60,
       "y": 420
+     }
+    ]
+   },
+   {
+    "type": "icon_pops",
+    "until": "pracownicy",
+    "items": [
+     {
+      "icon": "layers",
+      "label": "moduł po module",
+      "at": "moduły",
+      "x": 760,
+      "y": 420,
+      "rot": -8
      }
     ]
    },
@@ -64,17 +78,13 @@
     "type": "sound",
     "items": [
      {
-      "at": "nikt",
-      "file": "uderzenie-4.mp3",
-      "peak": -20
-     },
-     {
-      "at": "house",
+      "at": "sam",
       "file": "sukces-2.mp3",
       "peak": -19
      }
     ]
    }
   ]
- }
+ },
+ "variant": "anim"
 }

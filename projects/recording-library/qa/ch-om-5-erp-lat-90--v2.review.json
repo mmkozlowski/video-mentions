@@ -1,57 +1,57 @@
 {
  "id": "ch-om-5-erp-lat-90--v2",
- "file": "final/samples/ch-om-5-erp-lat-90--v2__reels-F.mp4",
+ "file": "final/samples/ch-om-5-erp-lat-90--v2--anim__reels-F.mp4",
  "model": "opus",
- "checked_at": "2026-12-14T00:35:03",
+ "checked_at": "2026-12-14T01:02:15",
  "ok": false,
  "items": {
   "A": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Na obu cięciach słowa są całe („projekt z | Symfonią”, „programisty. | …kiedy”). Rolka kończy się pełnym „rynku.”, a „Dziękuje za oglądanie” to halucynacja Whispera na ciszy."
+   "note": "Końce słów na obu cięciach i na końcu rolki („rynku.”) wybrzmiewają w całości. „Dziękuje za oglądanie” przy 50,9 s to halucynacja Whispera na ciszy, nie mowa."
   },
   "B": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Start „A drugą stroną” jest pełnym słowem, nie końcówką poprzedniego."
+   "note": "Start „No/To były systemy klasy ERP i CRM” jest pełnym zdaniem. Po cięciu 1 słychać płynne „z Symfonią”, po cięciu 2 płynne „Kiedy zobaczyłem”."
   },
   "C": {
-   "ok": false,
-   "quote": "A drugą stroną były systemy klasy ERP i CRM",
-   "time": 0.0,
-   "note": "Rolka otwiera się drugą połową porównania: „A z drugiej strony” bez pierwszej strony. Widz nie wie, do czego ERP i CRM są przeciwstawione. Trzeba zacząć od „Systemy klasy ERP i CRM często wyglądają jak z lat 90.” albo dołożyć pierwszą stronę."
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
   },
   "D": {
    "ok": false,
-   "quote": "koszmar dla programisty. I więc, kiedy zobaczyłem Open Mercato",
-   "time": 36.67,
-   "note": "Tuż za cięciem 2 słychać „I więc”. Whisper daje temu „I” zerową długość (36,8–36,8), a zapis ze słuchu go nie ma. Wygląda to na resztkę porzuconego „I” przyklejoną do „więc” albo ogon sprzed sklejki. Do odsłuchu i ewentualnie start od „Kiedy zobaczyłem”."
+   "quote": "a na… finalnie i tak coś dalej nie gra",
+   "time": 18.1,
+   "note": "Zaczęte i porzucone „na” przed „finalnie”: oba zapisy je mają (18,1–18,8). Do sprawdzenia przy tej samej okazji: wtrącone „I tak.” po „lat 90.” (6,9–7,4 s, przerwa w transkrypcji, a ze słuchu „I tak. I w których”) oraz „pieniądze i tak, a…” (17,1–17,4)."
   },
   "E": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "„Za duże pieniądze i tak, a na finalnie i tak coś dalej nie gra” jest chropowate, ale zrozumiałe w mowie potocznej."
+   "note": ""
   },
   "F": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Symfonia i ERP/CRM to znane pojęcia, a Open Mercato jest w tytule planszy."
+   "note": "ERP, CRM i API to w tej rolce pojęcia ogólne, kontekst „dodanie jednego pola” je niesie."
   },
   "G": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Oba cięcia mają zmianę kadru (zoom-cut): cięcie 1 z bliższego na szerszy, cięcie 2 z szerszego na bliższy."
+   "note": "Cięcie 1 ma zmianę kadru (zoom-cut), cięcie 2 ma zmianę kadru i przejście ze smugą światła. Skoku bez przykrycia nie widać."
   },
   "H": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Na planszach nie ma cen, licencji ani znaczników roboczych. Gwiazdka w „Rynek *zmienia zasady gry” to pewnie znacznik wyróżnienia; warto sprawdzić, czy nie wyświetla się dosłownie."
+   "note": "Plansze „Dzięki AI”, „Jedna firma” i „Rynek zmienia zasady gry” nie zawierają cen, licencji ani liczb. Nie ma znaczników roboczych."
   },
   "I": {
    "ok": true,
@@ -90,6 +90,6 @@
    "note": ""
   }
  },
- "notatka_mk": "Początek „A drugą stroną…” wisi bez pierwszej strony porównania. Zacznijcie od „Systemy klasy ERP i CRM…”. Na cięciu 36,7 s słychać „I więc” – wytnijcie to „I” albo startujcie od „Kiedy zobaczyłem Open Mercato”.",
+ "notatka_mk": "Wytnij „na” w „a na… finalnie” (ok. 18,1 s). Przy okazji usuń wtrącone „I tak.” po „z lat 90.” (ok. 7 s) i „i tak” po „za duże pieniądze”, jeśli faktycznie je słychać. W napisie przy cięciu 2 jest „programisty”, a ma być „programistów”.",
  "uwagi": []
 }

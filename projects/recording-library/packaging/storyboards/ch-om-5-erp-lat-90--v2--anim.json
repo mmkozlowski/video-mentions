@@ -1,0 +1,103 @@
+{
+ "clip": "ch-om-5-erp-lat-90--v2",
+ "formats": [
+  "reels"
+ ],
+ "_note": "MK 14.12: animacje na bazie v2 (start od „były systemy”, bez „udrę-… Więc”); whip na sklejce 37,92 mastera; whip na sklejkach 18,72 i 37,34 mastera v2 (oś rolki = master/1,05)",
+ "motion": {
+  "label": "Animacje + dźwięki",
+  "sound_layers": [
+   {
+    "name": "intro",
+    "file": "assets/jingle/intro-4-uruchomienie-systemu.mp3",
+    "at": 0.0,
+    "peak": -16
+   },
+   {
+    "name": "jingiel",
+    "file": "assets/jingle/jingiel-koniec-startup.mp3",
+    "at": "end-3.5",
+    "peak": -12
+   }
+  ],
+  "elements": [
+   {
+    "type": "cover_image",
+    "img": "packaging/covers/v3/okladka-erp-lat-90-do-wgrania.png",
+    "hold": 0.8
+   },
+   {
+    "type": "whip",
+    "at": [
+     17.83,
+     35.56
+    ],
+    "sfx": false
+   },
+   {
+    "type": "icon_pops",
+    "until": "miałem",
+    "items": [
+     {
+      "icon": "database",
+      "label": "jedno pole",
+      "at": "pola",
+      "x": 760,
+      "y": 420,
+      "rot": -8
+     },
+     {
+      "icon": "code",
+      "label": "custom za duże pieniądze",
+      "at": "customowego",
+      "x": 60,
+      "y": 420
+     }
+    ]
+   },
+   {
+    "type": "icon_pops",
+    "until": "no",
+    "items": [
+     {
+      "icon": "layers",
+      "label": "kilkanaście wersji API",
+      "at": "kilkanaście",
+      "x": 760,
+      "y": 420,
+      "rot": -8
+     }
+    ]
+   },
+   {
+    "type": "icon_pops",
+    "until": "żeby",
+    "items": [
+     {
+      "icon": "sparkles",
+      "label": "Open Mercato",
+      "at": "pomyślałem",
+      "x": 60,
+      "y": 420
+     }
+    ]
+   },
+   {
+    "type": "sound",
+    "items": [
+     {
+      "at": "koszmar#2",
+      "file": "uderzenie-4.mp3",
+      "peak": -20
+     },
+     {
+      "at": "końcu",
+      "file": "sukces-2.mp3",
+      "peak": -19
+     }
+    ]
+   }
+  ]
+ },
+ "variant": "anim"
+}

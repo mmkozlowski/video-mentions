@@ -3,7 +3,7 @@
  "formats": [
   "feed"
  ],
- "_note": "MK 14.12: animacje na zajawkę 4:5 (wersja 3 od „Przejścia i efekty”, z dogrywkami); 4:5 = Ty u góry do y 810, panel niżej, napisy ~y 660–720",
+ "_note": "MK 14.12: animacje na zajawkę 4:5 (wersja 3 od „Przejścia i efekty”, z dogrywkami); 4:5 = Ty u góry do y 810, panel niżej, napisy ~y 660–720 | 14.12 noc: baza od nowa z „zbiera” (cięcie 13,60), whip na sklejkach mastera 10,94/24,65/38,96/42,50 (oś rolki = master/1,05 + 3,96)",
  "motion": {
   "label": "Animacje + dźwięki (zajawka 4:5)",
   "format": "feed",
@@ -79,8 +79,10 @@
    {
     "type": "whip",
     "at": [
-     "odkopaliśmy",
-     "która"
+     14.38,
+     27.43,
+     41.07,
+     44.44
     ],
     "sfx": false
    },
@@ -121,5 +123,6 @@
     ]
    }
   ]
- }
+ },
+ "variant": "anim"
 }

@@ -2,20 +2,20 @@
  "id": "ch-offers-1-oferta-5-minut",
  "file": "final/samples/ch-offers-1-oferta-5-minut--anim__feed-F.mp4",
  "model": "opus",
- "checked_at": "2026-12-14T00:36:22",
- "ok": false,
+ "checked_at": "2026-12-14T00:56:14",
+ "ok": true,
  "items": {
   "A": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": ""
+   "note": "Na cięciach słowa są całe. Urwane końcówki w podglądzie okien („na inny kod.”, „starym...”, „w pod...”) to tylko granica 2-sekundowego wycinka, nie cięcie."
   },
   "B": {
-   "ok": false,
-   "quote": "…czyta mail[e]. Biera z nich informacje na temat wycen.",
-   "time": 14.5,
-   "note": "„Biera” to „zbiera” bez nagłosu „z”. Wcześniej wycinaliśmy z mastera „czyta maile, eee, z” i cięcie poszło za daleko, przez „z”. Wyszło słowo, które nie istnieje. Zapis ze słuchu też słyszy „biera”, więc to nie wina Whispera. Trzeba sprawdzić też koniec „maile”, bo Whisper kończy „mail” na 14,4."
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Start od pełnego „Zobacz, jak to wygląda przed, a jak po”. Żaden fragment nie zaczyna się od końcówki poprzedniego słowa."
   },
   "C": {
    "ok": true,
@@ -27,19 +27,19 @@
    "ok": true,
    "quote": "",
    "time": null,
-   "note": ""
+   "note": "Rozciągnięte „szkic” (20,3–21,2) i „AI,” (11,0–11,8) sprawdziłem w zapisie ze słuchu: nie ma tam yyy ani powtórki. „drobną korektę, zmianę” to naturalne doprecyzowanie, nie przejęzyczenie."
   },
   "E": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": ""
+   "note": "„No bo zanim się do niej zabraliśmy, zanim odkopaliśmy…, powoduje, że…” ma luźną, mówioną składnię, ale sens jest czytelny. Hak domknięty: pytanie „A jak to działa w praktyce?” spłaca dalsza część."
   },
   "F": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": ""
+   "note": "Telegram ma planszę z czatem bota, a etapy „gdzie uciekał czas” są nazwane w mowie i na liście."
   },
   "G": {
    "ok": true,
@@ -51,7 +51,7 @@
    "ok": true,
    "quote": "",
    "time": null,
-   "note": ""
+   "note": "Plansze to przykład z case study („12 ławek, Hamburg”, „Daj 5% rabatu”, „kilkanaście h → 5 min”), a nie cennik, licencja czy limit. Brak znaczników roboczych."
   },
   "I": {
    "ok": true,
@@ -90,14 +90,14 @@
    "note": ""
   }
  },
- "notatka_mk": "W 14,5 s słychać „biera z nich informacje”, bo przy wycinaniu „eee, z” przed „zbiera” zjedliście „z”. Przywróćcie nagłos „z” albo zacznijcie od „zbiera”, a przy okazji sprawdźcie, czy „maile” brzmi do końca. Przy cięciach 10,4 / 23,4 / 37,0 / 40,4 s głowa skacze bez zoomu, dajcie tam zoom-cut.",
+ "notatka_mk": "Dźwięk czysty, zdania domknięte, można puszczać. Do poprawy tylko skoki głowy na sklejkach w górnej ramce (zwłaszcza 40,48 i 47,69): dodaj zoom-cut, bo plansza na dole ich nie przykrywa.",
  "uwagi": [
   {
    "G": {
     "ok": false,
-    "quote": "cięcia @10.42, @23.40, @37.03, @40.40",
-    "time": 10.42,
-    "note": "Przy tych cięciach kadr jest identyczny przed i po, nie ma ani zoom-cut, ani zmiany planszy. Głowa skacze. Przy @37.03 kadr jest przybliżony z obu stron cięcia, więc przybliżenie nie zmienia się na cięciu. Pozostałe cięcia są przykryte: @18.09 ma zoom, @31.39 nową kartę PRZED, @41.97 i @43.55 przebitkę AI, @47.62 zoom. To tylko uwaga, nie blokuje."
+    "quote": "cięcia @10,42 / 18,17 / 23,47 / 37,11 / 40,48 / 47,69",
+    "time": 40.48,
+    "note": "Twarz w tym samym kadrze po obu stronach cięcia, bez zoom-cut. Najbardziej widać to przy 40,48 i 47,69, gdzie zmienia się układ rąk i pochylenie. Dolna plansza nie przykrywa skoku w górnej ramce. Uwaga, nie blokuje."
    }
   }
  ]

@@ -1,0 +1,20 @@
+{
+ "palette": "papier",
+ "label": "CASE STUDY · PRODUCENT",
+ "lines": [
+  "CHAT PAMIĘTA",
+  "CHAT ZAPOMINA"
+ ],
+ "strike": [
+  0
+ ],
+ "sub": "pamięć, która się kończy",
+ "scene": "packaging/covers/v3/chatgpt-zapomina-scena.png",
+ "out": "packaging/covers/v3/okladka-chatgpt-zapomina-panel.png",
+ "panel_h": 1170,
+ "bottom": {
+  "frame": "packaging/covers/v3/chatgpt-zapomina-dol-z-filmu.png",
+  "src_y": 1170,
+  "out": "packaging/covers/v3/okladka-chatgpt-zapomina-do-wgrania.png"
+ }
+}

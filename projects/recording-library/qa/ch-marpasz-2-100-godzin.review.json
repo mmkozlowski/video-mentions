@@ -1,21 +1,21 @@
 {
  "id": "ch-marpasz-2-100-godzin",
- "file": "/Users/mac/orca/workspaces/video-mentions/rolki-anim-partia-03/projects/recording-library/final/samples/ch-marpasz-2-100-godzin__reels-F.mp4",
+ "file": "final/samples/ch-marpasz-2-100-godzin--anim__reels-F.mp4",
  "model": "opus",
- "checked_at": "2026-12-14T00:45:12",
- "ok": true,
+ "checked_at": "2026-12-14T01:04:27",
+ "ok": false,
  "items": {
   "A": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Przy wszystkich 18 cięciach mowa idzie ciągle, bez urwanych słów. Rolka kończy się pełnym „…ale nigdy nie było czasu”."
+   "note": "Słowa całe na cięciach; „klienta”, „gołów”, „pomalujący” to obcięcie okna odsłuchu, w pełnym zapisie brzmią poprawnie."
   },
   "B": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Rolka zaczyna się od pełnego „Teraz klient widzi”, bez końcówki poprzedniego słowa."
+   "note": ""
   },
   "C": {
    "ok": true,
@@ -24,10 +24,10 @@
    "note": ""
   },
   "D": {
-   "ok": true,
-   "quote": "energetycznie bardzo, bardzo obciążająca",
-   "time": 46.4,
-   "note": "Podwójne „bardzo” słychać w zapisie ze słuchu i w oknach cięć 13–14. Brzmi jak celowe wzmocnienie, a nie zająknięcie, więc nie blokuje. Rozciągnięte „około” (26,7–27,9) i „niechętnie” (39,4–40,8) nie mają wypełniacza w zapisie ze słuchu."
+   "ok": false,
+   "quote": "Bardzo monotonna, eee, i tak naprawdę to są rzeczy",
+   "time": 49.21,
+   "note": "W odsłuchu cięcia 15 słychać „eee” między „monotonna” a „i”. Whisper wchłonął je w rozciągnięte „i” (48,9–49,8 s, 0,9 s), więc cięcie przy 49,21 s zostawiło wypełniacz albo jego część."
   },
   "E": {
    "ok": true,
@@ -45,13 +45,13 @@
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Każde cięcie ma zoom-cut (zmiana kadru, inna skala twarzy). Przy cięciach 2, 6, 8 i 18 dodatkowo zmienia się plansza."
+   "note": "Cięcia 13–16 (45–53 s) mają bardzo podobny kadr przed i po, ale z klatek nie widać wyraźnego skoku głowy. Do sprawdzenia w kontroli deterministycznej."
   },
   "H": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "„100 h miesięcznie” to wynik zmierzony u klienta, a nie cena ani licencja. Uwaga poza checklistą: na planszy jest „łatwa pomyłka”, a w mowie pada tylko „monotonna… nerwy… gaszenie pożarów”."
+   "note": "„100 h zmierzone u klienta” to wynik z wdrożenia, a nie cena ani licencja. Brak znaczników roboczych."
   },
   "I": {
    "ok": true,
@@ -90,6 +90,6 @@
    "note": ""
   }
  },
- "notatka_mk": "",
+ "notatka_mk": "Przy 49 s, po „bardzo monotonna”, zostało słyszalne „eee” przed „i tak naprawdę”. Wytnij je do początku „i” i sprawdź na masterze, czy nic z wypełniacza nie zostało. Reszta rolki jest ok.",
  "uwagi": []
 }

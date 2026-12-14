@@ -37,8 +37,8 @@
   {
    "type": "beat",
    "style": "slam",
-   "at": "ograniczony kontekst",
-   "until": "+3.6",
+   "at": "pamięć",
+   "until": "+2.4",
    "label": "Ograniczony kontekst",
    "lines": [
     "PAMIĘĆ CZATU",

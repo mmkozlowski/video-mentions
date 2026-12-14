@@ -1,7 +1,7 @@
 {
  "id": "ad-14-r4--organiczna",
- "file": "final/samples/ad-14-r4--organiczna__reels-F.mp4",
- "checked_at": "2026-12-14T00:27:27",
+ "file": "final/samples/ad-14-r4--anim__reels-F.mp4",
+ "checked_at": "2026-12-14T00:48:23",
  "ok": true,
  "items": {
   "A": {
@@ -20,25 +20,25 @@
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Brak zdań wyrwanych z kontekstu ani samotnych słów-poprawek. Sklejki przy 3.92 i 6.34 łączą pełne zdania."
+   "note": "Brak wyrwanych fragmentów ani samotnych słów-poprawek."
   },
   "D": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Brak wypełniaczy, powtórek i urwanych słów. Wersja z podpowiedzią wypełniaczy zmyśla „Prawie aż” zamiast „Nie naprawiasz”, co jest szumem Whispera. Żadne słowo nie jest rozciągnięte ponad 1,2 s."
+   "note": "Nie ma wypełniaczy, powtórzonych fraz ani słów rozciągniętych powyżej 1,2 s. Wariant z podpowiedzią („Prawie aż tego”) wygląda na halucynację Whispera."
   },
   "E": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Wszystkie fragmenty są zrozumiałe, a hook jest domknięty. Zmiana „zacznę” na „dokładamy” to styl mówiony, nie błąd."
+   "note": "Wszystkie zdania są domknięte. Hook „Twój ERP mówi jedno, hala robi drugie” spłaca się w dalszej części. Sklejki 3,92 i 6,34 przypadają na granice zdań."
   },
   "F": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "„ERP”, „moduły” i „etapami” tłumaczą mowa i plansze („Jeden ból na start”, „Moduły etapami”). Nie ma wyliczanki z niewyjaśnionym etapem."
+   "note": "ERP, moduły i wdrożenie są zrozumiałe z mowy i z plansz („Moduły etapami”, „Jeden ból na start”)."
   },
   "G": {
    "ok": true,
@@ -81,12 +81,12 @@
  "transcript": [
   {
    "word": "Twój",
-   "start": 0.68,
-   "end": 1.32
+   "start": 0.7,
+   "end": 1.34
   },
   {
    "word": "ERP",
-   "start": 1.32,
+   "start": 1.34,
    "end": 1.82
   },
   {
@@ -137,11 +137,11 @@
   {
    "word": "zgadza.",
    "start": 5.6,
-   "end": 6.18
+   "end": 6.2
   },
   {
    "word": "A",
-   "start": 6.72,
+   "start": 6.62,
    "end": 7.1
   },
   {
@@ -167,11 +167,11 @@
   {
    "word": "materiału",
    "start": 8.02,
-   "end": 8.82
+   "end": 8.84
   },
   {
    "word": "niż",
-   "start": 8.82,
+   "start": 8.84,
    "end": 9.08
   },
   {
@@ -181,7 +181,7 @@
   },
   {
    "word": "Zrobiono",
-   "start": 9.84,
+   "start": 9.82,
    "end": 10.2
   },
   {
@@ -251,7 +251,7 @@
   },
   {
    "word": "Ja",
-   "start": 15.02,
+   "start": 14.98,
    "end": 15.24
   },
   {
@@ -272,11 +272,11 @@
   {
    "word": "bólu",
    "start": 15.94,
-   "end": 16.26
+   "end": 16.28
   },
   {
    "word": "i",
-   "start": 16.26,
+   "start": 16.28,
    "end": 16.4
   },
   {
@@ -316,7 +316,7 @@
   },
   {
    "word": "aby",
-   "start": 19.7,
+   "start": 19.72,
    "end": 19.86
   },
   {

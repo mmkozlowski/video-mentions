@@ -1,7 +1,7 @@
 {
  "id": "ad-11-r1--organiczna",
- "file": "final/samples/ad-11-r1--organiczna__reels-F.mp4",
- "checked_at": "2026-12-14T00:25:37",
+ "file": "final/samples/ad-11-r1--anim__reels-F.mp4",
+ "checked_at": "2026-12-14T00:47:07",
  "ok": true,
  "items": {
   "A": {
@@ -20,25 +20,25 @@
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Brak zdań wyrwanych z kontekstu ani samotnych słów-poprawek. Sklejka 3,61 s leży między „w Excelu.” a „6 godzin” i jest czysta."
+   "note": "Brak zdania wyrwanego z kontekstu ani samotnej poprawki. Sklejka 3.61 s trafia między dwa domknięte zdania."
   },
   "D": {
    "ok": true,
    "time": null,
-   "quote": "",
-   "note": "Brak wypełniaczy i powtórzeń. „tak... Tak, aby” w transkrypcie z podpowiedzią to prawdopodobnie artefakt granicy okien (21,6 s). Zwykły transkrypt ma tam jedno „tak”. Nie ma też słów rozciągniętych powyżej 1,2 s w środku zdania."
+   "quote": "tempie firmy tak... Tak, aby",
+   "note": "Wersja z podpowiedzią wypełniaczy ma dublet „tak… Tak”. Zwykły transkrypt ma jedno „Tak” (21.1 s), a „aby” zaczyna się 0,6 s później. To prawdopodobnie artefakt nakładających się okien Whispera, więc nie ma dowodu na zająknięcie. Nie ma też yyy ani eee, a „Zaczliśmy” to literówka Whispera."
   },
   "E": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Wszystkie zdania są domknięte i zrozumiałe. Rolka zaczyna się liczbami, a nie urwanym zdaniem."
+   "note": "Hook jest domknięty: „11 stron… 6 godzin… Tak to wyglądało…”. Nic w nim nie jest urwane. Reszta jest zrozumiała."
   },
   "F": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "„ERP” rozwija plansza „Zamiast wielkiego ERP”. Etapy „Zamówienia / Produkcja / Wysyłka” są na ekranie."
+   "note": "„Jeden ból zamówień” i „moduły etapami” tłumaczy mowa, a plansze „Zamówienia / Produkcja / Wysyłka” i „Etapami, w tempie firmy” to uzupełniają. ERP jest użyte w kontekście, który wystarcza."
   },
   "G": {
    "ok": true,
@@ -81,12 +81,12 @@
  "transcript": [
   {
    "word": "11",
-   "start": 1.0,
-   "end": 1.44
+   "start": 0.0,
+   "end": 1.46
   },
   {
    "word": "stron",
-   "start": 1.44,
+   "start": 1.46,
    "end": 2.08
   },
   {
@@ -100,18 +100,18 @@
    "end": 3.22
   },
   {
-   "word": "Excelu.",
+   "word": "Excelu",
    "start": 3.22,
-   "end": 3.7
+   "end": 3.68
   },
   {
    "word": "6",
-   "start": 4.22,
-   "end": 4.96
+   "start": 3.68,
+   "end": 4.94
   },
   {
    "word": "godzin",
-   "start": 4.96,
+   "start": 4.94,
    "end": 5.34
   },
   {
@@ -120,18 +120,18 @@
    "end": 5.7
   },
   {
-   "word": "przepisywania.",
+   "word": "przepisywania",
    "start": 5.7,
-   "end": 6.76
+   "end": 6.78
   },
   {
    "word": "Tak",
-   "start": 6.86,
-   "end": 6.96
+   "start": 6.78,
+   "end": 6.94
   },
   {
    "word": "to",
-   "start": 6.96,
+   "start": 6.94,
    "end": 7.1
   },
   {
@@ -142,11 +142,11 @@
   {
    "word": "u",
    "start": 7.64,
-   "end": 7.84
+   "end": 7.82
   },
   {
    "word": "producenta",
-   "start": 7.84,
+   "start": 7.82,
    "end": 8.34
   },
   {
@@ -161,7 +161,7 @@
   },
   {
    "word": "z",
-   "start": 9.42,
+   "start": 9.4,
    "end": 9.44
   },
   {
@@ -170,13 +170,13 @@
    "end": 9.58
   },
   {
-   "word": "pracuję.",
+   "word": "pracuję",
    "start": 9.58,
-   "end": 10.16
+   "end": 10.18
   },
   {
    "word": "Dziś",
-   "start": 10.62,
+   "start": 10.18,
    "end": 10.86
   },
   {
@@ -200,28 +200,28 @@
    "end": 12.14
   },
   {
-   "word": "sam.",
+   "word": "sam",
    "start": 12.14,
    "end": 12.38
   },
   {
    "word": "I",
-   "start": 12.62,
-   "end": 12.94
+   "start": 12.38,
+   "end": 12.9
   },
   {
    "word": "nie",
-   "start": 12.94,
+   "start": 12.9,
    "end": 13.04
   },
   {
    "word": "zaczynaliśmy",
    "start": 13.04,
-   "end": 13.54
+   "end": 13.56
   },
   {
    "word": "od",
-   "start": 13.54,
+   "start": 13.56,
    "end": 13.72
   },
   {
@@ -235,13 +235,13 @@
    "end": 14.88
   },
   {
-   "word": "ERP.",
+   "word": "ERP",
    "start": 14.88,
-   "end": 15.28
+   "end": 15.3
   },
   {
    "word": "Zaczęliśmy",
-   "start": 15.62,
+   "start": 15.3,
    "end": 16.12
   },
   {
@@ -252,21 +252,21 @@
   {
    "word": "jednego",
    "start": 16.24,
-   "end": 16.52
+   "end": 16.54
   },
   {
    "word": "bólu",
-   "start": 16.52,
-   "end": 16.9
+   "start": 16.54,
+   "end": 16.92
   },
   {
-   "word": "zamówień.",
-   "start": 16.9,
-   "end": 17.46
+   "word": "zamówień",
+   "start": 16.92,
+   "end": 17.5
   },
   {
    "word": "Kolejne",
-   "start": 17.7,
+   "start": 17.5,
    "end": 18.32
   },
   {
@@ -295,23 +295,23 @@
    "end": 20.6
   },
   {
-   "word": "firmy,",
+   "word": "firmy",
    "start": 20.6,
    "end": 21.14
   },
   {
-   "word": "tak",
-   "start": 21.4,
-   "end": 21.56
+   "word": "Tak,",
+   "start": 21.14,
+   "end": 21.5
   },
   {
    "word": "aby",
-   "start": 21.56,
-   "end": 21.94
+   "start": 21.72,
+   "end": 21.96
   },
   {
    "word": "pracownicy",
-   "start": 21.94,
+   "start": 21.96,
    "end": 22.76
   },
   {
@@ -331,7 +331,7 @@
   },
   {
    "word": "żeby",
-   "start": 23.44,
+   "start": 23.4,
    "end": 23.48
   },
   {
@@ -342,11 +342,11 @@
   {
    "word": "tego",
    "start": 23.52,
-   "end": 23.68
+   "end": 23.7
   },
   {
-   "word": "uczyć.",
-   "start": 23.68,
+   "word": "uczyć",
+   "start": 23.7,
    "end": 23.92
   }
  ],

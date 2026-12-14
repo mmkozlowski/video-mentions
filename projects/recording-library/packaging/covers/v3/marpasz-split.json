@@ -1,0 +1,20 @@
+{
+ "palette": "grafit",
+ "label": "SKLEP Z PASZĄ",
+ "lines": [
+  "100 GODZIN RĘCZNIE",
+  "ETYKIETY JEDNYM KLIKIEM"
+ ],
+ "strike": [
+  0
+ ],
+ "sub": "każdego miesiąca, przy każdej paczce",
+ "scene": "packaging/covers/v3/marpasz-scena.png",
+ "out": "packaging/covers/v3/okladka-marpasz-panel.png",
+ "panel_h": 1170,
+ "bottom": {
+  "frame": "packaging/covers/v3/marpasz-dol-z-filmu.png",
+  "src_y": 1170,
+  "out": "packaging/covers/v3/okladka-marpasz-do-wgrania.png"
+ }
+}

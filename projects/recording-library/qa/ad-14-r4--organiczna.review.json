@@ -1,57 +1,57 @@
 {
  "id": "ad-14-r4--organiczna",
- "file": "final/samples/ad-14-r4--organiczna__reels-F.mp4",
+ "file": "final/samples/ad-14-r4--anim__reels-F.mp4",
  "model": "opus",
- "checked_at": "2026-12-14T00:28:42",
+ "checked_at": "2026-12-14T00:49:35",
  "ok": true,
  "items": {
   "A": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "„drugie.” przed cięciem 1 i „zgadza.” przed cięciem 2 brzmią do końca. Ostatnie słowo „wdrożenia.” też jest całe."
+   "note": "Na obu cięciach (3,92 i 6,34 s) słowa są całe: „drugie.” i „zgadza.” kończą się przed cięciem. Koniec rolki „wdrożenia.” jest domknięty."
   },
   "B": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "„Twój” zaczyna się czysto w 0,7 s. Po obu cięciach („W systemie”, „A na hali”) słychać pełny nagłos, bez ogona poprzedniego słowa."
+   "note": "Rolka startuje od „Twój ERP”. Po cięciach zakresy zaczynają się od „W systemie” i „A na hali”, bez ogona poprzedniego słowa. „W tym temie” w opisie cięcia 2 to błąd rozpoznania, Whisper ma „W systemie”."
   },
   "C": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Każde zdanie jest domknięte i stoi w swoim kontekście. Nie ma słowa-poprawki zostawionego osobno."
+   "note": ""
   },
   "D": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "W zapisie ze słuchu nie ma yyy/eee ani powtórek. „Prawie aż tego” i „zaczynam” to błędy tego zapisu: w transkrypcji słów jest „Nie naprawiasz tego” i „zacznę”, a przy tych słowach nie ma rozciągnięć."
+   "note": "Zapis ze słuchu ma „Prawie aż” w miejscu „Nie naprawiasz” (12,5 s). To nie jest przy cięciu, a Whisper ma normalne czasy słów, więc wygląda na błąd rozpoznania, nie na zająknięcie. Warto odsłuchać, ale nie blokuje."
   },
   "E": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Hak „Twój ERP mówi jedno, hala robi drugie” jest domknięty, napięcie spłaca się dalej w rolce. „W tym temie” przy cięciu 2 to błąd zapisu w krótkim oknie, w transkrypcji jest „W systemie”."
+   "note": "Hook „Twój ERP mówi jedno, hala robi drugie.” jest domknięty i spłacony dalej."
   },
   "F": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "ERP to pojęcie znane widzom z tej grupy docelowej. Kontrast „system a hala” jest wyjaśniony od razu w mowie."
+   "note": "ERP to pojęcie ogólnie znane, a kontrast system–hala tłumaczy się sam."
   },
   "G": {
    "ok": true,
    "quote": "",
-   "time": 3.92,
-   "note": "Na cięciu 1 zmienia się kadr z pełnego na przybliżony. Na cięciu 2 w układzie split zmienia się kadr kamery przy tym samym panelu. Oba cięcia są przykryte."
+   "time": null,
+   "note": "Cięcie 1 ma zmianę kadru i błysk przejścia. Cięcie 2 ma ten sam split z planszą, ale lekko inny kadr i przejście świetlne. Oba są przykryte."
   },
   "H": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Na planszach nie ma cen, licencji ani znaczników roboczych."
+   "note": "Plansze nie zawierają cen, licencji ani znaczników roboczych."
   },
   "I": {
    "ok": true,

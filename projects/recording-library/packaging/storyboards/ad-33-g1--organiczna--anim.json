@@ -1,9 +1,9 @@
 {
- "clip": "ad-14-r4--organiczna",
+ "clip": "ad-33-g1--organiczna",
  "formats": [
   "reels"
  ],
- "_note": "MK 14.12: rolka organiczna z reklamy ad-14-r4 (bez CTA, bez „poromować”) + animacje; whip na sklejkach mastera (3,92 / 6,34 s osi rolki = master/1.05)",
+ "_note": "MK 14.12: rolka organiczna z reklamy ad-33-g1 (bez CTA, bez falstartu „daje”) + animacje; whip przykrywa sklejki 6,10/6,68 mastera (B2 G)",
  "motion": {
   "label": "Animacje + dźwięki",
   "sound_layers": [
@@ -23,32 +23,24 @@
   "elements": [
    {
     "type": "cover_image",
-    "img": "packaging/covers/v3/okladka-erp-hala-do-wgrania.png",
+    "img": "packaging/covers/v3/okladka-programista-do-wgrania.png",
     "hold": 0.8
    },
    {
     "type": "whip",
     "at": [
-     3.92,
-     6.34
+     6.36
     ],
     "sfx": false
    },
    {
     "type": "icon_pops",
-    "until": "nie#2",
+    "until": "uprawnienia",
     "items": [
      {
-      "icon": "database",
-      "label": "system: zgadza się",
-      "at": "systemie",
-      "x": 60,
-      "y": 420
-     },
-     {
-      "icon": "factory",
-      "label": "hala: inaczej",
-      "at": "hali",
+      "icon": "code",
+      "label": "prototyp",
+      "at": "prototyp",
       "x": 760,
       "y": 420,
       "rot": -8
@@ -57,15 +49,14 @@
    },
    {
     "type": "icon_pops",
-    "until": "tak",
+    "until": "ja",
     "items": [
      {
-      "icon": "layers",
-      "label": "moduł po module",
-      "at": "moduły",
-      "x": 760,
-      "y": 420,
-      "rot": -8
+      "icon": "calendar",
+      "label": "kilka miesięcy",
+      "at": "kilka",
+      "x": 60,
+      "y": 420
      }
     ]
    },
@@ -73,12 +64,18 @@
     "type": "sound",
     "items": [
      {
-      "at": "zapisał",
+      "at": "nikt",
       "file": "uderzenie-4.mp3",
       "peak": -20
+     },
+     {
+      "at": "house",
+      "file": "sukces-2.mp3",
+      "peak": -19
      }
     ]
    }
   ]
- }
+ },
+ "variant": "anim"
 }

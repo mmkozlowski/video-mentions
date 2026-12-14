@@ -1,9 +1,9 @@
 {
- "clip": "ad-11-r1--organiczna",
+ "clip": "ad-14-r4--organiczna",
  "formats": [
   "reels"
  ],
- "_note": "MK 14.12: rolka organiczna z reklamy ad-11-r1 (bez CTA) + animacje; whip na cięciu 3,6 s (B3)",
+ "_note": "MK 14.12: rolka organiczna z reklamy ad-14-r4 (bez CTA, bez „poromować”) + animacje; whip na sklejkach mastera (3,92 / 6,34 s osi rolki = master/1.05)",
  "motion": {
   "label": "Animacje + dźwięki",
   "sound_layers": [
@@ -23,24 +23,32 @@
   "elements": [
    {
     "type": "cover_image",
-    "img": "packaging/covers/v3/okladka-zamowienie-do-wgrania.png",
+    "img": "packaging/covers/v3/okladka-erp-hala-do-wgrania.png",
     "hold": 0.8
    },
    {
     "type": "whip",
     "at": [
-     3.61
+     3.92,
+     6.34
     ],
     "sfx": false
    },
    {
     "type": "icon_pops",
-    "until": "tak",
+    "until": "nie#2",
     "items": [
      {
-      "icon": "clock",
-      "label": "6 godzin",
-      "at": "godzin",
+      "icon": "database",
+      "label": "system: zgadza się",
+      "at": "systemie",
+      "x": 60,
+      "y": 420
+     },
+     {
+      "icon": "factory",
+      "label": "hala: inaczej",
+      "at": "hali",
       "x": 760,
       "y": 420,
       "rot": -8
@@ -49,20 +57,7 @@
    },
    {
     "type": "icon_pops",
-    "until": "nie",
-    "items": [
-     {
-      "icon": "refresh",
-      "label": "wczytuje sam",
-      "at": "wczytuje",
-      "x": 60,
-      "y": 420
-     }
-    ]
-   },
-   {
-    "type": "icon_pops",
-    "until": "pracownicy",
+    "until": "tak",
     "items": [
      {
       "icon": "layers",
@@ -78,12 +73,13 @@
     "type": "sound",
     "items": [
      {
-      "at": "sam",
-      "file": "sukces-2.mp3",
-      "peak": -19
+      "at": "zapisał",
+      "file": "uderzenie-4.mp3",
+      "peak": -20
      }
     ]
    }
   ]
- }
+ },
+ "variant": "anim"
 }

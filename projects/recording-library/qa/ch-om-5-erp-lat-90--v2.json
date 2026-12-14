@@ -1,7 +1,7 @@
 {
  "id": "ch-om-5-erp-lat-90--v2",
- "file": "final/samples/ch-om-5-erp-lat-90--v2__reels-F.mp4",
- "checked_at": "2026-12-14T00:32:52",
+ "file": "final/samples/ch-om-5-erp-lat-90--v2--anim__reels-F.mp4",
+ "checked_at": "2026-12-14T01:01:19",
  "ok": true,
  "items": {
   "A": {
@@ -20,25 +20,25 @@
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Brak wyrwanych fragmentów; zdania domknięte."
+   "note": "Brak wyrwanych fragmentów; sklejki 22.27 i 36.11 wypadają na granicach zdań."
   },
   "D": {
    "ok": true,
    "time": null,
    "quote": "w końcu, w końcu rynek",
-   "note": "Powtórzenie „w końcu” jest retoryczne i naturalne w mowie. Trop 2,99 s to szum Whispera („Zdjęcia i montaż”). Trop 7,37 s to „I w…” i jest zwykłą mową. Żadnego wypełniacza (eee, yyy) w transkrypcie z podpowiedzią."
+   "note": "Powtórka „w końcu” to retoryczne powtórzenie, nie zająknięcie. Trop 7.22 to szum detektora; „i w...” jest w transkrypcie jako „W których”. Brak yyy/eee."
   },
   "E": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Hook jest domknięty. Sklejki 22.76 i 36.67 wypadają na granicach zdań („nie działa tak jak powinno. | Miałem kiedyś”; „dla programisty. | I więc kiedy”) i są zrozumiałe."
+   "note": "Hook jest domknięty. Zdania są zrozumiałe, a drobne artefakty Whispera („Open Mercant”) to nie błąd."
   },
   "F": {
    "ok": true,
    "time": null,
-   "quote": "ERP i CRM",
-   "note": "Skróty ERP i CRM są w rolce wprowadzone jako „systemy klasy ERP i CRM”, a kontekst (stare systemy, customowe rozwiązania) tłumaczy je wystarczająco. Open Mercato wyjaśnia mowa („rynek… dostał zasoby dzięki AI”) i plansze."
+   "quote": "",
+   "note": "ERP, CRM, API i Open Mercato są w tym kontekście zrozumiałe, a plansza „Jedna firma” i „Dzięki AI” wspiera przekaz."
   },
   "G": {
    "ok": true,
@@ -80,662 +80,617 @@
  },
  "transcript": [
   {
-   "word": "A",
+   "word": "To",
    "start": 0.0,
-   "end": 0.22
-  },
-  {
-   "word": "drugą",
-   "start": 0.22,
-   "end": 0.46
-  },
-  {
-   "word": "stroną",
-   "start": 0.46,
-   "end": 0.68
+   "end": 0.1
   },
   {
    "word": "były",
-   "start": 0.68,
-   "end": 0.88
+   "start": 0.1,
+   "end": 0.36
   },
   {
    "word": "systemy",
-   "start": 0.88,
-   "end": 1.36
+   "start": 0.36,
+   "end": 0.88
   },
   {
    "word": "klasy",
-   "start": 1.36,
-   "end": 1.72
+   "start": 0.88,
+   "end": 1.22
   },
   {
    "word": "ERP",
-   "start": 1.72,
-   "end": 2.26
+   "start": 1.22,
+   "end": 1.76
   },
   {
    "word": "i",
-   "start": 2.26,
-   "end": 2.56
+   "start": 1.76,
+   "end": 2.06
   },
   {
    "word": "CRM,",
-   "start": 2.56,
-   "end": 2.98
+   "start": 2.06,
+   "end": 2.48
   },
   {
    "word": "które",
-   "start": 3.5,
-   "end": 3.76
+   "start": 2.9,
+   "end": 3.28
   },
   {
    "word": "powiem",
-   "start": 3.76,
-   "end": 4.24
+   "start": 3.28,
+   "end": 3.74
   },
   {
    "word": "szczerze",
-   "start": 4.24,
-   "end": 5.22
+   "start": 3.74,
+   "end": 4.72
   },
   {
    "word": "często",
-   "start": 5.22,
-   "end": 5.76
+   "start": 4.72,
+   "end": 5.28
   },
   {
    "word": "wyglądają",
-   "start": 5.76,
-   "end": 6.46
+   "start": 5.28,
+   "end": 5.98
   },
   {
    "word": "jak",
-   "start": 6.46,
-   "end": 6.7
+   "start": 5.98,
+   "end": 6.2
   },
   {
    "word": "z",
-   "start": 6.7,
-   "end": 6.82
+   "start": 6.2,
+   "end": 6.32
   },
   {
    "word": "lat",
-   "start": 6.82,
-   "end": 6.96
+   "start": 6.32,
+   "end": 6.46
   },
   {
    "word": "90.",
-   "start": 6.96,
-   "end": 7.38
-  },
-  {
-   "word": "I",
-   "start": 7.86,
-   "end": 8.18
-  },
-  {
-   "word": "w",
-   "start": 8.18,
-   "end": 8.82
-  },
-  {
-   "word": "których",
-   "start": 8.82,
-   "end": 9.16
-  },
-  {
-   "word": "dodanie",
-   "start": 9.16,
-   "end": 9.92
-  },
-  {
-   "word": "jednego",
-   "start": 9.92,
-   "end": 10.34
-  },
-  {
-   "word": "pola,",
-   "start": 10.34,
-   "end": 10.78
-  },
-  {
-   "word": "bo",
-   "start": 10.8,
-   "end": 10.9
-  },
-  {
-   "word": "akurat",
-   "start": 10.9,
-   "end": 11.2
-  },
-  {
-   "word": "tego",
-   "start": 11.2,
-   "end": 11.44
-  },
-  {
-   "word": "pola",
-   "start": 11.44,
-   "end": 11.8
-  },
-  {
-   "word": "potrzebujesz,",
-   "start": 11.8,
-   "end": 12.64
-  },
-  {
-   "word": "wymaga",
-   "start": 12.8,
-   "end": 13.46
-  },
-  {
-   "word": "napisania",
-   "start": 13.46,
-   "end": 14.24
-  },
-  {
-   "word": "customowego",
-   "start": 14.24,
-   "end": 15.42
-  },
-  {
-   "word": "rozwiązania",
-   "start": 15.42,
-   "end": 15.96
-  },
-  {
-   "word": "przez",
-   "start": 15.96,
-   "end": 16.14
-  },
-  {
-   "word": "tą",
-   "start": 16.14,
-   "end": 16.28
-  },
-  {
-   "word": "firmę.",
-   "start": 16.28,
-   "end": 16.64
-  },
-  {
-   "word": "Za",
-   "start": 16.74,
-   "end": 16.84
-  },
-  {
-   "word": "duże",
-   "start": 16.84,
-   "end": 17.08
-  },
-  {
-   "word": "pieniądze",
-   "start": 17.08,
-   "end": 17.62
-  },
-  {
-   "word": "i",
-   "start": 17.62,
-   "end": 17.88
-  },
-  {
-   "word": "tak,",
-   "start": 17.88,
-   "end": 18.12
-  },
-  {
-   "word": "a",
-   "start": 18.24,
-   "end": 18.64
-  },
-  {
-   "word": "na",
-   "start": 18.64,
-   "end": 18.8
-  },
-  {
-   "word": "finalnie",
-   "start": 18.8,
-   "end": 19.26
-  },
-  {
-   "word": "i",
-   "start": 19.26,
-   "end": 19.42
-  },
-  {
-   "word": "tak",
-   "start": 19.42,
-   "end": 19.54
-  },
-  {
-   "word": "coś",
-   "start": 19.54,
-   "end": 19.74
-  },
-  {
-   "word": "dalej",
-   "start": 19.74,
-   "end": 19.98
-  },
-  {
-   "word": "nie",
-   "start": 19.98,
-   "end": 20.16
-  },
-  {
-   "word": "gra.",
-   "start": 20.16,
-   "end": 20.3
-  },
-  {
-   "word": "Nie",
-   "start": 20.4,
-   "end": 20.48
-  },
-  {
-   "word": "działa",
-   "start": 20.48,
-   "end": 20.7
-  },
-  {
-   "word": "tak",
-   "start": 20.7,
-   "end": 20.86
-  },
-  {
-   "word": "jak",
-   "start": 20.86,
-   "end": 21.0
-  },
-  {
-   "word": "powinno.",
-   "start": 21.0,
-   "end": 21.42
-  },
-  {
-   "word": "Miałem",
-   "start": 21.78,
-   "end": 22.04
-  },
-  {
-   "word": "kiedyś",
-   "start": 22.04,
-   "end": 22.28
-  },
-  {
-   "word": "projekt",
-   "start": 22.28,
-   "end": 22.64
-  },
-  {
-   "word": "z",
-   "start": 22.64,
-   "end": 22.96
-  },
-  {
-   "word": "Symfonią,",
-   "start": 22.96,
-   "end": 23.48
-  },
-  {
-   "word": "gdzie",
-   "start": 23.62,
-   "end": 23.72
-  },
-  {
-   "word": "było",
-   "start": 23.72,
-   "end": 23.98
-  },
-  {
-   "word": "kilkanaście",
-   "start": 23.98,
-   "end": 24.82
-  },
-  {
-   "word": "wersji",
-   "start": 24.82,
-   "end": 25.48
-  },
-  {
-   "word": "API",
-   "start": 25.48,
-   "end": 25.8
-  },
-  {
-   "word": "napisaną",
-   "start": 25.8,
-   "end": 26.4
-  },
-  {
-   "word": "pod",
-   "start": 26.4,
-   "end": 26.64
-  },
-  {
-   "word": "tą",
-   "start": 26.64,
-   "end": 26.84
-  },
-  {
-   "word": "jedną",
-   "start": 26.84,
-   "end": 27.1
-  },
-  {
-   "word": "firmę.",
-   "start": 27.1,
-   "end": 27.46
+   "start": 6.46,
+   "end": 6.88
   },
   {
    "word": "W",
-   "start": 27.46,
-   "end": 27.9
+   "start": 7.38,
+   "end": 7.76
   },
   {
-   "word": "jednym",
-   "start": 27.9,
-   "end": 28.1
+   "word": "których",
+   "start": 7.76,
+   "end": 8.66
   },
   {
-   "word": "miejscu",
-   "start": 28.1,
-   "end": 28.44
+   "word": "dodanie",
+   "start": 8.66,
+   "end": 9.42
   },
   {
-   "word": "musieliśmy",
-   "start": 28.44,
-   "end": 28.8
+   "word": "jednego",
+   "start": 9.42,
+   "end": 9.86
   },
   {
-   "word": "używać",
-   "start": 28.8,
-   "end": 29.16
+   "word": "pola,",
+   "start": 9.86,
+   "end": 10.3
   },
   {
-   "word": "jednej",
-   "start": 29.16,
-   "end": 29.44
+   "word": "bo",
+   "start": 10.32,
+   "end": 10.42
   },
   {
-   "word": "wersji,",
-   "start": 29.44,
-   "end": 29.84
+   "word": "akurat",
+   "start": 10.42,
+   "end": 10.72
   },
   {
-   "word": "w",
-   "start": 29.96,
-   "end": 30.0
+   "word": "tego",
+   "start": 10.72,
+   "end": 10.94
   },
   {
-   "word": "innym",
-   "start": 30.0,
-   "end": 30.28
+   "word": "pola",
+   "start": 10.94,
+   "end": 11.3
   },
   {
-   "word": "miejscu",
-   "start": 30.28,
-   "end": 30.8
+   "word": "potrzebujesz,",
+   "start": 11.3,
+   "end": 12.14
   },
   {
-   "word": "drugiej",
-   "start": 30.8,
-   "end": 31.06
+   "word": "wymaga",
+   "start": 12.66,
+   "end": 12.98
   },
   {
-   "word": "wersji.",
-   "start": 31.06,
-   "end": 31.56
+   "word": "napisania",
+   "start": 12.98,
+   "end": 13.74
   },
   {
-   "word": "Po",
-   "start": 31.74,
-   "end": 32.08
+   "word": "customowego",
+   "start": 13.74,
+   "end": 14.92
   },
   {
-   "word": "prostu",
-   "start": 32.08,
-   "end": 32.44
+   "word": "rozwiązania",
+   "start": 14.92,
+   "end": 15.46
   },
   {
-   "word": "koszmar.",
-   "start": 32.44,
-   "end": 33.22
+   "word": "przez",
+   "start": 15.46,
+   "end": 15.64
   },
   {
-   "word": "No",
-   "start": 33.52,
-   "end": 33.88
+   "word": "tą",
+   "start": 15.64,
+   "end": 15.8
   },
   {
-   "word": "ciężko",
-   "start": 33.88,
-   "end": 34.62
+   "word": "firmę.",
+   "start": 15.8,
+   "end": 16.14
   },
   {
-   "word": "to",
-   "start": 34.62,
-   "end": 34.72
+   "word": "Za",
+   "start": 16.26,
+   "end": 16.36
   },
   {
-   "word": "nazwać",
-   "start": 34.72,
-   "end": 35.06
+   "word": "duże",
+   "start": 16.36,
+   "end": 16.58
   },
   {
-   "word": "inaczej",
-   "start": 35.06,
-   "end": 35.46
+   "word": "pieniądze,",
+   "start": 16.58,
+   "end": 17.14
   },
   {
-   "word": "niż",
-   "start": 35.46,
-   "end": 35.6
-  },
-  {
-   "word": "koszmar",
-   "start": 35.6,
-   "end": 36.04
-  },
-  {
-   "word": "dla",
-   "start": 36.04,
-   "end": 36.22
-  },
-  {
-   "word": "programisty.",
-   "start": 36.22,
-   "end": 36.66
-  },
-  {
-   "word": "I",
-   "start": 36.78,
-   "end": 36.82
-  },
-  {
-   "word": "więc",
-   "start": 36.82,
-   "end": 36.94
-  },
-  {
-   "word": "kiedy",
-   "start": 36.94,
-   "end": 37.58
-  },
-  {
-   "word": "zobaczyłem",
-   "start": 37.58,
-   "end": 37.96
-  },
-  {
-   "word": "Open",
-   "start": 37.96,
-   "end": 38.18
-  },
-  {
-   "word": "Mercado,",
-   "start": 38.18,
-   "end": 38.52
-  },
-  {
-   "word": "pomyślałem,",
-   "start": 38.56,
-   "end": 39.02
-  },
-  {
-   "word": "no",
-   "start": 39.1,
-   "end": 39.16
-  },
-  {
-   "word": "w",
-   "start": 39.16,
-   "end": 39.28
-  },
-  {
-   "word": "końcu,",
-   "start": 39.28,
-   "end": 39.62
-  },
-  {
-   "word": "w",
-   "start": 39.68,
-   "end": 39.78
-  },
-  {
-   "word": "końcu",
-   "start": 39.78,
-   "end": 40.16
-  },
-  {
-   "word": "rynek",
-   "start": 40.16,
-   "end": 40.56
-  },
-  {
-   "word": "jest",
-   "start": 40.56,
-   "end": 40.76
-  },
-  {
-   "word": "w",
-   "start": 40.76,
-   "end": 40.88
-  },
-  {
-   "word": "tym",
-   "start": 40.88,
-   "end": 41.0
-  },
-  {
-   "word": "miejscu",
-   "start": 41.0,
-   "end": 41.46
-  },
-  {
-   "word": "i",
-   "start": 41.46,
-   "end": 41.66
-  },
-  {
-   "word": "dostał",
-   "start": 41.66,
-   "end": 42.2
-  },
-  {
-   "word": "te",
-   "start": 42.2,
-   "end": 42.38
-  },
-  {
-   "word": "zasoby",
-   "start": 42.38,
-   "end": 42.9
-  },
-  {
-   "word": "dzięki",
-   "start": 42.9,
-   "end": 43.52
-  },
-  {
-   "word": "AI,",
-   "start": 43.52,
-   "end": 43.92
-  },
-  {
-   "word": "żeby",
-   "start": 44.2,
-   "end": 44.82
-  },
-  {
-   "word": "właśnie",
-   "start": 44.82,
-   "end": 45.24
-  },
-  {
-   "word": "zmienić",
-   "start": 45.24,
-   "end": 46.0
-  },
-  {
-   "word": "te",
-   "start": 46.0,
-   "end": 46.16
-  },
-  {
-   "word": "zasady",
-   "start": 46.16,
-   "end": 46.66
-  },
-  {
-   "word": "gry",
-   "start": 46.66,
-   "end": 47.22
+   "word": "a",
+   "start": 17.38,
+   "end": 18.1
   },
   {
    "word": "na",
-   "start": 47.22,
-   "end": 47.78
+   "start": 18.1,
+   "end": 18.3
+  },
+  {
+   "word": "finalnie",
+   "start": 18.3,
+   "end": 18.76
+  },
+  {
+   "word": "i",
+   "start": 18.76,
+   "end": 18.94
+  },
+  {
+   "word": "tak",
+   "start": 18.94,
+   "end": 19.04
+  },
+  {
+   "word": "coś",
+   "start": 19.04,
+   "end": 19.24
+  },
+  {
+   "word": "dalej",
+   "start": 19.24,
+   "end": 19.5
+  },
+  {
+   "word": "nie",
+   "start": 19.5,
+   "end": 19.66
+  },
+  {
+   "word": "gra,",
+   "start": 19.66,
+   "end": 19.82
+  },
+  {
+   "word": "nie",
+   "start": 19.9,
+   "end": 20.0
+  },
+  {
+   "word": "działa",
+   "start": 20.0,
+   "end": 20.22
+  },
+  {
+   "word": "tak",
+   "start": 20.22,
+   "end": 20.4
+  },
+  {
+   "word": "jak",
+   "start": 20.4,
+   "end": 20.52
+  },
+  {
+   "word": "powinno.",
+   "start": 20.52,
+   "end": 20.92
+  },
+  {
+   "word": "Miałem",
+   "start": 21.3,
+   "end": 21.54
+  },
+  {
+   "word": "kiedyś",
+   "start": 21.54,
+   "end": 21.78
+  },
+  {
+   "word": "projekt",
+   "start": 21.78,
+   "end": 22.16
+  },
+  {
+   "word": "z",
+   "start": 22.16,
+   "end": 22.48
+  },
+  {
+   "word": "Symfonią,",
+   "start": 22.48,
+   "end": 22.98
+  },
+  {
+   "word": "gdzie",
+   "start": 23.12,
+   "end": 23.22
+  },
+  {
+   "word": "było",
+   "start": 23.22,
+   "end": 23.5
+  },
+  {
+   "word": "kilkanaście",
+   "start": 23.5,
+   "end": 24.32
+  },
+  {
+   "word": "wersji",
+   "start": 24.32,
+   "end": 24.98
+  },
+  {
+   "word": "API",
+   "start": 24.98,
+   "end": 25.32
+  },
+  {
+   "word": "napisaną",
+   "start": 25.32,
+   "end": 25.9
+  },
+  {
+   "word": "pod",
+   "start": 25.9,
+   "end": 26.14
+  },
+  {
+   "word": "tą",
+   "start": 26.14,
+   "end": 26.34
+  },
+  {
+   "word": "jedną",
+   "start": 26.34,
+   "end": 26.62
+  },
+  {
+   "word": "firmę.",
+   "start": 26.62,
+   "end": 26.96
+  },
+  {
+   "word": "W",
+   "start": 26.96,
+   "end": 27.42
+  },
+  {
+   "word": "jednym",
+   "start": 27.42,
+   "end": 27.6
+  },
+  {
+   "word": "miejscu",
+   "start": 27.6,
+   "end": 27.94
+  },
+  {
+   "word": "musieliśmy",
+   "start": 27.94,
+   "end": 28.3
+  },
+  {
+   "word": "używać",
+   "start": 28.3,
+   "end": 28.66
+  },
+  {
+   "word": "jednej",
+   "start": 28.66,
+   "end": 28.94
+  },
+  {
+   "word": "wersji,",
+   "start": 28.94,
+   "end": 29.34
+  },
+  {
+   "word": "w",
+   "start": 29.48,
+   "end": 29.5
+  },
+  {
+   "word": "innym",
+   "start": 29.5,
+   "end": 29.78
+  },
+  {
+   "word": "miejscu",
+   "start": 29.78,
+   "end": 30.32
+  },
+  {
+   "word": "drugiej",
+   "start": 30.32,
+   "end": 30.58
+  },
+  {
+   "word": "wersji.",
+   "start": 30.58,
+   "end": 31.06
+  },
+  {
+   "word": "Po",
+   "start": 31.26,
+   "end": 31.6
+  },
+  {
+   "word": "prostu",
+   "start": 31.6,
+   "end": 31.94
+  },
+  {
+   "word": "koszmar.",
+   "start": 31.94,
+   "end": 32.72
+  },
+  {
+   "word": "No",
+   "start": 33.14,
+   "end": 33.4
+  },
+  {
+   "word": "ciężko",
+   "start": 33.4,
+   "end": 34.12
+  },
+  {
+   "word": "to",
+   "start": 34.12,
+   "end": 34.22
+  },
+  {
+   "word": "nazwać",
+   "start": 34.22,
+   "end": 34.58
+  },
+  {
+   "word": "inaczej",
+   "start": 34.58,
+   "end": 34.96
+  },
+  {
+   "word": "niż",
+   "start": 34.96,
+   "end": 35.1
+  },
+  {
+   "word": "koszmar",
+   "start": 35.1,
+   "end": 35.54
+  },
+  {
+   "word": "dla",
+   "start": 35.54,
+   "end": 35.72
+  },
+  {
+   "word": "programistów.",
+   "start": 35.72,
+   "end": 36.16
+  },
+  {
+   "word": "Kiedy",
+   "start": 36.36,
+   "end": 36.68
+  },
+  {
+   "word": "zobaczyłem",
+   "start": 36.68,
+   "end": 37.06
+  },
+  {
+   "word": "Open",
+   "start": 37.06,
+   "end": 37.26
+  },
+  {
+   "word": "Mercant,",
+   "start": 37.26,
+   "end": 37.58
+  },
+  {
+   "word": "pomyślałem,",
+   "start": 37.6,
+   "end": 38.1
+  },
+  {
+   "word": "no",
+   "start": 38.16,
+   "end": 38.24
+  },
+  {
+   "word": "w",
+   "start": 38.24,
+   "end": 38.4
+  },
+  {
+   "word": "końcu,",
+   "start": 38.4,
+   "end": 38.72
+  },
+  {
+   "word": "w",
+   "start": 38.76,
+   "end": 38.84
+  },
+  {
+   "word": "końcu",
+   "start": 38.84,
+   "end": 39.24
+  },
+  {
+   "word": "rynek",
+   "start": 39.24,
+   "end": 39.64
+  },
+  {
+   "word": "jest",
+   "start": 39.64,
+   "end": 39.84
+  },
+  {
+   "word": "w",
+   "start": 39.84,
+   "end": 39.96
   },
   {
    "word": "tym",
-   "start": 47.78,
-   "end": 48.02
+   "start": 39.96,
+   "end": 40.08
+  },
+  {
+   "word": "miejscu",
+   "start": 40.08,
+   "end": 40.56
+  },
+  {
+   "word": "i",
+   "start": 40.56,
+   "end": 40.74
+  },
+  {
+   "word": "dostał",
+   "start": 40.74,
+   "end": 41.28
+  },
+  {
+   "word": "te",
+   "start": 41.28,
+   "end": 41.46
+  },
+  {
+   "word": "zasoby",
+   "start": 41.46,
+   "end": 42.0
+  },
+  {
+   "word": "dzięki",
+   "start": 42.0,
+   "end": 42.56
+  },
+  {
+   "word": "AI,",
+   "start": 42.56,
+   "end": 43.0
+  },
+  {
+   "word": "żeby",
+   "start": 43.28,
+   "end": 43.9
+  },
+  {
+   "word": "właśnie",
+   "start": 43.9,
+   "end": 44.32
+  },
+  {
+   "word": "zmienić",
+   "start": 44.32,
+   "end": 45.08
+  },
+  {
+   "word": "te",
+   "start": 45.08,
+   "end": 45.24
+  },
+  {
+   "word": "zasady",
+   "start": 45.24,
+   "end": 45.74
+  },
+  {
+   "word": "gry",
+   "start": 45.74,
+   "end": 46.3
+  },
+  {
+   "word": "na",
+   "start": 46.3,
+   "end": 46.86
+  },
+  {
+   "word": "tym",
+   "start": 46.86,
+   "end": 47.1
   },
   {
    "word": "zastałym",
-   "start": 48.02,
-   "end": 48.62
+   "start": 47.1,
+   "end": 47.7
   },
   {
    "word": "już",
-   "start": 48.62,
-   "end": 48.84
+   "start": 47.7,
+   "end": 47.92
   },
   {
    "word": "rynku.",
-   "start": 48.84,
-   "end": 49.22
+   "start": 47.92,
+   "end": 48.3
   }
  ],
  "hints": [
   {
-   "czas_master": 3.14,
-   "czas_rolka": 2.99,
-   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
-   "cytat": "które 0.82 s, przerwa 3.66 s",
-   "połówki": [
-    "Zdjęcia i montaż",
-    "które powiem, że"
-   ]
-  },
-  {
-   "czas_master": 7.74,
-   "czas_rolka": 7.37,
+   "czas_master": 7.22,
+   "czas_rolka": 6.88,
    "rodzaj": "dźwięk bez słowa",
-   "cytat": "140 ms mowy w luce 7.74–8.24 s",
+   "cytat": "160 ms mowy w luce 7.22–7.70 s",
    "połówki": [
     "Dzień dobry.",
     "i w..."

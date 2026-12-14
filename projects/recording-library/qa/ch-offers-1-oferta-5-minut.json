@@ -1,7 +1,7 @@
 {
  "id": "ch-offers-1-oferta-5-minut",
  "file": "final/samples/ch-offers-1-oferta-5-minut--anim__feed-F.mp4",
- "checked_at": "2026-12-14T00:32:45",
+ "checked_at": "2026-12-14T00:54:34",
  "ok": false,
  "items": {
   "A": {
@@ -20,25 +20,25 @@
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Brak wyrwanych fragmentów ani samotnych słów-poprawek."
+   "note": "Brak zdania wyrwanego z kontekstu ani samotnej poprawki."
   },
   "D": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Tropy detektora to szum (połówki 'my', 'ta', 'Diciamo' to halucynacje); transkrypt z podpowiedzią wypełniaczy nie pokazuje yyy/eee ani powtórzonej frazy."
+   "note": "Tropy detektora to szum Whispera (halucynacje: „Diciamo”, „Awe”, „my asylki”). Nie widać konkretnego wypełniacza, powtórki ani urwanego słowa."
   },
   "E": {
    "ok": false,
-   "time": 40.4,
-   "quote": "zanim się do niej zabraliśmy, zanim odkopaliśmy stare oferty, jak one wyglądały, która to była ta najlepsza oferta, powoduje, że zaczynamy tworzenie tej oferty",
-   "note": "Zdanie nie ma domknięcia: 'zanim…, zanim…, która to była ta najlepsza oferta, powoduje, że…' — składnia się rozjeżdża po sklejkach (40.40–47.62), podmiot 'powoduje' bez poprzednika. Widz nie złapie sensu."
+   "time": 46.1,
+   "quote": "…która to była ta najlepsza oferta, powoduje, że zaczynamy tworzenie tej oferty…",
+   "note": "Po wyliczance „zanim się zabraliśmy, zanim odkopaliśmy…, która to była najlepsza” pada „powoduje, że” bez podmiotu. Zdanie jest niespójne gramatycznie i logicznie, a widz nie wie, co „powoduje”. Wygląda na sklejkę dwóch ujęć (43.63 i 47.69) z pominięciem środka. Hint z wypełniaczami też widzi tu nowy start: „Powoduje, że…”."
   },
   "F": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Plansze ('Zabieranie się', 'Odkopywanie ofert', 'Szukanie najlepszej') tłumaczą etapy; brak niewyjaśnionych pojęć."
+   "note": "Etapy z wyliczanki tłumaczą mowa i plansze („Zabieranie się”, „Odkopywanie ofert”, „Szukanie najlepszej”)."
   },
   "G": {
    "ok": true,
@@ -157,21 +157,21 @@
   {
    "word": "jednego",
    "start": 5.84,
-   "end": 6.16
+   "end": 6.14
   },
   {
    "word": "producenta",
-   "start": 6.16,
+   "start": 6.14,
    "end": 7.34
   },
   {
    "word": "maszyn",
    "start": 7.34,
-   "end": 8.22
+   "end": 8.2
   },
   {
    "word": "sportowych",
-   "start": 8.22,
+   "start": 8.2,
    "end": 8.76
   },
   {
@@ -192,11 +192,11 @@
   {
    "word": "który",
    "start": 12.12,
-   "end": 12.3
+   "end": 12.28
   },
   {
    "word": "po",
-   "start": 12.3,
+   "start": 12.28,
    "end": 12.54
   },
   {
@@ -225,554 +225,554 @@
    "end": 14.38
   },
   {
-   "word": "Biera",
+   "word": "Zbiera",
    "start": 14.46,
-   "end": 14.62
+   "end": 14.7
   },
   {
    "word": "z",
-   "start": 14.62,
-   "end": 14.74
+   "start": 14.7,
+   "end": 14.82
   },
   {
    "word": "nich",
-   "start": 14.74,
-   "end": 14.84
+   "start": 14.82,
+   "end": 14.92
   },
   {
    "word": "informacje",
-   "start": 14.84,
-   "end": 15.44
+   "start": 14.92,
+   "end": 15.52
   },
   {
    "word": "na",
-   "start": 15.44,
-   "end": 15.92
+   "start": 15.52,
+   "end": 16.0
   },
   {
    "word": "temat",
-   "start": 15.92,
-   "end": 16.18
+   "start": 16.0,
+   "end": 16.24
   },
   {
    "word": "wycen.",
-   "start": 16.18,
-   "end": 16.46
+   "start": 16.24,
+   "end": 16.54
   },
   {
    "word": "Sprawdza,",
-   "start": 16.82,
-   "end": 17.3
+   "start": 16.92,
+   "end": 17.38
   },
   {
    "word": "które",
-   "start": 17.3,
-   "end": 17.5
+   "start": 17.38,
+   "end": 17.58
   },
   {
    "word": "dotyczą",
-   "start": 17.5,
-   "end": 18.0
+   "start": 17.58,
+   "end": 18.06
   },
   {
    "word": "wycen",
-   "start": 18.0,
-   "end": 18.34
+   "start": 18.06,
+   "end": 18.42
   },
   {
    "word": "i",
-   "start": 18.34,
-   "end": 18.6
+   "start": 18.42,
+   "end": 18.68
   },
   {
    "word": "w",
-   "start": 18.6,
-   "end": 18.94
+   "start": 18.68,
+   "end": 19.02
   },
   {
    "word": "locie",
-   "start": 18.94,
-   "end": 19.28
+   "start": 19.02,
+   "end": 19.36
   },
   {
    "word": "przygotowuje",
-   "start": 19.28,
-   "end": 20.04
+   "start": 19.36,
+   "end": 20.12
   },
   {
    "word": "Ci",
-   "start": 20.04,
-   "end": 20.22
+   "start": 20.12,
+   "end": 20.3
   },
   {
    "word": "szkic",
-   "start": 20.22,
-   "end": 21.08
+   "start": 20.3,
+   "end": 21.16
   },
   {
    "word": "takiej",
-   "start": 21.08,
-   "end": 21.56
+   "start": 21.16,
+   "end": 21.66
   },
   {
    "word": "oferty.",
-   "start": 21.56,
-   "end": 22.0
+   "start": 21.66,
+   "end": 22.08
   },
   {
    "word": "Dostajesz",
-   "start": 22.18,
-   "end": 22.64
+   "start": 22.26,
+   "end": 22.7
   },
   {
    "word": "powiadomienia",
-   "start": 22.64,
-   "end": 23.14
+   "start": 22.7,
+   "end": 23.2
   },
   {
    "word": "na",
-   "start": 23.14,
-   "end": 23.32
+   "start": 23.2,
+   "end": 23.36
   },
   {
    "word": "Telegrama",
-   "start": 23.32,
-   "end": 23.9
+   "start": 23.36,
+   "end": 23.98
   },
   {
    "word": "przykładowo",
-   "start": 23.9,
-   "end": 24.62
+   "start": 23.98,
+   "end": 24.68
   },
   {
    "word": "albo",
-   "start": 24.62,
-   "end": 24.84
+   "start": 24.68,
+   "end": 24.92
   },
   {
    "word": "na",
-   "start": 24.84,
-   "end": 25.04
+   "start": 24.92,
+   "end": 25.12
   },
   {
    "word": "inny",
-   "start": 25.04,
-   "end": 25.3
+   "start": 25.12,
+   "end": 25.38
   },
   {
    "word": "komunikator",
-   "start": 25.3,
-   "end": 25.9
+   "start": 25.38,
+   "end": 25.98
   },
   {
    "word": "i",
-   "start": 25.9,
-   "end": 26.32
+   "start": 25.98,
+   "end": 26.4
   },
   {
    "word": "możesz",
-   "start": 26.32,
-   "end": 26.66
+   "start": 26.4,
+   "end": 26.74
   },
   {
    "word": "je",
-   "start": 26.66,
-   "end": 27.26
+   "start": 26.74,
+   "end": 27.32
   },
   {
    "word": "zaakceptować",
-   "start": 27.26,
-   "end": 28.32
+   "start": 27.32,
+   "end": 28.4
   },
   {
    "word": "albo",
-   "start": 28.32,
-   "end": 28.7
+   "start": 28.4,
+   "end": 28.78
   },
   {
    "word": "poprosić",
-   "start": 28.7,
-   "end": 29.16
+   "start": 28.78,
+   "end": 29.24
   },
   {
    "word": "o",
-   "start": 29.16,
-   "end": 29.32
+   "start": 29.24,
+   "end": 29.38
   },
   {
    "word": "drobną",
-   "start": 29.32,
-   "end": 29.64
+   "start": 29.38,
+   "end": 29.72
   },
   {
    "word": "korektę",
-   "start": 29.64,
-   "end": 30.24
+   "start": 29.72,
+   "end": 30.32
   },
   {
    "word": "zmianę.",
-   "start": 30.24,
-   "end": 31.0
+   "start": 30.32,
+   "end": 31.08
   },
   {
    "word": "Wszystko",
-   "start": 31.1,
-   "end": 31.6
+   "start": 31.18,
+   "end": 31.66
   },
   {
    "word": "w",
-   "start": 31.6,
-   "end": 31.84
+   "start": 31.66,
+   "end": 31.92
   },
   {
    "word": "ciągu",
-   "start": 31.84,
-   "end": 32.06
+   "start": 31.92,
+   "end": 32.14
   },
   {
    "word": "5",
-   "start": 32.06,
-   "end": 32.28
+   "start": 32.14,
+   "end": 32.34
   },
   {
    "word": "minut.",
-   "start": 32.28,
-   "end": 32.56
+   "start": 32.34,
+   "end": 32.64
   },
   {
    "word": "Wcześniej",
-   "start": 32.86,
-   "end": 33.44
+   "start": 32.94,
+   "end": 33.5
   },
   {
    "word": "ta",
-   "start": 33.44,
-   "end": 33.62
+   "start": 33.5,
+   "end": 33.7
   },
   {
    "word": "sama",
-   "start": 33.62,
-   "end": 33.84
+   "start": 33.7,
+   "end": 33.92
   },
   {
    "word": "oferta",
-   "start": 33.84,
-   "end": 34.28
+   "start": 33.92,
+   "end": 34.36
   },
   {
    "word": "zajmowała",
-   "start": 34.28,
-   "end": 34.96
+   "start": 34.36,
+   "end": 35.04
   },
   {
    "word": "nawet",
-   "start": 34.96,
-   "end": 35.3
+   "start": 35.04,
+   "end": 35.38
   },
   {
    "word": "kilkanaście",
-   "start": 35.3,
-   "end": 36.5
+   "start": 35.38,
+   "end": 36.58
   },
   {
    "word": "godzin.",
-   "start": 36.5,
-   "end": 37.4
+   "start": 36.58,
+   "end": 37.48
   },
   {
    "word": "Czemu",
-   "start": 37.56,
-   "end": 37.8
+   "start": 37.64,
+   "end": 37.88
   },
   {
    "word": "kilkanaście",
-   "start": 37.8,
-   "end": 38.22
+   "start": 37.88,
+   "end": 38.3
   },
   {
    "word": "godzin?",
-   "start": 38.22,
-   "end": 38.56
+   "start": 38.3,
+   "end": 38.62
   },
   {
    "word": "No",
-   "start": 38.72,
-   "end": 38.92
+   "start": 38.82,
+   "end": 39.0
   },
   {
    "word": "bo",
-   "start": 38.92,
-   "end": 39.02
+   "start": 39.0,
+   "end": 39.1
   },
   {
    "word": "zanim",
-   "start": 39.02,
-   "end": 39.32
+   "start": 39.1,
+   "end": 39.4
   },
   {
    "word": "się",
-   "start": 39.32,
-   "end": 39.44
+   "start": 39.4,
+   "end": 39.52
   },
   {
    "word": "do",
-   "start": 39.44,
-   "end": 39.54
+   "start": 39.52,
+   "end": 39.62
   },
   {
    "word": "niej",
-   "start": 39.54,
-   "end": 39.66
+   "start": 39.62,
+   "end": 39.74
   },
   {
    "word": "zabraliśmy,",
-   "start": 39.66,
-   "end": 40.2
+   "start": 39.74,
+   "end": 40.28
   },
   {
    "word": "zanim",
-   "start": 40.76,
-   "end": 41.02
+   "start": 40.82,
+   "end": 41.1
   },
   {
    "word": "odkopaliśmy",
-   "start": 41.02,
-   "end": 41.8
+   "start": 41.1,
+   "end": 41.86
   },
   {
    "word": "stare",
-   "start": 41.8,
-   "end": 42.36
+   "start": 41.86,
+   "end": 42.44
   },
   {
    "word": "oferty,",
-   "start": 42.36,
-   "end": 42.92
+   "start": 42.44,
+   "end": 42.98
   },
   {
    "word": "jak",
-   "start": 43.04,
-   "end": 43.14
+   "start": 43.12,
+   "end": 43.2
   },
   {
    "word": "one",
-   "start": 43.14,
-   "end": 43.3
+   "start": 43.2,
+   "end": 43.36
   },
   {
    "word": "wyglądały,",
-   "start": 43.3,
-   "end": 43.9
+   "start": 43.36,
+   "end": 44.0
   },
   {
    "word": "która",
-   "start": 44.44,
-   "end": 44.56
+   "start": 44.3,
+   "end": 44.64
   },
   {
    "word": "to",
-   "start": 44.56,
-   "end": 44.68
+   "start": 44.64,
+   "end": 44.74
   },
   {
    "word": "była",
-   "start": 44.68,
-   "end": 44.8
+   "start": 44.74,
+   "end": 44.88
   },
   {
    "word": "ta",
-   "start": 44.8,
-   "end": 44.92
+   "start": 44.88,
+   "end": 45.0
   },
   {
    "word": "najlepsza",
-   "start": 44.92,
-   "end": 45.36
+   "start": 45.0,
+   "end": 45.42
   },
   {
    "word": "oferta,",
-   "start": 45.36,
-   "end": 45.78
+   "start": 45.42,
+   "end": 45.84
   },
   {
    "word": "powoduje,",
-   "start": 46.0,
-   "end": 46.52
+   "start": 46.08,
+   "end": 46.6
   },
   {
    "word": "że",
-   "start": 46.62,
-   "end": 46.78
+   "start": 46.7,
+   "end": 46.86
   },
   {
    "word": "zaczynamy",
-   "start": 46.78,
-   "end": 47.42
+   "start": 46.86,
+   "end": 47.48
   },
   {
    "word": "tworzenie",
-   "start": 47.42,
-   "end": 47.96
+   "start": 47.48,
+   "end": 48.04
   },
   {
    "word": "tej",
-   "start": 47.96,
-   "end": 48.12
+   "start": 48.04,
+   "end": 48.18
   },
   {
    "word": "oferty",
-   "start": 48.12,
-   "end": 48.52
+   "start": 48.18,
+   "end": 48.6
   },
   {
    "word": "prawdopodobnie",
-   "start": 48.52,
-   "end": 49.26
+   "start": 48.6,
+   "end": 49.34
   },
   {
    "word": "w",
-   "start": 49.26,
-   "end": 49.46
+   "start": 49.34,
+   "end": 49.54
   },
   {
    "word": "poniedziałek",
-   "start": 49.46,
-   "end": 49.98
+   "start": 49.54,
+   "end": 50.06
   },
   {
    "word": "rano,",
-   "start": 49.98,
-   "end": 50.3
+   "start": 50.06,
+   "end": 50.36
   },
   {
    "word": "a",
-   "start": 50.32,
-   "end": 50.54
+   "start": 50.4,
+   "end": 50.62
   },
   {
    "word": "kończymy",
-   "start": 50.54,
-   "end": 50.96
+   "start": 50.62,
+   "end": 51.04
   },
   {
    "word": "ją",
-   "start": 50.96,
-   "end": 51.1
+   "start": 51.04,
+   "end": 51.18
   },
   {
    "word": "na",
-   "start": 51.1,
-   "end": 51.24
+   "start": 51.18,
+   "end": 51.32
   },
   {
    "word": "przykład",
-   "start": 51.24,
-   "end": 51.5
+   "start": 51.32,
+   "end": 51.56
   },
   {
    "word": "we",
-   "start": 51.5,
-   "end": 51.88
+   "start": 51.56,
+   "end": 51.98
   },
   {
    "word": "wtorek",
-   "start": 51.88,
-   "end": 52.2
+   "start": 51.98,
+   "end": 52.28
   },
   {
    "word": "pod",
-   "start": 52.2,
-   "end": 52.36
+   "start": 52.28,
+   "end": 52.44
   },
   {
    "word": "koniec",
-   "start": 52.36,
-   "end": 52.58
+   "start": 52.44,
+   "end": 52.66
   },
   {
    "word": "pracy,",
-   "start": 52.58,
-   "end": 52.94
+   "start": 52.66,
+   "end": 53.0
   },
   {
    "word": "o",
-   "start": 53.14,
-   "end": 53.38
+   "start": 53.28,
+   "end": 53.48
   },
   {
    "word": "ile",
-   "start": 53.38,
-   "end": 53.52
+   "start": 53.48,
+   "end": 53.6
   },
   {
    "word": "wszystko",
-   "start": 53.52,
-   "end": 53.76
+   "start": 53.6,
+   "end": 53.82
   },
   {
    "word": "dobrze",
-   "start": 53.76,
-   "end": 53.98
+   "start": 53.82,
+   "end": 54.06
   },
   {
    "word": "pójdzie.",
-   "start": 53.98,
-   "end": 54.32
+   "start": 54.06,
+   "end": 54.4
   },
   {
    "word": "Pełna",
-   "start": 54.78,
-   "end": 55.26
+   "start": 54.88,
+   "end": 55.36
   },
   {
    "word": "historia",
-   "start": 55.26,
-   "end": 55.62
+   "start": 55.36,
+   "end": 55.72
   },
   {
    "word": "w",
-   "start": 55.62,
-   "end": 55.86
+   "start": 55.72,
+   "end": 55.96
   },
   {
    "word": "odcinku",
-   "start": 55.86,
-   "end": 56.26
+   "start": 55.96,
+   "end": 56.36
   },
   {
    "word": "na",
-   "start": 56.26,
-   "end": 56.58
+   "start": 56.36,
+   "end": 56.68
   },
   {
    "word": "YouTube.",
-   "start": 56.58,
-   "end": 56.9
+   "start": 56.68,
+   "end": 57.0
   },
   {
    "word": "Dziękuje",
-   "start": 59.0,
-   "end": 60.4
+   "start": 59.04,
+   "end": 60.44
   },
   {
    "word": "za",
-   "start": 60.4,
-   "end": 60.4
+   "start": 60.44,
+   "end": 60.44
   },
   {
    "word": "oglądanie!",
-   "start": 60.4,
-   "end": 60.4
+   "start": 60.44,
+   "end": 60.44
   }
  ],
  "hints": [
   {
-   "czas_master": 6.16,
-   "czas_rolka": 5.87,
+   "czas_master": 6.18,
+   "czas_rolka": 5.89,
    "rodzaj": "zająknięcie w słowie (przerwa w środku)",
-   "cytat": "asystenta 1.18 s, przerwa 6.36 s",
+   "cytat": "asystenta 1.16 s, przerwa 6.36 s",
    "połówki": [
-    "my",
+    "my asylki.",
     "assistenta"
    ]
   },
@@ -797,24 +797,39 @@
    ]
   },
   {
-   "czas_master": 16.98,
-   "czas_rolka": 16.17,
+   "czas_master": 17.06,
+   "czas_rolka": 16.25,
    "rodzaj": "zająknięcie w słowie (przerwa w środku)",
-   "cytat": "szkic 0.90 s, przerwa 17.12 s",
+   "cytat": "szkic 0.92 s, przerwa 17.22 s",
    "połówki": [
-    "ci",
+    "ci...",
     "szkic takie"
    ]
   },
   {
-   "czas_master": 34.1,
-   "czas_rolka": 32.48,
+   "czas_master": 34.18,
+   "czas_rolka": 32.55,
    "rodzaj": "zająknięcie w słowie (przerwa w środku)",
-   "cytat": "godzin. 0.94 s, przerwa 34.36 s",
+   "cytat": "godzin. 0.94 s, przerwa 34.44 s",
    "połówki": [
     "godzin.",
     "godzin. Diciamo, o chłopie"
    ]
+  },
+  {
+   "czas_master": 41.96,
+   "czas_rolka": 39.96,
+   "rodzaj": "dźwięk bez słowa",
+   "cytat": "120 ms mowy w luce 41.96–42.50 s",
+   "połówki": [
+    "Awe...",
+    "tu bota na elepce."
+   ]
   }
- ]
+ ],
+ "override": {
+  "reason": "B2 14.12 E (--anim 4:5): składnia „zanim… zanim… powoduje, że” to zdanie MK z nagrania, nie sklejka (ten sam wyjątek co 13.12); „które” wycięte z „które, która”. Poprawione „biera” → „zbiera” (cięcie 13,60), whip na sklejkach 10,94/24,65/38,96/42,50 mastera. B1 ✓, B3 ✓",
+  "by": "monti (sesja nocna, do potwierdzenia przez MK)",
+  "at": "2026-12-14T00:55:44"
+ }
 }
