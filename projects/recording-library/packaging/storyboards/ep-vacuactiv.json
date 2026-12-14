@@ -54,7 +54,7 @@
    "Zamówienie z Telegrama w trzech kliknięciach"
   ],
   [
-   "tutaj to też powoduje",
+   "wybranie na przykład",
    "Obsidian + Hermes + Codex"
   ],
   [
@@ -135,7 +135,7 @@
   },
   {
    "type": "slate",
-   "at": 111.17,
+   "at": 108.51,
    "until": "+3.6",
    "kicker": "Rozdział 3",
    "text": "Dane w głowach, na kartkach, w mailach",
@@ -143,7 +143,7 @@
   },
   {
    "type": "title",
-   "at": 114.82,
+   "at": 112.16,
    "until": "+7",
    "zone": "lower",
    "kicker": "Pierwszy pomysł",
@@ -163,7 +163,7 @@
   },
   {
    "type": "slate",
-   "at": 185.15,
+   "at": 179.52,
    "until": "+3.6",
    "kicker": "Rozdział 4",
    "text": "Mózg firmy: 100–150 GB danych",
@@ -171,7 +171,7 @@
   },
   {
    "type": "broll",
-   "at": 188.8,
+   "at": 182.84,
    "until": "+3.6",
    "src": "assets/broll/hf/video/h17-mozg-firmy.mp4",
    "title": "Mózg *firmy"
@@ -195,7 +195,7 @@
   },
   {
    "type": "slate",
-   "at": 237.51,
+   "at": 228.32,
    "until": "+3.6",
    "kicker": "Rozdział 5",
    "text": "„Chcę codzienny brief”",
@@ -203,7 +203,7 @@
   },
   {
    "type": "broll",
-   "at": 241.16,
+   "at": 230.85,
    "until": "+3.4",
    "src": "assets/broll/hf/video/h03-szef-raport-kawa.mp4",
    "center": true,
@@ -231,7 +231,7 @@
   },
   {
    "type": "slate",
-   "at": 278.21,
+   "at": 264.35,
    "until": "+3.6",
    "kicker": "Rozdział 6",
    "text": "Open Mercato jako fundament",
@@ -239,7 +239,7 @@
   },
   {
    "type": "broll",
-   "at": 281.86,
+   "at": 268.0,
    "until": "+10",
    "src": "build/klocki/system-moduly-przelot-16x9.mp4",
    "ai": false,
@@ -255,7 +255,7 @@
   },
   {
    "type": "slate",
-   "at": 298.81,
+   "at": 282.25,
    "until": "+3.6",
    "kicker": "Rozdział 7",
    "text": "Dlaczego gotowce się nie wdrażają",
@@ -312,7 +312,7 @@
   },
   {
    "type": "slate",
-   "at": 374.77,
+   "at": 354.84,
    "until": "+3.6",
    "kicker": "Rozdział 8",
    "text": "Excel kierownika → widoki w systemie",
@@ -378,7 +378,7 @@
   },
   {
    "type": "slate",
-   "at": 505.85,
+   "at": 475.49,
    "until": "+3.6",
    "kicker": "Rozdział 9",
    "text": "Codzienny briefing przyjemnością",
@@ -388,7 +388,7 @@
    "type": "mockup",
    "name": "telegram",
    "mode": "brief",
-   "at": 509.5,
+   "at": 479.14,
    "until": "+12"
   },
   {
@@ -415,7 +415,7 @@
   },
   {
    "type": "slate",
-   "at": 555.37,
+   "at": 521.35,
    "until": "+3.6",
    "kicker": "Rozdział 10",
    "text": "Zamówienie z Telegrama w trzech kliknięciach",
@@ -425,12 +425,12 @@
    "type": "mockup",
    "name": "telegram",
    "mode": "order",
-   "at": 559.02,
+   "at": 525.0,
    "until": "+12"
   },
   {
    "type": "broll",
-   "at": "trzech kliknięcia",
+   "at": "masz gotowe nowe",
    "until": "+3.2",
    "src": "assets/broll/hf/video/h16-szef-auto-zamowienie.mp4",
    "center": true,
@@ -438,7 +438,7 @@
   },
   {
    "type": "slate",
-   "at": 587.37,
+   "at": 551.32,
    "until": "+3.6",
    "kicker": "Rozdział 11",
    "text": "Obsidian + Hermes + Codex",
@@ -531,7 +531,7 @@
   },
   {
    "type": "title",
-   "at": "halucynować",
+   "at": "nadpisuje te dane",
    "until": "+9",
    "zone": "lower",
    "kicker": "Gdy okno się zapełni",
@@ -575,11 +575,11 @@
    "until": "+9",
    "zone": "lower",
    "kicker": "Puenta",
-   "text": "Duży krok dla firmy *jest możliwy"
+   "text": "Bez fundamentów duży krok *nie jest możliwy"
   },
   {
    "type": "slate",
-   "at": 830.49,
+   "at": 760.82,
    "until": "+3.6",
    "kicker": "Rozdział 12",
    "text": "Fundamenty i systemy zamknięte",
@@ -588,7 +588,7 @@
   {
    "type": "beat",
    "style": "slam",
-   "at": 834.14,
+   "at": 764.47,
    "until": "+3.6",
    "label": "Systemy zamknięte",
    "lines": [
@@ -626,7 +626,7 @@
   },
   {
    "type": "slate",
-   "at": 928.97,
+   "at": 854.98,
    "until": "+3.6",
    "kicker": "Rozdział 13",
    "text": "Najpierw konsultacje, ludzie, nawyk",
@@ -634,7 +634,7 @@
   },
   {
    "type": "broll",
-   "at": 932.62,
+   "at": 857.83,
    "until": "+3.6",
    "src": "assets/broll/hf/video/h12-konsultacja-na-hali.mp4",
    "kicker": "flowbiz",

@@ -77,10 +77,10 @@ TEASERS = {
                  (152.46, 156.99),  # „zajmowało jedno zamówienie około 10 minut do 15,”
                  (347.24, 351.33),  # „kilkanaście produktów potrafiło być wprowadzanych na przykład cały …”
                  (226.47, 235.48)],  # „Wyobraź sobie, że ściąga ktoś z ciebie 100 godzin miesięcznie ręczn…”
-    "ep-vacuactiv": [(122.98, 128.25),  # „dane są w głowach, na kartkach, na mailach” — 14.12: czasy mastera v2 (episode_recut.py)
-                     (196.11, 200.30),  # „było między 100 a 150 giga różnych danych.”
-                     (339.50, 342.80),  # „wdraża się kilka miesięcy i te wdrożenia też nie kończą się sukcesem” (bez „wdrażają,” i „nie, nie są, eee”)
-                     (406.20, 412.48)],  # „nauka i wdrożenie tego u tego kierownika produkcji naprawdę, uwierzcie mi, że zajęła godzinę”
+    "ep-vacuactiv": [(120.32, 125.59),  # „dane są w głowach, na kartkach, na mailach” — 14.12 runda 12: czasy mastera v13 (episode_recut.py)
+                     (320.36, 324.75),  # „Duże systemy wdraża się kilka miesięcy i te wdrożenia też nie kończą się sukcesem” (koniec za „-sem”, B3 A)
+                     (385.55, 391.69)],  # „nauka i wdrożenie tego kierownika produkcji naprawdę, uwierzcie mi, że zajęła godzinę”
+                     # „Tam było między 100 a 150 giga” wypadło z teasera (B3 C: „tam” bez odniesienia)
     "ep-module": [(52.43, 55.73),  # „Odpalają agenta, proszą o system, dostają system.”
                 (181.56, 188.59),  # „Tej jednej kartki dotyka kilka, czasem kilkadziesiąt osób w zależno…”
                 (409.28, 414.56),  # „Zaczynasz od kart technicznych, a po miesiącu budujesz wielkiego ER…”

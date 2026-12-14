@@ -16,7 +16,7 @@ import json
 import sys
 
 import cut
-from fillers import levels, subtract
+from fillers import MIN_PIECE, levels, subtract
 from sources import DATA, LIBRARY
 
 SNAP = 0.12
@@ -39,6 +39,120 @@ PLANS = {
             (423.90, 424.92, "powtórka „u tego, tego,” — zostaje „wdrożenie tego, u tego kierownika”"),
             (555.10, 559.32, "zdanie urwane „Dostaje też możliwość tworzenia w ogóle dla…” (decyzja 1)"),
             (576.58, 577.36, "„chce,” — zostaje „właściciel wpisuje: utwórz mi zamówienie” (decyzja 3, „SES”)"),
+            (607.02, 611.88, "! „w tym wszystkim, to też powoduje, że” — zostaje „…nową ofertę.” + wstawka + „Wybranie na przykład…” (14.12 r10: cięcie z r7 wypadało w subtract)"),
+        ],
+        # 14.12, runda 2 — B2/B3 na v2 + przegląd mastera v2 oknami 10 s z podpowiedzią wypełniaczy (zwykły Whisper
+        # wygładza powtórki). Czas mastera v2; przeliczany na v1 przez mapa-v2.json. Pominięte (brak dołka RMS,
+        # cięcie urwałoby słowo): „tworzymy, tworzymy” (146 s), „dana, dana” (258 s).
+        cuts_v2=[
+            (48.40, 48.78, "„sobie sobie” — zostaje jedno"),
+            (132.85, 133.90, "„Yyy,” przed „i oczywiście”"),
+            (180.00, 180.70, "„idąc tym, idąc tym kierunku” — zostaje jedno"),
+            (188.45, 189.25, "„mmm” przed „dostaliśmy dostęp”"),
+            (191.24, 191.88, "! „do, do, do dysku” — zostaje „dostęp do dysku” (14.12 r5: tniemy 2. i 3. „do”, nie koniec „dostęp” — B3 słyszał „dost…”)"),
+            (193.24, 193.56, "! „do, do danych” — zostaje „dostęp do danych” (j.w.)"),
+            (249.30, 250.42, "„kolejne rozwiązania, kolejne rozwiązania” — zostaje raz"),
+            (288.24, 289.60, "„od samej, samego sposobu” — zostaje „od samego sposobu”"),
+            (338.32, 339.42, "! „Duże systemy wdrażają, wdraża się” — zostaje „Duże systemy wdraża się” (teaser z podmiotem; bez przyciągania: dołek RMS 339,5 to już „w” — B3 słyszał „zdraża”)"),
+            (360.36, 361.35, "„nasza, nasze budżety” — zostaje „nasze”"),
+            (370.06, 370.62, "„które, które, które by” — zostaje raz"),
+            (407.86, 408.30, "„tego, tego kierownika” — zostaje raz"),
+            (436.10, 437.38, "„jedną, jedną, jedną konkretną” — zostaje raz"),
+            (461.62, 462.28, "„wymiany, wymiany zdań” — zostaje raz"),
+            (463.44, 464.28, "„Eee.” po „wymiany zdań”"),
+            (479.68, 479.95, "„dużo, dużo” — zostaje raz"),
+            (501.04, 501.98, "„przed dużym systemem,” — zostaje „przed nowym systemem, przed dużym wdrożeniem”"),
+            (586.75, 588.85, "„więc tutaj, yyy,” — zostaje „To też powoduje”"),
+            (597.58, 598.30, "„Hermes, Hermes” — zostaje raz"),
+            (626.34, 627.68, "„co najciekawsze w tym, co najciekawsze w tym wszystkim” — zostaje raz"),
+            (669.68, 670.70, "„system, system” — zostaje raz"),
+            (732.34, 733.60, "„na takiego, na taki, na taki serwer” — zostaje „na taki serwer”"),
+            (735.50, 736.52, "„na, na, na ten profil” — zostaje raz"),
+            (815.84, 816.50, "„yyy” przed „jeżeli nie mamy”"),
+            (818.76, 819.20, "„yyy” przed „danych”"),
+            (823.00, 823.54, "„na, na, na integrację” — zostaje raz"),
+            (930.46, 931.26, "„na, na, na, na doradztwo” — zostaje raz"),
+            (944.72, 945.40, "„ogromne, ogromne” — zostaje raz"),
+            (964.30, 965.45, "„Mmm.” przed „Posiadanie”"),
+            # 970 s „licencji, yyy, nie oznacza” — NIE ciąć: „yyy” zlewa się z „nie”, cięcie odwracało sens
+            (986.34, 994.65, "zdanie bez sensu „…wstawi sobie odpowiedni przymiotnik… Pytanie, czy to przymiotnik?” (B3 C/E)"),
+        ],
+        # 14.12, runda 3 — B2/B3 na v3 (sprawdzone wycinkami i RMS). Czas mastera v3 (mapa-v3.json).
+        # Fałszywe alarmy (bez cięcia): „wszechstronnego” ~600 s i „złożoności” ~836 s (brak sklejki), „jakiegokolwiek,
+        # mmm” ~942 s (jedno długie słowo). „…nie jest możliwe” ~784 s zostaje (sens: bez fundamentów się nie da) —
+        # poprawiona plansza w storyboardzie, nie mowa.
+        cuts_v3=[
+            (75.94, 77.84, "„narzędzia, część narzędzi,” — zostaje „przypuśćmy, duża część narzędzi”"),
+            (463.42, 463.66, "„tego, tego Excela” — zostaje raz"),
+            (499.18, 500.98, "„na temat etapów,” — zostaje „na temat postępów produkcji”"),
+            (679.62, 682.97, "„tą, eee, pamięć kończy, tak? Ta pamięć” — zostaje „a ten plik kiedyś się kończy”"),
+            (782.40, 783.92, "„eee,” przed „nie jest możliwe”"),
+            (903.46, 904.24, "„yyy” przed „jako Flowbiz”"),
+            (963.76, 964.30, "„na, na, na dzisiaj” — zostaje raz"),
+        ],
+        # 14.12, runda 4 — B2/B3 na v4: wypełniacze schowane w rozciągniętych słowach, poprawki i porzucone wtrącenia.
+        # Czas mastera v4 (mapa-v4.json). Bez cięcia (zdania mają sens): „i nigdy przesiadka… nie jest prosta” ~882 s,
+        # „bo z ostatniej rozmowy… właściciel i osoby zarządzające mają ogromną ulgę” ~836 s.
+        # 14.12, runda 5 — B2/B3 na v5. Czas mastera v5 (mapa-v5.json), krawędzie z RMS (bez przyciągania).
+        # Do odsłuchu MK (bez cięcia, brak pewnych granic): drugie „eee” po „tablicę produkcyjną” ~259,6 s.
+        # 14.12, runda 6 — B2/B3 (na renderze v5; render v6 padł na kotwicy „halucynować”). Czas mastera v6 (mapa-v6.json).
+        # Do odsłuchu MK (bez pewnych granic): „wcześniej się wytyczne” ~42 s, „że że wybranie” ~559 s.
+        # 14.12, runda 7 — B2/B3 na v7. Czas mastera v7 (mapa-v7.json). Rozdział „Obsidian + Hermes + Codex” i wstawka
+        # w środku zaczynają się teraz od pełnego zdania „Wybranie na przykład… Obsidian… powoduje, że dostajesz…”
+        # (B3 C: „To też powoduje” po wstawce nie miało do czego się odnieść, a przed nią wisiało samo „wszystkim.”).
+        # Do odsłuchu MK: „moje wcześniej się wytyczne” ~42 s, „sprzymierzęcym” ~57 s, „dowolne zadanie pytania” ~213 s.
+        # 14.12, runda 8 — B2/B3 na v8. Czas mastera v8 (mapa-v8.json). Do odsłuchu MK: „dowolne zadanie pytania” ~213 s
+        # (brak dołka przed „zadanie”), „u tego, tego właściciela” ~225 s; we wstawce ins-mid (wspólny klocek, poza tym
+        # odcinkiem) „Wszystkim, poczekaj” i porzucone „gdzie będziesz”.
+        # 14.12, runda 9 — B2/B3 na v9. Czas mastera v9 (mapa-v9.json).
+        # 14.12, runda 11 — B2/B3 na v11. Czas mastera v11 (mapa-v11.json).
+        cuts_v11=[
+            (212.42, 214.30, "! przejęzyczenie „dowolne zadanie” (poprawione na „pytania”) — zostaje „nagle pytania właściciela…” (B2 E, B3 D)"),
+            (387.34, 388.06, "! porzucone „I,” przed „ale nauka”"),
+        ],
+        cuts_v9=[
+            (602.02, 602.46, "! „e,” przed „Hermes też uczy się”"),
+            (640.20, 648.86, "! pomyłka z poprawką „dla takiego ChatGPT to są gigantyczne koszty… to źle tu powiedziałem, ale jakby bardzo” — zostaje „a jak wiemy, no, technicznie nie jest to możliwe” (B3 C)"),
+            (903.74, 906.42, "! „jakiegokolwiek, [mmm], wykupienia go, na niego licencji” — zostaje „Posiadanie narzędzia nie oznacza, że będziemy z niego korzystać” (B3)"),
+        ],
+        cuts_v8=[
+            (453.32, 453.58, "! „dużo, dużo z tego” — zostaje raz"),
+            (540.88, 541.08, "! falstart „prz…” przed „przystępny”"),
+            # (905.30, 906.10) „mmm” — WYCOFANE w r9: ucinało początek „wykupienia” (B2 E „bienia licencji”)
+        ],
+        cuts_v7=[
+            (436.18, 436.74, "! falstart „jak coś,” — zostaje „zapytaniu się, dlaczego tak działa”"),
+            # (555.82, 557.28) — zastąpione cięciem v1 607.02–611.88 (po scaleniu przykrywało „wy-” z „wybranie”)
+            (805.54, 805.86, "! kawałek ciszy 0,32 s między sklejkami (B2 G) — „problemu, rozwiązanie”"),
+        ],
+        cuts_v6=[
+            (556.00, 556.94, "! „eee” przed „w tym wszystkim, to też powoduje”"),
+            (430.14, 431.02, "! „mmm” po „kilka godzin, tak?”"),
+            (638.96, 641.30, "! wtrącenie „narzędzie, rabadzisz system,” (B3 E: bełkot bez wyjaśnienia) — zostaje „system typu ChatGPT musi odnieść się”"),
+            (809.70, 810.74, "! „eee” przed „rozwiązanie, które daje dużą ulgę”"),
+        ],
+        cuts_v5=[
+            (258.00, 258.50, "! „Eee,” po „do jednego systemu,” — zostaje „całą tablicę produkcyjną”"),
+            (311.16, 311.64, "! „co, co, co na co dzień” — zostaje raz"),
+            (653.12, 653.42, "! „to, to, to źle” — zostaje raz"),
+            (688.20, 688.62, "! „Tak, eee, w przypadku Obsidiana” — zostaje „Tak, w przypadku”"),
+        ],
+        cuts_v4=[
+            (97.14, 97.72, "„yyy” po „haucynować,”"),
+            (143.12, 143.74, "„tworzymy, tworzymy” — zostaje raz"),
+            (173.34, 174.06, "„jak to dalej, to” — zostaje „Kto wie, w jakim kierunku to dalej pójdzie”"),
+            (234.06, 235.04, "„jak,” — zostaje „brief tego, co się w firmie wydarzyło”"),
+            (249.85, 251.10, "„jak się to, jak,” — zostaje „ślad, w jakim jest dana produkcja”"),
+            (251.88, 252.24, "„dana, dana” — zostaje raz"),
+            (253.38, 253.82, "„Yyy,” przed „Nagle”"),
+            (283.82, 285.26, "„która była kierownikiem,” — zostaje „osoby, która jest kierownikiem produkcji”"),
+            (456.84, 460.10, "„Excel, który, przepraszam, nie Excel, tylko” — zostaje „jeden do jednego PDF”"),
+            (512.22, 513.54, "! „mmm” przed „oferty” (14.12 r7: wcześniej 510,34–511,26 ucinało „generowania” — B3 „możliwość… oferty”)"),
+            (518.30, 518.74, "„dużego, dużego znaczenia” — zostaje raz"),
+            (611.22, 611.80, "porzucone „On,” — zostaje „Dlatego, że pamięć…”"),
+            (693.05, 697.00, "porzucone „gdzie system się, typowe,” — zostaje „RAM, że tak powiem, pamięci…”"),
+            (722.55, 724.36, "„Jak sobie zobaczysz za chwilę, ci tutaj też w świetle” (zapowiedź bez pokazu)"),
+            (830.60, 832.96, "„które jest rozwiązaniem,” — zostaje „Rozwiązanie, które daje dużą ulgę”"),
         ],
     ),
 }
@@ -62,6 +176,16 @@ def remap(t, ranges):
     return None
 
 
+def unmap(t, ranges):
+    """Czas nowego mastera → stary (odwrotność remap)."""
+    acc = 0.0
+    for a, b in ranges:
+        if t <= acc + (b - a):
+            return round(a + t - acc, 3)
+        acc += b - a
+    return ranges[-1][1]
+
+
 if __name__ == "__main__":
     clip_id = sys.argv[1]
     PLAN = PLANS[clip_id]
@@ -69,10 +193,52 @@ if __name__ == "__main__":
     old_words = json.load(open(folder / PLAN["origin_words"]))
     total = float(cut.subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
                                       str(cut.SOURCES[PLAN["source"]])], capture_output=True, text=True).stdout)
-    spans = sorted((snap(a, False) if a > 0 else 0.0, snap(b, True), why) for a, b, why in PLAN["cuts"])
+    cuts = list(PLAN["cuts"])
+    if PLAN.get("cuts_v2"):   # runda 2: czas mastera v2 → v1 (mapa-v2.json = zakresy v1 zachowane w v2)
+        old_ranges = json.load(open(folder / "mapa-v2.json"))["ranges"]
+        cuts += [(unmap(a, old_ranges), unmap(b, old_ranges), why) for a, b, why in PLAN["cuts_v2"]]
+    if PLAN.get("cuts_v11"):   # runda 11: czas mastera v11 → v1 (mapa-v11.json)
+        old_ranges = json.load(open(folder / "mapa-v11.json"))["ranges"]
+        cuts += [(unmap(a, old_ranges), unmap(b, old_ranges), why) for a, b, why in PLAN["cuts_v11"]]
+    if PLAN.get("cuts_v9"):   # runda 9: czas mastera v9 → v1 (mapa-v9.json)
+        old_ranges = json.load(open(folder / "mapa-v9.json"))["ranges"]
+        cuts += [(unmap(a, old_ranges), unmap(b, old_ranges), why) for a, b, why in PLAN["cuts_v9"]]
+    if PLAN.get("cuts_v8"):   # runda 8: czas mastera v8 → v1 (mapa-v8.json)
+        old_ranges = json.load(open(folder / "mapa-v8.json"))["ranges"]
+        cuts += [(unmap(a, old_ranges), unmap(b, old_ranges), why) for a, b, why in PLAN["cuts_v8"]]
+    if PLAN.get("cuts_v7"):   # runda 7: czas mastera v7 → v1 (mapa-v7.json)
+        old_ranges = json.load(open(folder / "mapa-v7.json"))["ranges"]
+        cuts += [(unmap(a, old_ranges), unmap(b, old_ranges), why) for a, b, why in PLAN["cuts_v7"]]
+    if PLAN.get("cuts_v6"):   # runda 6: czas mastera v6 → v1 (mapa-v6.json)
+        old_ranges = json.load(open(folder / "mapa-v6.json"))["ranges"]
+        cuts += [(unmap(a, old_ranges), unmap(b, old_ranges), why) for a, b, why in PLAN["cuts_v6"]]
+    if PLAN.get("cuts_v5"):   # runda 5: czas mastera v5 → v1 (mapa-v5.json)
+        old_ranges = json.load(open(folder / "mapa-v5.json"))["ranges"]
+        cuts += [(unmap(a, old_ranges), unmap(b, old_ranges), why) for a, b, why in PLAN["cuts_v5"]]
+    if PLAN.get("cuts_v4"):   # runda 4: czas mastera v4 → v1 (mapa-v4.json)
+        old_ranges = json.load(open(folder / "mapa-v4.json"))["ranges"]
+        cuts += [(unmap(a, old_ranges), unmap(b, old_ranges), why) for a, b, why in PLAN["cuts_v4"]]
+    if PLAN.get("cuts_v3"):   # runda 3: czas mastera v3 → v1 (mapa-v3.json)
+        old_ranges = json.load(open(folder / "mapa-v3.json"))["ranges"]
+        cuts += [(unmap(a, old_ranges), unmap(b, old_ranges), why) for a, b, why in PLAN["cuts_v3"]]
+    # „!” na początku opisu = krawędzie bez przyciągania do ciszy (gdy najcichsze miejsce leży już w następnym słowie)
+    spans = sorted((a, b, why) if why.startswith("!") else (snap(a, False) if a > 0 else 0.0, snap(b, True), why)
+                   for a, b, why in cuts)
     for a, b, why in spans:
         print(f"  ✂ {a:8.2f}–{b:8.2f} ({b - a:4.2f} s)  {why}")
-    ranges = subtract([(0.0, round(total, 3))], [(a, b) for a, b, _ in spans])
+    # 14.12 (r10): subtract() pomija cięcie, które zostawiłoby kawałek < MIN_PIECE — przy cięciu tuż obok poprzedniego
+    # wypadało ono po cichu w całości. Cięcia bliżej siebie niż MIN_PIECE łączymy w jedno.
+    merged = []
+    for a, b, _ in spans:
+        if merged and a - merged[-1][1] < MIN_PIECE:
+            merged[-1][1] = max(merged[-1][1], b)
+        else:
+            merged.append([a, b])
+    ranges = subtract([(0.0, round(total, 3))], merged)
+    kept = lambda t: any(x < t < y for x, y in ranges)
+    lost = [(a, b, why) for a, b, why in spans if kept((a + b) / 2)]
+    for a, b, why in lost:
+        print(f"  ⚠ cięcie NIE weszło (kawałek < {MIN_PIECE} s przy krawędzi): {a:.2f}–{b:.2f} {why}")
     ranges = [r for r in ranges if r[1] - r[0] > 0.05]
     new_total = sum(b - a for a, b in ranges)
     print(f"{clip_id}: {total:.1f} s → {new_total:.1f} s, zakresów {len(ranges)}")

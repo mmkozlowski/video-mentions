@@ -1385,7 +1385,9 @@ class Composition:
         for t, kind in marks:
             # 08.12 (o14-b3): dwie sklejki 0,73 s od siebie — łączenie zabierało zmianę planu pierwszej i zostawał
             # widoczny skok głowy. Każda sklejka musi być zakryta, więc sklejka po sklejce łączy się dopiero < 0,6 s.
-            gap = 0.6 if kind == "cut" and bounds[-1][1] == "cut" else 0.9
+            # 14.12 (ep-vacuactiv): trzy pary sklejek 0,50–0,56 s od siebie (środek = potrzebne słowo) zostawały bez
+            # zmiany planu przy 0,6 — próg 0,45 (= qa_review.ZOOM_GAP); krótszy kawałek dostaje własny plan na mgnienie.
+            gap = 0.45 if kind == "cut" and bounds[-1][1] == "cut" else 0.9
             if t - bounds[-1][0] < gap:
                 if kind in ("cut", "hook"):        # sklejka i koniec hooka mają pierwszeństwo
                     bounds[-1] = (max(t, bounds[-1][0]), kind) if bounds[-1][1] != "start" else bounds[-1]

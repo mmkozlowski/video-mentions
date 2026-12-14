@@ -1,0 +1,95 @@
+{
+ "id": "ep-vacuactiv",
+ "file": "final/samples/ep-vacuactiv__youtube-F--with-inserts.mp4",
+ "model": "opus",
+ "checked_at": "2026-12-14T08:01:11",
+ "ok": false,
+ "items": {
+  "A": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "B": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "C": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "D": {
+   "ok": false,
+   "quote": "Poczekaj, zatrzymam Cię tu na… zatrzymam Cię tu na… chwilę",
+   "time": 601.1,
+   "note": "Zapis z okna przy cięciu 56 ma tę frazę dwa razy. Transkrypcja słów ściska „Cię” i „tu” do 0,1 s, a „na” rozciąga do 1,0 s (601,7–602,7). Tak wyglądały wcześniejsze, wygładzone przez Whispera powtórki („niż”, „nie kończ… na”). Przed renderem trzeba przesłuchać wstawkę z zaproszeniem na konsultacje i zostawić jedną próbę."
+  },
+  "E": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "F": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "G": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Sprawdziłem 4 z 120 klatek: cięcia 20 i 56 przykrywa plansza (lista punktów, „Puenta”). Uwaga, nie blokuje: cięcia 19–21 (233,16 / 233,96 / 234,95), 4–5 i 28–29 dzieli mniej niż 1 s. Głowa może tam skakać, jeśli nie przykrywa ich plansza."
+  },
+  "H": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Na planszach nie ma cen, licencji ani płatnych funkcji. „100–150 GB” i „Milion tokenów” to liczby z mowy, a nie z cennika."
+  },
+  "I": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "J": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "K": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "L": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "M": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "N": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  }
+ },
+ "notatka_mk": "W zaproszeniu na konsultacje (~600,7 s) słyszę „zatrzymam Cię tu na… zatrzymam Cię tu na… chwilę”. Zostaw jedną próbę, tę pełną z „chwilę”, i sprawdź, czy rozciągnięte „na” nie chowa jeszcze „eee”.",
+ "uwagi": []
+}
