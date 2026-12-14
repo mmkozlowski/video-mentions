@@ -1,0 +1,232 @@
+{
+ "source": "~/Youtube Projects/nagrywki 13.12.2026/bez nazwy.mov",
+ "title": "AI 22 — Jak wdrożyć AI w firmie w 2027",
+ "decisions": "vault marketing/content/youtube/ai-dla-przedsiebiorcow/_nagrania-2026-12-13-decyzje-ai-22-23.md; duble: /private/tmp/claude-501/dzialy/cmo/nagrania-13-12/analiza.md",
+ "ranges": [
+  [
+   21.9,
+   54.8,
+   "zajawka (00:21, 00:38, 00:46) bez „bo nie chcą tego Ci pokazać”"
+  ],
+  [
+   62.2,
+   81.7,
+   "hook „Firma ma ChatGPT…” (podejście 01:02) + utopia"
+  ],
+  [
+   86.68,
+   140.4,
+   "„Trzeba wyjść od najbardziej wąskiego gardła” (01:26) do „…jak ten cały chaos działa”; bez nieudanego powiedzenia 02:21–02:51"
+  ],
+  [
+   178.68,
+   201.1,
+   "zapowiedź 7 punktów: 1–3"
+  ],
+  [
+   214.42,
+   266.92,
+   "zapowiedź: punkt 4 (podejście 03:34) do końca zapowiedzi"
+  ],
+  [
+   273.44,
+   403.74,
+   "1. Minimalny audyt (do „…przypadkowości pewnego rodzaju,”)"
+  ],
+  [
+   412.64,
+   426.4,
+   "„Wybierając narzędzia…” (podejście 06:52), bez „Sprawdzę tylko czy się nagrało”"
+  ],
+  [
+   435.12,
+   438.5,
+   "nagłówek „Wiedza i reguły nie są budowane z boku” (07:15)"
+  ],
+  [
+   449.72,
+   506.9,
+   "reguły w plikach .md (07:29) do „…od jednego modelu.”; bez „Cloud? Cloud? Cloud?”"
+  ],
+  [
+   515.16,
+   670.6,
+   "konektory, krony, dane bez centrum + przykłady sklep/serwis (podejście 10:57)"
+  ],
+  [
+   705.2,
+   708.6,
+   "„…na całe szczęście nie na darmowym koncie.”"
+  ],
+  [
+   758.96,
+   772.3,
+   "„Skąd wiedzieć, gdzie w ogóle zacząć…” (podejście 12:38)"
+  ],
+  [
+   810.74,
+   858.4,
+   "2. Pięć sygnałów: wstęp + nadgodziny (ustawienie, PPWR, „do 19, 20”)"
+  ],
+  [
+   3090.37,
+   3117.5,
+   "nadgodziny — efekt, dogrywka bliska 51:30 („koszt psychologiczny…”)"
+  ],
+  [
+   3119.77,
+   3124.4,
+   "nagłówek „Papierologia” (dogrywka bliska 51:59)"
+  ],
+  [
+   921.13,
+   941.99,
+   "papierologia — treść (15:21)"
+  ],
+  [
+   971.83,
+   1015.31,
+   "papierologia — sterty papierów, karty czasu pracy; bez dygresji o szarych komórkach"
+  ],
+  [
+   3124.59,
+   3128.7,
+   "nagłówek „Decyzje, które leżą” (dogrywka bliska 52:04)"
+  ],
+  [
+   1027.91,
+   1105.23,
+   "decyzje — treść (17:07)"
+  ],
+  [
+   1105.23,
+   1354.4,
+   "dane rozproszone + bonus: kłótnia na audycie"
+  ],
+  [
+   3169.0,
+   3232.33,
+   "raporty / najszybszy zwrot — dogrywka bliska 52:49 (z „4 dni → 10–15 min”, patrz przełącznik)"
+  ],
+  [
+   1417.35,
+   1500.67,
+   "5. szef zbiera dane + etykiety, ~100 h/mies."
+  ],
+  [
+   1514.09,
+   1518.33,
+   "„…z tych pięciu wybierasz jeden” (podejście 25:14)"
+  ],
+  [
+   1520.85,
+   1721.11,
+   "jeden domknięty proces (magazyn) + 3. System to nie zawsze AI"
+  ],
+  [
+   1730.39,
+   1903.23,
+   "agent piszący skrypt (podejście 28:50) … „ile to kosztuje — w następnym odcinku, za tydzień”"
+  ],
+  [
+   1934.13,
+   1966.55,
+   "4. Na co uważać: decyzje + „10, 15 razy dobrze — zaczynamy ufać” (bez „w pełni autonomicznie”)"
+  ],
+  [
+   2056.37,
+   2087.29,
+   "czas nauki: 70% → 94% (podejście 34:16)"
+  ],
+  [
+   3269.41,
+   3346.57,
+   "dziesięć aplikacji / vibe coding — dogrywka bliska 54:29 (bez rozmowy prywatnej od 55:46)"
+  ],
+  [
+   2276.73,
+   2807.05,
+   "„Zanim kupisz kolejne AI, sprawdź, co masz” + 5. Jedno źródło prawdy + 6. Szkic tak, wysyłka nie"
+  ],
+  [
+   2817.95,
+   2880.01,
+   "prompt injection (podejście 42:57) + 7. Test na najtrudniejszym + pomiar"
+  ],
+  [
+   2921.49,
+   2949.47,
+   "payoff: weź kartkę… (ujęcie bliskie)"
+  ],
+  [
+   2959.51,
+   2978.03,
+   "„Ten jeden proces…” (podejście 49:19) + zapowiedź odc. 23"
+  ]
+ ],
+ "toggles": {
+  "dlugosc": {
+   "decision": "1. Długość: wersja długa czy cięcie do ~15 min",
+   "default": "jak w nagraniu (wszystkie bloki)",
+   "alt": {
+    "drop": [
+     [
+      1192.0,
+      1310.0
+     ],
+     [
+      515.16,
+      655.0
+     ]
+    ],
+    "note": "bez bonusu „kłótnia na audycie” (→ rolka) i bez bloku konektory/krony; reszta cięć do ~15 min po obejrzeniu"
+   }
+  },
+  "przeklenstwo": {
+   "decision": "7. „pierdolnik” 02:08",
+   "default": "jak w nagraniu",
+   "alt": {
+    "drop": [
+     [
+      131.78,
+      134.58
+     ]
+    ],
+    "note": "wycięte „za przeproszeniem pierdolnika” (wypikanie przy montażu właściwym)"
+   }
+  },
+  "raport-4-dni": {
+   "decision": "5. „raport z 4 dni do 10–15 min” bez źródła",
+   "default": "jak w nagraniu",
+   "alt": {
+    "drop": [
+     [
+      3224.23,
+      3232.33
+     ]
+    ],
+    "note": "bez zdania z liczbą; zostaje „zmniejszenie tego czasu do 15 minut jest realne”"
+   }
+  },
+  "za-tydzien": {
+   "decision": "„za tydzień” (31:26) — zostaje, jeśli premiery tydzień po tygodniu",
+   "default": "jak w nagraniu",
+   "alt": {
+    "drop": [
+     [
+      1897.79,
+      1898.65
+     ]
+    ],
+    "note": "bez „za tydzień”"
+   }
+  },
+  "gemini-fakt": {
+   "decision": "6. „Gemini w najtańszym pakiecie… każdej aplikacji” (38:34)",
+   "default": "jak w nagraniu",
+   "alt": {
+    "note": "plansza z poprawką „w pakiecie Standard” — w montażu właściwym"
+   }
+  }
+ }
+}

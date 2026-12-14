@@ -114,7 +114,13 @@ def main():
                           "versions": ledger.get(video.stem, [])})
         # 09.12 odcinek jak ep-8-wdrozen: rozdziały i wstawki w spisie (Studio pokazuje podział); źródło: eksport odcinka
         ep_file = PROJECT / "build" / "library" / clip / "episode.json"
-        if ep_file and ep_file.exists():
+        # 14.12: episode.json nikt nie zapisuje — bez niego Studio zostawało z rozdziałami z PIERWSZEJ publikacji
+        # (VacuActiv v13 pokazywał gag i rozdziały do 17:12). Źródło prawdy: wynik assemble_episode w data/assembly.json.
+        assembly = (json.load(open(PROJECT / "data" / "assembly.json")).get(clip)
+                    if (PROJECT / "data" / "assembly.json").exists() else None)
+        if assembly and assembly.get("chapter_list") and assembly.get("inserts") and not ep_file.exists():
+            fmt_entry["chapters"], fmt_entry["inserts"] = assembly["chapter_list"], assembly["inserts"]
+        elif ep_file and ep_file.exists():
             ep = json.load(open(ep_file))
             if not ep.get("chapters") or not ep.get("inserts"):
                 raise SystemExit(f"✗ {clip}: odcinek bez chapters/inserts w episode.json — nie publikuję")
