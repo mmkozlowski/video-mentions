@@ -1,0 +1,143 @@
+{
+ "source": "~/Youtube Projects/nagrywki 13.12.2026/odcinek kolejny.mov",
+ "title": "AI 23 — Ile kosztuje AI w firmie w 2027",
+ "decisions": "vault marketing/content/youtube/ai-dla-przedsiebiorcow/_nagrania-2026-12-13-decyzje-ai-22-23.md (punkty 1–4, 8)",
+ "ranges": [
+  [
+   94.44,
+   107.64,
+   "zajawka: „sama licencja nie wystarczy… tokeny to najmniejsza pozycja”"
+  ],
+  [
+   199.62,
+   207.86,
+   "zajawka: „skrypt napisany raz z AI nie pali ani złotówki” (podejście 03:20)"
+  ],
+  [
+   215.26,
+   241.38,
+   "hook ze skryptu (podejście 03:35) + „…czyli nasze ceny”"
+  ],
+  [
+   244.78,
+   325.4,
+   "zapowiedź 7 punktów + 1. Raz czy co miesiąc"
+  ],
+  [
+   337.0,
+   782.0,
+   "agencje z abonamentem (podejście 05:34) … abonament a API, Hermes i ban konta, utrzymanie, 2. abonamenty i użycie, agent 100 maili ≈ kilka–130 zł"
+  ],
+  [
+   808.9,
+   1006.6,
+   "tokeny, serwer, klucz API wystawiony publicznie (bez drugiego przedziału „30–40 do 100–120 zł”)"
+  ],
+  [
+   1011.6,
+   1116.6,
+   "ciąg dalszy (bez „Zosia, nie teraz” — prywatne)"
+  ],
+  [
+   1145.38,
+   1314.5,
+   "3. Przegląd subskrypcji (bez „2026… musimy sprawdzić” 18:37) — NPS, formularz"
+  ],
+  [
+   1337.3,
+   1375.0,
+   "„mamy możliwość dostosowania…” (bez dubla „nie chodzi o zastąpienie”)"
+  ],
+  [
+   1395.82,
+   1487.48,
+   "narzędzia niszowe, 100 zł (podejście 23:12) … Higgsfield (jedno podejście)"
+  ],
+  [
+   1494.36,
+   1730.54,
+   "„…to jest drogie narzędzie” … 4. Ile kosztuje wdrożenie: AI wymyśli cenę"
+  ],
+  [
+   1730.54,
+   2447.8,
+   "… „od 3 tysięcy” (przełącznik), rynek, u nas 5–20 tys. (przełącznik), pilotaż, 3 poziomy agenta, 5. tani agent, skrypty, 6. wzór"
+  ],
+  [
+   2451.26,
+   2583.0,
+   "firma na 10 osób (podejście 40:48) … tani i drogi model"
+  ],
+  [
+   2586.76,
+   2668.1,
+   "7. Na co nie wydawać (podejście 43:07) + payoff: kartka w 2 kolumnach"
+  ],
+  [
+   2670.6,
+   2695.6,
+   "„…a na dole napisz, co jest za darmo” + zakończenie (bez „nie wiem, co znaczy te akceptacje”)"
+  ]
+ ],
+ "toggles": {
+  "dlugosc": {
+   "decision": "1. Długość: wersja długa czy ~15 min",
+   "default": "jak w nagraniu",
+   "alt": {
+    "drop": [
+     [
+      1145.38,
+      1487.48
+     ]
+    ],
+    "note": "bez przeglądu subskrypcji (→ rolka „z czego zrezygnowałem”); reszta cięć do ~15 min po obejrzeniu"
+   }
+  },
+  "cena-konsultacji": {
+   "decision": "2. „od 5 do 20 tys.” vs skrypt 5–12 tys. netto (31:30)",
+   "default": "jak w nagraniu (5–20 tys.)",
+   "alt": {
+    "drop": [
+     [
+      1895.8,
+      1899.4
+     ]
+    ],
+    "note": "bez „5 do 20 tysięcy”; w montażu właściwym plansza „5–12 tys. zł netto”"
+   }
+  },
+  "3-tysiace": {
+   "decision": "3. „od 3 tysięcy” brzmi jak nasza cena (28:41)",
+   "default": "jak w nagraniu",
+   "alt": {
+    "drop": [
+     [
+      1730.54,
+      1733.7
+     ]
+    ],
+    "note": "bez „a wy tę konsultację robicie od 3 tysięcy”"
+   }
+  },
+  "ban-hermes": {
+   "decision": "4. „Anthropic/Google banują za podpięcie abonamentu” — bez źródła (06:43–08:23)",
+   "default": "jak w nagraniu",
+   "alt": {
+    "drop": [
+     [
+      403.56,
+      504.6
+     ]
+    ],
+    "note": "cała dygresja o banie wycięta; alternatywa: zmiękczyć do „sprawdź regulamin swojego planu” (dogrywka)"
+   }
+  },
+  "tablet": {
+   "decision": "8. Dogrywka z tabletem: liczenie firmy na 10 osób (40:16–41:10)",
+   "default": "jak w nagraniu (bez tabletu)",
+   "alt": {
+    "note": "miejsce na B-roll ok. 3 min po nagraniu w jakości Maksymalnej"
+   }
+  }
+ }
+}
