@@ -24,6 +24,8 @@ from pathlib import Path
 
 import numpy as np
 
+import splice_guard
+
 SNAP = 0.35
 STEP = 0.02
 FADE = 0.03
@@ -38,16 +40,9 @@ def pcm(source, start, end):
 
 
 def quietest(source, t):
-    """Najcichsze okno 20 ms w ±SNAP wokół t (sekunda surówki)."""
-    a = max(0.0, t - SNAP)
-    x = pcm(source, a, t + SNAP)
-    hop = int(16000 * STEP)
-    if len(x) < hop:
-        return t
-    db = [20 * np.log10(np.sqrt(np.mean(x[i:i + hop] ** 2)) + 1e-9) for i in range(0, len(x) - hop, hop)]
-    # przy remisie bliżej zadanego punktu — nie odjeżdżamy w ciszę na pół sekundy bez potrzeby
-    best = min(range(len(db)), key=lambda i: (round(db[i] / 3), abs(a + i * STEP - t)))
-    return round(a + best * STEP + STEP / 2, 3)
+    """Krawędź w PRAWDZIWEJ ciszy w ±SNAP (splice_guard.snap_to_silence). 14.12: „najcichsze okno 20 ms” potrafiło
+    wypaść w dołku między sylabami i uciąć głoskę (VacuActiv v14 „jest | źliwe”)."""
+    return splice_guard.snap_to_silence(source, t, reach=SNAP)[0]
 
 
 def subtract(ranges, drops):
@@ -65,6 +60,7 @@ def main():
     ap.add_argument("plan")
     ap.add_argument("--alt", action="append", default=[], help="przełącznik w wariancie alternatywnym")
     ap.add_argument("--dry", action="store_true")
+    ap.add_argument("--check", action="store_true", help="sklejki przed renderem: krawędzie w ciszy + odsłuch połączeń")
     a = ap.parse_args()
     plan_path = Path(a.plan)
     plan = json.loads(plan_path.read_text())
@@ -79,6 +75,13 @@ def main():
         print(f"  {int(x) // 60:02d}:{x % 60:05.2f}–{int(y) // 60:02d}:{y % 60:05.2f} ({y - x:5.1f} s)  {why}")
     print(f"{plan_path.stem}: {len(snapped)} fragmentów, {int(total) // 60}:{int(total) % 60:02d}"
           f"{' · przełączniki: ' + ', '.join(a.alt) if a.alt else ' · jak w nagraniu'}")
+    if a.check:
+        joins = splice_guard.joins_of([(x, y) for x, y, _ in snapped])
+        problems = splice_guard.edges(source, joins)
+        heard, fresh = splice_guard.listen(source, joins, ROOT / "build" / "rough-cuts" / f"{plan_path.stem}.guard.json")
+        print(f"  odsłuch: {len(joins)} sklejek, nowych {fresh}")
+        problems = splice_guard.accept(problems + heard, [tuple(x) for x in plan.get("guard_ok", [])])
+        raise SystemExit(splice_guard.report(problems, plan_path.stem))
     if a.dry:
         return
     out_dir = ROOT / "build" / "rough-cuts"

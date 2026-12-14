@@ -491,6 +491,7 @@ Film idzie do oceny dopiero po tej liście:
 - [ ] skaner zająknięć przepuszczony, każde podejrzane słowo sprawdzone wycinkiem (Whisper skleja powtórki)
 - [ ] korekta znaczeniowa transkryptu zrobiona przed cięciem (§2), lista zamian słów poszła do Mateusza przed renderem
 - [ ] `edge_check.py` zaliczony: początek, koniec i cięcia na granicy słowa, ostatnie 2 s kończą zdanie (§2)
+- [ ] **przed renderem** `splice_guard` zaliczony (`episode_round.sh <id> --check`, `rough_cut.py <plan> --check`): krawędzie dociągnięte do prawdziwej ciszy, przy żadnej sklejce nie ginie słowo; render dopiero po ✓ (MK 14.12: „gdzie jest wąskie gardło”)
 - [ ] okładka z ikonami narzędzi, ekrany z różnymi przejściami, nazwa narzędzia = jego ekran i logo
 - [ ] twarz ostra w każdym fragmencie
 - [ ] obraz i dźwięk w synchronie od początku do końca

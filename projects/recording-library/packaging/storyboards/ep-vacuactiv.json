@@ -378,7 +378,7 @@
   },
   {
    "type": "slate",
-   "at": 475.49,
+   "at": 474.83,
    "until": "+3.6",
    "kicker": "Rozdział 9",
    "text": "Codzienny briefing przyjemnością",
@@ -388,7 +388,7 @@
    "type": "mockup",
    "name": "telegram",
    "mode": "brief",
-   "at": 479.14,
+   "at": 478.48,
    "until": "+12"
   },
   {
@@ -415,7 +415,7 @@
   },
   {
    "type": "slate",
-   "at": 521.35,
+   "at": 520.69,
    "until": "+3.6",
    "kicker": "Rozdział 10",
    "text": "Zamówienie z Telegrama w trzech kliknięciach",
@@ -425,7 +425,7 @@
    "type": "mockup",
    "name": "telegram",
    "mode": "order",
-   "at": 525.0,
+   "at": 524.34,
    "until": "+12"
   },
   {
@@ -438,7 +438,7 @@
   },
   {
    "type": "slate",
-   "at": 551.32,
+   "at": 550.66,
    "until": "+3.6",
    "kicker": "Rozdział 11",
    "text": "Obsidian + Hermes + Codex",
@@ -579,7 +579,7 @@
   },
   {
    "type": "slate",
-   "at": 760.82,
+   "at": 760.46,
    "until": "+3.6",
    "kicker": "Rozdział 12",
    "text": "Fundamenty i systemy zamknięte",
@@ -588,7 +588,7 @@
   {
    "type": "beat",
    "style": "slam",
-   "at": 764.47,
+   "at": 764.11,
    "until": "+3.6",
    "label": "Systemy zamknięte",
    "lines": [
@@ -626,7 +626,7 @@
   },
   {
    "type": "slate",
-   "at": 854.98,
+   "at": 854.62,
    "until": "+3.6",
    "kicker": "Rozdział 13",
    "text": "Najpierw konsultacje, ludzie, nawyk",
@@ -634,7 +634,7 @@
   },
   {
    "type": "broll",
-   "at": 857.83,
+   "at": 857.47,
    "until": "+3.6",
    "src": "assets/broll/hf/video/h12-konsultacja-na-hali.mp4",
    "kicker": "flowbiz",

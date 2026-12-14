@@ -826,66 +826,66 @@
     "ins-outro"
    ]
   ],
-  "chapters": "0:00 W tym odcinku\n0:15 Wstęp\n0:49 Asystent AI do zarządzania firmą\n1:18 ChatGPT zapomina i halucynuje\n2:38 Dane w głowach, na kartkach, w mailach\n3:49 Mózg firmy: 100–150 GB danych\n4:37 „Chcę codzienny brief”\n5:13 Open Mercato jako fundament\n5:31 Dlaczego gotowce się nie wdrażają\n6:44 Excel kierownika → widoki w systemie\n8:45 Codzienny briefing przyjemnością\n9:31 Zamówienie z Telegrama w trzech kliknięciach\n10:26 Obsidian + Hermes + Codex\n13:56 Fundamenty i systemy zamknięte\n15:30 Najpierw konsultacje, ludzie, nawyk",
+  "chapters": "0:00 W tym odcinku\n0:19 Wstęp\n0:53 Asystent AI do zarządzania firmą\n1:21 ChatGPT zapomina i halucynuje\n2:41 Dane w głowach, na kartkach, w mailach\n3:52 Mózg firmy: 100–150 GB danych\n4:41 „Chcę codzienny brief”\n5:17 Open Mercato jako fundament\n5:35 Dlaczego gotowce się nie wdrażają\n6:48 Excel kierownika → widoki w systemie\n8:48 Codzienny briefing przyjemnością\n9:34 Zamówienie z Telegrama w trzech kliknięciach\n10:29 Obsidian + Hermes + Codex\n13:59 Fundamenty i systemy zamknięte\n15:33 Najpierw konsultacje, ludzie, nawyk",
   "chapter_list": [
    {
     "t": 0.0,
     "title": "W tym odcinku"
    },
    {
-    "t": 15.8,
+    "t": 19.5,
     "title": "Wstęp"
    },
    {
-    "t": 49.4,
+    "t": 53.1,
     "title": "Asystent AI do zarządzania firmą"
    },
    {
-    "t": 78.1,
+    "t": 81.8,
     "title": "ChatGPT zapomina i halucynuje"
    },
    {
-    "t": 158.0,
+    "t": 161.7,
     "title": "Dane w głowach, na kartkach, w mailach"
    },
    {
-    "t": 229.0,
+    "t": 232.7,
     "title": "Mózg firmy: 100–150 GB danych"
    },
    {
-    "t": 277.8,
+    "t": 281.5,
     "title": "„Chcę codzienny brief”"
    },
    {
-    "t": 313.9,
+    "t": 317.6,
     "title": "Open Mercato jako fundament"
    },
    {
-    "t": 331.8,
+    "t": 335.5,
     "title": "Dlaczego gotowce się nie wdrażają"
    },
    {
-    "t": 404.4,
+    "t": 408.2,
     "title": "Excel kierownika → widoki w systemie"
    },
    {
-    "t": 525.1,
+    "t": 528.4,
     "title": "Codzienny briefing przyjemnością"
    },
    {
-    "t": 571.0,
+    "t": 574.1,
     "title": "Zamówienie z Telegrama w trzech kliknięciach"
    },
    {
-    "t": 626.2,
+    "t": 629.3,
     "title": "Obsidian + Hermes + Codex"
    },
    {
-    "t": 836.2,
+    "t": 839.5,
     "title": "Fundamenty i systemy zamknięte"
    },
    {
-    "t": 930.4,
+    "t": 933.7,
     "title": "Najpierw konsultacje, ludzie, nawyk"
    }
   ],
@@ -894,34 +894,34 @@
     "t": 0.0,
     "id": "teaser",
     "label": "w tym odcinku (fragmenty)",
-    "length": 15.8
+    "length": 19.5
    },
    {
-    "t": 15.8,
+    "t": 19.5,
     "id": "jingle-sting",
     "label": "jingle (stopklatka)",
     "length": 1.6
    },
    {
-    "t": 17.4,
+    "t": 21.1,
     "id": "ins-intro",
     "label": "przedstawienie",
     "length": 30.2
    },
    {
-    "t": 47.6,
+    "t": 51.4,
     "id": "ins-back",
     "label": "powrót do tematu",
     "length": 1.8
    },
    {
-    "t": 600.7,
+    "t": 603.7,
     "id": "ins-mid",
     "label": "wstawka w środku",
     "length": 25.6
    },
    {
-    "t": 981.8,
+    "t": 985.2,
     "id": "ins-outro",
     "label": "zakończenie",
     "length": 15.9

@@ -11,19 +11,26 @@ mapa.json (stary czas → nowy, do przeliczenia teasera i kotwic liczbowych) + w
 
   python3 tools/episode_recut.py ep-vacuactiv            # cięcia z CUTS niżej
   python3 tools/episode_recut.py ep-vacuactiv --dry      # tylko zakresy i czas
+  python3.13 tools/episode_recut.py ep-vacuactiv --check # sklejki przed renderem (sekundy; kod 1 = popraw cięcia)
 """
 import json
 import sys
 
 import cut
+import splice_guard
 from fillers import MIN_PIECE, levels, subtract
 from sources import DATA, LIBRARY
 
-SNAP = 0.12
+SNAP = 0.2
 
 PLANS = {
     "ep-vacuactiv": dict(
         source="vacum", title="Agent AI dla właściciela firmy", origin_words="words-v1.json",
+        # wyjątki splice_guard (--check) po odsłuchu: (czas sklejki w źródle, co słychać naprawdę)
+        guard_ok=[
+            (695.50, "Whisper na 2 s: „Chagipity” = „ChatGPT”, słowo całe; sklejka w B2/B3 v9–v15 bez uwag"),
+            (68.50, "„jest” to Whisper na wyciętym „yyy” (RMS: mowa 67,63–68,14 w wycięciu); zostaje „mają | ograniczony kontekst” (mowa od 68,53), całe"),
+        ],
         cuts=[
             # (od, do, co) — czas mastera v1; MK 13.12: „popraw wszystko” (B2/B3 13.12 + decyzje 1–4)
             (0.00, 1.46, "„Eee,” przed „Klient zgłosił się”"),
@@ -86,7 +93,7 @@ PLANS = {
             (463.42, 463.66, "„tego, tego Excela” — zostaje raz"),
             (499.18, 500.98, "„na temat etapów,” — zostaje „na temat postępów produkcji”"),
             (679.62, 682.97, "„tą, eee, pamięć kończy, tak? Ta pamięć” — zostaje „a ten plik kiedyś się kończy”"),
-            (782.40, 783.92, "„eee,” przed „nie jest możliwe”"),
+            (782.40, 783.66, "! „eee,” przed „nie jest możliwe” (14.12 v15: koniec 783,92 zjadał „mo-” z „możliwe” — B2 „jest źliwe”; mowa w źródle od 826,24)"),
             (903.46, 904.24, "„yyy” przed „jako Flowbiz”"),
             (963.76, 964.30, "„na, na, na dzisiaj” — zostaje raz"),
         ],
@@ -105,6 +112,10 @@ PLANS = {
         # (brak dołka przed „zadanie”), „u tego, tego właściciela” ~225 s; we wstawce ins-mid (wspólny klocek, poza tym
         # odcinkiem) „Wszystkim, poczekaj” i porzucone „gdzie będziesz”.
         # 14.12, runda 9 — B2/B3 na v9. Czas mastera v9 (mapa-v9.json).
+        # 14.12, runda 13 — B2 na v13 (nowy teaser). Czas mastera v13 (mapa-v13.json).
+        cuts_v13=[
+            (366.70, 367.36, "! „Eee,” po „ale miał swój sposób.” — zostaje „…swój sposób. Miał na tyle ten sposób ułożony”"),
+        ],
         # 14.12, runda 11 — B2/B3 na v11. Czas mastera v11 (mapa-v11.json).
         cuts_v11=[
             (212.42, 214.30, "! przejęzyczenie „dowolne zadanie” (poprawione na „pytania”) — zostaje „nagle pytania właściciela…” (B2 E, B3 D)"),
@@ -159,11 +170,13 @@ PLANS = {
 
 
 def snap(t, forward):
-    """Najcichsze miejsce w ±SNAP wokół t (dla krawędzi cięcia)."""
-    rows = levels(PLAN["source"], max(0.0, t - SNAP), t + SNAP)
-    if not rows:
-        return t
-    return round(min(rows, key=lambda r: (r[1], abs(r[0] - t)))[0], 3)
+    """Krawędź cięcia w PRAWDZIWEJ ciszy w ±SNAP wokół t (splice_guard). 14.12 v14: „najcichsze okno 20 ms” trafiało
+    w dołek między sylabami (−48 dB w „możliwe” przy mowie −25 dB) i cięcie zjadało „mo-”. Brak ciszy → t bez zmian,
+    a --check zgłosi krawędź w mowie."""
+    if "--old-snap" in sys.argv:
+        rows = levels(PLAN["source"], max(0.0, t - SNAP), t + SNAP)
+        return round(min(rows, key=lambda r: (r[1], abs(r[0] - t)))[0], 3) if rows else t
+    return splice_guard.snap_to_silence(cut.SOURCES[PLAN["source"]], t, reach=SNAP)[0]
 
 
 def remap(t, ranges):
@@ -197,6 +210,9 @@ if __name__ == "__main__":
     if PLAN.get("cuts_v2"):   # runda 2: czas mastera v2 → v1 (mapa-v2.json = zakresy v1 zachowane w v2)
         old_ranges = json.load(open(folder / "mapa-v2.json"))["ranges"]
         cuts += [(unmap(a, old_ranges), unmap(b, old_ranges), why) for a, b, why in PLAN["cuts_v2"]]
+    if PLAN.get("cuts_v13"):   # runda 13: czas mastera v13 → v1 (mapa-v13.json)
+        old_ranges = json.load(open(folder / "mapa-v13.json"))["ranges"]
+        cuts += [(unmap(a, old_ranges), unmap(b, old_ranges), why) for a, b, why in PLAN["cuts_v13"]]
     if PLAN.get("cuts_v11"):   # runda 11: czas mastera v11 → v1 (mapa-v11.json)
         old_ranges = json.load(open(folder / "mapa-v11.json"))["ranges"]
         cuts += [(unmap(a, old_ranges), unmap(b, old_ranges), why) for a, b, why in PLAN["cuts_v11"]]
@@ -242,6 +258,14 @@ if __name__ == "__main__":
     ranges = [r for r in ranges if r[1] - r[0] > 0.05]
     new_total = sum(b - a for a, b in ranges)
     print(f"{clip_id}: {total:.1f} s → {new_total:.1f} s, zakresów {len(ranges)}")
+    if "--check" in sys.argv:   # szybka kontrola sklejek PRZED renderem: krawędzie w ciszy (RMS) + odsłuch połączeń
+        source = cut.SOURCES[PLAN["source"]]
+        joins = splice_guard.joins_of(ranges)
+        problems = splice_guard.edges(source, joins)
+        heard, fresh = splice_guard.listen(source, joins, folder / "splice-guard.json")
+        print(f"  odsłuch: {len(joins)} sklejek, nowych {fresh} (reszta z pamięci podręcznej)")
+        problems = splice_guard.accept(problems + heard, PLAN.get("guard_ok", []))
+        sys.exit(splice_guard.report(problems, clip_id))
     if "--dry" in sys.argv:
         sys.exit(0)
     cut.COLOR_GRADE = "null"   # master v1 ma już korektę koloru

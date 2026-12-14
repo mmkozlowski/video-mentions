@@ -1,3 +1,4 @@
 - [Wariant --anim dziedziczy bramki oryginału](anim-dziedziczy-bramki-oryginalu.md) — rolki sprzed 08.12 bez B2/B3; najpierw poprawka cięć, potem animacje
 - [Pokazuj w Studiu, nie w HTML](pokazuj-w-studiu-nie-w-html.md) — MK 14.12: bez podglad.html, tailnet tylko na pliki
 - [Rolki IG bez muzyki](rolki-ig-bez-muzyki.md) — MK 14.12: wariant --ig z music_bed false, MK dodaje utwór w IG
+- [Kontrola sklejek przed renderem](kontrola-sklejek-przed-renderem.md) — splice_guard --check przed każdym renderem; Whisper pomija urwane słowo

@@ -77,10 +77,11 @@ TEASERS = {
                  (152.46, 156.99),  # „zajmowało jedno zamówienie około 10 minut do 15,”
                  (347.24, 351.33),  # „kilkanaście produktów potrafiło być wprowadzanych na przykład cały …”
                  (226.47, 235.48)],  # „Wyobraź sobie, że ściąga ktoś z ciebie 100 godzin miesięcznie ręczn…”
-    "ep-vacuactiv": [(120.32, 125.59),  # „dane są w głowach, na kartkach, na mailach” — 14.12 runda 12: czasy mastera v13 (episode_recut.py)
-                     (320.36, 324.75),  # „Duże systemy wdraża się kilka miesięcy i te wdrożenia też nie kończą się sukcesem” (koniec za „-sem”, B3 A)
-                     (385.55, 391.69)],  # „nauka i wdrożenie tego kierownika produkcji naprawdę, uwierzcie mi, że zajęła godzinę”
-                     # „Tam było między 100 a 150 giga” wypadło z teasera (B3 C: „tam” bez odniesienia)
+    "ep-vacuactiv": [(120.52, 125.5),  # „Dane są w głowach, na kartkach, na mailach.” — 14.12 MK: nowy teaser, czasy mastera v15
+                     (577.68, 585.74),  # „I dostajesz project managera, który przypomina Ci o ważnych sprawach… opóźnienia na produkcji.”
+                     (384.86, 391.34)],  # „Ale nauka i wdrożenie tego kierownika produkcji naprawdę, uwierzcie mi, że zajęła godzinę.”
+                     # 14.12 MK „dziwne przyspieszenia i ucina »zajęła godzi…«”: stary fragment 2 („Duże systemy…”) miał 3 sklejki
+                     # w 4,4 s, koniec 3. fragmentu był 0,19 s przed końcem „godzinę”. Fragmenty teasera: bez sklejek, koniec w ciszy.
     "ep-module": [(52.43, 55.73),  # „Odpalają agenta, proszą o system, dostają system.”
                 (181.56, 188.59),  # „Tej jednej kartki dotyka kilka, czasem kilkadziesiąt osób w zależno…”
                 (409.28, 414.56),  # „Zaczynasz od kart technicznych, a po miesiącu budujesz wielkiego ER…”

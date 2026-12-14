@@ -2,14 +2,14 @@
  "id": "ep-vacuactiv",
  "file": "final/samples/ep-vacuactiv__youtube-F--with-inserts.mp4",
  "model": "opus",
- "checked_at": "2026-12-14T08:01:11",
+ "checked_at": "2026-12-14T09:51:36",
  "ok": false,
  "items": {
   "A": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": ""
+   "note": "Na cięciu 8 (124,07) okno słychać jako „Wydaje mi się, że to jest pamięć” zamiast „języku potocznym, że to jest pamięć”. „Języku” trwa według transkrypcji 2,0 s, a cięcie wypada w jego środku. Warto odsłuchać, ale z samego zapisu nie mam pewności, że to ucięcie."
   },
   "B": {
    "ok": true,
@@ -18,16 +18,16 @@
    "note": ""
   },
   "C": {
-   "ok": true,
-   "quote": "",
-   "time": null,
-   "note": ""
+   "ok": false,
+   "quote": "…Dziękuję Wam na dzisiaj i do usłyszenia. | Dziękuję.",
+   "time": 1005.6,
+   "note": "Po pożegnaniu zostało osobne „Dziękuję” (1005,6–1005,8; ze słuchu „Dzień dobry”). To resztka spoza nagrania, rolka powinna kończyć się na „do usłyszenia”."
   },
   "D": {
    "ok": false,
-   "quote": "Poczekaj, zatrzymam Cię tu na… zatrzymam Cię tu na… chwilę",
-   "time": 601.1,
-   "note": "Zapis z okna przy cięciu 56 ma tę frazę dwa razy. Transkrypcja słów ściska „Cię” i „tu” do 0,1 s, a „na” rozciąga do 1,0 s (601,7–602,7). Tak wyglądały wcześniejsze, wygładzone przez Whispera powtórki („niż”, „nie kończ… na”). Przed renderem trzeba przesłuchać wstawkę z zaproszeniem na konsultacje i zostawić jedną próbę."
+   "quote": "a jak to wpłynęło dalej na, yyy, tego właściciela",
+   "time": 510.1,
+   "note": "Odsłuch cięcia 50 wyraźnie łapie „yyy” przed „tego”, a „tego” jest rozciągnięte do 0,9 s (510,1–511,0). Podobnie w długich zakresach bez cięć: „i… powodował” (102,7–105,2, „powodował” 1,6 s), „daje… [mmm] ogromne korzyści” (947,2–949,3, ze słuchu „Mówi, ogromne”) i prawdopodobny falstart „w Hermesie, w o… Obsidianie” (~672,7)."
   },
   "E": {
    "ok": true,
@@ -45,13 +45,13 @@
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Sprawdziłem 4 z 120 klatek: cięcia 20 i 56 przykrywa plansza (lista punktów, „Puenta”). Uwaga, nie blokuje: cięcia 19–21 (233,16 / 233,96 / 234,95), 4–5 i 28–29 dzieli mniej niż 1 s. Głowa może tam skakać, jeśli nie przykrywa ich plansza."
+   "note": "Uwaga: pary cięć bardzo blisko siebie — 4/5 (81,10 / 81,60), 28/29 (308,21 / 308,69), 30/31 (325,28 / 325,81). Na klatkach 28 przed i po jest ta sama poza bez wyraźnej zmiany planu, czyli dwa skoki w pół sekundy. Przy 29 wchodzi plansza, więc przeskok jest przykryty."
   },
   "H": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Na planszach nie ma cen, licencji ani płatnych funkcji. „100–150 GB” i „Milion tokenów” to liczby z mowy, a nie z cennika."
+   "note": ""
   },
   "I": {
    "ok": true,
@@ -90,6 +90,6 @@
    "note": ""
   }
  },
- "notatka_mk": "W zaproszeniu na konsultacje (~600,7 s) słyszę „zatrzymam Cię tu na… zatrzymam Cię tu na… chwilę”. Zostaw jedną próbę, tę pełną z „chwilę”, i sprawdź, czy rozciągnięte „na” nie chowa jeszcze „eee”.",
+ "notatka_mk": "Wytnij wypełniacze: „na, yyy, tego właściciela” (~510 s), „i… powodował” (~103 s) i „daje… ogromne korzyści” (~948 s); odsłuchaj też falstart „w o… Obsidianie” (~672 s). Utnij końcowe „Dziękuję” po „do usłyszenia”. Przy 308 s są dwa cięcia w pół sekundy bez zmiany planu, a cięcie 8 (124 s, „języku potocznym”) też warto odsłuchać.",
  "uwagi": []
 }
