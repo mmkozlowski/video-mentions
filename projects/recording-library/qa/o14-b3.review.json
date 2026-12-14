@@ -2,56 +2,56 @@
  "id": "o14-b3",
  "file": "final/samples/o14-b3--anim__reels-F.mp4",
  "model": "opus",
- "checked_at": "2026-12-13T19:55:19",
+ "checked_at": "2026-12-14T10:53:58",
  "ok": true,
  "items": {
   "A": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Końcówki na cięciach całe: „potrzebujesz.” (8,14), „sześciu.” (12,01), „to.” (13,76), „rok.” (24,35). W zapisie ze słuchu każde słowo jest pełne."
+   "note": ""
   },
   "B": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Rolka zaczyna się od „Raz, dwa, trzy…”, a nagłosy po cięciach są całe („O wiele”, „Jest”, „bo trzeba”)."
+   "note": ""
   },
   "C": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "„Wszystko zależy to, od czego potrzebujesz” to mój naturalny skrót w mowie, nie zostawiona poprawka."
+   "note": ""
   },
   "D": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Whisper rozciągnął „ponad” na 0,9 s (43,2–44,1), ale w zapisie ze słuchu nie ma tam wypełniacza ani powtórki, a w pobliżu nie ma cięcia. Przeciągnięte „Dziękuję” to ostatnie słowo rolki, więc to nie jest D."
+   "note": "„ponad” rozciągnięte (0,9 s), ale w zapisie ze słuchu nie ma wypełniacza, a końcówka „normę” jest poprawna. Nie flaguję."
   },
   "E": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Hook z liczeniem pól („osiem pól. Ty możesz mieć dziesięć, piętnaście, trzy”) jest domknięty i wraca w „Na początku trzy?”."
+   "note": ""
   },
   "F": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "O jakie pola chodzi, mówią plansze w tej samej scenie: „Pola na start”, „Kiedy ustalić pola”. Etapy „Specyfikacja” i „Po roku” mają podpisy."
+   "note": ""
   },
   "G": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Cięcia 1–6 i 8–10 przykrywają plansze. Cięcie 7 (26,35) to ujęcie z kamery z wyraźnym zoom-cutem (twarz większa po cięciu)."
+   "note": "uwaga w „uwagi” (G blokuje B2)"
   },
   "H": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Na planszach nie ma cen, licencji ani płatnych funkcji. Nie ma też znaczników roboczych."
+   "note": ""
   },
   "I": {
    "ok": true,
@@ -90,6 +90,15 @@
    "note": ""
   }
  },
- "notatka_mk": "",
- "uwagi": []
+ "notatka_mk": "Dźwiękowo czysto, nie ma urwanych słów ani wypełniaczy. Na 26,35 s („bo trzeba te dane”) głowa skacze w tym samym kadrze pod planszą „TRUDNIEJ”. Daj tam zoom-cut albo pełną planszę.",
+ "uwagi": [
+  {
+   "G": {
+    "ok": false,
+    "quote": "trudniejsze, bo | trzeba te dane",
+    "time": 26.35,
+    "note": "Cięcie 7: przed nim i po nim jest twarz pod półprzezroczystą planszą, ta sama poza i ten sam kadr. Głowa lekko przeskakuje, nie ma zoom-cut. Słabo widać przez przyciemnienie, ale to jest skok. Pozostałe cięcia są pod pełną planszą animowaną."
+   }
+  }
+ ]
 }

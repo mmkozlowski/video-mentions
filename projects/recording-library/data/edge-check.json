@@ -1,7 +1,7 @@
 {
  "o14-b3": {
   "label": "o14-b3",
-  "file": "/Users/mac/orca/workspaces/video-mentions/cmo-produkcja-wideo/projects/recording-library/build/library/o14-b3/master.mp4",
+  "file": "/Users/mac/orca/workspaces/video-mentions/rolki-anim-noc/projects/recording-library/build/library/o14-b3/master.mp4",
   "ok": true,
   "fail": [],
   "warn": [
@@ -734,7 +734,7 @@
  },
  "ch-om-5-erp-lat-90": {
   "label": "ch-om-5-erp-lat-90",
-  "file": "/Users/mac/orca/workspaces/video-mentions/rolki-anim-partia-03/projects/recording-library/build/library/ch-om-5-erp-lat-90/master.mp4",
+  "file": "/Users/mac/orca/workspaces/video-mentions/rolki-anim-noc/projects/recording-library/build/library/ch-om-5-erp-lat-90/master.mp4",
   "ok": true,
   "fail": [],
   "warn": [
@@ -915,5 +915,71 @@
   "tail_db": -41.1,
   "head": "Ale często pojawiało się problem taki...",
   "tail": "i przyspieszyć sposób dostawy."
+ },
+ "ad-33-g1": {
+  "label": "ad-33-g1",
+  "file": "/Users/mac/orca/workspaces/video-mentions/rolki-anim-noc/projects/recording-library/build/library/ad-33-g1/master.mp4",
+  "ok": true,
+  "fail": [],
+  "warn": [
+   "sklejka 20.22 s: mowa przed cięciem (-43.7 dB) — odsłuchaj",
+   "sklejka 21.51 s: mowa przed cięciem (-28.2 dB) — odsłuchaj",
+   "brak segments.json — cięcia w środku rolki niesprawdzone względem źródła (stary eksport)"
+  ],
+  "speech_db": -30.9,
+  "head_db": -83.3,
+  "tail_db": -55.0,
+  "head": "Programista mówi...",
+  "tail": "i zostaw do siebie kontakt."
+ },
+ "ch-vacu-1-chatgpt-zapomina": {
+  "label": "ch-vacu-1-chatgpt-zapomina",
+  "file": "/Users/mac/orca/workspaces/video-mentions/rolki-anim-noc/projects/recording-library/build/library/ch-vacu-1-chatgpt-zapomina/master.mp4",
+  "ok": false,
+  "fail": [
+   "początek w środku dźwięku: -32.2 dB w pierwszych 20 ms (mowa -28.6 dB, brak ciszy < -43.6 i dołka — najcichsze dalej -52.0)",
+   "koniec w mowie (urwane słowo): -26.9 dB w ostatnich 80 ms (mowa -28.6 dB, cisza < -45.0)"
+  ],
+  "warn": [
+   "sklejka 33.90 s: mowa przed cięciem (-28.1 dB) — odsłuchaj",
+   "sklejka 33.90 s: mowa po cięciem (-28.1 dB) — odsłuchaj",
+   "sklejka 51.00 s: mowa przed cięciem (-30.5 dB) — odsłuchaj",
+   "sklejka 51.00 s: mowa po cięciem (-31.5 dB) — odsłuchaj",
+   "brak segments.json — cięcia w środku rolki niesprawdzone względem źródła (stary eksport)"
+  ],
+  "speech_db": -28.6,
+  "head_db": -32.2,
+  "tail_db": -26.9,
+  "head": "Jaki był problem? Problem był taki...",
+  "tail": "i powoduje jeszcze większą frustrację."
+ },
+ "ad-11-r1": {
+  "label": "ad-11-r1",
+  "file": "/Users/mac/orca/workspaces/video-mentions/rolki-anim-noc/projects/recording-library/build/library/ad-11-r1/master.mp4",
+  "ok": true,
+  "fail": [],
+  "warn": [
+   "sklejka 3.79 s: mowa przed cięciem (-37.2 dB) — odsłuchaj",
+   "brak segments.json — cięcia w środku rolki niesprawdzone względem źródła (stary eksport)"
+  ],
+  "speech_db": -28.0,
+  "head_db": -83.3,
+  "tail_db": -82.3,
+  "head": "11.",
+  "tail": "o Twoich największych bolączkach."
+ },
+ "ad-14-r4": {
+  "label": "ad-14-r4",
+  "file": "/Users/mac/orca/workspaces/video-mentions/rolki-anim-noc/projects/recording-library/build/library/ad-14-r4/master.mp4",
+  "ok": true,
+  "fail": [],
+  "warn": [
+   "brak segments.json — cięcia w środku rolki niesprawdzone względem źródła (stary eksport)"
+  ],
+  "speech_db": -26.2,
+  "head_db": -83.0,
+  "tail_db": -79.8,
+  "head": "Twój ERP...",
+  "tail": "u ciebie firmy."
  }
 }

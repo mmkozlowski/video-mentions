@@ -29,7 +29,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 from package import BRAND, GSAP, PALETTES, SFX_DIR, add_sfx, hf  # noqa: E402
-from sources import BUILD, PROJECT  # noqa: E402
+from sources import BUILD, LIBRARY, PROJECT  # noqa: E402
 
 FINALS = Path.home() / "Media/flowbiz-wideo/projects/recording-library/final/samples"
 W, H, FPS = 1080, 1920, 30
@@ -109,6 +109,7 @@ class Sample:
     def __init__(self, spec, clock, dur):
         self.spec, self.clock, self.dur = spec, clock, dur
         self.html, self.js, self.media, self.n = [], [], {}, 0
+        self.beats = []   # chwile zmiany obrazu bez dźwięku (punch) — do kontroli rytmu
         self.sfx = []   # (s osi próbki, plik w assets/sfx, szczyt dBFS) — moment = klatka, w której element się pojawia
 
     def cue(self, t, name, peak):
@@ -555,6 +556,52 @@ class Sample:
                            f'tl.fromTo("#{oid}-x",{{opacity:0,scale:2.4,rotation:-18}},{{opacity:1,scale:1,rotation:-8,duration:.25,ease:"power4.out"}},{tu + .15});')
         self.js.append(f'tl.to("#{oid}",{{opacity:0,y:80,duration:.3,ease:"power2.in"}},{out - .3});')
 
+    # ── 14.12 (MK: „wideo poprawiaj pod kątem animacji i dynamiki, razem z dźwiękiem”) ──
+    def slam(self, el):
+        """Uderzenie słowem: 2–4 słowa/liczba wjeżdżają dużym napisem z drgnięciem kadru i dźwiękiem uderzenia.
+        Na najmocniejszych słowach (liczba, puenta) — 3–5 na rolkę, nie więcej, bo przestaje działać."""
+        for it in el["items"]:
+            sid, t = self.uid("sl"), self.clock.at(it["at"])
+            end = self.clock.at(it["until"]) if it.get("until") else t + it.get("hold", 1.4)
+            cls = "slam alt" if it.get("alt") else "slam"
+            self.html.append(f'<div class="{cls}" id="{sid}" style="top:{it.get("y", 560)}px;font-size:{it.get("size", 120)}px">'
+                             f'{html.escape(it["text"])}</div>')
+            self.cue(t - .02, it.get("sfx", "uderzenie-4.mp3"), it.get("peak", -16))
+            self.js.append(f'tl.fromTo("#{sid}",{{opacity:0,scale:2.1,rotation:{it.get("rot", -4)}}},'
+                           f'{{opacity:1,scale:1,rotation:{it.get("rot", -4) / 2},duration:.18,ease:"power4.in"}},{t});'
+                           f'tl.fromTo("#root",{{x:0,y:0}},{{x:"random(-14,14)",y:"random(-10,10)",duration:.04,repeat:5,yoyo:true,'
+                           f'ease:"none",clearProps:"x,y"}},{t + .17});'
+                           f'tl.to("#{sid}",{{scale:1.06,duration:{max(.3, end - t - .5):.2f},ease:"sine.out"}},{t + .2});'
+                           f'tl.to("#{sid}",{{opacity:0,scale:.85,y:-40,duration:.22,ease:"power2.in"}},{end - .22});')
+
+    def punch(self, el):
+        """Akcentowe przybliżenie całego kadru na słowie (puenta, liczba) — inne niż skoki planu na sklejkach bazy:
+        szybki wjazd 0,12 s, trzymanie, łagodny powrót. origin = miejsce twarzy (w układzie split twarz jest na dole)."""
+        for it in el["items"]:
+            t = self.clock.at(it["at"])
+            hold = (self.clock.at(it["until"]) - t) if it.get("until") else it.get("hold", 1.2)
+            self.beats.append(t)
+            self.js.append(f'tl.to("#base",{{scale:{it.get("scale", 1.18)},transformOrigin:"{it.get("origin", "50% 72%")}",'
+                           f'duration:.12,ease:"power3.out"}},{t});'
+                           f'tl.to("#base",{{scale:1,duration:.35,ease:"power2.inOut"}},{t + hold});')
+            if it.get("sfx"):
+                self.cue(t, it["sfx"], it.get("peak", -20))
+
+    def payoff(self, el):
+        """Dźwięk puenty: narastanie, które kończy się w klatce puenty, i akord na niej (opcjonalnie błysk)."""
+        t = self.clock.at(el["at"])
+        self.cue(t - el.get("lead", 1.3), el.get("riser", "narastanie-1.mp3"), el.get("riser_peak", -24))
+        self.cue(t, el.get("hit", "puenta-4.mp3"), el.get("peak", -17))
+        if el.get("flash", True):
+            fid = self.uid("fl")
+            self.html.append(f'<div class="flash" id="{fid}"></div>')
+            self.js.append(f'tl.fromTo("#{fid}",{{opacity:.55}},{{opacity:0,duration:.35,ease:"power2.out"}},{t});')
+
+    def rhythm_report(self, splices, limit=5.0):
+        """Kontrola rytmu: odcinki dłuższe niż `limit` s, w których nie dzieje się nic (efekt, przybliżenie, sklejka bazy)."""
+        marks = sorted({0.0, self.dur, *[t for t, _, _ in self.sfx], *self.beats, *splices})
+        return [(round(a, 2), round(b, 2)) for a, b in zip(marks, marks[1:]) if b - a > limit]
+
     def sound(self, el):
         """Same efekty pod animacje, które już są w gotowym pliku (plansze, makiety) — w klatce ich pojawienia się."""
         for it in el["items"]:
@@ -637,6 +684,10 @@ html,body{{width:{W}px;height:{H}px;overflow:hidden;background:#000;font-family:
 .lbl small{{display:block;margin-top:10px;font-size:20px;font-weight:800;color:#0E1F1A;letter-spacing:.06em}}
 .parcel{{position:absolute;left:530px;top:290px;width:340px;height:96px;border-radius:14px;background:#C89A62;opacity:0;
   box-shadow:inset 0 -14px 0 rgba(0,0,0,.12),0 10px 24px rgba(0,0,0,.4)}}
+.slam{{position:absolute;left:0;right:0;z-index:7;opacity:0;text-align:center;font-weight:900;letter-spacing:-2px;word-spacing:28px;line-height:1;
+  color:#fff;text-transform:uppercase;-webkit-text-stroke:4px #071B15;paint-order:stroke fill;text-shadow:0 10px 0 #071B15,0 0 60px {p['accent_glow']}}}
+.slam.alt{{color:{p['accent']}}}
+.flash{{position:absolute;inset:0;z-index:8;opacity:0;background:#fff;pointer-events:none}}
 .ipop{{position:absolute;z-index:5;opacity:0;display:flex;flex-direction:column;align-items:center;gap:10px;padding:22px 22px 16px;border-radius:30px;
   background:rgba(7,27,21,.9);border:3px solid {p['accent']};box-shadow:0 0 34px {p['accent_glow']};color:#fff;font-weight:800;font-size:30px;text-align:center}}
 .ipop svg{{display:block}}
@@ -730,6 +781,11 @@ def render_full(spec, snapshot=None, reuse=False):
         shutil.copy(src, base)
     sample = Sample(spec, Clock(reel_words(clip, src), 0.0, dur), dur)
     (folder / "index.html").write_text(sample.build())
+    lib = LIBRARY / clip   # sklejki bazy (oś biblioteki; rolka z tempem 1,05× ma master-x1.05)
+    tempo = 1.05 if (lib / "master-x1.05.mp4").exists() else 1.0
+    splices = [t / tempo for t in json.load(open(lib / "splices.json"))] if (lib / "splices.json").exists() else []
+    gaps = sample.rhythm_report(splices)
+    print(f"   rytm: {'✓ nic nie stoi dłużej niż 5 s' if not gaps else '⚠ bez zmiany > 5 s: ' + ', '.join(f'{a}–{b}' for a, b in gaps)}")
     for media_name, path in sample.media.items():
         shutil.copy(path, folder / "media" / media_name)
     if snapshot is not None:

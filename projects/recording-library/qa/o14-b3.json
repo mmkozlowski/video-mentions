@@ -1,7 +1,7 @@
 {
  "id": "o14-b3",
  "file": "final/samples/o14-b3--anim__reels-F.mp4",
- "checked_at": "2026-12-13T19:53:55",
+ "checked_at": "2026-12-14T10:52:49",
  "ok": true,
  "items": {
   "A": {
@@ -20,25 +20,25 @@
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Nie widać fragmentu wyrwanego z kontekstu ani słowa-poprawki, które zostało samo."
+   "note": "Brak zdań wyrwanych z kontekstu ani samotnych słów-poprawek."
   },
   "D": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Trop 43,24 s („robić | ponad normę”) to szum: przerwa przy „ponad” trwa około 0,9 s, a transkrypt z podpowiedzią nie pokazuje wypełniacza ani powtórki. „Cześć!/Trzy...” przy 5,18 s też nie ma potwierdzenia w tekście. Przerwa 27,0–29,2 s po „przenieść” wygląda na sklejkę, bo w drugim transkrypcie stoi tam „zmienić”, a nie na zająknięcie."
+   "note": "Oba tropy to szum. Luka 5,44–6,24 przy „trzy” nie pokazuje konkretnego wypełniacza. „Ponad” (43,2–44,1) trwa poniżej 1,2 s. Transkrypt z podpowiedzią wypełniaczy nie ma żadnego yyy ani eee."
   },
   "E": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Hook z odliczaniem jest domknięty. Zdania o szybszym dojściu w Open Mercato i o granicach da się zrozumieć. Brak dowodu na zbitkę po sklejce."
+   "note": "„Wszystko zależy to, od czego potrzebujesz” jest potoczne, ale zrozumiałe. Hook „Raz, dwa… osiem pól” jest domknięty, a zdania na sklejkach się łączą."
   },
   "F": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "„Specyfikacje”, „Open Mercato”, „pola” i „architekturę” tłumaczą mowa i plansze („Kartoteka materiału”, „Nowa architektura”, „Ponad normę”)."
+   "note": "„Specyfikacje”, „pola” i „Open Mercato” tłumaczą plansze („Kartoteka materiału”, „Pola na start”, „Specyfikacja”, „Open Mercato”). Etapów z wyliczanki bez wyjaśnienia nie ma."
   },
   "G": {
    "ok": true,
@@ -151,7 +151,7 @@
   },
   {
    "word": "trzy.",
-   "start": 5.94,
+   "start": 5.96,
    "end": 6.08
   },
   {
@@ -642,11 +642,11 @@
   {
    "word": "znaleźć",
    "start": 38.48,
-   "end": 39.04
+   "end": 39.02
   },
   {
    "word": "i",
-   "start": 39.04,
+   "start": 39.02,
    "end": 39.6
   },
   {
@@ -681,7 +681,7 @@
   },
   {
    "word": "żeby",
-   "start": 41.36,
+   "start": 41.34,
    "end": 41.52
   },
   {
@@ -806,7 +806,7 @@
   },
   {
    "word": "a",
-   "start": 49.08,
+   "start": 49.02,
    "end": 49.34
   },
   {
@@ -892,11 +892,11 @@
   {
    "word": "i",
    "start": 54.12,
-   "end": 54.3
+   "end": 54.32
   },
   {
    "word": "zastanowić",
-   "start": 54.3,
+   "start": 54.32,
    "end": 54.74
   },
   {

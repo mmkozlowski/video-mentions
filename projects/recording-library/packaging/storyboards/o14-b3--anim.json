@@ -97,6 +97,131 @@
     "at": "zmienić",
     "until": "tutaj",
     "height": 1030
+   },
+   {
+    "type": "icon_pops",
+    "until": "przenieść",
+    "items": [
+     {
+      "icon": "book",
+      "label": "specyfikacja",
+      "at": "specyfikacji",
+      "x": 150,
+      "y": 800,
+      "size": 56
+     },
+     {
+      "icon": "database",
+      "label": "system po roku",
+      "at": "rok",
+      "x": 730,
+      "y": 800,
+      "size": 56,
+      "rot": -8
+     }
+    ]
+   },
+   {
+    "type": "slam",
+    "items": [
+     {
+      "text": "TRUDNIEJ",
+      "at": "trudniejsze",
+      "y": 150,
+      "size": 130,
+      "alt": true
+     },
+     {
+      "text": "Z GŁOWĄ",
+      "at": "głową",
+      "y": 150,
+      "size": 140,
+      "hold": 1.6
+     }
+    ]
+   },
+   {
+    "type": "punch",
+    "items": [
+     {
+      "at": "kluczowe",
+      "scale": 1.16,
+      "hold": 1.0,
+      "origin": "50% 30%"
+     },
+     {
+      "at": "normę",
+      "scale": 1.16,
+      "hold": 0.9,
+      "origin": "50% 30%"
+     },
+     {
+      "at": "przewidzieć",
+      "scale": 1.14,
+      "hold": 0.8,
+      "origin": "50% 30%"
+     },
+     {
+      "at": "informacji",
+      "scale": 1.14,
+      "hold": 0.9,
+      "origin": "50% 30%"
+     }
+    ]
+   },
+   {
+    "type": "icon_pops",
+    "until": "zbyt#2",
+    "items": [
+     {
+      "icon": "calendar",
+      "label": "na przyszłość",
+      "at": "przyszłość",
+      "x": 150,
+      "y": 800,
+      "size": 56
+     },
+     {
+      "icon": "ruler",
+      "label": "granice",
+      "at": "granice",
+      "x": 730,
+      "y": 800,
+      "size": 56,
+      "rot": -8,
+      "sfx": "klik-2.mp3"
+     }
+    ]
+   },
+   {
+    "type": "icon_pops",
+    "until": "więc#2",
+    "items": [
+     {
+      "icon": "question",
+      "label": "pogubisz się",
+      "at": "pogubić",
+      "x": 150,
+      "y": 800,
+      "size": 56,
+      "sfx": "glitch-4.mp3"
+     },
+     {
+      "icon": "layers",
+      "label": "pole na zapas",
+      "at": "nigdy",
+      "strike_at": "użyjemy",
+      "x": 730,
+      "y": 800,
+      "size": 56,
+      "rot": -8
+     }
+    ]
+   },
+   {
+    "type": "payoff",
+    "at": "głową",
+    "lead": 1.3
    }
   ]
  },
