@@ -1,0 +1,21 @@
+{
+ "palette": "grafit",
+ "label": "ERP I CRM",
+ "lines": [
+  "JEDNO POLE.",
+  "PŁAĆ I CZEKAJ?"
+ ],
+ "strike": [],
+ "sub": "system z lat 90.",
+ "badges": [
+  "Open Mercato"
+ ],
+ "scene": "packaging/covers/v3/erp-lat-90-scena.png",
+ "out": "packaging/covers/v4/erp-lat-90-B-panel.png",
+ "panel_h": 1170,
+ "bottom": {
+  "frame": "packaging/covers/v3/erp-lat-90-dol-z-filmu.png",
+  "src_y": 1170,
+  "out": "packaging/covers/v4/erp-lat-90-B.png"
+ }
+}

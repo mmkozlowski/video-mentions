@@ -1,0 +1,18 @@
+{
+ "palette": "papier",
+ "label": "PROGRAMISTA vs CHATGPT",
+ "lines": [
+  "KTO MA",
+  "RACJĘ?"
+ ],
+ "strike": [],
+ "sub": "programista: 3 miesiące · ChatGPT: 3 dni",
+ "scene": "packaging/covers/v3/programista-scena.png",
+ "out": "packaging/covers/v4/programista-A-panel.png",
+ "panel_h": 1170,
+ "bottom": {
+  "frame": "packaging/covers/v3/programista-dol-z-filmu.png",
+  "src_y": 1170,
+  "out": "packaging/covers/v4/programista-A.png"
+ }
+}

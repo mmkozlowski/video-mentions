@@ -1,0 +1,18 @@
+{
+ "palette": "grafit",
+ "label": "PRODUKCJA",
+ "lines": [
+  "KTO ZAPISAŁ",
+  "ZMIANĘ?"
+ ],
+ "strike": [],
+ "sub": "system i hala rozjeżdżają się",
+ "scene": "packaging/covers/v3/erp-hala-scena.png",
+ "out": "packaging/covers/v4/erp-hala-B-panel.png",
+ "panel_h": 1170,
+ "bottom": {
+  "frame": "packaging/covers/v3/erp-hala-dol-z-filmu.png",
+  "src_y": 1170,
+  "out": "packaging/covers/v4/erp-hala-B.png"
+ }
+}

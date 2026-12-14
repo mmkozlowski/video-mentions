@@ -1,0 +1,130 @@
+{
+ "clip": "ch-vibe-5-gliniane-nogi",
+ "formats": [
+  "reels"
+ ],
+ "motion": {
+  "label": "Animacje + dźwięki (styl D bazowo)",
+  "sound_layers": [
+   {
+    "name": "intro",
+    "file": "assets/jingle/intro-4-uruchomienie-systemu.mp3",
+    "at": 0.0,
+    "peak": -16
+   },
+   {
+    "name": "jingiel",
+    "file": "assets/jingle/jingiel-koniec-startup.mp3",
+    "at": "end-3.57",
+    "peak": -12
+   }
+  ],
+  "elements": [
+   {
+    "type": "cover_image",
+    "img": "packaging/covers/v4/gliniane-nogi-A-panel.png",
+    "hold": 0.8,
+    "h": 1170
+   },
+   {
+    "type": "icon_pops",
+    "until": "zbudujesz",
+    "items": [
+     {
+      "icon": "refresh",
+      "label": "cykl wytwarzania",
+      "at": "cyklu",
+      "x": 60,
+      "y": 170
+     }
+    ]
+   },
+   {
+    "type": "icon_pops",
+    "until": "dopóki",
+    "items": [
+     {
+      "icon": "code",
+      "label": "lokalnie działa",
+      "at": "soft",
+      "x": 60,
+      "y": 170
+     },
+     {
+      "icon": "database",
+      "label": "produkcja",
+      "at": "produkcja",
+      "x": 760,
+      "y": 170,
+      "rot": -8,
+      "sfx": "glitch-4.mp3"
+     }
+    ]
+   },
+   {
+    "type": "icon_pops",
+    "until": "mercato#2",
+    "items": [
+     {
+      "icon": "code",
+      "label": "lokalnie",
+      "at": "lokalnie",
+      "x": 60,
+      "y": 170,
+      "strike_at": "zabawa"
+     },
+     {
+      "icon": "factory",
+      "label": "produkcja",
+      "at": "produkcji",
+      "x": 760,
+      "y": 170,
+      "rot": -8
+     }
+    ]
+   },
+   {
+    "type": "icon_pops",
+    "until": "jak#2",
+    "items": [
+     {
+      "icon": "layers",
+      "label": "Open Mercato",
+      "at": "mercato#2",
+      "x": 60,
+      "y": 170
+     },
+     {
+      "icon": "book",
+      "label": "zgodnie ze sztuką",
+      "at": "zgodnie",
+      "x": 740,
+      "y": 170,
+      "rot": -8
+     }
+    ]
+   },
+   {
+    "type": "whip",
+    "at": [
+     "taki",
+     "w#3",
+     "ma#2"
+    ],
+    "sfx": true
+   },
+   {
+    "type": "sound",
+    "items": [
+     {
+      "at": "stabilne",
+      "file": "sukces-2.mp3",
+      "peak": -20
+     }
+    ]
+   }
+  ]
+ },
+ "brand": "flowbiz",
+ "variant": "anim"
+}

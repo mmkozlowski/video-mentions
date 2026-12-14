@@ -1,0 +1,204 @@
+{
+ "pola": {
+  "A": {
+   "lines": [
+    "ILE PÓL",
+    "NA START?"
+   ],
+   "strike": [],
+   "sub": "kartoteka materiału w fabryce mebli"
+  },
+  "B": {
+   "lines": [
+    "15 PÓL",
+    "3 POLA"
+   ],
+   "strike": [
+    0
+   ],
+   "sub": "co zostało po roku używania"
+  }
+ },
+ "oferta": {
+  "A": {
+   "lines": [
+    "OFERTA",
+    "W 5 MINUT?"
+   ],
+   "strike": [],
+   "sub": "szkic prosto z maila klienta"
+  },
+  "B": {
+   "lines": [
+    "KILKANAŚCIE GODZIN",
+    "NA JEDNĄ OFERTĘ?"
+   ],
+   "strike": [],
+   "sub": "maszyny sportowe, każda inna"
+  }
+ },
+ "kody": {
+  "A": {
+   "lines": [
+    "AI DO",
+    "ETYKIET?"
+   ],
+   "strike": [],
+   "sub": "40 stron kodów na paczki"
+  },
+  "B": {
+   "lines": [
+    "KILKA DNI",
+    "NA ETYKIETY?"
+   ],
+   "strike": [],
+   "sub": "dziś: 15 minut, jedno kliknięcie"
+  }
+ },
+ "marpasz": {
+  "A": {
+   "lines": [
+    "CO NAJPIERW",
+    "AUTOMATYZOWAĆ?"
+   ],
+   "strike": [],
+   "sub": "policz minuty × zamówienia"
+  },
+  "B": {
+   "lines": [
+    "100 GODZIN",
+    "MIESIĘCZNIE?"
+   ],
+   "strike": [],
+   "sub": "cztery worki, cztery etykiety"
+  }
+ },
+ "programista": {
+  "A": {
+   "lines": [
+    "KTO MA",
+    "RACJĘ?"
+   ],
+   "strike": [],
+   "sub": "programista: 3 miesiące · ChatGPT: 3 dni"
+  },
+  "B": {
+   "lines": [
+    "3 MIESIĄCE",
+    "3 DNI?"
+   ],
+   "strike": [
+    0
+   ],
+   "sub": "system czy prototyp?"
+  }
+ },
+ "chatgpt-zapomina": {
+  "A": {
+   "lines": [
+    "CZEMU",
+    "ZAPOMINA?"
+   ],
+   "strike": [],
+   "sub": "ChatGPT i Twoje wytyczne"
+  },
+  "B": {
+   "lines": [
+    "NAPISAŁEŚ RAZ.",
+    "ZNOWU ZAPOMNIAŁ?"
+   ],
+   "strike": [],
+   "sub": "pamięć, która się kończy"
+  }
+ },
+ "zamowienie": {
+  "A": {
+   "lines": [
+    "11 STRON.",
+    "ILE GODZIN?"
+   ],
+   "strike": [],
+   "sub": "zamówienie z Excela do systemu"
+  },
+  "B": {
+   "lines": [
+    "PRZEPISUJESZ",
+    "11 STRON?"
+   ],
+   "strike": [],
+   "sub": "zamówienie z Excela, linijka po linijce"
+  }
+ },
+ "erp-lat-90": {
+  "A": {
+   "lines": [
+    "ILE ZA",
+    "JEDNO POLE?"
+   ],
+   "strike": [],
+   "sub": "stary ERP i custom za duże pieniądze"
+  },
+  "B": {
+   "lines": [
+    "JEDNO POLE.",
+    "PŁAĆ I CZEKAJ?"
+   ],
+   "strike": [],
+   "sub": "system z lat 90."
+  }
+ },
+ "erp-hala": {
+  "A": {
+   "lines": [
+    "SYSTEM MÓWI TAK.",
+    "HALA MÓWI NIE?"
+   ],
+   "strike": [],
+   "sub": "zrobiono inaczej, nikt nie zapisał"
+  },
+  "B": {
+   "lines": [
+    "KTO ZAPISAŁ",
+    "ZMIANĘ?"
+   ],
+   "strike": [],
+   "sub": "system i hala rozjeżdżają się"
+  }
+ },
+ "gliniane-nogi": {
+  "A": {
+   "lines": [
+    "WYTRZYMA",
+    "W FIRMIE?"
+   ],
+   "strike": [],
+   "sub": "system zbudowany z AI, lokalnie działa"
+  },
+  "B": {
+   "lines": [
+    "LOKALNIE DZIAŁA.",
+    "A NA PRODUKCJI?"
+   ],
+   "strike": [],
+   "sub": "pierwszy zakręt każdego systemu z AI"
+  }
+ },
+ "ustka": {
+  "A": {
+   "lines": [
+    "ILE MAGNESÓW",
+    "„USTKA”?"
+   ],
+   "strike": [],
+   "sub": "ile wyprodukować przed sezonem"
+  },
+  "B": {
+   "lines": [
+    "DZIESIĄTKI TYSIĘCY",
+    "NIE SPRZEDANE"
+   ],
+   "strike": [],
+   "sub": "pamiątki znad morza, produkcja na zapas"
+  }
+ }
+}

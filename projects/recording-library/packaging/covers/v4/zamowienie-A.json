@@ -1,0 +1,18 @@
+{
+ "palette": "papier",
+ "label": "MEBLE OGRODOWE",
+ "lines": [
+  "11 STRON.",
+  "ILE GODZIN?"
+ ],
+ "strike": [],
+ "sub": "zamówienie z Excela do systemu",
+ "scene": "packaging/covers/v3/zamowienie-scena.png",
+ "out": "packaging/covers/v4/zamowienie-A-panel.png",
+ "panel_h": 1170,
+ "bottom": {
+  "frame": "packaging/covers/v3/zamowienie-dol-z-filmu.png",
+  "src_y": 1170,
+  "out": "packaging/covers/v4/zamowienie-A.png"
+ }
+}

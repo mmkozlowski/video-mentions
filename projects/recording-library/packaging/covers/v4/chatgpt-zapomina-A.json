@@ -1,0 +1,18 @@
+{
+ "palette": "papier",
+ "label": "CASE STUDY · PRODUCENT",
+ "lines": [
+  "CZEMU",
+  "ZAPOMINA?"
+ ],
+ "strike": [],
+ "sub": "ChatGPT i Twoje wytyczne",
+ "scene": "packaging/covers/v3/chatgpt-zapomina-scena.png",
+ "out": "packaging/covers/v4/chatgpt-zapomina-A-panel.png",
+ "panel_h": 1170,
+ "bottom": {
+  "frame": "packaging/covers/v3/chatgpt-zapomina-dol-z-filmu.png",
+  "src_y": 1170,
+  "out": "packaging/covers/v4/chatgpt-zapomina-A.png"
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "clip": "ch-rezon-r1-ustka-rowy",
+ "formats": [
+  "reels"
+ ],
+ "motion": {
+  "label": "Animacje + dźwięki (styl D bazowo)",
+  "sound_layers": [
+   {
+    "name": "intro",
+    "file": "assets/jingle/intro-4-uruchomienie-systemu.mp3",
+    "at": 0.0,
+    "peak": -16
+   },
+   {
+    "name": "jingiel",
+    "file": "assets/jingle/jingiel-koniec-startup.mp3",
+    "at": "end-3.57",
+    "peak": -12
+   }
+  ],
+  "elements": [
+   {
+    "type": "cover_image",
+    "img": "packaging/covers/v4/ustka-A-panel.png",
+    "hold": 0.8,
+    "h": 1170
+   },
+   {
+    "type": "icon_pops",
+    "until": "a",
+    "items": [
+     {
+      "icon": "factory",
+      "label": "dziesiątki tysięcy",
+      "at": "dziesiątki",
+      "x": 60,
+      "y": 170
+     }
+    ]
+   },
+   {
+    "type": "icon_pops",
+    "until": "powoduje",
+    "items": [
+     {
+      "icon": "cart",
+      "label": "nie sprzedane",
+      "at": "sprzedały",
+      "x": 740,
+      "y": 170,
+      "rot": -8,
+      "sfx": "glitch-4.mp3"
+     }
+    ]
+   },
+   {
+    "type": "icon_pops",
+    "until": "dzięki",
+    "items": [
+     {
+      "icon": "swatch",
+      "label": "Ustka",
+      "at": "ustka",
+      "x": 60,
+      "y": 170
+     },
+     {
+      "icon": "swatch",
+      "label": "Rowy, Łeba",
+      "at": "rowów",
+      "x": 740,
+      "y": 170,
+      "rot": -8,
+      "strike_at": "wykorzystane"
+     }
+    ]
+   },
+   {
+    "type": "icon_pops",
+    "until": "sposób#2",
+    "items": [
+     {
+      "icon": "pointer",
+      "label": "tablet u klienta",
+      "at": "tabletem",
+      "x": 60,
+      "y": 170
+     },
+     {
+      "icon": "cart",
+      "label": "na zamówienie",
+      "at": "zamówienie",
+      "x": 740,
+      "y": 170,
+      "rot": -8
+     }
+    ]
+   },
+   {
+    "type": "whip",
+    "at": [
+     "a",
+     "każda",
+     "przypuśćmy",
+     "dzięki"
+    ],
+    "sfx": true
+   },
+   {
+    "type": "sound",
+    "items": [
+     {
+      "at": "zamówienie",
+      "file": "sukces-2.mp3",
+      "peak": -20
+     }
+    ]
+   }
+  ]
+ },
+ "brand": "flowbiz",
+ "variant": "anim"
+}

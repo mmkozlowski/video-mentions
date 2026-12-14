@@ -1,0 +1,21 @@
+{
+ "palette": "papier",
+ "label": "PAMIĄTKI ZNAD MORZA",
+ "scene": "packaging/covers/v4/ustka-scena-kadr.png",
+ "out": "packaging/covers/v4/ustka-B-panel.png",
+ "panel_h": 1170,
+ "badges": [
+  "Open Mercato"
+ ],
+ "bottom": {
+  "frame": "packaging/covers/v4/ustka-dol-z-filmu.png",
+  "src_y": 1170,
+  "out": "packaging/covers/v4/ustka-B.png"
+ },
+ "lines": [
+  "DZIESIĄTKI TYSIĘCY",
+  "NIE SPRZEDANE"
+ ],
+ "strike": [],
+ "sub": "pamiątki znad morza, produkcja na zapas"
+}

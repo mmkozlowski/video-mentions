@@ -1,0 +1,18 @@
+{
+ "palette": "grafit",
+ "label": "SKLEP Z PASZĄ",
+ "lines": [
+  "100 GODZIN",
+  "MIESIĘCZNIE?"
+ ],
+ "strike": [],
+ "sub": "cztery worki, cztery etykiety",
+ "scene": "packaging/covers/v3/marpasz-scena.png",
+ "out": "packaging/covers/v4/marpasz-B-panel.png",
+ "panel_h": 1170,
+ "bottom": {
+  "frame": "packaging/covers/v3/marpasz-dol-z-filmu.png",
+  "src_y": 1170,
+  "out": "packaging/covers/v4/marpasz-B.png"
+ }
+}

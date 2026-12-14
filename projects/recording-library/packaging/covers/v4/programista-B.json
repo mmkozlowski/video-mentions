@@ -1,0 +1,20 @@
+{
+ "palette": "papier",
+ "label": "PROGRAMISTA vs CHATGPT",
+ "lines": [
+  "3 MIESIĄCE",
+  "3 DNI?"
+ ],
+ "strike": [
+  0
+ ],
+ "sub": "system czy prototyp?",
+ "scene": "packaging/covers/v3/programista-scena.png",
+ "out": "packaging/covers/v4/programista-B-panel.png",
+ "panel_h": 1170,
+ "bottom": {
+  "frame": "packaging/covers/v3/programista-dol-z-filmu.png",
+  "src_y": 1170,
+  "out": "packaging/covers/v4/programista-B.png"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "palette": "grafit",
+ "label": "SZEF PROGRAMUJE Z AI",
+ "scene": "packaging/covers/v4/gliniane-nogi-scena-kadr.png",
+ "out": "packaging/covers/v4/gliniane-nogi-A-panel.png",
+ "panel_h": 1170,
+ "badges": [
+  "Open Mercato"
+ ],
+ "bottom": {
+  "frame": "packaging/covers/v4/gliniane-nogi-dol-z-filmu.png",
+  "src_y": 1170,
+  "out": "packaging/covers/v4/gliniane-nogi-A.png"
+ },
+ "lines": [
+  "WYTRZYMA",
+  "W FIRMIE?"
+ ],
+ "strike": [],
+ "sub": "system zbudowany z AI, lokalnie działa"
+}

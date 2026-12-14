@@ -1,0 +1,37 @@
+{
+ "scene": "packaging/covers/v3/pola-scena.png",
+ "out": "packaging/covers/v4/pola-B-panel.png",
+ "palette": "papier",
+ "label": "FABRYKA MEBLI",
+ "lines": [
+  "15 PÓL",
+  "3 POLA"
+ ],
+ "strike": [
+  0
+ ],
+ "sub": "co zostało po roku używania",
+ "badges": [
+  "Open Mercato"
+ ],
+ "screen": {
+  "img": "packaging/covers/o14-b3-screen.png",
+  "crop": [
+   505,
+   178,
+   840,
+   232
+  ],
+  "x": 40,
+  "y": 900,
+  "w": 480,
+  "rot": -4,
+  "title": "Kartoteka materiału"
+ },
+ "panel_h": 1170,
+ "bottom": {
+  "frame": "/private/tmp/claude-501/s/062593942270/scratchpad/kl/full-b3-26.png",
+  "out": "packaging/covers/v4/pola-B.png",
+  "src_y": 120
+ }
+}

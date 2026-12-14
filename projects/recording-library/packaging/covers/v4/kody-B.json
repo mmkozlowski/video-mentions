@@ -1,0 +1,18 @@
+{
+ "scene": "packaging/covers/v3/kody-scena.png",
+ "out": "packaging/covers/v4/kody-B-panel.png",
+ "palette": "grafit",
+ "label": "MEBLE OGRODOWE",
+ "lines": [
+  "KILKA DNI",
+  "NA ETYKIETY?"
+ ],
+ "strike": [],
+ "sub": "dziś: 15 minut, jedno kliknięcie",
+ "panel_h": 1170,
+ "bottom": {
+  "frame": "/private/tmp/claude-501/s/062593942270/scratchpad/kl/full0-ch-doram-6-kody-15-minut.png",
+  "out": "packaging/covers/v4/kody-B.png",
+  "src_y": 60
+ }
+}
