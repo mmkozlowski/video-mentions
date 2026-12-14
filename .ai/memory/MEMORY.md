@@ -1,1 +1,2 @@
 - [Wariant --anim dziedziczy bramki oryginału](anim-dziedziczy-bramki-oryginalu.md) — rolki sprzed 08.12 bez B2/B3; najpierw poprawka cięć, potem animacje
+- [HyperFrames pomija symlinkowane media](hyperframes-symlinki-poza-projektem.md) — render z .claude/worktrees bez głosu; renderuj z ~/orca/workspaces

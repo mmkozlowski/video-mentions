@@ -2,20 +2,20 @@
  "id": "ch-marpasz-2-100-godzin",
  "file": "final/samples/ch-marpasz-2-100-godzin--anim__reels-F.mp4",
  "model": "opus",
- "checked_at": "2026-12-14T01:04:27",
- "ok": false,
+ "checked_at": "2026-12-14T01:26:53",
+ "ok": true,
  "items": {
   "A": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Słowa całe na cięciach; „klienta”, „gołów”, „pomalujący” to obcięcie okna odsłuchu, w pełnym zapisie brzmią poprawnie."
+   "note": "Ostatnie słowo „czasu” jest całe. Przy cięciach słowa nie są urwane: większość cięć w środku słowa („opiera”, „jest”) to zoom-cuty na ciągłym dźwięku."
   },
   "B": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": ""
+   "note": "Rolka startuje od „Teraz klient Vigi dostał system”, bez końcówki poprzedniego zdania."
   },
   "C": {
    "ok": true,
@@ -24,16 +24,16 @@
    "note": ""
   },
   "D": {
-   "ok": false,
-   "quote": "Bardzo monotonna, eee, i tak naprawdę to są rzeczy",
-   "time": 49.21,
-   "note": "W odsłuchu cięcia 15 słychać „eee” między „monotonna” a „i”. Whisper wchłonął je w rozciągnięte „i” (48,9–49,8 s, 0,9 s), więc cięcie przy 49,21 s zostawiło wypełniacz albo jego część."
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Słowa ⟨rozciągnięte⟩ („podobne”, „około”, „niechętnie”, „człowieka”) w zapisie ze słuchu nie mają wypełniaczy. „Dzień dobry” w oknie cięcia 12 to halucynacja Whispera, bo w zapisie ze słuchu w tym miejscu jest „która jest niechętnie robiona”. „Dać ją do… dać ją do” to celowe wyliczenie, nie powtórka."
   },
   "E": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": ""
+   "note": "Każde zdanie haka jest domknięte."
   },
   "F": {
    "ok": true,
@@ -45,13 +45,13 @@
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Cięcia 13–16 (45–53 s) mają bardzo podobny kadr przed i po, ale z klatek nie widać wyraźnego skoku głowy. Do sprawdzenia w kontroli deterministycznej."
+   "note": "Na sprawdzonych parach (cięcia 2 i 12) zmienia się kadr (zoom) albo plansza."
   },
   "H": {
    "ok": true,
-   "quote": "",
-   "time": null,
-   "note": "„100 h zmierzone u klienta” to wynik z wdrożenia, a nie cena ani licencja. Brak znaczników roboczych."
+   "quote": "100 h miesięcznie mniej ręcznej pracy",
+   "time": 29.0,
+   "note": "Liczba zmierzona u klienta, a nie cennik ani licencja, więc się nie dezaktualizuje."
   },
   "I": {
    "ok": true,
@@ -90,6 +90,6 @@
    "note": ""
   }
  },
- "notatka_mk": "Przy 49 s, po „bardzo monotonna”, zostało słyszalne „eee” przed „i tak naprawdę”. Wytnij je do początku „i” i sprawdź na masterze, czy nic z wypełniacza nie zostało. Reszta rolki jest ok.",
+ "notatka_mk": "",
  "uwagi": []
 }

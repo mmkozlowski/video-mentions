@@ -2,20 +2,20 @@
  "id": "ch-om-5-erp-lat-90--v2",
  "file": "final/samples/ch-om-5-erp-lat-90--v2--anim__reels-F.mp4",
  "model": "opus",
- "checked_at": "2026-12-14T01:02:15",
- "ok": false,
+ "checked_at": "2026-12-14T01:14:57",
+ "ok": true,
  "items": {
   "A": {
    "ok": true,
-   "quote": "",
-   "time": null,
-   "note": "Końce słów na obu cięciach i na końcu rolki („rynku.”) wybrzmiewają w całości. „Dziękuje za oglądanie” przy 50,9 s to halucynacja Whispera na ciszy, nie mowa."
+   "quote": "finalnie | tak coś dalej nie gra",
+   "time": 17.83,
+   "note": "W zapisie z okna przy cięciu brakuje „i” przed „tak”, ale w transkrypcji źródła jest „finalnie i tak coś”. Krótkie „i” mogło po prostu nie zostać rozpoznane. Nie mam pewności, więc nie flaguję."
   },
   "B": {
    "ok": true,
-   "quote": "",
-   "time": null,
-   "note": "Start „No/To były systemy klasy ERP i CRM” jest pełnym zdaniem. Po cięciu 1 słychać płynne „z Symfonią”, po cięciu 2 płynne „Kiedy zobaczyłem”."
+   "quote": "To były systemy",
+   "time": 0.0,
+   "note": "Pierwsze słowo trwa wg Whispera tylko 0,1 s, a zapis ze słuchu daje „No”. Może to być ucięty nagłos, ale po polsku zdanie i tak brzmi jak start. Warto odsłuchać pierwsze 0,2 s."
   },
   "C": {
    "ok": true,
@@ -24,10 +24,10 @@
    "note": ""
   },
   "D": {
-   "ok": false,
-   "quote": "a na… finalnie i tak coś dalej nie gra",
-   "time": 18.1,
-   "note": "Zaczęte i porzucone „na” przed „finalnie”: oba zapisy je mają (18,1–18,8). Do sprawdzenia przy tej samej okazji: wtrącone „I tak.” po „lat 90.” (6,9–7,4 s, przerwa w transkrypcji, a ze słuchu „I tak. I w których”) oraz „pieniądze i tak, a…” (17,1–17,4)."
+   "ok": true,
+   "quote": "no w końcu, w końcu rynek",
+   "time": 37.7,
+   "note": "Powtórzenie „w końcu, w końcu” brzmi jak celowe podkreślenie, nie jak zająknięcie. „i tak finalnie i tak” to naturalna mowa."
   },
   "E": {
    "ok": true,
@@ -39,19 +39,19 @@
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "ERP, CRM i API to w tej rolce pojęcia ogólne, kontekst „dodanie jednego pola” je niesie."
+   "note": "Symfonię widz zna jako polski system ERP. Open Mercato tłumaczy tytuł „Po co Open Mercato”."
   },
   "G": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Cięcie 1 ma zmianę kadru (zoom-cut), cięcie 2 ma zmianę kadru i przejście ze smugą światła. Skoku bez przykrycia nie widać."
+   "note": "Każde z trzech cięć ma przykrycie: przy 17,83 i 35,56 s jest zmiana kadru i błysk przejścia, przy 21,71 s wyraźna zmiana planu."
   },
   "H": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Plansze „Dzięki AI”, „Jedna firma” i „Rynek zmienia zasady gry” nie zawierają cen, licencji ani liczb. Nie ma znaczników roboczych."
+   "note": "Na planszach („Dzięki AI”, „Jedna firma”, „Rynek zmienia zasady gry”, „kilkanaście wersji API”) nie ma cen, licencji ani znaczników roboczych."
   },
   "I": {
    "ok": true,
@@ -90,6 +90,6 @@
    "note": ""
   }
  },
- "notatka_mk": "Wytnij „na” w „a na… finalnie” (ok. 18,1 s). Przy okazji usuń wtrącone „I tak.” po „z lat 90.” (ok. 7 s) i „i tak” po „za duże pieniądze”, jeśli faktycznie je słychać. W napisie przy cięciu 2 jest „programisty”, a ma być „programistów”.",
+ "notatka_mk": "Rolka OK do publikacji. Drobiazg: przy 35,5 s podpis pokazuje „programisty, kiedy”, a mówię „programistów”, więc popraw literówkę w napisie. Odsłuchaj jeszcze sam start: czy „To” na 0,0 s nie jest ucięte.",
  "uwagi": []
 }

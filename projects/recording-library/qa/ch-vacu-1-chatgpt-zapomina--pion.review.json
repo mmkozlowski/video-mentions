@@ -2,20 +2,20 @@
  "id": "ch-vacu-1-chatgpt-zapomina--pion",
  "file": "final/samples/ch-vacu-1-chatgpt-zapomina--pion--anim__reels-F.mp4",
  "model": "opus",
- "checked_at": "2026-12-14T01:05:40",
+ "checked_at": "2026-12-14T01:22:38",
  "ok": true,
  "items": {
   "A": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Żadnego końca słowa nie słychać urwanego na cięciach. Cięcia 5 (25,10) i 8 (34,99) według znaczników Whispera wypadają w środku słów „ograniczony” i „kilkanaście”, ale zapis ze słuchu daje całe słowa, więc najpewniej cięcie zdjęło tam falstart albo pauzę."
+   "note": ""
   },
   "B": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Rolka zaczyna się od pełnego pytania „Jaki był problem?”."
+   "note": ""
   },
   "C": {
    "ok": true,
@@ -27,31 +27,31 @@
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Słowo „języku” jest rozciągnięte, ale w zapisie ze słuchu nie ma wypełniacza, a odmiana się zgadza („w języku potocznym”). „Wcześniej się wytyczne” obie transkrypcje zapisują tak samo, więc to sposób mówienia, nie sklejka."
+   "note": "Cięcie 7 (28,67) wypada w rozciągniętym „języku”. W zapisie ze słuchu sklejka czyta się czysto: „w takim mniej więcej języku potocznym, że…”. „Haucynować” (17 s) może być niewyraźnym „l” w mowie, nie zająknięciem. To wątpliwość, więc nie flaguję."
   },
   "E": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Hook to domknięte pytanie, rolka kończy się domkniętym zdaniem. Kogo dotyczy „właściciel tutaj”, wyjaśnia pasek „CASE STUDY · PRODUCENT SPRZĘTU SPORTOWEGO”."
+   "note": ""
   },
   "F": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "„Kontekst” wyjaśniam w mowie („to jest po prostu pamięć”), a plansza „Ograniczony kontekst / PAMIĘĆ CZATU” pokazuje to w tej samej scenie."
+   "note": "„Kontekst” wyjaśniony w mowie („to jest po prostu pamięć, która się kończy”) i na planszy „PAMIĘĆ CZATU się KOŃCZY.”"
   },
   "G": {
    "ok": true,
    "quote": "",
-   "time": 19.39,
-   "note": "Każde cięcie jest czymś przykryte: przy 10,65 zoom i przejście świetlne, przy 11,35 zmiana kadru, przy 19,39, 19,87 i 25,10 plansza, przy 29,03 zmiana planu na szeroki, przy 34,99 przebitka. Przy 33,41 i 40,82 zmiana kadru jest mała, ale widoczna."
+   "time": null,
+   "note": "uwaga w „uwagi” (G blokuje B2)"
   },
   "H": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Na planszach nie ma cen, licencji ani znaczników roboczych. Liczby na makiecie czatu („rabat max 8%”, „6 pozycji”) to przykład, nie fakt o produkcie."
+   "note": "„Rabat 15%” i „max 8%” to fikcyjna ilustracja w makiecie czatu, nie fakt o produkcie. Nie ma też znaczników roboczych."
   },
   "I": {
    "ok": true,
@@ -90,6 +90,15 @@
    "note": ""
   }
  },
- "notatka_mk": "Do sprawdzenia przy cięciu 25,10: na planszy „PAMIĘĆ CZATU” pod tytułem stoi samo słowo „się”, a ja w tym momencie mówię „ograniczony kontekst”. Wygląda na napis wyprzedzający mowę albo zawieszony w powietrzu, więc trzeba go zsynchronizować ze słowami „się kończy” albo usunąć. Sprawdź też, czy gwiazdka w „Jak zbudowaliśmy *mózg firmy” nie przechodzi do renderu jako znak.",
- "uwagi": []
+ "notatka_mk": "Do publikacji. Jedyna uwaga to cięcie 28,67 s („języku | potocznym”): ten sam plan szeroki, poza przeskakuje z gestu na złożone ręce. Daj tam zoom-cut albo przytrzymaj planszę „PAMIĘĆ CZATU” chwilę dłużej.",
+ "uwagi": [
+  {
+   "G": {
+    "ok": false,
+    "quote": "…mniej więcej języku | potocznym, że to jest…",
+    "time": 28.67,
+    "note": "Uwaga, nie blokuje. Ten sam plan szeroki przed cięciem i po nim, bez zbliżenia: przed cięciem ręce w geście i otwarte usta, po cięciu ręce złożone i usta zamknięte. Poza skacze, a jedyne przykrycie to badge „ograniczony kontekst” w rogu. Pozostałe cięcia przykrywa sweep, plansza, przebitka albo zoom (cięcie 10)."
+   }
+  }
+ ]
 }
