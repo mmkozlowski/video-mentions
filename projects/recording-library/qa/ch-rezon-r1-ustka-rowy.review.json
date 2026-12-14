@@ -1,0 +1,95 @@
+{
+ "id": "ch-rezon-r1-ustka-rowy",
+ "file": "final/samples/ch-rezon-r1-ustka-rowy--anim__reels-F.mp4",
+ "model": "opus",
+ "checked_at": "2026-12-14T09:03:05",
+ "ok": true,
+ "items": {
+  "A": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Końce słów przy cięciach są całe. „…sprzedały”, „…napis”, „…pracy” i końcowe „dostawy” wybrzmiewają do końca."
+  },
+  "B": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Rolka zaczyna się od pełnego „Ale często…”. Żaden kawałek nie startuje w środku słowa."
+  },
+  "C": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "D": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Zapis okna przy cięciu 6 podaje „Ustka, eee, nie zrobisz”. Sprawdziłem render: między „Ustka” a „nie” jest 21,7–22,05 s ciszy (−43 dB), a wycinek bez podpowiedzi słyszy od razu „Nie…”. To „eee” dopisała podpowiedź. Przy cięciu 12 „kiedy” pada raz. Rozciągnięte „miejscowość” i „składać” mają poprawne końcówki."
+  },
+  "E": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "„Dzień dobry” na końcu zapisu ze słuchu to najpewniej halucynacja na ciszy. W słowach rolka kończy się na „dostawy”."
+  },
+  "F": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Rowy i Łeba padają jako przykłady miejscowości obok Ustki. Plansza „Wzór z nazwą miejscowości” z mapą wybrzeża daje kontekst."
+  },
+  "G": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Cięcia w środku leżą na przebitkach (magazyn, mapa, tablet u klienta). Cięcie 12 to przejście z przebitki na kamerę, więc skoku głowy nie widać."
+  },
+  "H": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Na planszach nie ma cen, licencji ani znaczników roboczych."
+  },
+  "I": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "J": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "K": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "L": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "M": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "N": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  }
+ },
+ "notatka_mk": "",
+ "uwagi": []
+}

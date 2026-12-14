@@ -552,7 +552,7 @@ CHAPTERS += [
     dict(id="ch-vibe-4-framework", source="vibecoding", parent="ep-vibecoding",
          title="Framework we frameworku", ranges=[(279.3, 327.2, 279.62, None)], hook=3, delivery=4, cta="none"),
     dict(id="ch-vibe-5-gliniane-nogi", source="vibecoding", parent="ep-vibecoding",
-         title="System na glinianych nogach", ranges=[(415.2, 442.6, None, 442.55), (450.4, 462.3)], hook=4, delivery=4,
+         title="System na glinianych nogach", ranges=[(415.2, 442.6, None, 441.80), (449.0, 462.3, 449.28, None)], hook=4, delivery=4,   # 14.12 B3 A: sklejka była w „glinia|ne” (dwa podejścia) — teraz „te fundamenty | nie są gliniane, ale…”
          cta="none"),
     dict(id="ch-vibe-6-puenta", source="vibecoding", parent="ep-vibecoding",
          title="Bariera budowania spadła, projektowania nie", ranges=[(539.8, 574.5)], hook=5, delivery=4,

@@ -1,0 +1,104 @@
+{
+ "id": "ch-vibe-5-gliniane-nogi",
+ "file": "final/samples/ch-vibe-5-gliniane-nogi--anim__reels-F.mp4",
+ "model": "opus",
+ "checked_at": "2026-12-14T08:58:31",
+ "ok": true,
+ "items": {
+  "A": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "B": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "C": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "D": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "E": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "F": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "G": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "uwaga w „uwagi” (G blokuje B2)"
+  },
+  "H": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "I": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "J": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "K": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "L": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "M": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "N": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  }
+ },
+ "notatka_mk": "Dźwięk jest czysty: słowa są całe, nie ma wypełniaczy, a zdanie w hooku jest domknięte. Jedyna uwaga dotyczy cięcia na 25,26 s („fundamenty | nie są”): głowa skacze w tym samym kadrze, więc dołóż tam zoom-cut albo przebitkę.",
+ "uwagi": [
+  {
+   "G": {
+    "ok": false,
+    "quote": "te fundamenty | nie są gliniane",
+    "time": 25.26,
+    "note": "Kadr przed cięciem i po nim jest ten sam, bez zbliżenia: głowa przeskakuje z pochylenia do przodu do przechylenia w lewo, ręce też zmieniają pozycję. Nie ma ani zoom-cutu, ani planszy. To uwaga, nie blokuje."
+   }
+  }
+ ]
+}

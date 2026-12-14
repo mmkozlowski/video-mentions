@@ -4646,19 +4646,19 @@
   "ranges": [
    [
     415.28,
-    442.55
+    441.8
    ],
    [
-    450.36,
+    449.28,
     463.56
    ]
   ],
   "start": 415.28,
   "end": 463.56,
-  "duration": 40.47,
+  "duration": 40.8,
   "splices": 1,
   "hook_line": "Jeśli nie znasz cyklu wytwarzania oprogramowania, to i tak na Open Mercatus budujesz system.",
-  "transcript": "Jeśli nie znasz cyklu wytwarzania oprogramowania, to i tak na Open Mercatus budujesz system. W przypadku tworzenia od postaw systemu i bez wiedzy na temat cyklu wytwarzania oprogramowania Twój soft wywali się na pierwszym zakręcie, którym jest produkcja. Taki system stoi na glinianych nogach. Dopóki bawisz się lokalnie, wszystko w porządku. Zabawa zaczyna się, kiedy ma działać na produkcji. W przypadku budowania za pomocą Open Mercato te fundamenty nie są gliniane i ale są to mocne fundamenty, które pilnują tego, jak to robić zgodnie ze sztuką. Ma być stabilne, bez błędów, a jak będą błędy, to musisz wiedzieć, gdzie te błędy są.",
+  "transcript": "Jeśli nie znasz cyklu wytwarzania oprogramowania, to i tak na Open Mercatus budujesz system. W przypadku tworzenia od postaw systemu i bez wiedzy na temat cyklu wytwarzania oprogramowania Twój soft wywali się na pierwszym zakręcie, którym jest produkcja. Taki system stoi na glinianych nogach. Dopóki bawisz się lokalnie, wszystko w porządku. Zabawa zaczyna się, kiedy ma działać na produkcji. W przypadku budowania za pomocą Open Mercato te fundamenty nie są gliniane i są gliniane, ale są to mocne fundamenty, które pilnują tego, jak to robić zgodnie ze sztuką. Ma być stabilne, bez błędów, a jak będą błędy, to musisz wiedzieć, gdzie te błędy są.",
   "scores": {
    "hook": 4,
    "delivery": 4,
