@@ -1,7 +1,7 @@
 {
  "id": "ad-11-r1--organiczna",
- "file": "final/samples/ad-11-r1--anim__reels-F.mp4",
- "checked_at": "2026-12-14T00:47:07",
+ "file": "final/samples/ad-11-r1--organiczna--anim__reels-F.mp4",
+ "checked_at": "2026-12-14T19:45:01",
  "ok": true,
  "items": {
   "A": {
@@ -20,25 +20,25 @@
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Brak zdania wyrwanego z kontekstu ani samotnej poprawki. Sklejka 3.61 s trafia między dwa domknięte zdania."
+   "note": "Brak słów-poprawek ani zdań wyrwanych z kontekstu."
   },
   "D": {
    "ok": true,
    "time": null,
-   "quote": "tempie firmy tak... Tak, aby",
-   "note": "Wersja z podpowiedzią wypełniaczy ma dublet „tak… Tak”. Zwykły transkrypt ma jedno „Tak” (21.1 s), a „aby” zaczyna się 0,6 s później. To prawdopodobnie artefakt nakładających się okien Whispera, więc nie ma dowodu na zająknięcie. Nie ma też yyy ani eee, a „Zaczliśmy” to literówka Whispera."
+   "quote": "firmy tak... Tak, aby",
+   "note": "Drugie „tak” widać tylko w transkrypcie z podpowiedzią, gdzie okno 8 s przecina to miejsce. Zwykły transkrypt ma jedno „Tak,” (0,6 s), więc to najpewniej artefakt granicy okna, a nie powtórka. Tropów z detektora brak, wypełniaczy nie słychać."
   },
   "E": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Hook jest domknięty: „11 stron… 6 godzin… Tak to wyglądało…”. Nic w nim nie jest urwane. Reszta jest zrozumiała."
+   "note": "Hook jest domknięty. Sklejka przy 3,61 s czyta się płynnie: „11 stron zamówienia w Excelu. 6 godzin…”."
   },
   "F": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "„Jeden ból zamówień” i „moduły etapami” tłumaczy mowa, a plansze „Zamówienia / Produkcja / Wysyłka” i „Etapami, w tempie firmy” to uzupełniają. ERP jest użyte w kontekście, który wystarcza."
+   "note": "„ERP” i „moduły” wyjaśniają plansze „Zamiast wielkiego ERP” i „Zamówienia / Produkcja / Wysyłka”. Nic z wyliczanki nie wisi bez kontekstu."
   },
   "G": {
    "ok": true,

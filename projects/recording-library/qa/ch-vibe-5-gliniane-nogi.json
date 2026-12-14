@@ -1,7 +1,7 @@
 {
  "id": "ch-vibe-5-gliniane-nogi",
  "file": "final/samples/ch-vibe-5-gliniane-nogi--anim__reels-F.mp4",
- "checked_at": "2026-12-14T08:57:37",
+ "checked_at": "2026-12-14T19:55:15",
  "ok": true,
  "items": {
   "A": {
@@ -20,25 +20,25 @@
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Brak wyrwanych fragmentów ani słów-poprawek bez zdania."
+   "note": "Brak zdań wyrwanych z kontekstu ani samotnych słów-poprawek."
   },
   "D": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Brak widocznego wypełniacza, powtórki ani urwanego słowa. Pierwsza wersja ma „ale są to mocne” przy sklejce 25.26, ale to nie zająknięcie."
+   "note": "Brak wypełniaczy i powtórzeń. Wersja z podpowiedzią wypełniaczy też ich nie pokazuje, a tropy z detektora są puste. „ale są to mocne” (26,4–27,1) to styl mówienia, nie zająknięcie."
   },
   "E": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Hook jest domknięty. Sklejka 25.26 daje „nie są gliniane, ale są to mocne fundamenty”. To trochę niezgrabne, ale zrozumiałe. Końcówka „musisz wiedzieć... gdzie te błędy są” jest ciągła."
+   "note": "Sklejka 25,26 („nie | są gliniane”) czyta się poprawnie. Hook jest domknięty, a rolka kończy się pełnym zdaniem."
   },
   "F": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "„Cykl wytwarzania oprogramowania” i „produkcja” wyjaśnia kontekst, a plansze „Bez fundamentów” i „Fundamenty Open Mercato” podpierają metaforę."
+   "note": "„Cykl wytwarzania oprogramowania” i „produkcja” wynikają z kontekstu i z plansz („Bez fundamentów”, „Fundamenty Open Mercato”)."
   },
   "G": {
    "ok": true,

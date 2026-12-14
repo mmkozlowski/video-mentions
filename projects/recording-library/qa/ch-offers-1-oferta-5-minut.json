@@ -1,7 +1,7 @@
 {
  "id": "ch-offers-1-oferta-5-minut",
  "file": "final/samples/ch-offers-1-oferta-5-minut--anim__feed-F.mp4",
- "checked_at": "2026-12-14T00:54:34",
+ "checked_at": "2026-12-14T20:09:58",
  "ok": false,
  "items": {
   "A": {
@@ -20,25 +20,25 @@
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Brak zdania wyrwanego z kontekstu ani samotnej poprawki."
+   "note": "Brak zdania wyrwanego z kontekstu ani słowa-poprawki zostawionego samego."
   },
   "D": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Tropy detektora to szum Whispera (halucynacje: „Diciamo”, „Awe”, „my asylki”). Nie widać konkretnego wypełniacza, powtórki ani urwanego słowa."
+   "note": "Tropy detektora to szum Whispera („my asylki”, „Awe...”). W transkrypcie z podpowiedzią nie widać wypełniacza ani powtórzonej frazy. „zanim się do niej zabraliśmy, zanim odkopaliśmy” to retoryczne powtórzenie."
   },
   "E": {
    "ok": false,
    "time": 46.1,
-   "quote": "…która to była ta najlepsza oferta, powoduje, że zaczynamy tworzenie tej oferty…",
-   "note": "Po wyliczance „zanim się zabraliśmy, zanim odkopaliśmy…, która to była najlepsza” pada „powoduje, że” bez podmiotu. Zdanie jest niespójne gramatycznie i logicznie, a widz nie wie, co „powoduje”. Wygląda na sklejkę dwóch ujęć (43.63 i 47.69) z pominięciem środka. Hint z wypełniaczami też widzi tu nowy start: „Powoduje, że…”."
+   "quote": "która to była ta najlepsza oferta, | powoduje, że zaczynamy tworzenie tej oferty",
+   "note": "Zdanie rozpoczęte od „zanim…” nie ma domknięcia. Po wyliczance „zanim odkopaliśmy…, która to była najlepsza” pada „powoduje, że…” bez podmiotu. Widz nie zrozumie, co co powoduje. Wygląda to na sklejkę dwóch podejść (sklejki 43.63 i 47.69)."
   },
   "F": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Etapy z wyliczanki tłumaczą mowa i plansze („Zabieranie się”, „Odkopywanie ofert”, „Szukanie najlepszej”)."
+   "note": "Pojęcia (asystent AI, szkic oferty, Telegram) tłumaczą mowa i plansze („Zabieranie się”, „Odkopywanie ofert”, „Szukanie najlepszej”)."
   },
   "G": {
    "ok": true,
@@ -828,8 +828,8 @@
   }
  ],
  "override": {
-  "reason": "B2 14.12 E (--anim 4:5): składnia „zanim… zanim… powoduje, że” to zdanie MK z nagrania, nie sklejka (ten sam wyjątek co 13.12); „które” wycięte z „które, która”. Poprawione „biera” → „zbiera” (cięcie 13,60), whip na sklejkach 10,94/24,65/38,96/42,50 mastera. B1 ✓, B3 ✓",
-  "by": "monti (sesja nocna, do potwierdzenia przez MK)",
-  "at": "2026-12-14T00:55:44"
+  "reason": "E: „zanim… zanim… powoduje, że” to zdanie MK z nagrania, nie sklejka (ten sam wyjątek co 13.12 i 14.12); 14.12 tylko okładka covers/v5",
+  "by": "monti (wyjątek sprawdzony na źródle)",
+  "at": "2026-12-14T20:11:17"
  }
 }

@@ -2,56 +2,56 @@
  "id": "ch-doram-6-kody-15-minut",
  "file": "final/samples/ch-doram-6-kody-15-minut--anim__reels-F.mp4",
  "model": "opus",
- "checked_at": "2026-12-13T19:57:32",
+ "checked_at": "2026-12-14T20:27:21",
  "ok": true,
  "items": {
   "A": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Końce przy cięciach brzmią całe: „potrzebujemy” (12,92), „przykleić” (24,20) i ostatnie „pracy.” przed muzyką."
+   "note": "Na 8 cięciach słowa są całe („samych kodów”, „kreskowych. To”, „AI. Po prostu”, „od razu, gotowego”, „wydrukować, przykleić”). Rolka kończy się pełnym „15 minut pracy.”"
   },
   "B": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Rolka zaczyna się od pełnego „Jeżeli chodzi o…”. Po żadnym cięciu nie słychać startu w środku słowa ani końcówki poprzedniego słowa."
+   "note": "Start od pełnego „Jeżeli chodzi…”, bez końcówki poprzedniego zdania."
   },
   "C": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "„Tą część” od razu wyjaśnia „generowanie samych kodów kreskowych”, a plansza „Etykiety do paczek” daje kontekst."
+   "note": ""
   },
   "D": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Rozciągnięte „program,” (8,8–9,8) to przeformułowanie „program, system”, w zapisie ze słuchu bez eee. „Nagle” (24,5–25,3) też bez wypełniacza. Cięcia 4 i 5 (14,51 i 15,29) wypadają w środku „PDF-a” / „od” według znaczników, ale w zapisie ze słuchu to się czyta płynnie, więc tylko wątpliwość."
+   "note": "„nagle” ⟨rozciągnięte⟩ (23,7–24,6). W zapisie ze słuchu jest czyste „i nagle z kilku dni”, bez eee, więc to pauza akcentująca. „czasochłoną” brzmi jak „czasem chłoną”, ale tak to wypowiedziałem, to nie zająknięcie."
   },
   "E": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "„Dziękuje za oglądanie” to halucynacja Whispera na muzyce końcowej, nie mowa."
+   "note": "„Dziękuje za oglądanie!” na 30,0 s to halucynacja Whispera na muzyce, bo ze słuchu jest tam „Muzyka”."
   },
   "F": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "„Cztery numery” wyjaśnia plansza w tej samej scenie (zamówienie, produkt, część, paczka)."
+   "note": "Słowa „cztery numery” wyjaśnia ta sama scena: plansza z polami Zamówienie, Produkt, Część i Paczka."
   },
   "G": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Na cięciach 1, 3, 4, 5, 6 i 7 skala kadru się zmienia (zoom-cut), a cięcie 2 przechodzi z przebitki na planszę „Bez magii”."
+   "note": "Każde cięcie ma zmianę skali (zoom-cut) albo przebitkę z magazynem, więc skoku głowy w tej samej skali nie ma."
   },
   "H": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Na planszach nie ma cen, licencji ani znaczników roboczych. „Ujęcie wygenerowane przez AI” to oznaczenie dla widza, nie notatka montażowa."
+   "note": "Plansze nie podają cen ani licencji. Nie ma też znaczników roboczych."
   },
   "I": {
    "ok": true,

@@ -22,9 +22,8 @@
   "elements": [
    {
     "type": "cover_image",
-    "img": "packaging/covers/v4/gliniane-nogi-A-panel.png",
-    "hold": 0.8,
-    "h": 1170
+    "img": "packaging/covers/v5/ch-vibe-5-gliniane-nogi.png",
+    "hold": 0.8
    },
    {
     "type": "icon_pops",

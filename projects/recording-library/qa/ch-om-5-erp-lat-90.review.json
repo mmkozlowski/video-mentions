@@ -1,57 +1,57 @@
 {
  "id": "ch-om-5-erp-lat-90",
- "file": "final/samples/ch-om-5-erp-lat-90__reels-F.mp4",
+ "file": "final/samples/ch-om-5-erp-lat-90--v2--anim__reels-F.mp4",
  "model": "opus",
- "checked_at": "2026-12-13T17:24:59",
- "ok": false,
+ "checked_at": "2026-12-14T10:41:42",
+ "ok": true,
  "items": {
   "A": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Na cięciach słowa są całe: „projekt z | Symfonią” i „udręka. | I więc”. Ostatnie słowo „rynku.” też jest pełne. „Dziękuje za oglądanie” przy 54 s to przywidzenie Whispera na muzyce końcowej, nie moja mowa."
+   "note": "Na obu cięciach słowa są całe: „gdzie | było” przy 22,76 s oraz „w końcu, | w końcu” przy 38,19 s. Ostatnie słowo „rynku.” wybrzmiewa do końca."
   },
   "B": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Rolka zaczyna się od pełnego „A”. Po cięciu 2 pada pełne „I więc”, napis pokazuje „Więc”."
+   "note": "Rolka zaczyna się od „To były systemy…”, bez końcówki poprzedniego zdania. Na zapisie ze słuchu słychać „No,” w miejscu „To”, ale to pełne słowo, nie urwany nagłos."
   },
   "C": {
-   "ok": false,
-   "quote": "A drugą stroną były systemy klasy ERP i CRM",
-   "time": 0.0,
-   "note": "Pierwsze zdanie odwołuje się do „pierwszej strony”, której w rolce nie ma. Widz wchodzi w środek porównania, które nie ma pierwszej połowy. Start powinien być od „systemy klasy ERP i CRM…” (0,7 s) albo trzeba dokleić zdanie o pierwszej stronie."
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
   },
   "D": {
    "ok": true,
-   "quote": "no w końcu, w końcu rynek",
-   "time": 40.7,
-   "note": "Powtórzone „w końcu, w końcu” brzmi jak celowe podkreślenie, a nie zająknięcie, więc tego nie blokuję. „I tak, a ona finalnie” jest lekko nieczyste, ale zrozumiałe."
+   "quote": "",
+   "time": null,
+   "note": "„no w końcu, w końcu rynek” brzmi jak celowe podkreślenie, nie zająknięcie. „i tak, finalnie i tak” to naturalna mowa, bez wypełniacza. Rozciągniętych słów w środku zdania nie słychać."
   },
   "E": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Każde zdanie jest domknięte. Cięcia nie robią przeskoku w sensie."
+   "note": ""
   },
   "F": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "ERP i CRM to pojęcia ogólne dla tej grupy odbiorców. Z kontekstu wiadomo, że Symfonia to system, pod który pisaliśmy API."
+   "note": "Symfonia i Open Mercato padają jako nazwy. Open Mercato pokazuje też animacja na ekranie przy cięciu 2."
   },
   "G": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Oba cięcia (22,76 s i 38,19 s) są przykryte zoom-cutem: przed cięciem kadr jest ciaśniejszy, po nim szerszy."
+   "note": "Cięcie 1 przykrywa zmiana układu: znika dolna plansza z tytułem, kadr przesuwa się w prawo. Cięcie 2 wypada w pełnoekranowej animacji „System firmy”, więc twarzy nie widać."
   },
   "H": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Plansze („Dzięki AI”, „Jedna firma”, „Rynek *zmienia zasady gry”) nie podają cen, licencji ani limitów. Gwiazdka przy „zmienia” to pewnie znacznik wyróżnienia. Warto sprawdzić, czy w renderze nie widać jej dosłownie."
+   "note": "Na planszach nie ma cen ani licencji. Uwaga drobna: w tekście planszy „Rynek *zmienia zasady gry” stoi gwiazdka. Sprawdź w renderze, czy to znacznik wyróżnienia, a nie widoczny znak."
   },
   "I": {
    "ok": true,
@@ -90,6 +90,6 @@
    "note": ""
   }
  },
- "notatka_mk": "Rolka zaczyna się od „A drugą stroną były systemy…”, a pierwszej strony w rolce nie ma. Zacznij od „Systemy klasy ERP i CRM…” albo dołóż zdanie z pierwszą stroną porównania. Sprawdź też, czy na planszy „Rynek *zmienia zasady gry” nie widać dosłownie gwiazdki.",
+ "notatka_mk": "",
  "uwagi": []
 }

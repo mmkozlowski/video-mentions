@@ -1,21 +1,21 @@
 {
  "id": "ad-11-r1--organiczna",
- "file": "final/samples/ad-11-r1--anim__reels-F.mp4",
+ "file": "final/samples/ad-11-r1--organiczna--anim__reels-F.mp4",
  "model": "opus",
- "checked_at": "2026-12-14T00:47:45",
+ "checked_at": "2026-12-14T19:45:29",
  "ok": true,
  "items": {
   "A": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Na cięciu 3,61 s „w Excelu.” wybrzmiewa w całości, a potem czysto wchodzi „6 godzin”. Ostatnie „uczyć” jest pełne."
+   "note": "Cięcie @3,61 przy „…w Excelu. | 6 godzin”: zapis ze słuchu czyta „Excelu” w całości, a koniec rolki to domknięte „…żeby się tego uczyć.”"
   },
   "B": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Rolka zaczyna się od pełnego „11 stron zamówienia”. Na początku nie ma ogona poprzedniego zdania."
+   "note": "Rolka zaczyna się od pełnego „11 stron”. Po cięciu jest „6 godzin” bez końcówki poprzedniego słowa."
   },
   "C": {
    "ok": true,
@@ -27,31 +27,31 @@
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Rozciągnięte „11” i „6” to pauzy na pierwszym zdaniu i przy cięciu, nie wypełniacz. W zapisie ze słuchu „firmy tak... Tak, aby” wygląda na zdublowane przez podział segmentów, bo w słowach jest jedno „Tak” 21,1–21,5. To wątpliwość, więc nie flaguję."
+   "note": "Rozciągnięte „11” na starcie i „6” zaraz po cięciu to w zapisie ze słuchu czyste „11 stron”, „6 godzin”, bez yyy/eee. „tak… Tak, aby” wygląda na zdublowaną granicę segmentów, bo w transkrypcji słów jest jedno „Tak”. Nie flaguję, ale przy odsłuchu warto sprawdzić 21,0–21,7 s."
   },
   "E": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Hook „11 stron zamówienia w Excelu. 6 godzin ręcznego przepisywania.” jest domknięty i spłacony zdaniem „Dziś system wczytuje takie zamówienie sam”."
+   "note": "Hook (plansza „Ile trwa przepisanie 11 stron zamówienia?”) dostaje odpowiedź w mowie. Zdania są domknięte. „Dzień dobry.” w podglądzie cięcia to halucynacja Whispera na krótkim oknie i nie ma tego w zapisie ze słuchu."
   },
   "F": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "ERP jest dopowiedziane w mowie („wielkiego systemu ERP”) i na planszy „Zamiast wielkiego ERP”. Dla odbiorcy B2B to wystarczy."
+   "note": "ERP to pojęcie powszechne, a plansza „Zamiast wielkiego ERP” stoi w tej samej scenie."
   },
   "G": {
    "ok": true,
    "quote": "",
    "time": 3.61,
-   "note": "Na cięciu ta sama poza, głowa przesuwa się minimalnie. Cięcie przykrywa przejście ze smugą światła i nałożona plansza z tytułem, więc skok nie razi."
+   "note": "Cięcie przykrywa przejście ze smugą światła i lekka zmiana kadru. Głowa nie skacze bez przykrycia."
   },
   "H": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Na planszach są liczby z case study (11 stron, 6 godzin), a nie cena, licencja ani płatna funkcja. Nie ma znaczników roboczych."
+   "note": "Na planszach nie ma cen, licencji ani znaczników roboczych. Liczby (11 stron, 6 godzin) to fakty z wdrożenia u klienta, nie cennik."
   },
   "I": {
    "ok": true,

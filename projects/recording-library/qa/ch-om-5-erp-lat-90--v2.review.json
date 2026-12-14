@@ -2,20 +2,20 @@
  "id": "ch-om-5-erp-lat-90--v2",
  "file": "final/samples/ch-om-5-erp-lat-90--v2--anim__reels-F.mp4",
  "model": "opus",
- "checked_at": "2026-12-14T01:14:57",
+ "checked_at": "2026-12-14T20:35:09",
  "ok": true,
  "items": {
   "A": {
    "ok": true,
-   "quote": "finalnie | tak coś dalej nie gra",
-   "time": 17.83,
-   "note": "W zapisie z okna przy cięciu brakuje „i” przed „tak”, ale w transkrypcji źródła jest „finalnie i tak coś”. Krótkie „i” mogło po prostu nie zostać rozpoznane. Nie mam pewności, więc nie flaguję."
+   "quote": "",
+   "time": null,
+   "note": "Na żadnym z czterech cięć nie słychać uciętego słowa. Rolka kończy się pełnym „rynku.”."
   },
   "B": {
    "ok": true,
-   "quote": "To były systemy",
-   "time": 0.0,
-   "note": "Pierwsze słowo trwa wg Whispera tylko 0,1 s, a zapis ze słuchu daje „No”. Może to być ucięty nagłos, ale po polsku zdanie i tak brzmi jak start. Warto odsłuchać pierwsze 0,2 s."
+   "quote": "",
+   "time": null,
+   "note": "Rolka zaczyna się od pełnego „Były systemy”. Po każdym cięciu zaczyna się całe słowo: „finalnie”, „Symfonią”, „Kiedy”, „żeby”."
   },
   "C": {
    "ok": true,
@@ -25,9 +25,9 @@
   },
   "D": {
    "ok": true,
-   "quote": "no w końcu, w końcu rynek",
-   "time": 37.7,
-   "note": "Powtórzenie „w końcu, w końcu” brzmi jak celowe podkreślenie, nie jak zająknięcie. „i tak finalnie i tak” to naturalna mowa."
+   "quote": "",
+   "time": null,
+   "note": "Zapis ze słuchu nie pokazuje yyy/eee. „w końcu, w końcu” to celowe podkreślenie, nie zająknięcie. Drugie „koszmar” jest częścią wypowiedzi. „Dziękuje za oglądanie” na 49,5 s to typowa halucynacja Whispera, tego słowa nie ma w transkrypcji z czasami."
   },
   "E": {
    "ok": true,
@@ -39,19 +39,19 @@
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Symfonię widz zna jako polski system ERP. Open Mercato tłumaczy tytuł „Po co Open Mercato”."
+   "note": "ERP, CRM i API są zrozumiałe dla odbiorcy kanału. Gdy pada „Open Mercat”, na ekranie stoi plansza „Open Mercato”."
   },
   "G": {
    "ok": true,
-   "quote": "",
-   "time": null,
-   "note": "Każde z trzech cięć ma przykrycie: przy 17,83 i 35,56 s jest zmiana kadru i błysk przejścia, przy 21,71 s wyraźna zmiana planu."
+   "quote": "pieniądze | finalnie · z | Symfonią · AI | żeby",
+   "time": 16.73,
+   "note": "Uwaga, nie blokuje: na cięciach 16,73, 20,62 i 40,06 s kadr przed i po wygląda prawie tak samo i głowa lekko przeskakuje. Na 16,73 i 40,06 są te same plansze w rogu, więc przeskoku nic nie przykrywa. Na 34,47 s zoom-cut jest wyraźny. Sprawdzić w deterministycznej bramce G."
   },
   "H": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Na planszach („Dzięki AI”, „Jedna firma”, „Rynek zmienia zasady gry”, „kilkanaście wersji API”) nie ma cen, licencji ani znaczników roboczych."
+   "note": "Na planszach nie ma cen, licencji ani limitów. Nie widać znaczników roboczych."
   },
   "I": {
    "ok": true,
@@ -90,6 +90,6 @@
    "note": ""
   }
  },
- "notatka_mk": "Rolka OK do publikacji. Drobiazg: przy 35,5 s podpis pokazuje „programisty, kiedy”, a mówię „programistów”, więc popraw literówkę w napisie. Odsłuchaj jeszcze sam start: czy „To” na 0,0 s nie jest ucięte.",
+ "notatka_mk": "Dźwiękowo rolka czysta, wszystkie sklejki czytają się płynnie. Sprawdź tylko, czy cięcia na 16,7, 20,6 i 40,1 s mają zoom-cut, bo w klatkach kadr przed i po wygląda prawie tak samo.",
  "uwagi": []
 }

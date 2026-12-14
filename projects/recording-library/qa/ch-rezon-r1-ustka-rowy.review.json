@@ -2,50 +2,50 @@
  "id": "ch-rezon-r1-ustka-rowy",
  "file": "final/samples/ch-rezon-r1-ustka-rowy--anim__reels-F.mp4",
  "model": "opus",
- "checked_at": "2026-12-14T09:03:05",
- "ok": true,
+ "checked_at": "2026-12-14T19:54:28",
+ "ok": false,
  "items": {
   "A": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Końce słów przy cięciach są całe. „…sprzedały”, „…napis”, „…pracy” i końcowe „dostawy” wybrzmiewają do końca."
+   "note": "Na żadnym cięciu nie słychać urwanego słowa. Koniec „…przyspieszyć sposób dostawy.” jest cały."
   },
   "B": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Rolka zaczyna się od pełnego „Ale często…”. Żaden kawałek nie startuje w środku słowa."
+   "note": "Start „Ale często pojawiało się…” zaczyna się od pełnego słowa. Po cięciach nic nie startuje w środku słowa."
   },
   "C": {
-   "ok": true,
-   "quote": "",
-   "time": null,
-   "note": ""
+   "ok": false,
+   "quote": "…bo już zostały wykorzystane. Dzięki temu możemy zmienić sposób pracy.",
+   "time": 28.6,
+   "note": "„Dzięki temu” nie odnosi się do niczego, co padło w mowie. Wcześniej był tylko problem: półprodukty zużyte na Ustkę, towar na zapas. Ze słuchu wychodzi, że to zużycie półproduktów pozwala zmienić sposób pracy. Rozwiązanie (tablet i zamówienia) pojawia się dopiero później. Plansza „Produkcja na zamówienie” trochę pomaga, ale w mowie zostaje dziura."
   },
   "D": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Zapis okna przy cięciu 6 podaje „Ustka, eee, nie zrobisz”. Sprawdziłem render: między „Ustka” a „nie” jest 21,7–22,05 s ciszy (−43 dB), a wycinek bez podpowiedzi słyszy od razu „Nie…”. To „eee” dopisała podpowiedź. Przy cięciu 12 „kiedy” pada raz. Rozciągnięte „miejscowość” i „składać” mają poprawne końcówki."
+   "note": "„miejscowość” ⟨rozciągnięte⟩ to fałszywy alarm, sprawdzony już wcześniej. Okno przy cięciu 21,97 s pokazuje „eee”, ale zapis z podpowiedzią wypełniaczy go nie ma. Powtórzone „kiedy… Kiedy” leży na granicy okna transkrypcji, a przy cięciu 12 słychać pojedyncze „kiedy”. Przy wątpliwości: ok."
   },
   "E": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "„Dzień dobry” na końcu zapisu ze słuchu to najpewniej halucynacja na ciszy. W słowach rolka kończy się na „dostawy”."
+   "note": "Zdanie o handlowcu jest składniowo luźne („klient się zdecyduje składać je na zamówienie”), ale da się je zrozumieć. Hook jest napięciem (towar się nie sprzedał), które rolka potem spłaca."
   },
   "F": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Rowy i Łeba padają jako przykłady miejscowości obok Ustki. Plansza „Wzór z nazwą miejscowości” z mapą wybrzeża daje kontekst."
+   "note": "„Półprodukty” wyjaśnia plansza „Wzór z nazwą miejscowości” z mapą Ustka/Rowy/Łeba w tej samej scenie."
   },
   "G": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Cięcia w środku leżą na przebitkach (magazyn, mapa, tablet u klienta). Cięcie 12 to przejście z przebitki na kamerę, więc skoku głowy nie widać."
+   "note": "uwaga w „uwagi” (G blokuje B2)"
   },
   "H": {
    "ok": true,
@@ -90,6 +90,15 @@
    "note": ""
   }
  },
- "notatka_mk": "",
- "uwagi": []
+ "notatka_mk": "Na 28,6 s „Dzięki temu możemy zmienić sposób pracy” wisi w powietrzu. Brzmi, jakby to zużyte półprodukty pozwalały zmienić pracę. Dołóż zdanie z rozwiązaniem albo zacznij od „Handlowiec z tabletem…”. Na 30,66 s cięcie twarz na twarz bez zoomu, głowa skacze — daj zoom-cut.",
+ "uwagi": [
+  {
+   "G": {
+    "ok": false,
+    "quote": "sposób pracy. | Handlowiec jeżdżący z tabletem",
+    "time": 30.66,
+    "note": "Uwaga, nie blokuje: twarz na twarz w tym samym kadrze i pozie. Na klatkach przed i po nie widać zbliżenia ani planszy, więc głowa skacze. Reszta cięć jest przykryta planszami albo przebitką (magazyn, tablet)."
+   }
+  }
+ ]
 }

@@ -22,7 +22,7 @@
   "elements": [
    {
     "type": "cover_image",
-    "img": "packaging/covers/v3/okladka-kody-do-wgrania.png",
+    "img": "packaging/covers/v5/ch-doram-6-kody-15-minut.png",
     "hold": 0.8
    },
    {
@@ -39,8 +39,8 @@
      },
      {
       "icon": "code",
-      "label": "program",
-      "at": "program",
+      "label": "system",
+      "at": "system",
       "x": 760,
       "y": 420,
       "rot": -8

@@ -162,6 +162,10 @@
    ],
    [
     8.52,
+    12.208
+   ],
+   [
+    12.988,
     16.128
    ],
    [
@@ -185,13 +189,15 @@
     33.437
    ]
   ],
-  "duration": 30.296,
-  "splices": 7,
+  "duration": 29.135,
+  "splices": 8,
   "uses": [
    "reels-organic"
   ],
-  "origin": "Youtube Projects/27-11 (doram6_rolki.py, master biblioteki — surówki brak na dysku)",
-  "parent": "ch-doram-6-kody-15-minut (master v1, doram.mov 601,97–637,38)"
+  "origin": "Youtube Projects/27-11 (doram6_rolki.py, master biblioteki — surówki brak na dysku) | 20261214 library_cut [(9.65, 10.43)]: przejęzyczenie „program,” → „po prostu system bierze” (B2 D 14.12, odsłuch splice_guard)",
+  "parent": "ch-doram-6-kody-15-minut (master v1, doram.mov 601,97–637,38)",
+  "end": 33.437,
+  "start": 0.918
  },
  {
   "id": "ch-marpasz-2-100-godzin",
@@ -203,10 +209,10 @@
   "ranges": [
    [
     0.1,
-    2.056
+    1.5
    ],
    [
-    2.341,
+    2.3,
     3.956
    ],
    [
@@ -255,14 +261,14 @@
    ],
    [
     55.318,
-    56.62
+    56.615
    ],
    [
-    57.68,
+    57.683,
     60.66
    ],
    [
-    63.28,
+    62.16,
     65.66
    ],
    [
@@ -278,13 +284,15 @@
     92.85
    ]
   ],
-  "duration": 76.872,
+  "duration": 77.087,
   "splices": 18,
   "uses": [
    "reels-organic"
   ],
-  "origin": "Youtube Projects/27-11 (master_recut.py, master biblioteki — surówki brak na dysku)",
-  "parent": "ch-marpasz-2-100-godzin (master v1, sesja 3444,40–3547,62)"
+  "origin": "Youtube Projects/27-11 (master_recut.py, master biblioteki — surówki brak na dysku) | 14.12: wycięte pierwsze z „bardzo, bardzo” (oś biblioteki 48,17–48,62, ręcznie)",
+  "parent": "ch-marpasz-2-100-godzin (master v1, sesja 3444,40–3547,62)",
+  "end": 92.85,
+  "start": 0.1
  },
  {
   "id": "ch-offers-1-oferta-5-minut",
@@ -419,8 +427,8 @@
   ],
   "ranges": [
    [
-    469.58,
-    488.3
+    469.86,
+    487.43
    ],
    [
     488.88,
@@ -432,14 +440,18 @@
    ],
    [
     520.4,
+    526.27
+   ],
+   [
+    526.36,
     534.16
    ]
   ],
-  "duration": 51.1,
-  "splices": 3,
-  "start": 469.58,
+  "duration": 49.86,
+  "splices": 4,
+  "start": 469.86,
   "end": 534.16,
-  "origin": "tools/library_trim.py z mastera ch-om-5-erp-lat-90 (surówki brak na dysku), oś mastera [(0.52, 19.24), (19.82, 38.44), (40.5, 54.26)]"
+  "origin": "tools/library_trim.py z mastera ch-om-5-erp-lat-90 (surówki brak na dysku), oś mastera [(0.8, 19.24), (19.82, 38.44), (40.5, 54.26)] | 20261214 library_cut [(42.93, 43.02)]: porzucone „z…” po „te zasoby” (B3 14.12, odsłuch splice_guard) | 20261214 library_cut [(17.57, 18.3)]: porzucony początek „i tak,” przed „finalnie i tak” (B2 D + B3 14.12, odsłuch splice_guard) | 20261214 library_cut [(17.57, 18.44)]: porzucony początek „i tak,” przed „finalnie i tak” (B2 D + B3 14.12, odsłuch splice_guard)"
  },
  {
   "id": "ch-rezon-r1-ustka-rowy",

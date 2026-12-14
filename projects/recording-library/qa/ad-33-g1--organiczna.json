@@ -1,7 +1,7 @@
 {
  "id": "ad-33-g1--organiczna",
- "file": "final/samples/ad-33-g1--anim__reels-F.mp4",
- "checked_at": "2026-12-14T00:44:57",
+ "file": "final/samples/ad-33-g1--organiczna--anim__reels-F.mp4",
+ "checked_at": "2026-12-14T20:06:22",
  "ok": false,
  "items": {
   "A": {
@@ -20,25 +20,25 @@
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Brak wyrwanych fragmentów ani samotnych słów-poprawek."
+   "note": "Brak zdań wyrwanych z kontekstu ani samotnych słów-poprawek."
   },
   "D": {
-   "ok": false,
-   "time": 16.3,
-   "quote": "dane klientów, historia zmian to, że... Żeby działało, to jest długi czas pracy",
-   "note": "Transkrypt z podpowiedzią wypełniaczy pokazuje porzucone „to, że…” i ponowne „Żeby działało” — urwana fraza i powtórka. Zwykły transkrypt ma „to, żeby działało, to jest długi czas” (sklejka 18.93 leży niżej). Brzmi jak falstart w środku zdania."
+   "ok": true,
+   "time": null,
+   "quote": "historia zmian, to, żeby działało",
+   "note": "Transkrypt z podpowiedzią daje 'to, że...' przed 'Żeby działało'. To prawdopodobnie artefakt Whispera, bo 'to, żeby działało, to jest...' jest poprawnym zdaniem. Nie ma yyy/eee, a żadne słowo nie jest rozciągnięte powyżej 1,2 s. Wątpliwość bez dowodu, więc ok."
   },
   "E": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Całość zrozumiała; hook domknięty (pytanie → odpowiedź)."
+   "note": "Hook jest domknięty (pytanie 'Kto kłamie?' dostaje odpowiedź 'Nikt'), a sklejki nie zostawiły zbitek."
   },
   "F": {
    "ok": true,
    "time": null,
-   "quote": "",
-   "note": "Uprawnienia, dane klientów, historia zmian są na planszach; „software house” zrozumiały z kontekstu."
+   "quote": "Ja robię to drugie",
+   "note": "'To drugie' tłumaczy plansza 'To drugie, tylko szybciej'. Uprawnienia, dane klientów i historię zmian pokazują plansze. 'Software house' jest zrozumiały."
   },
   "G": {
    "ok": false,
@@ -392,8 +392,8 @@
  ],
  "hints": [],
  "override": {
-  "reason": "G 6,36 s: sklejkę przykrywa whip warstwy --anim (B2 widzi tylko zdarzenia storyboardu); D 16,3 s fałszywy alarm — odsłuch wycinka 15,6–18,6: „historia zmian, to, żeby działało, to jest” (składnia MK, nic porzuconego). B3 ✓",
-  "by": "monti (sesja nocna)",
-  "at": "2026-12-14T00:47:33"
+  "reason": "G 6,36 s: sklejkę przykrywa whip warstwy --anim (B2 widzi tylko zdarzenia storyboardu); treść bez zmian od 13.12 (wtedy B1 ✓ B3 ✓); 14.12 zmieniona tylko okładka (covers/v5)",
+  "by": "monti (wyjątek sprawdzony na źródle)",
+  "at": "2026-12-14T20:07:12"
  }
 }

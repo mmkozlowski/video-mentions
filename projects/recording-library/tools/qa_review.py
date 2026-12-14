@@ -53,7 +53,7 @@ CATEGORIES = {
     "K": "odcinek: brak łącznika (wzorzec ep-8-wdrozen) przed rozdziałem albo brak chapters/inserts dla spisu Studia",
     "L": "OSTRZEŻENIE (odcinek): dziura > 30 s bez zmiany formy (wstawka, plansza, przebitka, przybliżenie, kamera↔ekran)",
     "M": "rolka z ekranem systemu: ekran u góry i twarz na dole naraz (układ `split`), nie ekran na cały pion bez twarzy",
-    "N": "okładka rolki z ekranem systemu: klatka 0 pół na pół — ekran systemu w górnej połowie, twarz w dolnej",
+    "N": "okładka rolki: pytanie z kontekstem rolki na pełnym kadrze (covers/v5, MK 14.12) albo klatka 0 pół na pół — ekran systemu u góry, twarz na dole",
 }
 RHYTHM_GAP = 30.0
 CONCRETE = re.compile(r"^(\d+[\d,%/]*|klik\w*|przycisk\w*|pol[ea]|pól|kolumn\w*|zakładk\w*|filtr\w*|cen\w*|status\w*|"
@@ -365,6 +365,12 @@ def split_cover(clip, final_file):
     Rolka z ekranem systemu (zdarzenie `split`): storyboard ma `hook.poster_split`, a w klatce 0 gotowego pliku
     górna połowa (110–880 px) to jasny ekran systemu z treścią, w dolnej (1170–1920 px) jest twarz."""
     if episode(clip):
+        return []
+    # MK 14.12 („o to chodziło!”): nowy standard okładki — pełny kadr MK + pytanie z kontekstem rolki + element
+    # systemu w kadrze (packaging/covers/v5, Higgsfield z prawdziwej klatki). Zastępuje pół na pół z 10.12.
+    anim = STORYBOARDS / f"{Path(final_file).name.split('__')[0]}.json"
+    if anim.exists() and any(el.get("type") == "cover_image" and "/covers/v5/" in el.get("img", "")
+                             for el in json.load(open(anim)).get("motion", {}).get("elements", [])):
         return []
     board_file = STORYBOARDS / f"{clip}.json"
     if not board_file.exists():

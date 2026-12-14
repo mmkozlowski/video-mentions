@@ -2,44 +2,44 @@
  "id": "ch-offers-1-oferta-5-minut",
  "file": "final/samples/ch-offers-1-oferta-5-minut--anim__feed-F.mp4",
  "model": "opus",
- "checked_at": "2026-12-14T00:56:14",
+ "checked_at": "2026-12-14T20:11:17",
  "ok": true,
  "items": {
   "A": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Na cięciach słowa są całe. Urwane końcówki w podglądzie okien („na inny kod.”, „starym...”, „w pod...”) to tylko granica 2-sekundowego wycinka, nie cięcie."
+   "note": "Na wszystkich 9 cięciach zapis ze słuchu czyta się płynnie, bez uciętej końcówki. Krótkie urywki w oknach („Cię.”, „starym...”, „w pod...”) to tylko granica okna transkrypcji. W pełnym zapisie te słowa są całe."
   },
   "B": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Start od pełnego „Zobacz, jak to wygląda przed, a jak po”. Żaden fragment nie zaczyna się od końcówki poprzedniego słowa."
+   "note": "Rolka zaczyna się od pełnego „Zobacz, jak to wygląda”. Po cięciach nic nie rusza w środku słowa."
   },
   "C": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": ""
+   "note": "„drobną korektę, zmianę” to naturalne doprecyzowanie, a nie poprawka zostawiona sama."
   },
   "D": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Rozciągnięte „szkic” (20,3–21,2) i „AI,” (11,0–11,8) sprawdziłem w zapisie ze słuchu: nie ma tam yyy ani powtórki. „drobną korektę, zmianę” to naturalne doprecyzowanie, nie przejęzyczenie."
+   "note": "Rozciągnięte słowa („Zobacz”, „AI”, „szkic”, „godzin”) w zapisie ze słuchu nie mają yyy/eee ani powtórek. „Dziękuje” na końcu to ostatnie słowo rolki."
   },
   "E": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "„No bo zanim się do niej zabraliśmy, zanim odkopaliśmy…, powoduje, że…” ma luźną, mówioną składnię, ale sens jest czytelny. Hak domknięty: pytanie „A jak to działa w praktyce?” spłaca dalsza część."
+   "note": "Zdanie „zanim się do niej zabraliśmy, zanim odkopaliśmy…, powoduje, że…” jest potoczne, ale da się je zrozumieć. Hak („jak przed, a jak po”) zostaje spłacony planszą przed→po."
   },
   "F": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Telegram ma planszę z czatem bota, a etapy „gdzie uciekał czas” są nazwane w mowie i na liście."
+   "note": ""
   },
   "G": {
    "ok": true,
@@ -51,7 +51,7 @@
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Plansze to przykład z case study („12 ławek, Hamburg”, „Daj 5% rabatu”, „kilkanaście h → 5 min”), a nie cennik, licencja czy limit. Brak znaczników roboczych."
+   "note": "Plansze pokazują przykład z case study (12 ławek, 5% rabatu, 5 min, kilkanaście h). Nie ma na nich ceny ani licencji, nie ma też znaczników roboczych."
   },
   "I": {
    "ok": true,
@@ -90,14 +90,14 @@
    "note": ""
   }
  },
- "notatka_mk": "Dźwięk czysty, zdania domknięte, można puszczać. Do poprawy tylko skoki głowy na sklejkach w górnej ramce (zwłaszcza 40,48 i 47,69): dodaj zoom-cut, bo plansza na dole ich nie przykrywa.",
+ "notatka_mk": "Dźwięk i treść ok. Do poprawy tylko skoki obrazu na cięciach 10,4 / 18,2 / 37,1 / 40,5 s: kadr jest ten sam i głowa skacze. Daj tam zoom-cut albo przebitkę.",
  "uwagi": [
   {
    "G": {
     "ok": false,
-    "quote": "cięcia @10,42 / 18,17 / 23,47 / 37,11 / 40,48 / 47,69",
-    "time": 40.48,
-    "note": "Twarz w tym samym kadrze po obu stronach cięcia, bez zoom-cut. Najbardziej widać to przy 40,48 i 47,69, gdzie zmienia się układ rąk i pochylenie. Dolna plansza nie przykrywa skoku w górnej ramce. Uwaga, nie blokuje."
+    "quote": "asystenta AI, który | …dotyczą wycen | …kilkanaście godzin. Czemu | zabraliśmy, zanim",
+    "time": 10.42,
+    "note": "Na cięciach 1 (10,42), 2 (18,17), 5 (37,11) i 6 (40,48) kadr jest ten sam, bez zoom-cutu, a plansza w dolnej części się nie zmienia. Głowa i ręce widocznie przeskakują. Cięcie 9 ma zmianę planu, a 7 i 8 przykrywa przebitka. Uwaga, nie blokuje."
    }
   }
  ]

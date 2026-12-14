@@ -1,21 +1,21 @@
 {
  "id": "ad-14-r4--organiczna",
- "file": "final/samples/ad-14-r4--anim__reels-F.mp4",
+ "file": "final/samples/ad-14-r4--organiczna--anim__reels-F.mp4",
  "model": "opus",
- "checked_at": "2026-12-14T00:49:35",
+ "checked_at": "2026-12-14T19:46:38",
  "ok": true,
  "items": {
   "A": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Na obu cięciach (3,92 i 6,34 s) słowa są całe: „drugie.” i „zgadza.” kończą się przed cięciem. Koniec rolki „wdrożenia.” jest domknięty."
+   "note": "Na obu cięciach (3,92 s i 6,34 s) słowa są całe. „drugie.” kończy się o 3,7 s, a „zgadza.” o 6,2 s. W obu miejscach przed następnym słowem jest pauza około 0,4 s. „wdrożenia.” na końcu rolki też brzmi do końca."
   },
   "B": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Rolka startuje od „Twój ERP”. Po cięciach zakresy zaczynają się od „W systemie” i „A na hali”, bez ogona poprzedniego słowa. „W tym temie” w opisie cięcia 2 to błąd rozpoznania, Whisper ma „W systemie”."
+   "note": "„Twój” zaczyna się o 0,7 s. Po cięciach „W systemie” startuje o 4,1 s, a „A na hali” o 6,6 s, czyli obydwa po ciszy i nie łapią ogona poprzedniego słowa."
   },
   "C": {
    "ok": true,
@@ -27,31 +27,31 @@
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Zapis ze słuchu ma „Prawie aż” w miejscu „Nie naprawiasz” (12,5 s). To nie jest przy cięciu, a Whisper ma normalne czasy słów, więc wygląda na błąd rozpoznania, nie na zająknięcie. Warto odsłuchać, ale nie blokuje."
+   "note": "Zapis ze słuchu daje „Prawie aż tego” w miejscu „Nie naprawiasz tego” (12,5–13,3). To środek ciągłego zakresu bez cięcia, a słowa z transkrypcji mają zwykłą długość, więc uznaję to za błąd rozpoznawania, nie zająknięcie. Wypełniaczy ani powtórek nie ma."
   },
   "E": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Hook „Twój ERP mówi jedno, hala robi drugie.” jest domknięty i spłacony dalej."
+   "note": "Hook „Twój ERP mówi jedno, hala robi drugie” to domknięte zdanie z napięciem, a dalszy ciąg rolki je spłaca."
   },
   "F": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "ERP to pojęcie ogólnie znane, a kontrast system–hala tłumaczy się sam."
+   "note": "ERP to pojęcie znane widzowi z tej grupy docelowej, a kontekst „system vs hala” wyjaśnia, o co chodzi."
   },
   "G": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Cięcie 1 ma zmianę kadru i błysk przejścia. Cięcie 2 ma ten sam split z planszą, ale lekko inny kadr i przejście świetlne. Oba są przykryte."
+   "note": "Na obu cięciach zmienia się kadr (zbliżenie przy pierwszym, układ z planszą przy drugim) i przechodzi zielony błysk, więc skok jest przykryty."
   },
   "H": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Plansze nie zawierają cen, licencji ani znaczników roboczych."
+   "note": "Na planszach nie ma cen, licencji ani znaczników roboczych. Uwaga redakcyjna, która nie blokuje: plansza „Ten sam dzień” w sekcji PRZED pod „plan / w systemie wszystko się zgadza” słabo pasuje do tego, co wtedy mówię."
   },
   "I": {
    "ok": true,

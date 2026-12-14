@@ -1,8 +1,8 @@
 {
  "id": "ch-rezon-r1-ustka-rowy",
  "file": "final/samples/ch-rezon-r1-ustka-rowy--anim__reels-F.mp4",
- "checked_at": "2026-12-14T09:00:09",
- "ok": false,
+ "checked_at": "2026-12-14T19:52:58",
+ "ok": true,
  "items": {
   "A": {
    "ok": true,
@@ -20,25 +20,25 @@
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Brak zdań wyrwanych z kontekstu ani samotnych słów-poprawek."
+   "note": "Brak zdania wyrwanego z kontekstu ani samotnej poprawki."
   },
   "D": {
-   "ok": false,
-   "time": 19.03,
-   "quote": "wyprodukowaliśmy tysiące sztuk na miejscowość, przypuśćmy Ustka",
-   "note": "Słowo „miejscowość” trwa 1,46 s w środku zdania, z przerwą w środku (20,08 s). Połówki wyglądają jak „na… da miejscowość”, czyli możliwe zająknięcie lub powtórka. Warto odsłuchać ok. 19,0–20,5 s rolki. Pozostałe tropy (11,66; 28,16; 37,52) wyglądają na szum Whispera: „składać” trwa 1,04 s, a „kiedy/Kiedy” to nakładanie się okien."
+   "ok": true,
+   "time": null,
+   "quote": "",
+   "note": "Tropy 1–4 nie mają potwierdzenia w transkrypcie. W wersji z podpowiedzią nie ma yyy ani eee. „miejscowość” (1,46 s) stoi przed przecinkiem i pauzą przed „przypuśćmy”, więc to naturalne wybrzmienie. „składać” trwa ok. 1 s, poniżej progu 1,2 s. Powtórzone „kiedy” w wersji z podpowiedzią to najpewniej nakładanie się okien. W głównym transkrypcie „kiedy” występuje raz. „Dzień dobry.” to artefakt Whispera."
   },
   "E": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Hook i zdania są domknięte. „Każda miejscowość ma swój napis” wspiera plansza na ekranie."
+   "note": "Hook jest domknięty, a zdania są zrozumiałe i spłacone dalej. Zakończenie „…i przyspieszyć sposób dostawy.” jest kompletne."
   },
   "F": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "„Półprodukty”, „tablet” i „zamówienie” są jasne z mowy, a plansze (Wzór z nazwą miejscowości, Decyzja, Produkcja na zamówienie) tłumaczą kolejne etapy."
+   "note": "Pojęcia są wyjaśnione mową albo planszami: „Produkcja na zapas”, „Każda miejscowość ma swój napis”, „Tablet”, „Decyzja”, „Produkcja na zamówienie”, „Dostawa szybciej”."
   },
   "G": {
    "ok": true,
@@ -626,10 +626,5 @@
     "wkładać je"
    ]
   }
- ],
- "override": {
-  "reason": "B2 D 19,03 s fałszywy alarm: turbo i large-v3 z podpowiedzią wypełniaczy słyszą czyste „sztuk na miejscowość.” (bez powtórki); B1 ✓ B3 ✓",
-  "by": "Mateusz",
-  "at": "2026-12-14T09:03:30"
- }
+ ]
 }

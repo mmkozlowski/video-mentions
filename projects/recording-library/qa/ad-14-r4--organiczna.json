@@ -1,7 +1,7 @@
 {
  "id": "ad-14-r4--organiczna",
- "file": "final/samples/ad-14-r4--anim__reels-F.mp4",
- "checked_at": "2026-12-14T00:48:23",
+ "file": "final/samples/ad-14-r4--organiczna--anim__reels-F.mp4",
+ "checked_at": "2026-12-14T19:46:08",
  "ok": true,
  "items": {
   "A": {
@@ -20,25 +20,25 @@
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Brak wyrwanych fragmentów ani samotnych słów-poprawek."
+   "note": "Brak zdań wyrwanych z kontekstu. Obie sklejki (3,92 i 6,34) wypadają na granicy zdań."
   },
   "D": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Nie ma wypełniaczy, powtórzonych fraz ani słów rozciągniętych powyżej 1,2 s. Wariant z podpowiedzią („Prawie aż tego”) wygląda na halucynację Whispera."
+   "note": "Brak wypełniaczy i powtórzeń. Tropów z detektora nie ma. „Jedną” i „Prawie aż” w drugiej transkrypcji to szum Whispera, bo w głównym transkrypcie jest „jedno” i „Nie naprawiasz”."
   },
   "E": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Wszystkie zdania są domknięte. Hook „Twój ERP mówi jedno, hala robi drugie” spłaca się w dalszej części. Sklejki 3,92 i 6,34 przypadają na granice zdań."
+   "note": "Hook jest domknięty. Zdania są zrozumiałe, a „Tak, aby ludzie…” to dopowiedzenie w stylu mówionym."
   },
   "F": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "ERP, moduły i wdrożenie są zrozumiałe z mowy i z plansz („Moduły etapami”, „Jeden ból na start”)."
+   "note": "Nie ma pojęć branżowych bez wyjaśnienia. Etapy opisują plansze: „Jeden ból na start”, „Moduły etapami”."
   },
   "G": {
    "ok": true,

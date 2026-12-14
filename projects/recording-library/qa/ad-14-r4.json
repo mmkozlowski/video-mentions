@@ -1,0 +1,370 @@
+{
+ "id": "ad-14-r4",
+ "file": "final/samples/ad-14-r4--organiczna--anim__reels-F.mp4",
+ "checked_at": "2026-12-14T10:42:28",
+ "ok": false,
+ "items": {
+  "A": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "edge_check"
+  },
+  "B": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "edge_check"
+  },
+  "C": {
+   "ok": true,
+   "time": null,
+   "quote": "",
+   "note": "Żadne zdanie nie jest wyrwane z kontekstu, a słów-poprawek po przejęzyczeniu brak."
+  },
+  "D": {
+   "ok": true,
+   "time": null,
+   "quote": "",
+   "note": "Trop z detektora (27,79 s, połówki „key”/„i”) to szum. W transkrypcie nie ma tam żadnego słowa, a transkrypcja z podpowiedzią wypełniaczy nie pokazuje yyy, eee ani powtórzeń. Wariant „Prawie aż tego” w drugiej transkrypcji to zmyślenie Whispera."
+  },
+  "E": {
+   "ok": true,
+   "time": null,
+   "quote": "",
+   "note": "Hook „Twój ERP mówi jedno, hala robi drugie.” jest domknięty. Reszta jest zrozumiała: zdania są pełne, a krótkie „W tempie firmy.” wynika ze stylu mówienia."
+  },
+  "F": {
+   "ok": true,
+   "time": null,
+   "quote": "",
+   "note": "Wszystkie pojęcia (ERP, wdrożenie, moduły etapami) są zrozumiałe, a plansze na ekranie dodatkowo je podpierają."
+  },
+  "G": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "zoom-cut albo przebitka z rysunkiem (WYTYCZNE §2)"
+  },
+  "H": {
+   "ok": false,
+   "quote": "„Bezpłatna konsultacja” — bez daty weryfikacji",
+   "time": null,
+   "note": "fakt na planszy → storyboard „facts” z datą weryfikacji ≤ 14 dni; zero znaczników roboczych (MK 09.12)"
+  },
+  "I": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "punkt listy pojawia się, gdy o nim mówię; reszta rozmyta (MK 09.12)"
+  },
+  "J": {
+   "ok": true,
+   "warn": [],
+   "quote": "",
+   "time": null,
+   "note": "ostrzeżenie — przybliżenie na element, o którym mówię (MK 09.12)"
+  },
+  "M": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "rolka z ekranem = ekran u góry, twarz na dole (MK 10.12, WYTYCZNE §7, KATALOG `split`)"
+  },
+  "N": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "okładka pół na pół: system u góry, twarz na dole (MK 10.12, WYTYCZNE §7, KATALOG `poster_split`)"
+  }
+ },
+ "transcript": [
+  {
+   "word": "Twój",
+   "start": 0.7,
+   "end": 1.34
+  },
+  {
+   "word": "ERP",
+   "start": 1.34,
+   "end": 1.82
+  },
+  {
+   "word": "mówi",
+   "start": 1.82,
+   "end": 2.16
+  },
+  {
+   "word": "jedno,",
+   "start": 2.16,
+   "end": 2.52
+  },
+  {
+   "word": "hala",
+   "start": 2.76,
+   "end": 2.98
+  },
+  {
+   "word": "robi",
+   "start": 2.98,
+   "end": 3.28
+  },
+  {
+   "word": "drugie.",
+   "start": 3.28,
+   "end": 3.68
+  },
+  {
+   "word": "W",
+   "start": 4.06,
+   "end": 4.14
+  },
+  {
+   "word": "systemie",
+   "start": 4.14,
+   "end": 4.62
+  },
+  {
+   "word": "wszystko",
+   "start": 4.62,
+   "end": 5.28
+  },
+  {
+   "word": "się",
+   "start": 5.28,
+   "end": 5.6
+  },
+  {
+   "word": "zgadza.",
+   "start": 5.6,
+   "end": 6.2
+  },
+  {
+   "word": "A",
+   "start": 6.62,
+   "end": 7.1
+  },
+  {
+   "word": "na",
+   "start": 7.1,
+   "end": 7.2
+  },
+  {
+   "word": "hali",
+   "start": 7.2,
+   "end": 7.38
+  },
+  {
+   "word": "zużyto",
+   "start": 7.38,
+   "end": 7.68
+  },
+  {
+   "word": "więcej",
+   "start": 7.68,
+   "end": 8.02
+  },
+  {
+   "word": "materiału",
+   "start": 8.02,
+   "end": 8.84
+  },
+  {
+   "word": "niż",
+   "start": 8.84,
+   "end": 9.08
+  },
+  {
+   "word": "zakładano.",
+   "start": 9.08,
+   "end": 9.62
+  },
+  {
+   "word": "Zrobiono",
+   "start": 9.82,
+   "end": 10.2
+  },
+  {
+   "word": "inaczej",
+   "start": 10.2,
+   "end": 10.86
+  },
+  {
+   "word": "i",
+   "start": 10.86,
+   "end": 11.16
+  },
+  {
+   "word": "nikt",
+   "start": 11.16,
+   "end": 11.36
+  },
+  {
+   "word": "tego",
+   "start": 11.36,
+   "end": 11.54
+  },
+  {
+   "word": "nie",
+   "start": 11.54,
+   "end": 11.66
+  },
+  {
+   "word": "zapisał.",
+   "start": 11.66,
+   "end": 12.12
+  },
+  {
+   "word": "Nie",
+   "start": 12.52,
+   "end": 12.64
+  },
+  {
+   "word": "naprawiasz",
+   "start": 12.64,
+   "end": 13.06
+  },
+  {
+   "word": "tego",
+   "start": 13.06,
+   "end": 13.26
+  },
+  {
+   "word": "wielkim",
+   "start": 13.26,
+   "end": 13.98
+  },
+  {
+   "word": "wdrożeniem",
+   "start": 13.98,
+   "end": 14.36
+  },
+  {
+   "word": "na",
+   "start": 14.36,
+   "end": 14.48
+  },
+  {
+   "word": "rok.",
+   "start": 14.48,
+   "end": 14.76
+  },
+  {
+   "word": "Ja",
+   "start": 14.98,
+   "end": 15.24
+  },
+  {
+   "word": "zacznę",
+   "start": 15.24,
+   "end": 15.46
+  },
+  {
+   "word": "od",
+   "start": 15.46,
+   "end": 15.62
+  },
+  {
+   "word": "jednego",
+   "start": 15.62,
+   "end": 15.94
+  },
+  {
+   "word": "bólu",
+   "start": 15.94,
+   "end": 16.28
+  },
+  {
+   "word": "i",
+   "start": 16.28,
+   "end": 16.4
+  },
+  {
+   "word": "dokładamy",
+   "start": 16.4,
+   "end": 16.8
+  },
+  {
+   "word": "moduły",
+   "start": 16.8,
+   "end": 17.16
+  },
+  {
+   "word": "etapami.",
+   "start": 17.16,
+   "end": 17.7
+  },
+  {
+   "word": "W",
+   "start": 17.86,
+   "end": 18.12
+  },
+  {
+   "word": "tempie",
+   "start": 18.12,
+   "end": 18.38
+  },
+  {
+   "word": "firmy.",
+   "start": 18.38,
+   "end": 18.78
+  },
+  {
+   "word": "Tak,",
+   "start": 19.2,
+   "end": 19.6
+  },
+  {
+   "word": "aby",
+   "start": 19.72,
+   "end": 19.86
+  },
+  {
+   "word": "ludzie",
+   "start": 19.86,
+   "end": 20.06
+  },
+  {
+   "word": "też",
+   "start": 20.06,
+   "end": 20.24
+  },
+  {
+   "word": "się",
+   "start": 20.24,
+   "end": 20.38
+  },
+  {
+   "word": "nie",
+   "start": 20.38,
+   "end": 20.48
+  },
+  {
+   "word": "przestraszyli",
+   "start": 20.48,
+   "end": 21.06
+  },
+  {
+   "word": "całego",
+   "start": 21.06,
+   "end": 21.46
+  },
+  {
+   "word": "wdrożenia.",
+   "start": 21.46,
+   "end": 21.82
+  }
+ ],
+ "hints": [
+  {
+   "czas_master": 29.18,
+   "czas_rolka": 27.79,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "i 1.14 s, przerwa 29.30 s",
+   "połówki": [
+    "key",
+    "i"
+   ]
+  }
+ ]
+}

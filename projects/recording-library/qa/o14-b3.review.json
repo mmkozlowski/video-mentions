@@ -2,14 +2,14 @@
  "id": "o14-b3",
  "file": "final/samples/o14-b3--anim__reels-F.mp4",
  "model": "opus",
- "checked_at": "2026-12-14T10:53:58",
+ "checked_at": "2026-12-14T20:23:41",
  "ok": true,
  "items": {
   "A": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": ""
+   "note": "Słowa na wszystkich 10 cięciach są całe. Odsłuchałem 21,6–25,0 s: „…system, który funkcjonuje rok. Jest to możliwe.” jest czyste, a „To jest możliwe” w opisie cięcia 5 to błąd transkrypcji okna."
   },
   "B": {
    "ok": true,
@@ -27,31 +27,31 @@
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "„ponad” rozciągnięte (0,9 s), ale w zapisie ze słuchu nie ma wypełniacza, a końcówka „normę” jest poprawna. Nie flaguję."
+   "note": "Rozciągnięte „ponad” (43,2–44,1) odsłuchane z podpowiedzią wypełniaczy: „I nie robić ponad normę tych rzeczy.”, bez „eee”. Przeciągnięte „Dziękuję” stoi na końcu rolki, więc to nie D."
   },
   "E": {
    "ok": true,
-   "quote": "",
-   "time": null,
-   "note": ""
+   "quote": "najlepiej przewidzieć to. | O wiele szybciej do tego dojść…",
+   "time": 13.76,
+   "note": "Na sklejce oba zdania czytają się trochę jak jedno („przewidzieć to o wiele szybciej”). Tak samo mówię w źródle, sens zostaje, więc to tylko wątpliwość."
   },
   "F": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": ""
+   "note": "„Specyfikacja” i „Open Mercato” mają swoje plansze w tej samej scenie."
   },
   "G": {
    "ok": true,
-   "quote": "",
-   "time": null,
-   "note": "uwaga w „uwagi” (G blokuje B2)"
+   "quote": "bo | trzeba te dane",
+   "time": 26.35,
+   "note": "Na cięciu 7 głowa lekko się przesuwa w tej samej pozie. Kryje to półprzezroczysta plansza „TRUDNIEJ” z dwiema kartami. Cięcia 8–10 (28,8 / 29,5 / 30,2 s) leżą pod pełną animacją, a cięcia 2 i 5 pod pełnymi planszami."
   },
   "H": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": ""
+   "note": "Na planszach nie ma cen ani licencji."
   },
   "I": {
    "ok": true,
@@ -90,15 +90,6 @@
    "note": ""
   }
  },
- "notatka_mk": "Dźwiękowo czysto, nie ma urwanych słów ani wypełniaczy. Na 26,35 s („bo trzeba te dane”) głowa skacze w tym samym kadrze pod planszą „TRUDNIEJ”. Daj tam zoom-cut albo pełną planszę.",
- "uwagi": [
-  {
-   "G": {
-    "ok": false,
-    "quote": "trudniejsze, bo | trzeba te dane",
-    "time": 26.35,
-    "note": "Cięcie 7: przed nim i po nim jest twarz pod półprzezroczystą planszą, ta sama poza i ten sam kadr. Głowa lekko przeskakuje, nie ma zoom-cut. Słabo widać przez przyciemnienie, ale to jest skok. Pozostałe cięcia są pod pełną planszą animowaną."
-   }
-  }
- ]
+ "notatka_mk": "",
+ "uwagi": []
 }

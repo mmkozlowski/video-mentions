@@ -2,44 +2,44 @@
  "id": "o14-b1",
  "file": "final/samples/o14-b1--anim__reels-F.mp4",
  "model": "opus",
- "checked_at": "2026-12-13T19:52:39",
+ "checked_at": "2026-12-14T20:25:32",
  "ok": true,
  "items": {
   "A": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Na żadnym cięciu nie ma urwanego słowa. Przy 28,98 s koniec „kolorem.” jest blisko cięcia, ale okno go nie urywa."
+   "note": "Końcówki przy cięciach całe: „Materials.”, „zużywa,”, „zamówienia.”, „poduszkę.”, „minutach.”, „wyrób,”, „kolorem.”, „tysięcy.”, „tkaninę,”."
   },
   "B": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Rolka zaczyna się od pełnego „Tkanina”. Przy 31,73 s „ona” stoi tuż przy cięciu, ale w zapisie okna słowo jest całe."
+   "note": "Po cięciach słowa zaczynają się od nagłosu: „Wyrób”, „którą”, „Popatrz”, „Tkanina”, „Dlaczego”, „a zamówienie”, „No to”, „ona”, „Wybierzemy”, „to już”."
   },
   "C": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": ""
+   "note": "Przejęzyczenie „wyboru, wyrobu” jest wycięte i nie zostało po nim samotne „wyrobu.” Przejście z teorii do pokazu („No to powiedzmy…”) ma sens, bo na ekranie jest zapotrzebowanie."
   },
   "D": {
    "ok": true,
    "quote": "",
-   "time": null,
-   "note": "„bo… Tkanina definiuje” to krótka pauza myślowa, a nie wypełniacz."
+   "time": 32.68,
+   "note": "Przy 32,68 s Whisper zapętlił się na „a, a, a…”, ale zapis ze słuchu daje płynne „kosztowała niecałe 8000”, bez eee. To halucynacja, nie dowód zająknięcia. Wątpliwe, więc ok."
   },
   "E": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Zapis okna przy cięciu 9 (32,68 s) to halucynacja Whispera („a, a, a…”). W głównej transkrypcji fraza „kosztowała niecałe 8 tysięcy” jest ciągła, więc to wątpliwość, nie błąd."
+   "note": "Pierwsze zdanie jest domknięte. Zdanie „…5 tysięcy, bo | tkanina definiuje…” ma ciąg dalszy."
   },
   "F": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "„Bill of Materials” od razu wyjaśnia następne zdanie („Wyrób wie tylko, ile metrów zużywa”) i plansza „Kartoteka wyrobu”."
+   "note": "„Bill of Materials” wyjaśnia od razu następne zdanie („Wyrób wie tylko ile metrów zużywa”), a na ekranie jest „Kartoteka wyrobu”."
   },
   "G": {
    "ok": true,
@@ -51,7 +51,7 @@
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Kwoty 4 961 zł i 7 946 zł pochodzą z danych pokazowych w systemie, a nie z cennika produktu."
+   "note": "Kwoty 4 961 zł i 7 946 zł to wyliczenie z demo na 200 poduszek, a nie cennik produktu. Nie widać znaczników roboczych."
   },
   "I": {
    "ok": true,
@@ -90,14 +90,14 @@
    "note": ""
   }
  },
- "notatka_mk": "Merytorycznie i dźwiękowo rolka jest ok. Do poprawy dwa cięcia bez przykrycia w układzie split: przy 2,95 s (ta sama plansza i ta sama poza) i przy 32,68 s (cięcie w środku „kosztowała | niecałe”). Dałbym tam zmianę ekranu albo przebitkę. Przy okazji odsłuchaj 32,68 s, bo Whisper zgłupiał w tym oknie.",
+ "notatka_mk": "Merytorycznie rolka czysta: słowa całe, bez eee i bez „wyboru, wyrobu”. Tylko w części z ekranem (32–36 s) trzy cięcia w splicie bez przybliżenia, głowa na dole lekko skacze, a lista rozwijana miga. Daj tam zoom-cut albo przytrzymaj ekran.",
  "uwagi": [
   {
    "G": {
     "ok": false,
-    "quote": "Bill of Materials. | Wyrób wie… / tutaj kosztowała | niecałe 8",
-    "time": 2.95,
-    "note": "Uwaga, nie blokuje. Przy 2,95 s klatki przed i po cięciu są w układzie split z tą samą planszą „8→5 tys. zł” i tą samą pozą, więc głowa skacze w dolnej ramce. Podobnie przy 32,68 s: ekran się nie zmienia, napis też nie, a cięcie wypada w środku frazy."
+    "quote": "tutaj kosztowała | niecałe 8 … Wybierzemy inną tkaninę, | tu już mamy",
+    "time": 35.33,
+    "note": "Uwaga, nie blokuje. Przy 32,68 / 34,05 / 35,33 s jest układ split bez zoom-cutu: w dolnej ramce lekko przeskakuje głowa, a u góry rozwijana lista miga (zamknięta → otwarta). Najbardziej widać to przy 35,33 s."
    }
   }
  ]

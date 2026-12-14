@@ -48,14 +48,14 @@ def main():
             raise SystemExit(f"✗ brak pliku {video} — nic nie publikuję")
         m = ex.FILE_RE.match(video.name)
         clip = m["variant"].split("--")[0] if m else None
+        # 14.12: wariant <baza>--anim, gdzie baza sama jest wariantem (ad-33-g1--organiczna, …--pion, …--v2) — bramki
+        # liczymy na bibliotece BAZY i zapisują się pod jej id; pierwszy człon nazwy prowadził do cudzej biblioteki
+        base = m["variant"].removesuffix("--anim") if m else None
+        if m and base != clip and (PROJECT / "qa" / f"{base}.json").exists():
+            clip = base
         if not m or not (edges.get(clip) or {}).get("ok"):
             raise SystemExit(f"✗ {video.name}: zła nazwa albo brak zaliczonej kontroli krawędzi — nic nie publikuję")
         # 08.12 (MK: „rolki mają przestać trafiać do mnie z błędami”): kontrola sensu A–H gotowego pliku (B2)
-        # 14.12: wariant <baza>--anim, gdzie baza sama jest wariantem (ad-33-g1--organiczna, …--pion, …--v2) — bramki
-        # liczymy na bibliotece BAZY i zapisują się pod jej id; pierwszy człon nazwy prowadził do cudzej biblioteki
-        base = m["variant"].removesuffix("--anim")
-        if base != clip and (PROJECT / "qa" / f"{base}.json").exists():
-            clip = base
         qa_file = PROJECT / "qa" / f"{clip}.json"
         qa = json.load(open(qa_file)) if qa_file.exists() else None
         if qa is None:
@@ -93,7 +93,8 @@ def main():
             raise SystemExit(f"{video.name}: nazwa nie pasuje do wzorca <wariant>__<format>-<paleta>.mp4")
         variant, fmt = m["variant"], m["fmt"]
         clip = variant.split("--")[0]
-        edge = edges.get(clip)
+        base = variant.removesuffix("--anim")   # bramki wariantu liczone pod id bazy (patrz walidacja wyżej)
+        edge = edges.get(base) if base != clip and (PROJECT / "qa" / f"{base}.json").exists() else edges.get(clip)
         if edge is None or not edge.get("ok"):
             raise SystemExit(f"✗ {clip}: brak zaliczonej kontroli krawędzi (python3 tools/edge_check.py {clip}) — nie publikuję")
         card = cards.get(ex.CARD_ALIASES.get(variant, clip))

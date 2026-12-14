@@ -1,7 +1,7 @@
 {
  "id": "ch-doram-6-kody-15-minut",
  "file": "final/samples/ch-doram-6-kody-15-minut--anim__reels-F.mp4",
- "checked_at": "2026-12-13T19:56:26",
+ "checked_at": "2026-12-14T20:26:19",
  "ok": true,
  "items": {
   "A": {
@@ -20,25 +20,25 @@
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Brak zdań wyrwanych z kontekstu. „Etykiet, które…” po sklejce 20.61 dopowiada „PDF z 40 stronami etykiet”."
+   "note": "Brak zdań wyrwanych z kontekstu ani samotnych słów-poprawek."
   },
   "D": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Tropy z detektora niejednoznaczne. „program” trwa ok. 1,06 s, czyli poniżej 1,2 s, a „nagle” ok. 0,88 s. Transkrypcja z podpowiedzią wypełniaczy nie pokazuje yyy ani eee. „Po prostu program, system bierze” to zwykłe doprecyzowanie w mowie."
+   "note": "Tropy detektora (200 ms mowy w luce 8.48–8.88 s, 'nagle' 0,88 s) bez konkretnego dowodu wypełniacza w transkrypcie z podpowiedzią: tam 'Przykleić i nagle z kilku dni pracy' brzmi płynnie, a 'AI. Po prostu system' bez wypełniacza. Nie zgłaszam."
   },
   "E": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Zdania są domknięte, hook jest pełny („…żadnej magii, żadnego AI”). Sklejki nie dały zbitek."
+   "note": "Zdania są domknięte i zrozumiałe. Hook 'Jeżeli chodzi o tę część…' jest dokończony ('nie było żadnej magii'). Lekka niezborność 'Etykiet, które po prostu trzeba… wydrukować' to naturalna mowa, nie błąd."
   },
   "F": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Pojęcia (kody kreskowe, PDF, etykiety) tłumaczy mowa albo plansze („Cztery numery”, „PDF po minucie”, „40 stron etykiet”)."
+   "note": "Pojęcia (kody kreskowe, PDF, etykiety, 'cztery numery') są zrozumiałe z mowy i z plansz ('Cztery numery', 'PDF po minucie', '40 stron etykiet')."
   },
   "G": {
    "ok": true,
@@ -82,21 +82,21 @@
   {
    "word": "Jeżeli",
    "start": 0.0,
-   "end": 0.32
+   "end": 0.34
   },
   {
    "word": "chodzi",
-   "start": 0.32,
+   "start": 0.34,
    "end": 0.64
   },
   {
    "word": "o",
    "start": 0.64,
-   "end": 1.02
+   "end": 1.0
   },
   {
    "word": "tą",
-   "start": 1.02,
+   "start": 1.0,
    "end": 1.46
   },
   {
@@ -107,11 +107,11 @@
   {
    "word": "taką",
    "start": 2.02,
-   "end": 2.14
+   "end": 2.16
   },
   {
    "word": "jeszcze",
-   "start": 2.14,
+   "start": 2.16,
    "end": 2.46
   },
   {
@@ -167,11 +167,11 @@
   {
    "word": "tutaj",
    "start": 6.1,
-   "end": 6.56
+   "end": 6.54
   },
   {
    "word": "żadnej",
-   "start": 6.56,
+   "start": 6.54,
    "end": 6.94
   },
   {
@@ -200,239 +200,244 @@
    "end": 8.84
   },
   {
-   "word": "program,",
-   "start": 8.84,
-   "end": 9.84
-  },
-  {
    "word": "system",
-   "start": 10.06,
-   "end": 10.4
+   "start": 8.84,
+   "end": 9.64
   },
   {
    "word": "bierze",
-   "start": 10.4,
-   "end": 11.04
+   "start": 9.64,
+   "end": 10.3
   },
   {
    "word": "cztery",
-   "start": 11.04,
-   "end": 11.44
+   "start": 10.3,
+   "end": 10.72
   },
   {
    "word": "numery,",
-   "start": 11.44,
-   "end": 11.88
+   "start": 10.72,
+   "end": 11.16
   },
   {
    "word": "które",
-   "start": 12.02,
-   "end": 12.12
+   "start": 11.26,
+   "end": 11.38
   },
   {
    "word": "potrzebujemy,",
-   "start": 12.12,
-   "end": 12.76
+   "start": 11.38,
+   "end": 12.04
   },
   {
    "word": "generuje",
-   "start": 13.1,
-   "end": 13.52
+   "start": 12.34,
+   "end": 12.8
   },
   {
    "word": "z",
-   "start": 13.52,
-   "end": 13.66
+   "start": 12.8,
+   "end": 12.94
   },
   {
    "word": "nich",
-   "start": 13.66,
-   "end": 13.82
+   "start": 12.94,
+   "end": 13.08
   },
   {
    "word": "po",
-   "start": 13.82,
-   "end": 14.0
+   "start": 13.08,
+   "end": 13.28
   },
   {
    "word": "prostu",
-   "start": 14.0,
-   "end": 14.28
+   "start": 13.28,
+   "end": 13.54
   },
   {
    "word": "PDF",
-   "start": 14.28,
-   "end": 14.86
+   "start": 13.54,
+   "end": 14.1
   },
   {
    "word": "-a",
-   "start": 14.86,
-   "end": 15.16
+   "start": 14.1,
+   "end": 14.44
   },
   {
    "word": "od",
+   "start": 14.44,
+   "end": 14.82
+  },
+  {
+   "word": "razu,",
+   "start": 14.82,
+   "end": 15.08
+  },
+  {
+   "word": "gotowego,",
    "start": 15.16,
    "end": 15.56
   },
   {
-   "word": "razu",
-   "start": 15.56,
-   "end": 15.82
+   "word": "po",
+   "start": 15.76,
+   "end": 15.88
   },
   {
-   "word": "gotowego,",
-   "start": 15.82,
+   "word": "kliknięciu,",
+   "start": 15.88,
    "end": 16.32
   },
   {
    "word": "po",
-   "start": 16.36,
-   "end": 16.58
-  },
-  {
-   "word": "kliknięciu,",
-   "start": 16.58,
-   "end": 17.04
-  },
-  {
-   "word": "po",
-   "start": 17.12,
-   "end": 17.24
+   "start": 16.44,
+   "end": 16.52
   },
   {
    "word": "minucie",
-   "start": 17.24,
-   "end": 17.64
+   "start": 16.52,
+   "end": 16.92
   },
   {
    "word": "masz",
-   "start": 17.64,
-   "end": 17.96
+   "start": 16.92,
+   "end": 17.24
   },
   {
    "word": "gotowego",
-   "start": 17.96,
-   "end": 18.3
+   "start": 17.24,
+   "end": 17.58
   },
   {
    "word": "PDF",
-   "start": 18.3,
-   "end": 18.64
+   "start": 17.58,
+   "end": 17.92
   },
   {
    "word": "-a",
-   "start": 18.64,
-   "end": 18.94
+   "start": 17.92,
+   "end": 18.22
   },
   {
    "word": "z",
-   "start": 18.94,
-   "end": 19.32
+   "start": 18.22,
+   "end": 18.58
   },
   {
    "word": "40",
-   "start": 19.32,
-   "end": 19.6
+   "start": 18.58,
+   "end": 18.88
   },
   {
    "word": "stronami.",
-   "start": 19.6,
-   "end": 20.44
+   "start": 18.88,
+   "end": 19.72
   },
   {
    "word": "Etykiet,",
-   "start": 20.6,
-   "end": 21.16
+   "start": 19.88,
+   "end": 20.44
   },
   {
    "word": "które",
-   "start": 21.26,
-   "end": 21.44
+   "start": 20.54,
+   "end": 20.7
   },
   {
    "word": "po",
-   "start": 21.44,
-   "end": 21.58
+   "start": 20.7,
+   "end": 20.86
   },
   {
    "word": "prostu",
-   "start": 21.58,
-   "end": 21.78
+   "start": 20.86,
+   "end": 21.04
   },
   {
    "word": "trzeba",
-   "start": 21.78,
-   "end": 22.06
+   "start": 21.04,
+   "end": 21.32
   },
   {
    "word": "tylko",
-   "start": 22.06,
-   "end": 22.36
+   "start": 21.32,
+   "end": 21.64
   },
   {
    "word": "wydrukować,",
-   "start": 22.36,
-   "end": 23.22
+   "start": 21.64,
+   "end": 22.48
   },
   {
    "word": "przykleić",
-   "start": 23.58,
-   "end": 24.08
+   "start": 22.84,
+   "end": 23.34
   },
   {
    "word": "i",
-   "start": 24.08,
-   "end": 24.48
+   "start": 23.34,
+   "end": 23.74
   },
   {
    "word": "nagle",
-   "start": 24.48,
-   "end": 25.3
+   "start": 23.74,
+   "end": 24.58
   },
   {
    "word": "z",
-   "start": 25.3,
-   "end": 25.6
+   "start": 24.58,
+   "end": 24.88
   },
   {
    "word": "kilku",
-   "start": 25.6,
-   "end": 25.82
+   "start": 24.88,
+   "end": 25.1
   },
   {
    "word": "dni",
-   "start": 25.82,
-   "end": 25.96
+   "start": 25.1,
+   "end": 25.22
   },
   {
    "word": "pracy",
-   "start": 25.96,
-   "end": 26.32
+   "start": 25.22,
+   "end": 25.58
   },
   {
    "word": "dostajemy",
-   "start": 26.32,
-   "end": 27.32
+   "start": 25.58,
+   "end": 26.6
   },
   {
    "word": "15",
-   "start": 27.32,
-   "end": 27.76
+   "start": 26.6,
+   "end": 27.06
   },
   {
    "word": "minut",
-   "start": 27.76,
-   "end": 28.16
+   "start": 27.06,
+   "end": 27.42
   },
   {
    "word": "pracy.",
-   "start": 28.16,
-   "end": 28.44
+   "start": 27.42,
+   "end": 27.72
   },
   {
-   "word": "muzyka",
-   "start": 30.54,
-   "end": 31.94
+   "word": "Dziękuje",
+   "start": 30.0,
+   "end": 30.52
+  },
+  {
+   "word": "za",
+   "start": 30.52,
+   "end": 30.52
+  },
+  {
+   "word": "oglądanie!",
+   "start": 30.52,
+   "end": 31.08
   }
  ],
  "hints": [
@@ -443,27 +448,17 @@
    "cytat": "200 ms mowy w luce 8.48–8.88 s",
    "połówki": [
     "AI po prostu.",
-    "to..."
+    "system"
    ]
   },
   {
-   "czas_master": 9.26,
-   "czas_rolka": 8.82,
+   "czas_master": 24.92,
+   "czas_rolka": 23.73,
    "rodzaj": "zająknięcie w słowie (przerwa w środku)",
-   "cytat": "program, 1.06 s, przerwa 9.72 s",
-   "połówki": [
-    "Prostu...",
-    "Program system."
-   ]
-  },
-  {
-   "czas_master": 25.68,
-   "czas_rolka": 24.46,
-   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
-   "cytat": "nagle 0.88 s, przerwa 25.80 s",
+   "cytat": "nagle 0.88 s, przerwa 25.04 s",
    "połówki": [
     "i",
-    "Nagle, z kilku..."
+    "Nagle z kilku"
    ]
   }
  ]

@@ -1,8 +1,8 @@
 {
  "id": "o14-b1",
  "file": "final/samples/o14-b1--anim__reels-F.mp4",
- "checked_at": "2026-12-13T19:51:14",
- "ok": false,
+ "checked_at": "2026-12-14T20:24:22",
+ "ok": true,
  "items": {
   "A": {
    "ok": true,
@@ -20,25 +20,25 @@
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Brak zdań wyrwanych z kontekstu ani samotnych słów-poprawek."
+   "note": "Brak wyrwanych zdań ani słów-poprawek. Sklejki wypadają na granicach zdań lub fraz."
   },
   "D": {
    "ok": true,
-   "time": null,
+   "time": 37.5,
    "quote": "bo tkanina definiuje nam to",
-   "note": "„definiuje” trwa 1,1 s, czyli poniżej progu 1,2 s. Trop z detektora to szum: połówka „Janina” to halucynacja Whispera, a transkrypt z podpowiedzią wypełniaczy nie pokazuje yyy/eee ani powtórki. „wymieszasz” (1,3 s) wygląda na naturalną pauzę, bez dowodu na wypełniacz."
+   "note": "Trop z detektora: „definiuje” trwa 1,18 s, czyli poniżej progu 1,2 s. Transkrypt z podpowiedzią wypełniaczy nie pokazuje yyy/eee ani powtórzonej sylaby. Jest tylko pauza po „bo”. Brak konkretnego dowodu, więc przepuszczam."
   },
   "E": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Hook jest domknięty. Żadna sklejka nie zostawiła zbitki ani niezrozumiałego fragmentu."
+   "note": "„Wyrób wie tylko ile metrów zużywa, którą tkaninę wybierasz dopiero przy tworzeniu zamówienia” jest lekko eliptyczne, ale zrozumiałe. Hook jest domknięty."
   },
   "F": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Pojęcia są wyjaśnione w mowie albo na planszach: katalog a zamówienie („co to za wyrób” / „w czym i dla kogo”) oraz plansze „Kartoteka wyrobu” i „Kto odpowiada na co”. Bill of Materials jest nazwą, o której cały film mówi, więc nie wymaga osobnego wyjaśnienia."
+   "note": "Wyrób, katalog i zamówienie tłumaczy mowa oraz plansze („Kartoteka wyrobu”, „Katalog: jaki wyrób”, „Zamówienie: w czym”). Bill of Materials jest wprowadzony w pierwszym zdaniu i omówiony dalej."
   },
   "G": {
    "ok": true,
@@ -72,9 +72,9 @@
    "note": "rolka z ekranem = ekran u góry, twarz na dole (MK 10.12, WYTYCZNE §7, KATALOG `split`)"
   },
   "N": {
-   "ok": false,
-   "quote": "klatka 0: w górnej połowie nie ma ekranu systemu (jasność 82, kontrast 83)",
-   "time": 0.0,
+   "ok": true,
+   "quote": "",
+   "time": null,
    "note": "okładka pół na pół: system u góry, twarz na dole (MK 10.12, WYTYCZNE §7, KATALOG `poster_split`)"
   }
  },
@@ -616,10 +616,5 @@
     "definuje nam"
    ]
   }
- ],
- "override": {
-  "reason": "N: klatka 0 pół na pół wg MK 13.12 („jak ekran na pół jest dzielony to u góry po prostu to zdjęcie”) — u góry okładka v3 (rzecz + hasło + okno systemu), na dole MK z nagrania; kontrola N szuka pełnego ekranu systemu u góry",
-  "by": "MK (13.12)",
-  "at": "2026-12-13T19:57:46"
- }
+ ]
 }

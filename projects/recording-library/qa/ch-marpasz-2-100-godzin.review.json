@@ -2,20 +2,20 @@
  "id": "ch-marpasz-2-100-godzin",
  "file": "final/samples/ch-marpasz-2-100-godzin--anim__reels-F.mp4",
  "model": "opus",
- "checked_at": "2026-12-14T01:26:53",
- "ok": true,
+ "checked_at": "2026-12-14T20:31:06",
+ "ok": false,
  "items": {
   "A": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Ostatnie słowo „czasu” jest całe. Przy cięciach słowa nie są urwane: większość cięć w środku słowa („opiera”, „jest”) to zoom-cuty na ciągłym dźwięku."
+   "note": "Na żadnym cięciu nie słychać urwanego słowa. Ucięte końcówki w zapisach okien („opieracie”, „gołów”, „miesięcy”, „pomalą”) to granice 2-sekundowych okien, nie cięcia."
   },
   "B": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Rolka startuje od „Teraz klient Vigi dostał system”, bez końcówki poprzedniego zdania."
+   "note": "Rolka zaczyna się od pełnego „Teraz”."
   },
   "C": {
    "ok": true,
@@ -24,16 +24,16 @@
    "note": ""
   },
   "D": {
-   "ok": true,
-   "quote": "",
-   "time": null,
-   "note": "Słowa ⟨rozciągnięte⟩ („podobne”, „około”, „niechętnie”, „człowieka”) w zapisie ze słuchu nie mają wypełniaczy. „Dzień dobry” w oknie cięcia 12 to halucynacja Whispera, bo w zapisie ze słuchu w tym miejscu jest „która jest niechętnie robiona”. „Dać ją do… dać ją do” to celowe wyliczenie, nie powtórka."
+   "ok": false,
+   "quote": "Bardzo monotonna, eee, i tak naprawdę",
+   "time": 48.71,
+   "note": "Cięcie wypada w środku „i”. Whisper rozciągnął to „i” do 0,9 s (48,4–49,3), a nagranie okna wokół cięcia słyszy „eee”. Obwiednia renderu ma tam płaski garb około −13 dB ±1 dB przez 0,65 s (48,2–48,85). Wygląda to na przeciągnięte „iii/eee” wchłonięte w „i”, czyli resztkę po wcześniejszym wycinaniu „i, eee”. Pełny zapis z podpowiedzią tego nie pokazuje. Pewność średnia, trzeba odsłuchać."
   },
   "E": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Każde zdanie haka jest domknięte."
+   "note": "Zapętlone „że to jest…” przy cięciu 12 (38,40 s) to halucynacja Whispera w oknie. Pełny zapis jest tam czysty: „pracy, która jest niechętnie robiona”."
   },
   "F": {
    "ok": true,
@@ -45,13 +45,13 @@
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Na sprawdzonych parach (cięcia 2 i 12) zmienia się kadr (zoom) albo plansza."
+   "note": "Na wszystkich 18 cięciach zmienia się kadr (zoom-cut), a plansze przechodzą płynnie."
   },
   "H": {
    "ok": true,
-   "quote": "100 h miesięcznie mniej ręcznej pracy",
-   "time": 29.0,
-   "note": "Liczba zmierzona u klienta, a nie cennik ani licencja, więc się nie dezaktualizuje."
+   "quote": "",
+   "time": null,
+   "note": "100 h miesięcznie to wynik zmierzony u klienta, nie cena ani licencja. Nie ma znaczników roboczych."
   },
   "I": {
    "ok": true,
@@ -90,6 +90,6 @@
    "note": ""
   }
  },
- "notatka_mk": "",
+ "notatka_mk": "Ok. 48,7 s: „bardzo monotonna… iii/eee… i tak naprawdę”. Na sklejce zostało przeciągnięte „i” albo „eee”, prawie 0,9 s. Utnij do „monotonna | i tak naprawdę” albo odsłuchaj i potwierdź, że to czyste „i”. Reszta (cięcia, zoomy, plansze pojawiające się punkt po punkcie) jest ok.",
  "uwagi": []
 }

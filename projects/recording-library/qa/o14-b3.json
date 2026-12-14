@@ -1,7 +1,7 @@
 {
  "id": "o14-b3",
  "file": "final/samples/o14-b3--anim__reels-F.mp4",
- "checked_at": "2026-12-14T10:52:49",
+ "checked_at": "2026-12-14T20:21:50",
  "ok": true,
  "items": {
   "A": {
@@ -26,19 +26,19 @@
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Oba tropy to szum. Luka 5,44–6,24 przy „trzy” nie pokazuje konkretnego wypełniacza. „Ponad” (43,2–44,1) trwa poniżej 1,2 s. Transkrypt z podpowiedzią wypełniaczy nie ma żadnego yyy ani eee."
+   "note": "Brak wypełniaczy i powtórzeń. Trop 45,4 s (przerwa ok. 0,9 s w „robić ponad normę”) to zwykła pauza, nie słowo rozciągnięte powyżej 1,2 s. Trop 5,44 s („Trzy…”) to prawdopodobnie normalne „trzy” po „piętnaście”. Wątpliwość bez dowodu, więc przepuszczam."
   },
   "E": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "„Wszystko zależy to, od czego potrzebujesz” jest potoczne, ale zrozumiałe. Hook „Raz, dwa… osiem pól” jest domknięty, a zdania na sklejkach się łączą."
+   "note": "Hook „Raz, dwa… osiem pól” jest domknięty i spłacony dalej. Transkrypcja z podpowiedzią potwierdza, że „zmienić architekturę systemu” jest w nagraniu, a zwykły transkrypt je tylko pominął."
   },
   "F": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "„Specyfikacje”, „pola” i „Open Mercato” tłumaczą plansze („Kartoteka materiału”, „Pola na start”, „Specyfikacja”, „Open Mercato”). Etapów z wyliczanki bez wyjaśnienia nie ma."
+   "note": "„Specyfikacje”, „Open Mercato” i „pola” tłumaczą plansze albo mowa."
   },
   "G": {
    "ok": true,

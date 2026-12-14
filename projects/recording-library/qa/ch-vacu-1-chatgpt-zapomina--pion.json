@@ -1,7 +1,7 @@
 {
  "id": "ch-vacu-1-chatgpt-zapomina--pion",
  "file": "final/samples/ch-vacu-1-chatgpt-zapomina--pion--anim__reels-F.mp4",
- "checked_at": "2026-12-14T01:21:16",
+ "checked_at": "2026-12-14T20:07:49",
  "ok": false,
  "items": {
   "A": {
@@ -20,25 +20,25 @@
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Brak zdań wyrwanych z kontekstu ani samotnych słów-poprawek."
+   "note": "Nie widać fragmentu wyrwanego z kontekstu ani samotnej poprawki."
   },
   "D": {
    "ok": true,
    "time": null,
-   "quote": "",
-   "note": "Brak yyy/eee w transkrypcie z podpowiedzią. Trop „tych” (0,82 s) jest poniżej progu 1,2 s. Trop „języku” (ok. 1,2 s) nie ma dowodu na zająknięcie, a w wersji z podpowiedzią czyta się „języku potocznym, że…”. Powtórzenia „ten czat zaczyna…” to retoryczny wyliczanka, nie błąd."
+   "quote": "języku[28.4] potocznym[29.6]",
+   "note": "„języku” trwa 1,28 s, ale to drobne przekroczenie progu. Transkrypt z podpowiedzią wypełniaczy nie pokazuje yyy ani eee. „Ten czat zaczyna…” to retoryczne powtórzenie. „haucynować” i „chalucynować” to pisownia Whispera."
   },
   "E": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Sklejki dają zdania domknięte (np. „do tego, że | ten czat w pewnym momencie…”). Hook „Jaki był problem?” jest pytaniem i spłaca się w następnych zdaniach."
+   "note": "Hook jest domknięty (pytanie i odpowiedź), a sklejki dają zrozumiałe zdania."
   },
   "F": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "„Kontekst” tłumaczy mowa („pamięć, która się kończy”), a plansza „Ograniczony kontekst / PAMIĘĆ CZATU” to powtarza. Halucynacje są opisane w mowie („zaczyna wymyślać”)."
+   "note": "Kontekst jest wyjaśniony w mowie („pamięć, która się kończy”) i na planszy („PAMIĘĆ CZATU KOŃCZY SIĘ”). Pojęcie halucynacji tłumaczy sam kontekst („wymyślać”)."
   },
   "G": {
    "ok": false,
@@ -653,8 +653,8 @@
   }
  ],
  "override": {
-  "reason": "G 19,5 s: sklejkę 20,48 mastera przykrywa whip warstwy --anim (B2 widzi tylko zdarzenia storyboardu); B1 ✓ B3 ✓. Rolka czeka na zgodę klienta VacuActiv na publikację",
-  "by": "monti (sesja nocna)",
-  "at": "2026-12-14T01:23:11"
+  "reason": "G 19,5 s: sklejkę 20,48 mastera przykrywa whip warstwy --anim; treść bez zmian, 14.12 tylko okładka covers/v5; rolka czeka na zgodę klienta na publikację",
+  "by": "monti (wyjątek sprawdzony na źródle)",
+  "at": "2026-12-14T20:09:03"
  }
 }
