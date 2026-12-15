@@ -112,6 +112,12 @@ PLANS = {
         # (brak dołka przed „zadanie”), „u tego, tego właściciela” ~225 s; we wstawce ins-mid (wspólny klocek, poza tym
         # odcinkiem) „Wszystkim, poczekaj” i porzucone „gdzie będziesz”.
         # 14.12, runda 9 — B2/B3 na v9. Czas mastera v9 (mapa-v9.json).
+        # 15.12, v16 (brief nocny cmo, pkt 3) — tylko „eee” z czystym cięciem; sprawdzone transkrypcją sklejki
+        # i RMS. Czas mastera v15 (mapa-v15.json). Reszta listy do odsłuchu = przełączniki dla MK.
+        cuts_v15=[
+            (254.01, 254.30, "! „eee” między „produkty” a „do jednego systemu” (YT 5:07) — zostaje „wszystkie produkty do jednego systemu”"),
+            (457.00, 457.72, "! „yyy” w „na, yyy, tego właściciela” (YT 8:30, B3 D) — zostaje „wpłynęło dalej na tego właściciela”"),
+        ],
         # 14.12, runda 13 — B2 na v13 (nowy teaser). Czas mastera v13 (mapa-v13.json).
         cuts_v13=[
             (366.70, 367.36, "! „Eee,” po „ale miał swój sposób.” — zostaje „…swój sposób. Miał na tyle ten sposób ułożony”"),
@@ -210,6 +216,9 @@ if __name__ == "__main__":
     if PLAN.get("cuts_v2"):   # runda 2: czas mastera v2 → v1 (mapa-v2.json = zakresy v1 zachowane w v2)
         old_ranges = json.load(open(folder / "mapa-v2.json"))["ranges"]
         cuts += [(unmap(a, old_ranges), unmap(b, old_ranges), why) for a, b, why in PLAN["cuts_v2"]]
+    if PLAN.get("cuts_v15"):   # 15.12: czas mastera v15 → v1 (mapa-v15.json)
+        old_ranges = json.load(open(folder / "mapa-v15.json"))["ranges"]
+        cuts += [(unmap(a, old_ranges), unmap(b, old_ranges), why) for a, b, why in PLAN["cuts_v15"]]
     if PLAN.get("cuts_v13"):   # runda 13: czas mastera v13 → v1 (mapa-v13.json)
         old_ranges = json.load(open(folder / "mapa-v13.json"))["ranges"]
         cuts += [(unmap(a, old_ranges), unmap(b, old_ranges), why) for a, b, why in PLAN["cuts_v13"]]

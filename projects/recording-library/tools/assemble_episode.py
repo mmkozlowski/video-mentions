@@ -77,9 +77,9 @@ TEASERS = {
                  (152.46, 156.99),  # „zajmowało jedno zamówienie około 10 minut do 15,”
                  (347.24, 351.33),  # „kilkanaście produktów potrafiło być wprowadzanych na przykład cały …”
                  (226.47, 235.48)],  # „Wyobraź sobie, że ściąga ktoś z ciebie 100 godzin miesięcznie ręczn…”
-    "ep-vacuactiv": [(120.52, 125.5),  # „Dane są w głowach, na kartkach, na mailach.” — 14.12 MK: nowy teaser, czasy mastera v15
-                     (577.68, 585.74),  # „I dostajesz project managera, który przypomina Ci o ważnych sprawach… opóźnienia na produkcji.”
-                     (384.86, 391.34)],  # „Ale nauka i wdrożenie tego kierownika produkcji naprawdę, uwierzcie mi, że zajęła godzinę.”
+    "ep-vacuactiv": [(120.64, 125.62),  # „Dane są w głowach, na kartkach, na mailach.” — 14.12 MK: nowy teaser, czasy mastera v15
+                     (577.69, 585.75),  # „I dostajesz project managera, który przypomina Ci o ważnych sprawach… opóźnienia na produkcji.”
+                     (385.155, 391.655)],  # „Ale nauka i wdrożenie tego kierownika produkcji naprawdę, uwierzcie mi, że zajęła godzinę.”
                      # 14.12 MK „dziwne przyspieszenia i ucina »zajęła godzi…«”: stary fragment 2 („Duże systemy…”) miał 3 sklejki
                      # w 4,4 s, koniec 3. fragmentu był 0,19 s przed końcem „godzinę”. Fragmenty teasera: bez sklejek, koniec w ciszy.
     "ep-module": [(52.43, 55.73),  # „Odpalają agenta, proszą o system, dostają system.”
@@ -214,7 +214,10 @@ def cut_after_sentence(words, t, back=12.0, ahead=8.0):
             if best is None or abs(gap[0] - t) < abs(best[0] - t):
                 best = gap
     if best is None:
-        return t
+        # 15.12 (VacuActiv v16): Whisper zapisał „ofertę,” z przecinkiem — bez końca zdania cięcie szło w początek
+        # słowa z kotwicy (550,86), a mowa rusza 0,13 s wcześniej: wstawka zjadła „Wy-” z „Wybranie” (B2 E).
+        # Bez końca zdania → środek najbliższej przerwy między słowami.
+        return word_gap_near(words, t)
     return round((best[0] + best[1]) / 2 if best[1] - best[0] < 1.2 else best[0] + 0.35, 3)
 
 

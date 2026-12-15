@@ -826,7 +826,7 @@
     "ins-outro"
    ]
   ],
-  "chapters": "0:00 W tym odcinku\n0:19 Wstęp\n0:53 Asystent AI do zarządzania firmą\n1:21 ChatGPT zapomina i halucynuje\n2:41 Dane w głowach, na kartkach, w mailach\n3:52 Mózg firmy: 100–150 GB danych\n4:41 „Chcę codzienny brief”\n5:17 Open Mercato jako fundament\n5:35 Dlaczego gotowce się nie wdrażają\n6:48 Excel kierownika → widoki w systemie\n8:48 Codzienny briefing przyjemnością\n9:34 Zamówienie z Telegrama w trzech kliknięciach\n10:29 Obsidian + Hermes + Codex\n13:59 Fundamenty i systemy zamknięte\n15:33 Najpierw konsultacje, ludzie, nawyk",
+  "chapters": "0:00 W tym odcinku\n0:19 Wstęp\n0:53 Asystent AI do zarządzania firmą\n1:21 ChatGPT zapomina i halucynuje\n2:41 Dane w głowach, na kartkach, w mailach\n3:53 Mózg firmy: 100–150 GB danych\n4:41 „Chcę codzienny brief”\n5:17 Open Mercato jako fundament\n5:35 Dlaczego gotowce się nie wdrażają\n6:48 Excel kierownika → widoki w systemie\n8:47 Codzienny briefing przyjemnością\n9:34 Zamówienie z Telegrama w trzech kliknięciach\n10:29 Obsidian + Hermes + Codex\n14:00 Fundamenty i systemy zamknięte\n15:34 Najpierw konsultacje, ludzie, nawyk",
   "chapter_list": [
    {
     "t": 0.0,
@@ -841,35 +841,35 @@
     "title": "Asystent AI do zarządzania firmą"
    },
    {
-    "t": 81.8,
+    "t": 81.7,
     "title": "ChatGPT zapomina i halucynuje"
    },
    {
-    "t": 161.7,
+    "t": 161.9,
     "title": "Dane w głowach, na kartkach, w mailach"
    },
    {
-    "t": 232.7,
+    "t": 233.0,
     "title": "Mózg firmy: 100–150 GB danych"
    },
    {
-    "t": 281.5,
+    "t": 281.7,
     "title": "„Chcę codzienny brief”"
    },
    {
-    "t": 317.6,
+    "t": 317.7,
     "title": "Open Mercato jako fundament"
    },
    {
-    "t": 335.5,
+    "t": 335.7,
     "title": "Dlaczego gotowce się nie wdrażają"
    },
    {
-    "t": 408.2,
+    "t": 408.5,
     "title": "Excel kierownika → widoki w systemie"
    },
    {
-    "t": 528.4,
+    "t": 527.8,
     "title": "Codzienny briefing przyjemnością"
    },
    {
@@ -881,11 +881,11 @@
     "title": "Obsidian + Hermes + Codex"
    },
    {
-    "t": 839.5,
+    "t": 840.1,
     "title": "Fundamenty i systemy zamknięte"
    },
    {
-    "t": 933.7,
+    "t": 934.1,
     "title": "Najpierw konsultacje, ludzie, nawyk"
    }
   ],
@@ -915,13 +915,13 @@
     "length": 1.8
    },
    {
-    "t": 603.7,
+    "t": 603.8,
     "id": "ins-mid",
     "label": "wstawka w środku",
     "length": 25.6
    },
    {
-    "t": 985.2,
+    "t": 985.7,
     "id": "ins-outro",
     "label": "zakończenie",
     "length": 15.9

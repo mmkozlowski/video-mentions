@@ -1,675 +1,777 @@
 {
- "clip": "ep-vacuactiv",
- "brand": "flowbiz",
- "formats": [
-  "youtube"
- ],
- "topic": {
-  "kicker": "Case study · producent sprzętu sportowego",
-  "text": "Agent AI dla *właściciela firmy",
-  "sub": "fundamenty, mózg firmy, codzienny brief"
- },
- "cta": {
-  "chip": "Case study · flowbiz.pl"
- },
- "chapters": [
-  [
-   "Klient",
-   "Asystent AI do zarządzania firmą"
+  "clip": "ep-vacuactiv",
+  "brand": "flowbiz",
+  "formats": [
+    "youtube"
   ],
-  [
-   "Jaki był problem",
-   "ChatGPT zapomina i halucynuje"
+  "topic": {
+    "kicker": "Case study · producent sprzętu sportowego",
+    "text": "Agent AI dla *właściciela firmy",
+    "sub": "fundamenty, mózg firmy, codzienny brief"
+  },
+  "cta": {
+    "chip": "Case study · flowbiz.pl"
+  },
+  "chapters": [
+    [
+      "Klient",
+      "Asystent AI do zarządzania firmą"
+    ],
+    [
+      "Jaki był problem",
+      "ChatGPT zapomina i halucynuje"
+    ],
+    [
+      "pierwsze tutaj hasło",
+      "Dane w głowach, na kartkach, w mailach"
+    ],
+    [
+      "mózg firmy",
+      "Mózg firmy: 100–150 GB danych"
+    ],
+    [
+      "codzienny brief",
+      "„Chcę codzienny brief”"
+    ],
+    [
+      "Open Mercato",
+      "Open Mercato jako fundament"
+    ],
+    [
+      "gotowca",
+      "Dlaczego gotowce się nie wdrażają"
+    ],
+    [
+      "Excel miał pewien plan",
+      "Excel kierownika → widoki w systemie"
+    ],
+    [
+      "codzienny briefing",
+      "Codzienny briefing przyjemnością"
+    ],
+    [
+      "utwórz mi zamówienie",
+      "Zamówienie z Telegrama w trzech kliknięciach"
+    ],
+    [
+      "wybranie na przykład",
+      "Obsidian + Hermes + Codex"
+    ],
+    [
+      "zamknięte",
+      "Fundamenty i systemy zamknięte"
+    ],
+    [
+      "konsultacje",
+      "Najpierw konsultacje, ludzie, nawyk"
+    ]
   ],
-  [
-   "pierwsze tutaj hasło",
-   "Dane w głowach, na kartkach, w mailach"
-  ],
-  [
-   "mózg firmy",
-   "Mózg firmy: 100–150 GB danych"
-  ],
-  [
-   "codzienny brief",
-   "„Chcę codzienny brief”"
-  ],
-  [
-   "Open Mercato",
-   "Open Mercato jako fundament"
-  ],
-  [
-   "gotowca",
-   "Dlaczego gotowce się nie wdrażają"
-  ],
-  [
-   "Excel miał pewien plan",
-   "Excel kierownika → widoki w systemie"
-  ],
-  [
-   "codzienny briefing",
-   "Codzienny briefing przyjemnością"
-  ],
-  [
-   "utwórz mi zamówienie",
-   "Zamówienie z Telegrama w trzech kliknięciach"
-  ],
-  [
-   "wybranie na przykład",
-   "Obsidian + Hermes + Codex"
-  ],
-  [
-   "zamknięte",
-   "Fundamenty i systemy zamknięte"
-  ],
-  [
-   "konsultacje",
-   "Najpierw konsultacje, ludzie, nawyk"
-  ]
- ],
- "events": [
-  {
-   "type": "broll",
-   "at": "produkuje",
-   "until": "+3.6",
-   "src": "assets/broll/hf/video/h15-kierownik-produkcji-tablet.mp4",
-   "kicker": "Case study",
-   "title": "Producent *sprzętu sportowego"
-  },
-  {
-   "type": "title",
-   "at": "dumny",
-   "until": "+8",
-   "zone": "lower",
-   "kicker": "Produkcja lokalna",
-   "text": "Wysyłka *na cały świat"
-  },
-  {
-   "type": "slate",
-   "at": 28.41,
-   "until": "+3.6",
-   "kicker": "Rozdział 2",
-   "text": "ChatGPT zapomina i halucynuje",
-   "pip": false
-  },
-  {
-   "type": "mockup",
-   "name": "context",
-   "at": "przestaje pamiętać",
-   "until": "+12"
-  },
-  {
-   "type": "beat",
-   "style": "slam",
-   "at": "ograniczony kontekst",
-   "until": "+3.6",
-   "label": "Ograniczony kontekst",
-   "lines": [
-    "PAMIĘĆ CZATU",
-    "się",
-    "KOŃCZY."
-   ]
-  },
-  {
-   "type": "title",
-   "at": "potocznym",
-   "until": "+10",
-   "zone": "lower",
-   "kicker": "Kontekst po ludzku",
-   "text": "Pamięć, która *się kończy"
-  },
-  {
-   "type": "title",
-   "at": "milion",
-   "until": "+8",
-   "zone": "lower",
-   "kicker": "Okno kontekstu",
-   "text": "Milion tokenów *też się kończy"
-  },
-  {
-   "type": "broll",
-   "at": "kilkanaście miesięcy",
-   "until": "+3.2",
-   "src": "assets/broll/hf/video/h01-biuro-przeciazenie.mp4",
-   "center": true,
-   "title": "Więcej frustracji *niż pomocy"
-  },
-  {
-   "type": "slate",
-   "at": 108.51,
-   "until": "+3.6",
-   "kicker": "Rozdział 3",
-   "text": "Dane w głowach, na kartkach, w mailach",
-   "pip": false
-  },
-  {
-   "type": "title",
-   "at": 112.16,
-   "until": "+7",
-   "zone": "lower",
-   "kicker": "Pierwszy pomysł",
-   "text": "Agent AI *dla właściciela"
-  },
-  {
-   "type": "mockup",
-   "name": "sources",
-   "at": "głowach",
-   "until": "+11"
-  },
-  {
-   "type": "quote",
-   "at": "porządnie to oznacza",
-   "until": "+8",
-   "text": "Porządnie znaczy: najpierw fundamenty"
-  },
-  {
-   "type": "slate",
-   "at": 179.52,
-   "until": "+3.6",
-   "kicker": "Rozdział 4",
-   "text": "Mózg firmy: 100–150 GB danych",
-   "pip": false
-  },
-  {
-   "type": "broll",
-   "at": 182.84,
-   "until": "+3.6",
-   "src": "assets/broll/hf/video/h17-mozg-firmy.mp4",
-   "title": "Mózg *firmy"
-  },
-  {
-   "type": "beat",
-   "style": "count",
-   "at": "150",
-   "until": "+3.4",
-   "label": "Dysk firmy",
-   "to": 150,
-   "suffix": " GB",
-   "bottom": "manuale, procedury, filmy, oferty"
-  },
-  {
-   "type": "title",
-   "at": "efekt był",
-   "until": "+9",
-   "kicker": "Efekt",
-   "text": "Konkretna odpowiedź *na każde pytanie"
-  },
-  {
-   "type": "slate",
-   "at": 228.32,
-   "until": "+3.6",
-   "kicker": "Rozdział 5",
-   "text": "„Chcę codzienny brief”",
-   "pip": false
-  },
-  {
-   "type": "broll",
-   "at": 230.85,
-   "until": "+3.4",
-   "src": "assets/broll/hf/video/h03-szef-raport-kawa.mp4",
-   "center": true,
-   "title": "„Chcę wiedzieć, *co się dziś dzieje”"
-  },
-  {
-   "type": "list",
-   "at": "zakasaliśmy",
-   "until": "+26",
-   "kicker": "Kolejne rozwiązania dla produkcji",
-   "items": [
+  "events": [
     {
-     "text": "Status i ślad",
-     "at": "ślad"
+      "type": "broll",
+      "at": "produkuje",
+      "until": "+3.6",
+      "src": "assets/broll/hf/video/h15-kierownik-produkcji-tablet.mp4",
+      "kicker": "Case study",
+      "title": "Producent *sprzętu sportowego"
     },
     {
-     "text": "Cyfryzacja danych",
-     "at": "scyfryzować"
+      "type": "title",
+      "at": "dumny",
+      "until": "+8",
+      "zone": "lower",
+      "kicker": "Produkcja lokalna",
+      "text": "Wysyłka *na cały świat"
     },
     {
-     "text": "Jedno miejsce",
-     "at": "scentralizować"
+      "type": "slate",
+      "at": 28.47,
+      "until": "+3.6",
+      "kicker": "Rozdział 2",
+      "text": "ChatGPT zapomina i halucynuje",
+      "pip": false
+    },
+    {
+      "type": "mockup",
+      "name": "context",
+      "at": "przestaje pamiętać",
+      "until": "+12",
+      "zooms": [
+        {
+          "at": "+7.6",
+          "scale": 1.5,
+          "origin": [
+            677,
+            884
+          ],
+          "hold": 2.6
+        }
+      ]
+    },
+    {
+      "type": "beat",
+      "style": "slam",
+      "at": "ograniczony kontekst",
+      "until": "+3.6",
+      "label": "Ograniczony kontekst",
+      "lines": [
+        "PAMIĘĆ CZATU",
+        "się",
+        "KOŃCZY."
+      ]
+    },
+    {
+      "type": "title",
+      "at": "potocznym",
+      "until": "+10",
+      "zone": "lower",
+      "kicker": "Kontekst po ludzku",
+      "text": "Pamięć, która *się kończy"
+    },
+    {
+      "type": "title",
+      "at": "milion",
+      "until": "+8",
+      "zone": "lower",
+      "kicker": "Okno kontekstu",
+      "text": "Milion tokenów *też się kończy"
+    },
+    {
+      "type": "broll",
+      "at": "kilkanaście miesięcy",
+      "until": "+3.2",
+      "src": "assets/broll/hf/video/h01-biuro-przeciazenie.mp4",
+      "center": true,
+      "title": "Więcej frustracji *niż pomocy"
+    },
+    {
+      "type": "slate",
+      "at": 108.63,
+      "until": "+3.6",
+      "kicker": "Rozdział 3",
+      "text": "Dane w głowach, na kartkach, w mailach",
+      "pip": false
+    },
+    {
+      "type": "title",
+      "at": 112.28,
+      "until": "+7",
+      "zone": "lower",
+      "kicker": "Pierwszy pomysł",
+      "text": "Agent AI *dla właściciela"
+    },
+    {
+      "type": "mockup",
+      "name": "sources",
+      "at": "głowach",
+      "until": "+11",
+      "zooms": [
+        {
+          "at": "+2.6",
+          "scale": 1.45,
+          "origin": [
+            681,
+            700
+          ],
+          "hold": 3.2
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "at": "porządnie to oznacza",
+      "until": "+8",
+      "text": "Porządnie znaczy: najpierw fundamenty"
+    },
+    {
+      "type": "slate",
+      "at": 179.695,
+      "until": "+3.6",
+      "kicker": "Rozdział 4",
+      "text": "Mózg firmy: 100–150 GB danych",
+      "pip": false
+    },
+    {
+      "type": "broll",
+      "at": 182.995,
+      "until": "+3.6",
+      "src": "assets/broll/hf/video/h17-mozg-firmy.mp4",
+      "title": "Mózg *firmy"
+    },
+    {
+      "type": "beat",
+      "style": "count",
+      "at": "150",
+      "until": "+3.4",
+      "label": "Dysk firmy",
+      "to": 150,
+      "suffix": " GB",
+      "bottom": "manuale, procedury, filmy, oferty"
+    },
+    {
+      "type": "title",
+      "at": "efekt był",
+      "until": "+9",
+      "kicker": "Efekt",
+      "text": "Konkretna odpowiedź *na każde pytanie"
+    },
+    {
+      "type": "slate",
+      "at": 228.415,
+      "until": "+3.6",
+      "kicker": "Rozdział 5",
+      "text": "„Chcę codzienny brief”",
+      "pip": false
+    },
+    {
+      "type": "broll",
+      "at": 231.225,
+      "until": "+3.4",
+      "src": "assets/broll/hf/video/h03-szef-raport-kawa.mp4",
+      "center": true,
+      "title": "„Chcę wiedzieć, *co się dziś dzieje”"
+    },
+    {
+      "type": "list",
+      "at": "zakasaliśmy",
+      "until": "+26",
+      "kicker": "Kolejne rozwiązania dla produkcji",
+      "items": [
+        {
+          "text": "Status i ślad",
+          "at": "ślad"
+        },
+        {
+          "text": "Cyfryzacja danych",
+          "at": "scyfryzować"
+        },
+        {
+          "text": "Jedno miejsce",
+          "at": "scentralizować"
+        }
+      ]
+    },
+    {
+      "type": "slate",
+      "at": 264.375,
+      "until": "+3.6",
+      "kicker": "Rozdział 6",
+      "text": "Open Mercato jako fundament",
+      "pip": false
+    },
+    {
+      "type": "broll",
+      "at": 268.025,
+      "until": "+10",
+      "src": "build/klocki/system-moduly-przelot-16x9.mp4",
+      "ai": false,
+      "from": 1.0
+    },
+    {
+      "type": "title",
+      "at": "odczucie",
+      "until": "+9",
+      "zone": "lower",
+      "kicker": "Gotowy system dla produkcji",
+      "text": "Ty dopasowujesz się *do niego"
+    },
+    {
+      "type": "slate",
+      "at": 282.355,
+      "until": "+3.6",
+      "kicker": "Rozdział 7",
+      "text": "Dlaczego gotowce się nie wdrażają",
+      "pip": false
+    },
+    {
+      "type": "beat",
+      "style": "slam",
+      "at": "przestawić",
+      "until": "+3.6",
+      "label": "Kupując gotowca",
+      "lines": [
+        "Z TWOJEGO UKŁADU",
+        "na",
+        "CUDZY SYSTEM."
+      ]
+    },
+    {
+      "type": "beat",
+      "style": "strike",
+      "at": "nie udaje się wdrożyć",
+      "until": "+3.4",
+      "label": "Duże systemy",
+      "main": "MIESIĄCE WDROŻENIA",
+      "sub": [
+        "Oderwane.",
+        "Drogie.",
+        "Porzucone."
+      ]
+    },
+    {
+      "type": "title",
+      "at": "dostosowują się do nas",
+      "until": "+9",
+      "zone": "lower",
+      "kicker": "Nasze założenie",
+      "text": "System dopasowany *do ludzi"
+    },
+    {
+      "type": "title",
+      "at": "budżety",
+      "until": "+9",
+      "zone": "lower",
+      "kicker": "Częsta blokada",
+      "text": "Budżety IT *poza planem"
+    },
+    {
+      "type": "title",
+      "at": "założenia",
+      "until": "+9",
+      "zone": "lower",
+      "kicker": "Nasze założenie",
+      "text": "Zaczynamy *od Excela kierownika"
+    },
+    {
+      "type": "slate",
+      "at": 355.135,
+      "until": "+3.6",
+      "kicker": "Rozdział 8",
+      "text": "Excel kierownika → widoki w systemie",
+      "pip": false
+    },
+    {
+      "type": "mockup",
+      "name": "production_plan",
+      "at": "widoki",
+      "until": "+12",
+      "zooms": [
+        {
+          "at": "+2.8",
+          "scale": 2.0,
+          "origin": [
+            700,
+            640
+          ],
+          "hold": 4.0
+        }
+      ]
+    },
+    {
+      "type": "beat",
+      "style": "burst",
+      "at": "godzinę",
+      "until": "+3.2",
+      "label": "Nauka kierownika produkcji",
+      "num": "1 H"
+    },
+    {
+      "type": "logos",
+      "at": "potężne",
+      "until": "+7",
+      "kicker": "Gotowe moduły",
+      "items": [
+        {
+          "logo": "openmercato",
+          "name": "Open Mercato"
+        }
+      ]
+    },
+    {
+      "type": "title",
+      "at": "konkretny",
+      "until": "+9",
+      "zone": "lower",
+      "kicker": "Z gotowych klocków",
+      "text": "Jeden moduł *pod jeden proces"
+    },
+    {
+      "type": "beat",
+      "style": "burst",
+      "at": "godzin",
+      "until": "+3.4",
+      "label": "Wdrożenie u kierownika",
+      "num": "KILKA H",
+      "bottom": "plus pytania na WhatsAppie"
+    },
+    {
+      "type": "title",
+      "at": "PDF",
+      "until": "+8",
+      "kicker": "Wydruk",
+      "text": "PDF 1:1 *jak dawny Excel"
+    },
+    {
+      "type": "title",
+      "at": "jednym",
+      "until": "+9",
+      "zone": "lower",
+      "kicker": "Czego chciał właściciel",
+      "text": "Wszystkie dane *w jednym miejscu"
+    },
+    {
+      "type": "slate",
+      "at": 474.41,
+      "until": "+3.6",
+      "kicker": "Rozdział 9",
+      "text": "Codzienny briefing przyjemnością",
+      "pip": false
+    },
+    {
+      "type": "mockup",
+      "name": "telegram",
+      "mode": "brief",
+      "at": 478.06,
+      "until": "+12",
+      "zooms": [
+        {
+          "at": "+5.6",
+          "scale": 1.6,
+          "origin": [
+            649,
+            738
+          ],
+          "hold": 3.0
+        }
+      ]
+    },
+    {
+      "type": "logos",
+      "at": "Whatsapp",
+      "until": "+7",
+      "kicker": "Oferta z komunikatora",
+      "items": [
+        {
+          "logo": "whatsapp",
+          "name": "WhatsApp"
+        },
+        {
+          "logo": "slack",
+          "name": "Slack"
+        }
+      ]
+    },
+    {
+      "type": "broll",
+      "at": "na telefonie",
+      "until": "+3.4",
+      "src": "assets/broll/hf/video/h04-prezes-lotnisko-gdansk.mp4"
+    },
+    {
+      "type": "slate",
+      "at": 520.68,
+      "until": "+3.6",
+      "kicker": "Rozdział 10",
+      "text": "Zamówienie z Telegrama w trzech kliknięciach",
+      "pip": false
+    },
+    {
+      "type": "mockup",
+      "name": "telegram",
+      "mode": "order",
+      "at": 524.31,
+      "until": "+12",
+      "zooms": [
+        {
+          "at": "+6.0",
+          "scale": 1.5,
+          "origin": [
+            677,
+            757
+          ],
+          "hold": 3.0
+        }
+      ]
+    },
+    {
+      "type": "broll",
+      "at": "masz gotowe nowe",
+      "until": "+3.2",
+      "src": "assets/broll/hf/video/h16-szef-auto-zamowienie.mp4",
+      "center": true,
+      "title": "Nowe zamówienie *w trzech kliknięciach"
+    },
+    {
+      "type": "slate",
+      "at": 550.63,
+      "until": "+3.6",
+      "kicker": "Rozdział 11",
+      "text": "Obsidian + Hermes + Codex",
+      "pip": false
+    },
+    {
+      "type": "logos",
+      "at": "Obsidian",
+      "until": "+11",
+      "kicker": "Trzy narzędzia w jedno",
+      "items": [
+        {
+          "logo": "obsidian",
+          "name": "Obsidian"
+        },
+        {
+          "logo": "hermes",
+          "name": "Hermes"
+        },
+        {
+          "logo": "openai",
+          "name": "Codex"
+        }
+      ],
+      "sub": "Obsidian: pamięć firmy w plikach · Hermes: agent AI · Codex (OpenAI): pisze kod"
+    },
+    {
+      "type": "title",
+      "at": "project",
+      "until": "+9",
+      "zone": "lower",
+      "kicker": "Agent AI w praktyce",
+      "text": "Twój *project manager",
+      "sub": "przypomina o opóźnieniach na produkcji"
+    },
+    {
+      "type": "title",
+      "at": "odświeżany",
+      "until": "+9",
+      "zone": "lower",
+      "kicker": "Bez utraty kontekstu",
+      "text": "Pamięć *zawsze świeża"
+    },
+    {
+      "type": "mockup",
+      "name": "obsidian_graph",
+      "at": "zapisywana",
+      "until": "+11",
+      "zooms": [
+        {
+          "at": "+3.0",
+          "scale": 1.7,
+          "origin": [
+            681,
+            588
+          ],
+          "hold": 3.0
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "at": "straci",
+      "until": "+14",
+      "kicker": "Jak pracuje agent",
+      "items": [
+        {
+          "text": "Buduje skille z Twojej pracy",
+          "at": "straci"
+        },
+        {
+          "text": "Nie traci kontekstu",
+          "at": "straci"
+        },
+        {
+          "text": "Zawsze najnowsze pliki",
+          "at": "plików"
+        }
+      ]
+    },
+    {
+      "type": "title",
+      "at": "miesiąca",
+      "until": "+10",
+      "zone": "lower",
+      "kicker": "Czat GPT",
+      "text": "Nie cofnie się *o pół roku",
+      "sub": "czat ma ograniczone okno kontekstu"
+    },
+    {
+      "type": "beat",
+      "style": "slam",
+      "at": "jednym wielkim plikiem",
+      "until": "+3.6",
+      "label": "Czat GPT",
+      "lines": [
+        "OKNO KONTEKSTU",
+        "się",
+        "ZAPEŁNIA."
+      ]
+    },
+    {
+      "type": "title",
+      "at": "nadpisuje te dane",
+      "until": "+9",
+      "zone": "lower",
+      "kicker": "Gdy okno się zapełni",
+      "text": "Najstarsze wiadomości *wypadają z pamięci"
+    },
+    {
+      "type": "logos",
+      "at": "Obsidiana",
+      "until": "+7",
+      "kicker": "Pamięć w plikach",
+      "items": [
+        {
+          "logo": "obsidian",
+          "name": "Obsidian"
+        }
+      ],
+      "sub": "Na serwerze widzisz zwykłe pliki markdown"
+    },
+    {
+      "type": "mockup",
+      "name": "markdown_files",
+      "at": "markdown",
+      "until": "+10",
+      "zooms": [
+        {
+          "at": "+2.5",
+          "scale": 1.8,
+          "origin": [
+            698,
+            543
+          ],
+          "hold": 3.5
+        }
+      ]
+    },
+    {
+      "type": "title",
+      "at": "firmowy",
+      "until": "+9",
+      "zone": "lower",
+      "kicker": "Obsidian",
+      "text": "Mózg firmowy *w plikach"
+    },
+    {
+      "type": "quote",
+      "at": "nie wymyśla",
+      "until": "+8",
+      "text": "On nie wymyśla — bierze dane na bieżąco"
+    },
+    {
+      "type": "title",
+      "at": "kroku",
+      "until": "+9",
+      "zone": "lower",
+      "kicker": "Puenta",
+      "text": "Bez fundamentów duży krok *nie jest możliwy"
+    },
+    {
+      "type": "slate",
+      "at": 760.99,
+      "until": "+3.6",
+      "kicker": "Rozdział 12",
+      "text": "Fundamenty i systemy zamknięte",
+      "pip": false
+    },
+    {
+      "type": "beat",
+      "style": "slam",
+      "at": 764.64,
+      "until": "+3.6",
+      "label": "Systemy zamknięte",
+      "lines": [
+        "BEZ INTEGRACJI",
+        "=",
+        "BEZ AI."
+      ]
+    },
+    {
+      "type": "beat",
+      "style": "count",
+      "at": "trzech miesiącach",
+      "until": "+3.4",
+      "label": "Do realnej ulgi",
+      "to": 3,
+      "suffix": " mies.",
+      "bottom": "zależnie od złożoności",
+      "pip": true
+    },
+    {
+      "type": "title",
+      "at": "ulgę",
+      "until": "+9",
+      "zone": "lower",
+      "kicker": "Po wdrożeniu",
+      "text": "Właściciel i dyrektorzy: *ulga"
+    },
+    {
+      "type": "beat",
+      "style": "slam",
+      "at": "odłożysz",
+      "until": "+3.4",
+      "label": "Warunek",
+      "lines": [
+        "NARZĘDZIE",
+        "bez",
+        "NAWYKU LEŻY."
+      ]
+    },
+    {
+      "type": "title",
+      "at": "nawyk",
+      "until": "+9",
+      "kicker": "Warunek",
+      "text": "Narzędzie *plus nawyk",
+      "sub": "agent firmy zamiast wrzucania do czatu"
+    },
+    {
+      "type": "beat",
+      "style": "strike",
+      "at": "przesiadka",
+      "until": "+3.4",
+      "label": "Zmiana narzędzia",
+      "main": "PRZESIADKA",
+      "sub": [
+        "Nie jest prosta.",
+        "Ale jest realna."
+      ]
+    },
+    {
+      "type": "slate",
+      "at": 854.96,
+      "until": "+3.6",
+      "kicker": "Rozdział 13",
+      "text": "Najpierw konsultacje, ludzie, nawyk",
+      "pip": false
+    },
+    {
+      "type": "broll",
+      "at": 857.81,
+      "until": "+3.6",
+      "src": "assets/broll/hf/video/h12-konsultacja-na-hali.mp4",
+      "kicker": "flowbiz",
+      "title": "Najpierw *konsultacja"
+    },
+    {
+      "type": "list",
+      "at": "ludziach",
+      "until": "+16",
+      "kicker": "Jak podchodzimy we flowbiz",
+      "items": [
+        {
+          "text": "Ludzie",
+          "at": "ludziach"
+        },
+        {
+          "text": "Szkolenie",
+          "at": "szkolić"
+        },
+        {
+          "text": "Doradztwo i konsultacje",
+          "at": "konsultować"
+        }
+      ]
+    },
+    {
+      "type": "title",
+      "at": "naszyte na miarę",
+      "until": "+9",
+      "zone": "lower",
+      "kicker": "Zasada",
+      "text": "Rozwiązanie *szyte na miarę"
     }
-   ]
-  },
-  {
-   "type": "slate",
-   "at": 264.35,
-   "until": "+3.6",
-   "kicker": "Rozdział 6",
-   "text": "Open Mercato jako fundament",
-   "pip": false
-  },
-  {
-   "type": "broll",
-   "at": 268.0,
-   "until": "+10",
-   "src": "build/klocki/system-moduly-przelot-16x9.mp4",
-   "ai": false,
-   "from": 1.0
-  },
-  {
-   "type": "title",
-   "at": "odczucie",
-   "until": "+9",
-   "zone": "lower",
-   "kicker": "Gotowy system dla produkcji",
-   "text": "Ty dopasowujesz się *do niego"
-  },
-  {
-   "type": "slate",
-   "at": 282.25,
-   "until": "+3.6",
-   "kicker": "Rozdział 7",
-   "text": "Dlaczego gotowce się nie wdrażają",
-   "pip": false
-  },
-  {
-   "type": "beat",
-   "style": "slam",
-   "at": "przestawić",
-   "until": "+3.6",
-   "label": "Kupując gotowca",
-   "lines": [
-    "Z TWOJEGO UKŁADU",
-    "na",
-    "CUDZY SYSTEM."
-   ]
-  },
-  {
-   "type": "beat",
-   "style": "strike",
-   "at": "nie udaje się wdrożyć",
-   "until": "+3.4",
-   "label": "Duże systemy",
-   "main": "MIESIĄCE WDROŻENIA",
-   "sub": [
-    "Oderwane.",
-    "Drogie.",
-    "Porzucone."
-   ]
-  },
-  {
-   "type": "title",
-   "at": "dostosowują się do nas",
-   "until": "+9",
-   "zone": "lower",
-   "kicker": "Nasze założenie",
-   "text": "System dopasowany *do ludzi"
-  },
-  {
-   "type": "title",
-   "at": "budżety",
-   "until": "+9",
-   "zone": "lower",
-   "kicker": "Częsta blokada",
-   "text": "Budżety IT *poza planem"
-  },
-  {
-   "type": "title",
-   "at": "założenia",
-   "until": "+9",
-   "zone": "lower",
-   "kicker": "Nasze założenie",
-   "text": "Zaczynamy *od Excela kierownika"
-  },
-  {
-   "type": "slate",
-   "at": 354.84,
-   "until": "+3.6",
-   "kicker": "Rozdział 8",
-   "text": "Excel kierownika → widoki w systemie",
-   "pip": false
-  },
-  {
-   "type": "mockup",
-   "name": "production_plan",
-   "at": "widoki",
-   "until": "+12"
-  },
-  {
-   "type": "beat",
-   "style": "burst",
-   "at": "godzinę",
-   "until": "+3.2",
-   "label": "Nauka kierownika produkcji",
-   "num": "1 H"
-  },
-  {
-   "type": "logos",
-   "at": "potężne",
-   "until": "+7",
-   "kicker": "Gotowe moduły",
-   "items": [
-    {
-     "logo": "openmercato",
-     "name": "Open Mercato"
-    }
-   ]
-  },
-  {
-   "type": "title",
-   "at": "konkretny",
-   "until": "+9",
-   "zone": "lower",
-   "kicker": "Z gotowych klocków",
-   "text": "Jeden moduł *pod jeden proces"
-  },
-  {
-   "type": "beat",
-   "style": "burst",
-   "at": "godzin",
-   "until": "+3.4",
-   "label": "Wdrożenie u kierownika",
-   "num": "KILKA H",
-   "bottom": "plus pytania na WhatsAppie"
-  },
-  {
-   "type": "title",
-   "at": "PDF",
-   "until": "+8",
-   "kicker": "Wydruk",
-   "text": "PDF 1:1 *jak dawny Excel"
-  },
-  {
-   "type": "title",
-   "at": "jednym",
-   "until": "+9",
-   "zone": "lower",
-   "kicker": "Czego chciał właściciel",
-   "text": "Wszystkie dane *w jednym miejscu"
-  },
-  {
-   "type": "slate",
-   "at": 474.83,
-   "until": "+3.6",
-   "kicker": "Rozdział 9",
-   "text": "Codzienny briefing przyjemnością",
-   "pip": false
-  },
-  {
-   "type": "mockup",
-   "name": "telegram",
-   "mode": "brief",
-   "at": 478.48,
-   "until": "+12"
-  },
-  {
-   "type": "logos",
-   "at": "Whatsapp",
-   "until": "+7",
-   "kicker": "Oferta z komunikatora",
-   "items": [
-    {
-     "logo": "whatsapp",
-     "name": "WhatsApp"
-    },
-    {
-     "logo": "slack",
-     "name": "Slack"
-    }
-   ]
-  },
-  {
-   "type": "broll",
-   "at": "na telefonie",
-   "until": "+3.4",
-   "src": "assets/broll/hf/video/h04-prezes-lotnisko-gdansk.mp4"
-  },
-  {
-   "type": "slate",
-   "at": 520.69,
-   "until": "+3.6",
-   "kicker": "Rozdział 10",
-   "text": "Zamówienie z Telegrama w trzech kliknięciach",
-   "pip": false
-  },
-  {
-   "type": "mockup",
-   "name": "telegram",
-   "mode": "order",
-   "at": 524.34,
-   "until": "+12"
-  },
-  {
-   "type": "broll",
-   "at": "masz gotowe nowe",
-   "until": "+3.2",
-   "src": "assets/broll/hf/video/h16-szef-auto-zamowienie.mp4",
-   "center": true,
-   "title": "Nowe zamówienie *w trzech kliknięciach"
-  },
-  {
-   "type": "slate",
-   "at": 550.66,
-   "until": "+3.6",
-   "kicker": "Rozdział 11",
-   "text": "Obsidian + Hermes + Codex",
-   "pip": false
-  },
-  {
-   "type": "logos",
-   "at": "Obsidian",
-   "until": "+11",
-   "kicker": "Trzy narzędzia w jedno",
-   "items": [
-    {
-     "logo": "obsidian",
-     "name": "Obsidian"
-    },
-    {
-     "logo": "hermes",
-     "name": "Hermes"
-    },
-    {
-     "logo": "openai",
-     "name": "Codex"
-    }
-   ],
-   "sub": "Obsidian: pamięć firmy w plikach · Hermes: agent AI · Codex (OpenAI): pisze kod"
-  },
-  {
-   "type": "title",
-   "at": "project",
-   "until": "+9",
-   "zone": "lower",
-   "kicker": "Agent AI w praktyce",
-   "text": "Twój *project manager",
-   "sub": "przypomina o opóźnieniach na produkcji"
-  },
-  {
-   "type": "title",
-   "at": "odświeżany",
-   "until": "+9",
-   "zone": "lower",
-   "kicker": "Bez utraty kontekstu",
-   "text": "Pamięć *zawsze świeża"
-  },
-  {
-   "type": "mockup",
-   "name": "obsidian_graph",
-   "at": "zapisywana",
-   "until": "+11"
-  },
-  {
-   "type": "list",
-   "at": "straci",
-   "until": "+14",
-   "kicker": "Jak pracuje agent",
-   "items": [
-    {
-     "text": "Buduje skille z Twojej pracy",
-     "at": "straci"
-    },
-    {
-     "text": "Nie traci kontekstu",
-     "at": "straci"
-    },
-    {
-     "text": "Zawsze najnowsze pliki",
-     "at": "plików"
-    }
-   ]
-  },
-  {
-   "type": "title",
-   "at": "miesiąca",
-   "until": "+10",
-   "zone": "lower",
-   "kicker": "Czat GPT",
-   "text": "Nie cofnie się *o pół roku",
-   "sub": "czat ma ograniczone okno kontekstu"
-  },
-  {
-   "type": "beat",
-   "style": "slam",
-   "at": "jednym wielkim plikiem",
-   "until": "+3.6",
-   "label": "Czat GPT",
-   "lines": [
-    "OKNO KONTEKSTU",
-    "się",
-    "ZAPEŁNIA."
-   ]
-  },
-  {
-   "type": "title",
-   "at": "nadpisuje te dane",
-   "until": "+9",
-   "zone": "lower",
-   "kicker": "Gdy okno się zapełni",
-   "text": "Najstarsze wiadomości *wypadają z pamięci"
-  },
-  {
-   "type": "logos",
-   "at": "Obsidiana",
-   "until": "+7",
-   "kicker": "Pamięć w plikach",
-   "items": [
-    {
-     "logo": "obsidian",
-     "name": "Obsidian"
-    }
-   ]
-  },
-  {
-   "type": "mockup",
-   "name": "markdown_files",
-   "at": "markdown",
-   "until": "+10"
-  },
-  {
-   "type": "title",
-   "at": "firmowy",
-   "until": "+9",
-   "zone": "lower",
-   "kicker": "Obsidian",
-   "text": "Mózg firmowy *w plikach"
-  },
-  {
-   "type": "quote",
-   "at": "nie wymyśla",
-   "until": "+8",
-   "text": "On nie wymyśla — bierze dane na bieżąco"
-  },
-  {
-   "type": "title",
-   "at": "kroku",
-   "until": "+9",
-   "zone": "lower",
-   "kicker": "Puenta",
-   "text": "Bez fundamentów duży krok *nie jest możliwy"
-  },
-  {
-   "type": "slate",
-   "at": 760.46,
-   "until": "+3.6",
-   "kicker": "Rozdział 12",
-   "text": "Fundamenty i systemy zamknięte",
-   "pip": false
-  },
-  {
-   "type": "beat",
-   "style": "slam",
-   "at": 764.11,
-   "until": "+3.6",
-   "label": "Systemy zamknięte",
-   "lines": [
-    "BEZ INTEGRACJI",
-    "=",
-    "BEZ AI."
-   ]
-  },
-  {
-   "type": "beat",
-   "style": "count",
-   "at": "trzech miesiącach",
-   "until": "+3.4",
-   "label": "Do realnej ulgi",
-   "to": 3,
-   "suffix": " mies.",
-   "bottom": "zależnie od złożoności",
-   "pip": true
-  },
-  {
-   "type": "title",
-   "at": "ulgę",
-   "until": "+9",
-   "zone": "lower",
-   "kicker": "Po wdrożeniu",
-   "text": "Właściciel i dyrektorzy: *ulga"
-  },
-  {
-   "type": "title",
-   "at": "nawyk",
-   "until": "+9",
-   "kicker": "Warunek",
-   "text": "Narzędzie *plus nawyk",
-   "sub": "agent firmy zamiast wrzucania do czatu"
-  },
-  {
-   "type": "slate",
-   "at": 854.62,
-   "until": "+3.6",
-   "kicker": "Rozdział 13",
-   "text": "Najpierw konsultacje, ludzie, nawyk",
-   "pip": false
-  },
-  {
-   "type": "broll",
-   "at": 857.47,
-   "until": "+3.6",
-   "src": "assets/broll/hf/video/h12-konsultacja-na-hali.mp4",
-   "kicker": "flowbiz",
-   "title": "Najpierw *konsultacja"
-  },
-  {
-   "type": "list",
-   "at": "ludziach",
-   "until": "+16",
-   "kicker": "Jak podchodzimy we flowbiz",
-   "items": [
-    {
-     "text": "Ludzie",
-     "at": "ludziach"
-    },
-    {
-     "text": "Szkolenie",
-     "at": "szkolić"
-    },
-    {
-     "text": "Doradztwo i konsultacje",
-     "at": "konsultować"
-    }
-   ]
-  },
-  {
-   "type": "title",
-   "at": "naszyte na miarę",
-   "until": "+9",
-   "zone": "lower",
-   "kicker": "Zasada",
-   "text": "Rozwiązanie *szyte na miarę"
-  }
- ],
- "music_db": -6.0,
- "music_bed": false,
- "enters": "auto"
+  ],
+  "music_db": -6.0,
+  "music_bed": false,
+  "enters": "auto"
 }
