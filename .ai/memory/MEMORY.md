@@ -5,3 +5,4 @@
 - [Studio aktualizuj od razu](studio-aktualizuj-od-razu.md) — po zielonych bramkach od razu studio_publish, nie partią na końcu
 - [Okładki: pytanie w kontekście](okladki-pytanie-w-kontekscie.md) — pełny kadr + pytanie z kontekstem rolki + element systemu; Higgsfield z prawdziwej klatki
 - [Poprawka słowa w bibliotece rolki](poprawka-slowa-w-bibliotece-rolki.md) — library_cut.py po teście słuchu; Whisper rozciąga słowa, wypełniacz bez ciszy → odsłuch MK
+- [Nagłówki-pytania, nie tezy](naglowki-pytania-nie-tezy.md) — headline odcinka/karty jako pytanie; teza tylko alternatywą (MK 15.12)
