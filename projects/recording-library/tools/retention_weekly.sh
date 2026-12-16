@@ -10,4 +10,4 @@ trap 'rm -rf "$TMP"' EXIT
 git -C "$REPO" fetch -q origin main
 git -C "$REPO" archive origin/main projects/recording-library/tools | tar -x -C "$TMP"
 echo "== $(date '+%F %T') retencja z origin/main $(git -C "$REPO" rev-parse --short origin/main)"
-RETENTION_PROJECT="$REPO/projects/recording-library" "$PY" "$TMP/projects/recording-library/tools/media_retention.py" --apply --raw
+RETENTION_PROJECT="$REPO/projects/recording-library" "$PY" "$TMP/projects/recording-library/tools/media_retention.py" --apply   # bez --raw: sprawdza ~/Downloads, a launchd w chronionym folderze = okienko zgody macOS (vault ADR 2026-12-16-zaciecie-rady-orca)
