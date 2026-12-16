@@ -1081,7 +1081,7 @@
    "predictor": null,
    "file": "ch-marpasz-2-100-godzin__reels-F.mp4",
    "rank": 41,
-   "grade": "B"
+   "grade": "A"
   },
   {
    "id": "ch-module-1-kartka",
@@ -1296,7 +1296,7 @@
    "score": 67,
    "predictor": null,
    "file": "ch-module-5-nagraj-rozmowe__reels-F.mp4",
-   "rank": 61,
+   "rank": 62,
    "grade": "B"
   },
   {
@@ -1944,7 +1944,7 @@
    "score": 58,
    "predictor": null,
    "file": "ch-om-9-cztery-branze__reels-F.mp4",
-   "rank": 98,
+   "rank": 100,
    "grade": "C"
   },
   {
@@ -2018,6 +2018,78 @@
    "file": "ch-rezon-2-ustka-rowy--zajawka__feed-F.mp4",
    "rank": 43,
    "grade": "B"
+  },
+  {
+   "id": "ch-rezon-r1-ustka-rowy",
+   "clip": "ch-rezon-r1-ustka-rowy",
+   "title": "Tysiące sztuk „Ustka” nie pójdą do Rowów",
+   "kind": "rolka",
+   "format": "reels",
+   "brand": "flowbiz",
+   "duration": 41.9,
+   "series": "ep-rezon",
+   "seriesName": "Rezon — pamiątki",
+   "hook_text": "Dziesiątki tysięcy sztuk. Nie sprzedały się.",
+   "cover_text": "",
+   "cta_text": "",
+   "hook_ed": 4,
+   "delivery_ed": 3,
+   "first_word_s": 0.08,
+   "cover_s": 2.2,
+   "words_3s": 9,
+   "syl_s": 5.59,
+   "events": 6,
+   "events_per_min": 8.6,
+   "parts": {
+    "hook": 0.75,
+    "delivery": 0.5,
+    "opening": 1.0,
+    "length": 1.0,
+    "specific": 0.5,
+    "dynamics": 1.0,
+    "cta": 0.0
+   },
+   "score": 68,
+   "predictor": null,
+   "file": "ch-rezon-r1-ustka-rowy__reels-F.mp4",
+   "rank": 59,
+   "grade": "B"
+  },
+  {
+   "id": "ch-rezon-r2-panel-klienta",
+   "clip": "ch-rezon-r2-panel-klienta",
+   "title": "Klient sam składa zamówienie, handlowiec ma swój panel",
+   "kind": "rolka",
+   "format": "reels",
+   "brand": "flowbiz",
+   "duration": 47.1,
+   "series": "ep-rezon",
+   "seriesName": "Rezon — pamiątki",
+   "hook_text": "Zamówienia od klientów na karteczkach?",
+   "cover_text": "",
+   "cta_text": "",
+   "hook_ed": 4,
+   "delivery_ed": 3,
+   "first_word_s": 0.11,
+   "cover_s": 2.2,
+   "words_3s": 6,
+   "syl_s": 6.07,
+   "events": 7,
+   "events_per_min": 8.9,
+   "parts": {
+    "hook": 0.75,
+    "delivery": 0.5,
+    "opening": 0.86,
+    "length": 1.0,
+    "specific": 0.0,
+    "dynamics": 1.0,
+    "cta": 0.0
+   },
+   "score": 60,
+   "predictor": null,
+   "file": "ch-rezon-r2-panel-klienta__reels-F.mp4",
+   "rank": 90,
+   "grade": "C"
   },
   {
    "id": "ch-vacu-1-chatgpt-zapomina--zajawka",
@@ -2098,7 +2170,7 @@
     "source": "Higgsfield Virality Predictor, pierwsze 15 s"
    },
    "file": "ch-vibe-1-baza-danych__reels-F.mp4",
-   "rank": 66,
+   "rank": 67,
    "grade": "B"
   },
   {
@@ -2134,7 +2206,7 @@
    "score": 54,
    "predictor": null,
    "file": "ch-vibe-2-magiczne-sesje__reels-F.mp4",
-   "rank": 110,
+   "rank": 112,
    "grade": "C"
   },
   {
@@ -2170,7 +2242,7 @@
    "score": 66,
    "predictor": null,
    "file": "ch-vibe-3-przyznaje-racje__reels-F.mp4",
-   "rank": 63,
+   "rank": 64,
    "grade": "B"
   },
   {
@@ -2206,7 +2278,7 @@
    "score": 52,
    "predictor": null,
    "file": "ch-vibe-4-framework__reels-F.mp4",
-   "rank": 113,
+   "rank": 115,
    "grade": "C"
   },
   {
@@ -2242,7 +2314,7 @@
    "score": 59,
    "predictor": null,
    "file": "ch-vibe-5-gliniane-nogi__reels-F.mp4",
-   "rank": 96,
+   "rank": 98,
    "grade": "C"
   },
   {
@@ -2278,7 +2350,7 @@
    "score": 63,
    "predictor": null,
    "file": "ch-vibe-6-puenta__reels-F.mp4",
-   "rank": 65,
+   "rank": 66,
    "grade": "B"
   },
   {
@@ -2314,7 +2386,7 @@
    "score": 56,
    "predictor": null,
    "file": "ch-vibe-7-nie-dla-kazdego__reels-F.mp4",
-   "rank": 106,
+   "rank": 108,
    "grade": "C"
   },
   {
@@ -2350,7 +2422,7 @@
    "score": 68,
    "predictor": null,
    "file": "ep-8-wdrozen__youtube-F.mp4",
-   "rank": 59,
+   "rank": 60,
    "grade": "B"
   },
   {
@@ -2386,7 +2458,7 @@
    "score": 60,
    "predictor": null,
    "file": "ep-doram__youtube-F.mp4",
-   "rank": 89,
+   "rank": 91,
    "grade": "C"
   },
   {
@@ -2422,7 +2494,7 @@
    "score": 64,
    "predictor": null,
    "file": "ep-marpasz__youtube-F.mp4",
-   "rank": 64,
+   "rank": 65,
    "grade": "B"
   },
   {
@@ -2494,7 +2566,7 @@
    "score": 57,
    "predictor": null,
    "file": "ep-open-mercato-offers__youtube-F.mp4",
-   "rank": 105,
+   "rank": 107,
    "grade": "C"
   },
   {
@@ -2530,7 +2602,7 @@
    "score": 58,
    "predictor": null,
    "file": "ep-rezon__youtube-F.mp4",
-   "rank": 99,
+   "rank": 101,
    "grade": "C"
   },
   {
@@ -2566,7 +2638,7 @@
    "score": 58,
    "predictor": null,
    "file": "ep-vacuactiv__youtube-F.mp4",
-   "rank": 100,
+   "rank": 102,
    "grade": "C"
   },
   {
@@ -2602,7 +2674,7 @@
    "score": 68,
    "predictor": null,
    "file": "ep-vibecoding__youtube-F.mp4",
-   "rank": 60,
+   "rank": 61,
    "grade": "B"
   },
   {
@@ -2638,7 +2710,7 @@
    "score": 62,
    "predictor": null,
    "file": "ins-a1__youtube-F.mp4",
-   "rank": 67,
+   "rank": 68,
    "grade": "B"
   },
   {
@@ -2674,7 +2746,7 @@
    "score": 62,
    "predictor": null,
    "file": "ins-a2__youtube-F.mp4",
-   "rank": 68,
+   "rank": 69,
    "grade": "B"
   },
   {
@@ -2710,7 +2782,7 @@
    "score": 58,
    "predictor": null,
    "file": "ins-a3__youtube-F.mp4",
-   "rank": 101,
+   "rank": 103,
    "grade": "C"
   },
   {
@@ -2746,7 +2818,7 @@
    "score": 60,
    "predictor": null,
    "file": "ins-a4__youtube-F.mp4",
-   "rank": 90,
+   "rank": 92,
    "grade": "C"
   },
   {
@@ -2782,7 +2854,7 @@
    "score": 62,
    "predictor": null,
    "file": "ins-back-8__youtube-F.mp4",
-   "rank": 69,
+   "rank": 70,
    "grade": "B"
   },
   {
@@ -2818,7 +2890,7 @@
    "score": 62,
    "predictor": null,
    "file": "ins-back-doram__youtube-F.mp4",
-   "rank": 70,
+   "rank": 71,
    "grade": "B"
   },
   {
@@ -2854,7 +2926,7 @@
    "score": 58,
    "predictor": null,
    "file": "ins-back-offers__youtube-F.mp4",
-   "rank": 102,
+   "rank": 104,
    "grade": "C"
   },
   {
@@ -2890,7 +2962,7 @@
    "score": 58,
    "predictor": null,
    "file": "ins-back-rezon__youtube-F.mp4",
-   "rank": 103,
+   "rank": 105,
    "grade": "C"
   },
   {
@@ -2926,7 +2998,7 @@
    "score": 56,
    "predictor": null,
    "file": "ins-back__youtube-F.mp4",
-   "rank": 107,
+   "rank": 109,
    "grade": "C"
   },
   {
@@ -2962,7 +3034,7 @@
    "score": 62,
    "predictor": null,
    "file": "ins-bye__youtube-F.mp4",
-   "rank": 71,
+   "rank": 72,
    "grade": "B"
   },
   {
@@ -2998,7 +3070,7 @@
    "score": 62,
    "predictor": null,
    "file": "ins-case-10__youtube-F.mp4",
-   "rank": 72,
+   "rank": 73,
    "grade": "B"
   },
   {
@@ -3034,7 +3106,7 @@
    "score": 58,
    "predictor": null,
    "file": "ins-case-11__youtube-F.mp4",
-   "rank": 104,
+   "rank": 106,
    "grade": "C"
   },
   {
@@ -3070,7 +3142,7 @@
    "score": 60,
    "predictor": null,
    "file": "ins-case-12__youtube-F.mp4",
-   "rank": 91,
+   "rank": 93,
    "grade": "C"
   },
   {
@@ -3106,7 +3178,7 @@
    "score": 56,
    "predictor": null,
    "file": "ins-case-6__youtube-F.mp4",
-   "rank": 108,
+   "rank": 110,
    "grade": "C"
   },
   {
@@ -3142,7 +3214,7 @@
    "score": 60,
    "predictor": null,
    "file": "ins-case-7__youtube-F.mp4",
-   "rank": 92,
+   "rank": 94,
    "grade": "C"
   },
   {
@@ -3178,7 +3250,7 @@
    "score": 62,
    "predictor": null,
    "file": "ins-case-8__youtube-F.mp4",
-   "rank": 73,
+   "rank": 74,
    "grade": "B"
   },
   {
@@ -3214,7 +3286,7 @@
    "score": 62,
    "predictor": null,
    "file": "ins-case-9__youtube-F.mp4",
-   "rank": 74,
+   "rank": 75,
    "grade": "B"
   },
   {
@@ -3250,7 +3322,7 @@
    "score": 62,
    "predictor": null,
    "file": "ins-contact__youtube-F.mp4",
-   "rank": 75,
+   "rank": 76,
    "grade": "B"
   },
   {
@@ -3286,7 +3358,7 @@
    "score": 60,
    "predictor": null,
    "file": "ins-g27__feed-F.mp4",
-   "rank": 93,
+   "rank": 95,
    "grade": "C"
   },
   {
@@ -3322,7 +3394,7 @@
    "score": 45,
    "predictor": null,
    "file": "ins-g27__reels-F.mp4",
-   "rank": 118,
+   "rank": 120,
    "grade": "C"
   },
   {
@@ -3358,7 +3430,7 @@
    "score": 62,
    "predictor": null,
    "file": "ins-g28__feed-F.mp4",
-   "rank": 76,
+   "rank": 77,
    "grade": "B"
   },
   {
@@ -3394,7 +3466,7 @@
    "score": 48,
    "predictor": null,
    "file": "ins-g28__reels-F.mp4",
-   "rank": 114,
+   "rank": 116,
    "grade": "C"
   },
   {
@@ -3430,7 +3502,7 @@
    "score": 62,
    "predictor": null,
    "file": "ins-g29--doram__feed-F.mp4",
-   "rank": 77,
+   "rank": 78,
    "grade": "B"
   },
   {
@@ -3466,7 +3538,7 @@
    "score": 62,
    "predictor": null,
    "file": "ins-g29__feed-F.mp4",
-   "rank": 78,
+   "rank": 79,
    "grade": "B"
   },
   {
@@ -3502,7 +3574,7 @@
    "score": 62,
    "predictor": null,
    "file": "ins-g30__feed-F.mp4",
-   "rank": 79,
+   "rank": 80,
    "grade": "B"
   },
   {
@@ -3538,7 +3610,7 @@
    "score": 48,
    "predictor": null,
    "file": "ins-g30__reels-F.mp4",
-   "rank": 115,
+   "rank": 117,
    "grade": "C"
   },
   {
@@ -3574,7 +3646,7 @@
    "score": 62,
    "predictor": null,
    "file": "ins-g30__youtube-F.mp4",
-   "rank": 80,
+   "rank": 81,
    "grade": "B"
   },
   {
@@ -3610,7 +3682,7 @@
    "score": 35,
    "predictor": null,
    "file": "ins-h31__reels-F.mp4",
-   "rank": 119,
+   "rank": 121,
    "grade": "C"
   },
   {
@@ -3646,7 +3718,7 @@
    "score": 60,
    "predictor": null,
    "file": "ins-h32__feed-F.mp4",
-   "rank": 94,
+   "rank": 96,
    "grade": "C"
   },
   {
@@ -3682,7 +3754,7 @@
    "score": 48,
    "predictor": null,
    "file": "ins-h33__reels-F.mp4",
-   "rank": 116,
+   "rank": 118,
    "grade": "C"
   },
   {
@@ -3718,7 +3790,7 @@
    "score": 48,
    "predictor": null,
    "file": "ins-h35__reels-F.mp4",
-   "rank": 117,
+   "rank": 119,
    "grade": "C"
   },
   {
@@ -3754,7 +3826,7 @@
    "score": 60,
    "predictor": null,
    "file": "ins-hello-offers__youtube-F.mp4",
-   "rank": 95,
+   "rank": 97,
    "grade": "C"
   },
   {
@@ -3790,7 +3862,7 @@
    "score": 59,
    "predictor": null,
    "file": "ins-intro-b__youtube-F.mp4",
-   "rank": 97,
+   "rank": 99,
    "grade": "C"
   },
   {
@@ -3826,7 +3898,7 @@
    "score": 56,
    "predictor": null,
    "file": "ins-intro-krotkie__youtube-F.mp4",
-   "rank": 109,
+   "rank": 111,
    "grade": "C"
   },
   {
@@ -3862,7 +3934,7 @@
    "score": 53,
    "predictor": null,
    "file": "ins-intro-pelne__youtube-F.mp4",
-   "rank": 111,
+   "rank": 113,
    "grade": "C"
   },
   {
@@ -3898,7 +3970,7 @@
    "score": 53,
    "predictor": null,
    "file": "ins-intro__youtube-F.mp4",
-   "rank": 112,
+   "rank": 114,
    "grade": "C"
   },
   {
@@ -3934,7 +4006,7 @@
    "score": 62,
    "predictor": null,
    "file": "ins-lead-doram__youtube-F.mp4",
-   "rank": 81,
+   "rank": 82,
    "grade": "C"
   },
   {
@@ -3970,7 +4042,7 @@
    "score": 62,
    "predictor": null,
    "file": "ins-lead-rezon__youtube-F.mp4",
-   "rank": 82,
+   "rank": 83,
    "grade": "C"
   },
   {
@@ -4006,7 +4078,7 @@
    "score": 62,
    "predictor": null,
    "file": "ins-mid-long__youtube-F.mp4",
-   "rank": 83,
+   "rank": 84,
    "grade": "C"
   },
   {
@@ -4042,7 +4114,7 @@
    "score": 62,
    "predictor": null,
    "file": "ins-mid__youtube-F.mp4",
-   "rank": 84,
+   "rank": 85,
    "grade": "C"
   },
   {
@@ -4078,7 +4150,7 @@
    "score": 62,
    "predictor": null,
    "file": "ins-outro__youtube-F.mp4",
-   "rank": 85,
+   "rank": 86,
    "grade": "C"
   },
   {
@@ -4114,7 +4186,7 @@
    "score": 62,
    "predictor": null,
    "file": "ins-tr-ciekawa__youtube-F.mp4",
-   "rank": 86,
+   "rank": 87,
    "grade": "C"
   },
   {
@@ -4150,7 +4222,7 @@
    "score": 62,
    "predictor": null,
    "file": "ins-tr-haczyk__youtube-F.mp4",
-   "rank": 87,
+   "rank": 88,
    "grade": "C"
   },
   {
@@ -4186,7 +4258,7 @@
    "score": 62,
    "predictor": null,
    "file": "ins-yt-sub__youtube-F.mp4",
-   "rank": 88,
+   "rank": 89,
    "grade": "C"
   },
   {
@@ -4330,7 +4402,7 @@
    "score": 67,
    "predictor": null,
    "file": "zaj-vibecoding__feed-F.mp4",
-   "rank": 62,
+   "rank": 63,
    "grade": "B"
   }
  ]
