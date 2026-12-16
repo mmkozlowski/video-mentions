@@ -112,7 +112,9 @@ Karta do MK idzie przez rdzeń flowbiz-core. Do decyzji MK w Studiu zostaje star
 
 ### 5. Raport po każdym werdykcie
 
-Jeden wiersz w vaulcie, w `marketing/produkcja-wideo/_raporty.md` (worktree vaulta, `vault-sync`):
+**Obowiązkowo, po każdym przebiegu.** Ten krok robisz także wtedy, gdy wywołujący o nim nie wspomniał. Decyzja cmo z 16.12: wiersze o okładkach dopisuje weryfikator, a produkcja wpisuje tylko swoje prace montażowe. Jeden wiersz na każdą sprawdzoną okładkę. Wszystkie wiersze z przebiegu idą jednym commitem.
+
+Wiersze trafiają do vaulta, do `marketing/produkcja-wideo/_raporty.md`, przez `vault-sync` (`--own-index`, z prywatnego scratcha; nie z głównego folderu vaulta):
 `<data godz> · weryfikator okładek · <karta> · <slot> · sha <8 znaków> · <✓ / ✗ poprawka 1 / ✗ → MK> · <report_file>`.
 
 ## Wynik przebiegu (dla tego, kto Cię wywołał)
