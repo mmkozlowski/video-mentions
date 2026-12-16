@@ -1,7 +1,7 @@
 # Weryfikator okładek: automat (cover_verify.py) + agent na obrazie
 
 **Data:** 2026-12-16
-**Status:** ✅ narzędzie i prompt wdrożone; wyzwalacz w rdzeniu: plan, wrzutka do Studia: zablokowana (patrz Pułapki)
+**Status:** ✅ narzędzie i prompt wdrożone; wyzwalacz w rdzeniu: plan, wrzutka okładek rolek do Studia: `studio_publish.py --cover` (16.12 wieczór); miniatury odcinków: jeszcze ręcznie przez produkcję
 
 ## Problem
 MK 16.12 (~19:55): okładki mają być sprawdzane według wytycznych i trafiać do Studia bez niego. On widzi tylko te, które dwa razy nie przeszły.
@@ -19,8 +19,10 @@ Checklista cmo: vault `marketing/produkcja-wideo/okladki-checklista-weryfikatora
 ## Pułapki
 - `/api/videos` Studia nie podaje ścieżek plików, tylko `thumbUrl`. Ścieżki rolek trzeba brać ze spisu v2 we wspólnym folderze.
 - Okładka rolki to tylko `thumb` kończący się na `__cover.jpg`. Każdy inny `thumb` to klatka z filmu: kod 3, nie ma czego sprawdzać.
-- `studio_publish.py` na main publikuje tylko `.mp4` i odtwarza `thumb` z klatki, więc nadpisuje podpiętą okładkę. Trybu `--cover` jeszcze nie ma,
-  a „okładka przeżywa eksport” (`a2d5983`) czeka na gałęzi `narz-wideo-porzadek`. Do tego czasu ✓ dla okładki spoza Studia wraca do produkcji jako „✓ do wrzutki”.
+- `studio_publish.py` publikował tylko `.mp4` i odtwarzał `thumb` z klatki, więc nadpisywał podpiętą okładkę. Od 16.12 wieczór: tryb
+  `--cover <plik> --card <id>` (tylko `thumb`, poprzednia okładka → `versions/<nazwa okładki>/`, 2 wstecz, sekcja i `publishAt` bez zmian;
+  ten sam sha256 = bez zmian), a publikacja `.mp4` zostawia podpiętą `__cover.jpg` jak eksport (`a2d5983`). Nowa wersja rolki
+  przy starej okładce = ✗ A6 w weryfikatorze, nie cicha podmiana na klatkę. Miniatury odcinków (`data/episodes/*.json`) poza tym trybem.
 - `orca-dzial.sh` nie zna zakładki `cmo-produkcja-wideo`, bo szuka tylko w worktree team. Dlatego jest `cover_verify.py tab`.
 - Dopasowanie słów po polsku działa po rdzeniu („kody”/„kodów”, „pól”/„pola”), a liczby także słownie („15”/„piętnaście”).
   Raport podaje, które słowo z nagrania dopasowano, więc agent widzi naciągnięcia.

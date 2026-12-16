@@ -73,11 +73,11 @@ Wynik `action` mówi, co dalej. `repeat: true` znaczy, że ta sama wersja obrazu
 ### 4a. `publish`: wszystko ✓
 
 - **Okładka już jest w Studiu** (wejście `card`): nic nie wrzucasz. Dopisujesz tylko wiersz do raportu (krok 5).
-- **Okładka z produkcji, jeszcze nie w Studiu** (wejście `file`): wrzutka przez `studio_publish` według checklisty, czyli poprzednia okładka
-  trafia do `versions/`, a karta zostaje w swojej sekcji. **Stan na 16.12: `studio_publish.py` na main nie ma trybu okładki.** Publikuje
-  tylko pliki `.mp4` i odtwarza `thumb` z klatki filmu, więc podpiętą okładkę `*__cover.jpg` by nadpisał. Miniatury odcinków Studio czyta
-  z `data/episodes/<id>.json` (`thumbs[].image`, ścieżka w vaulcie `marketing/content/assets/…`). Nie ma do tego trasy API, a plik pisze Claude.
-  Dopóki nie ma `studio_publish.py --cover`, **nie wrzucasz sam**. Odsyłasz do produkcji „✓ do wrzutki” z raportem, tą samą drogą co w 4b.
+- **Okładka z produkcji, jeszcze nie w Studiu** (wejście `file`): wrzutka przez
+  `python3 tools/studio_publish.py --cover <okładka.jpg> --card <id karty> [--variant V --format F]` (od 16.12).
+  Podmienia tylko `thumb` formatu na `final/thumbs/<wariant>__cover.jpg`, poprzednia okładka trafia do `versions/` (2 wstecz),
+  sekcja, `publishAt`, wideo i wersje filmu zostają. Ten sam obraz drugi raz = „bez zmian”.
+  Miniatury odcinków (`data/episodes/<id>.json`, `thumbs[].image`) tym trybem nie przechodzą: tu nadal „✓ do wrzutki” do produkcji, jak w 4b.
   Ręcznie nie kopiujesz plików do `~/Media/flowbiz-wideo` i nie edytujesz spisu.
 
 ### 4b. `return_to_production`: pierwsze ✗

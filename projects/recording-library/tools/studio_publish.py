@@ -15,15 +15,25 @@ worktree kasował karty innych sesji). Ten skrypt robi tylko to, co trzeba przy 
 
   python3 tools/package.py <klip> --render        # od 10.12 bez eksportu do Studia (domyślnie)
   python3 tools/studio_publish.py final/samples/o14-b3__reels-F.mp4 [kolejne…]
+
+Tryb okładki (16.12, stała zgoda MK #7 — weryfikator okładek wrzuca okładki ✓ sam):
+  python3 tools/studio_publish.py --cover okladka.jpg --card <id karty> [--variant V] [--format F]
+Podmienia TYLKO `thumb` jednego formatu na `final/thumbs/<wariant>__cover.jpg`. Poprzednia okładka →
+versions/<nazwa okładki>/<data>.jpg (zostają KEEP_VERSIONS najnowsze). Nie rusza wideo, podglądu, wersji filmu,
+sekcji/statusu karty ani publishAt (te żyją w Studiu, nie w spisie). Ten sam obraz drugi raz = bez zmian.
 """
+import argparse
 import datetime
+import hashlib
 import json
+import os
 import shutil
 import subprocess
 import sys
 from pathlib import Path
 
 import export_studio as ex
+from media_retention import KEEP_VERSIONS, prune_versions
 from sources import DATA, PROJECT
 
 MANIFEST = ex.OUT / "exports" / "studio-manifest-v2.json"
@@ -37,7 +47,100 @@ def duration(path):
     return round(float(out), 1)
 
 
+def sha256(path):
+    return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+
+
+def cover_target(variant, fmt_entry):
+    """Okładka już podpięta zostaje pod swoją nazwą (eksport rozpoznaje ją po `__cover.jpg`); nowa — `<wariant>__cover.jpg`."""
+    current = fmt_entry.get("thumb") or ""
+    if current.endswith(ex.COVER_SUFFIX):
+        return current
+    return f"final/thumbs/{variant}{ex.COVER_SUFFIX}"
+
+
+def publish_cover(cover, card_id, variant_id=None, fmt=None, manifest_path=None, index_path=None):
+    """Wrzuca samą okładkę do karty. Zwraca słownik z wynikiem; SystemExit przy złym wejściu (nic nie zmienia)."""
+    manifest_path = manifest_path or MANIFEST
+    index_path = index_path or ex.INDEX
+    cover = Path(cover).resolve()
+    if not cover.is_file():
+        raise SystemExit(f"✗ brak pliku okładki {cover} — nic nie wrzucam")
+    if cover.suffix.lower() not in (".jpg", ".jpeg") or cover.read_bytes()[:3] != b"\xff\xd8\xff":
+        raise SystemExit(f"✗ {cover.name}: okładka musi być plikiem JPEG (.jpg) — nic nie wrzucam")
+    with ex.export_lock(manifest_path.parent):
+        manifest = json.load(open(manifest_path))
+        card = next((c for c in manifest["cards"] if c["id"] == ex.CARD_ALIASES.get(card_id, card_id)), None)
+        if card is None:
+            raise SystemExit(f"✗ {card_id}: brak karty w spisie Studia — nic nie wrzucam")
+        primary = card.get("primary") or {}
+        variant_id = variant_id or primary.get("variant")
+        variant = next((v for v in card.get("variants", []) if v["id"] == variant_id), None)
+        if variant is None:
+            raise SystemExit(f"✗ {card_id}: brak wariantu {variant_id} — nic nie wrzucam")
+        fmt = fmt or (primary.get("format") if variant_id == primary.get("variant") else None) \
+            or (variant["formats"][0]["format"] if len(variant.get("formats", [])) == 1 else None)
+        fmt_entry = next((x for x in variant.get("formats", []) if x["format"] == fmt), None)
+        if fmt_entry is None:
+            raise SystemExit(f"✗ {card_id}/{variant_id}: brak formatu {fmt} (podaj --format) — nic nie wrzucam")
+        relative = cover_target(variant_id, fmt_entry)
+        target = ex.OUT / relative
+        new_sha = sha256(cover)
+        result = {"card": card["id"], "variant": variant_id, "format": fmt, "thumb": relative, "sha256": new_sha,
+                  "archived": None, "changed": False}
+        if target.exists() and sha256(target) == new_sha and fmt_entry.get("thumb") == relative:
+            return result
+        if target.exists():
+            stamp = datetime.datetime.fromtimestamp(target.stat().st_mtime).strftime("%Y%m%d-%H%M%S")
+            archive = ex.VERSIONS / target.stem / f"{stamp}{target.suffix}"
+            archive.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(target, archive)
+            for old, _, _ in prune_versions(archive.parent, KEEP_VERSIONS):
+                old.unlink()
+            result["archived"] = str(archive)
+        stamp = datetime.datetime.now().strftime("%Y-%m-%d-%H%M")
+        for f in (manifest_path, index_path):
+            if f.exists():
+                shutil.copy2(f, f.with_name(f"{f.name}.bak-{stamp}-studio-publish-cover"))
+        target.parent.mkdir(parents=True, exist_ok=True)
+        tmp = target.with_name(f"{target.name}.{os.getpid()}.tmp")
+        shutil.copy2(cover, tmp)
+        os.utime(tmp)   # A6 porównuje datę okładki z wersją rolki — liczy się chwila wrzutki, nie data pliku źródłowego
+        os.replace(tmp, target)
+        fmt_entry["thumb"] = relative
+        now = datetime.datetime.now().isoformat(timespec="seconds")
+        manifest["generatedAt"] = now
+        ex.write_json(manifest_path, manifest)
+        if index_path.exists():
+            index = json.load(open(index_path))
+            for project in index.get("projects", []):
+                if project.get("id") == PROJECT.name:
+                    project["updated"] = now   # Studio dokleja `updated` do thumbUrl — bez tego przeglądarka trzyma starą
+            ex.write_json(index_path, index)
+        result["changed"] = True
+        return result
+
+
+def main_cover(argv):
+    parser = argparse.ArgumentParser(description="Wrzutka samej okładki do karty w Studiu.")
+    parser.add_argument("--cover", required=True)
+    parser.add_argument("--card", required=True)
+    parser.add_argument("--variant")
+    parser.add_argument("--format")
+    args = parser.parse_args(argv)
+    result = publish_cover(args.cover, args.card, args.variant, args.format)
+    where = f"{result['card']} / {result['variant']} / {result['format']}"
+    if not result["changed"]:
+        print(f"= {where}: ta sama okładka już jest ({result['thumb']}) — bez zmian")
+    else:
+        print(f"✓ {where}: okładka → {result['thumb']}"
+              f"{' (poprzednia w ' + result['archived'] + ')' if result['archived'] else ''}; sekcja i publishAt bez zmian")
+    print(json.dumps(result, ensure_ascii=False))
+
+
 def main():
+    if "--cover" in sys.argv[1:]:
+        return main_cover(sys.argv[1:])
     files = [Path(f).resolve() for f in sys.argv[1:]]
     if not files:
         raise SystemExit(__doc__)
@@ -109,9 +212,12 @@ def main():
         if fmt_entry is None:
             fmt_entry = {"format": fmt, "label": ex.FORMAT_LABEL.get(fmt, fmt)}
             target_variant["formats"].append(fmt_entry)
+        # 16.12: podpięta okładka (`__cover.jpg`) zostaje — jak w export_studio (a2d5983); A6 weryfikatora i tak
+        # oflaguje okładkę starszą niż nowa wersja rolki
+        cover = fmt_entry.get("thumb") or ""
         fmt_entry.update({"file": f"final/samples/{video.name}", "preview": f"final/previews/{video.stem}.mp4",
-                          "thumb": f"final/thumbs/{video.stem}.jpg", "duration": duration(sample),
-                          "versions": ledger.get(video.stem, [])})
+                          "thumb": cover if cover.endswith(ex.COVER_SUFFIX) else f"final/thumbs/{video.stem}.jpg",
+                          "duration": duration(sample), "versions": ledger.get(video.stem, [])})
         # 09.12 odcinek jak ep-8-wdrozen: rozdziały i wstawki w spisie (Studio pokazuje podział); źródło: eksport odcinka
         ep_file = PROJECT / "build" / "library" / clip / "episode.json"
         if ep_file and ep_file.exists():
