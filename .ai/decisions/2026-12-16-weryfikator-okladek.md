@@ -30,3 +30,7 @@ Checklista cmo: vault `marketing/produkcja-wideo/okladki-checklista-weryfikatora
   Testy narzędzi przechodzą przez `python3.13 -m unittest discover -s projects/recording-library/tools -p 'test_*.py'`.
 
 Powiązane: [[2026-12-10-bramka-miniatur-thumb-check]], plan wyzwalacza dla rdzenia: `/private/tmp/claude-501/dzialy/cto/okladki/plan-wyzwalacza.md` (do przeniesienia do vaulta).
+
+## Aktualizacja 16.12 wieczór: prawa kolumna w A7 (decyzja cmo)
+
+Hasło okładki rolki kończy się najdalej na x ≤ 950 px na kadrze 1080×1920, więc prawe 130 px zostają wolne. Ta granica nie ma tolerancji, a od następnego przebiegu liczy się jako A7. Pierwszy przebieg 16.12 przepuścił wzór v5 (x ≈ 1040) z uwagą, bo dotyczył wszystkich 12 okładek. Produkcja poprawia wzór i przerabia wszystkie 12.

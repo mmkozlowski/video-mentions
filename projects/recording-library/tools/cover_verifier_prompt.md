@@ -58,6 +58,11 @@ Każdy punkt z `needs_visual` oceniasz sam.
 
 Obejrzyj okładkę w pełnym rozmiarze, a rolkę także zmniejszoną do szerokości około 200 px (A7). Dla każdego punktu zapisz ✓ albo ✗ z dowodem: co widać, gdzie, cytat.
 - Rolka: A1, A2, A4, A5 (klatka 0 rolki kontra okładka: `ffmpeg -v error -i <rolka> -frames:v 1 /tmp/k0.png`), A7, C1–C4.
+- **A7 w rolce: strefy zakazane, liczone w pikselach na kadrze 1080×1920 (decyzja cmo 16.12):**
+  - dół: tekst hasła kończy się najniżej na y ≈ 1720 (≈ 260 px dołu wolne, tolerancja 60 px);
+  - prawa kolumna: tekst hasła kończy się najdalej na x ≤ 950, więc prawe 130 px zostają wolne, bez tolerancji. Wzór v5 (hasło do x ≈ 1040) od 16.12 nie przechodzi.
+
+  Zmierz skrajne piksele tekstu i wpisz je w dowodzie, np. „A7: hasło kończy się na x=1032 > 950”.
 - Odcinek: M3, M4, M6, M7 (odcinek o Open Mercato ma odznaki z `badges.py`), M10, C1–C4.
 - Pole `hints` to tylko podpowiedzi, a nie werdykt. Przykłady: liczba słów hasła, słowa wspólne z tytułem, brak pytajnika, VacuActiv.
 
