@@ -38,6 +38,16 @@ SOURCES = {
     # rolki z odcinka o pamiątkach (03.12) — cięte z czystego mastera biblioteki ep-rezon (surówka sesji poza dyskiem),
     # skrypt _robocze/pamiatki_rolki.py
     "eprezon": YT_DIR / "27-11",
+    # ch-doram-6 (13.12): master biblioteki v1 jako źródło poprawek cięć, skrypt _robocze/doram6_rolki.py
+    "doram6m": YT_DIR / "27-11",
+    # ep-vacuactiv (14.12): master biblioteki v1 (23.11, już z korektą koloru) jako źródło przeróbki odcinka —
+    # surówki vacuactiv.mov nie ma na dysku; tools/episode_recut.py
+    "vacum": YT_DIR / "27-11" / "_robocze" / "zrodla" / "ep-vacuactiv-master-v1.mp4",
+    # ep-rezon (16.12, uwaga MK 01.12 „po południowej… nie kończę zdania”): master biblioteki v1 (23.11, z korektą
+    # koloru) — surówki sesji nie ma na dysku; tools/episode_recut.py
+    "rezonm": YT_DIR / "27-11" / "_robocze" / "zrodla" / "ep-rezon-master-v1.mp4",
+    # 16.12: master ep-8-wdrozen po wstawce zdania (master_insert.py) — źródło rundy cięć episode_recut (surówki brak)
+    "8wins": LIBRARY / "ep-8-wdrozen" / "master-ins.mp4",
 }
 
 # Kadr źródła: 1280×720, kamera statyczna, twarz w okolicy x≈700–720.
@@ -69,6 +79,10 @@ FACE_CENTER_X = {
     "r2711": 640,   # master z eksportu ma twarz na środku kadru
     "o14": 640,
     "eprezon": 640,
+    "doram6m": 700,   # master v1 bez kadrowania — twarz jak w doram.mov
+    "vacum": 720,
+    "8wins": 720,   # master z wstawką — kadr jak w sesji
+    "rezonm": 720,   # master v1 bez kadrowania — twarz jak w sesji
 }
 
 
@@ -85,4 +99,7 @@ def load_clips():
     for name in ("compilations.json", "external-clips.json"):   # external: klipy cięte poza edl.py (rolki 27.11)
         extra = DATA / name
         clips += json.load(open(extra)) if extra.exists() else []
-    return clips
+    # 13.12: klip przycięty na nowo poza edl.py (external) zastępuje wpis o tym samym id z clips.json —
+    # ch-doram-6 cięty z mastera biblioteki, bo surówki doram.mov nie ma już na dysku
+    latest = {c["id"]: c for c in clips}
+    return [c for c in clips if latest[c["id"]] is c]
