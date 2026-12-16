@@ -171,9 +171,16 @@ def merge_by_key(existing, fresh, key, prune=False, drop=frozenset(), combine=No
     return merged
 
 
+def latest_render(variant):
+    return max((v.get("at") or "" for f in variant.get("formats") or [] for v in f.get("versions") or []), default="")
+
+
 def primary_of(card):
-    """Wariant główny: bazowy (id karty), a jeśli go nie ma — pierwszy."""
-    base = next((v for v in card["variants"] if v["id"] == card["id"]), card["variants"][0] if card["variants"] else None)
+    """Wariant główny: najnowsza wersja `--anim` (nowy standard rolek), inaczej bazowy (id karty), a jeśli go nie ma —
+    pierwszy. MK 16.12: rolki --anim siedziały w Studiu jako drugi wariant, a na karcie wisiała stara wersja."""
+    anim = [v for v in card["variants"] if v["id"].endswith("--anim")]
+    base = max(anim, key=latest_render) if anim else next(
+        (v for v in card["variants"] if v["id"] == card["id"]), card["variants"][0] if card["variants"] else None)
     return {"variant": base["id"] if base else None, "format": base["formats"][0]["format"] if base and base["formats"] else None}
 
 

@@ -29,6 +29,18 @@ def video(video_id):
     return {"id": video_id, "title": video_id, "group": "Seria", "kind": "rolka", "file": f"final/samples/{video_id}.mp4"}
 
 
+class PrimaryVariant(unittest.TestCase):
+    def test_anim_variant_becomes_primary(self):
+        anim = {"id": "c--anim", "label": "anim", "formats": [fmt("reels", "c--anim__reels-F.mp4")]}
+        c = card("c", [card("c")["variants"][0], anim])
+        self.assertEqual(ex.primary_of(c), {"variant": "c--anim", "format": "reels"})
+
+    def test_without_anim_base_stays_primary(self):
+        extra = {"id": "c--zajawka", "label": "zajawka", "formats": [fmt("feed", "c--zajawka__feed-F.mp4")]}
+        c = card("c", [extra, card("c")["variants"][0]])
+        self.assertEqual(ex.primary_of(c), {"variant": "c", "format": "reels"})
+
+
 class ListingFixture(unittest.TestCase):
     def setUp(self):
         self.dir = Path(tempfile.mkdtemp(prefix="studio-export-"))
