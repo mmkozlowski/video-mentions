@@ -23,11 +23,13 @@ def run(spec, src_dir, out_dir):
     # dopasuj krój: najwięcej, co się mieści w szerokości i wysokości
     size = spec.get("max", 128) * s
     while True:
-        f = ImageFont.truetype(ANTON, int(size)); lh = size * 1.06
+        f = ImageFont.truetype(ANTON, int(size)); lh = size * 1.22
         widths = [sum(f.getlength(t) for t, _ in ln) for ln in lines]
         pill_h = (size * 0.55 + 6 * s) if pill else 0
-        glyph_bottom = max(f.getbbox(t)[3] for ln in lines for t, _ in ln)
-        block = label_h + label_gap + pill_h + (label_gap if pill else 0) + lh * (len(lines) - 1) + glyph_bottom
+        ext = [(min(f.getbbox(t)[1] for t, _ in ln), max(f.getbbox(t)[3] for t, _ in ln)) for ln in lines]
+        line_gap = 18 * s
+        text_h = sum(b - a for a, b in ext) + line_gap * (len(lines) - 1)
+        block = label_h + label_gap + pill_h + (label_gap if pill else 0) + text_h
         if max(widths) <= (x1 - x0) - 4 * s and bottom - block >= min_top or size < 60 * s:
             break
         size -= 2
@@ -63,11 +65,11 @@ def run(spec, src_dir, out_dir):
     # hasło z cieniem
     shadow = Image.new("L", im.size, 0); sd = ImageDraw.Draw(shadow)
     rows = []
-    for ln, w in zip(lines, widths):
-        x = cx - w / 2; row = []
+    for ln, w, (a, b) in zip(lines, widths, ext):
+        x = cx - w / 2; row = []; y0 = y - a          # górna krawędź glifów linii = y
         for t, c in ln:
-            row.append((x, y, t, c)); x += f.getlength(t)
-        rows.append(row); y += lh
+            row.append((x, y0, t, c)); x += f.getlength(t)
+        rows.append(row); y += (b - a) + line_gap
     for row in rows:
         for x, y, t, c in row: sd.text((x, y), t, font=f, fill=200)
     shadow = shadow.filter(ImageFilter.GaussianBlur(10 * s / 1.4074))
@@ -81,13 +83,18 @@ def run(spec, src_dir, out_dir):
             if c == "s":
                 my = (bb[1] + bb[3]) / 2
                 d.line([bb[0] - 6 * s, my + 8 * s, bb[2] + 6 * s, my - 8 * s], fill=RED, width=int(14 * s / 1.4074))
+    gaps = []
+    for a, b in zip(rows, rows[1:]):
+        low = max(d.textbbox((x, y), t, font=f)[3] for x, y, t, c in a)
+        high = min(d.textbbox((x, y), t, font=f)[1] for x, y, t, c in b)
+        gaps.append(round((high - low) / s))
     last = rows[-1][0]; lb = d.textbbox((last[0], last[1]), "Ą", font=f)
     out = out_dir / spec["out"]
     im.save(out.with_suffix(".png"))
     ref = im.resize((REF_W, round(H * REF_W / W)), Image.LANCZOS); ref.save(out.with_suffix(".jpg"), quality=90)
     text_bottom = max(d.textbbox((x, y), t, font=f)[3] for x, y, t, c in rows[-1]) / s
     return {"out": out.name, "font_px_1080": round(size / s), "text_right_1080": round(right / s), "text_bottom_1080": round(text_bottom),
-            "top_1080": round(top / s)}
+            "top_1080": round(top / s), "min_line_gap_1080": min(gaps) if gaps else None}
 
 if __name__ == "__main__":
     specs = json.load(open(sys.argv[1])); src = Path(sys.argv[2]); out = Path(sys.argv[3]); out.mkdir(parents=True, exist_ok=True)
@@ -95,6 +102,7 @@ if __name__ == "__main__":
 
 # Użycie (16.12, decyzja cmo do wzoru v5, A7 weryfikatora):
 #   python3.13 tools/reel_cover_text.py packaging/covers/v6/spec.json ~/tailnet-pliki/okladki-kontekst-2026-12-14 <out>
-# Źródła = obrazy v5 z Higgsfield (14.12, zaakceptowane przez MK); ad-14: wersja bez ludzi na zdjęciu hali (C3) w
-# ~/tailnet-pliki/okladki-v6-2026-12-16/. Krój Anton (OFL) w ~/Library/Fonts/flowbiz-cover/. Okładka 4:5 (offers-1):
-# pas 9:16 na rozmytym tle. Wrzutka tylko: tools/studio_publish.py --cover.
+# Linie stoją według faktycznego obrysu liter z odstępem 18 px (ogonki Ę/Ą nie wchodzą w linię niżej — cto 16.12).
+# Hasła tylko ze słów z rolki (A3: tools/cover_verify.py card <id> --transcript <whisper rolki>.json).
+# ad-14: zdjęcie hali bez ludzi (C3) w ~/tailnet-pliki/okladki-v6-2026-12-16/. Krój Anton (OFL) w ~/Library/Fonts/flowbiz-cover/.
+# Klatka 0 rolki --anim = cover_image w storyboardzie: nowa okładka wymaga renderu rolki (A5).

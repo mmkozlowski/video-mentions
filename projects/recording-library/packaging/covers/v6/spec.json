@@ -8,20 +8,24 @@
   "lines": [
    [
     [
-     "11 STRON ZAMÓWIENIA",
+     "11 STRON ZAMÓWIENIA =",
      "w"
     ]
    ],
    [
     [
-     "PRZEPISUJESZ",
-     "w"
-    ]
-   ],
-   [
-    [
-     "RĘCZNIE?",
+     "6 GODZIN",
      "m"
+    ],
+    [
+     " RĘCZNEGO",
+     "w"
+    ]
+   ],
+   [
+    [
+     "PRZEPISYWANIA?",
+     "w"
     ]
    ]
   ]
@@ -35,7 +39,7 @@
   "lines": [
    [
     [
-     "SYSTEM MÓWI JEDNO,",
+     "ERP MÓWI JEDNO,",
      "w"
     ]
    ],
@@ -63,26 +67,14 @@
   "lines": [
    [
     [
-     "SYSTEM W ",
+     "3 MIESIĄCE, 3 DNI.",
      "w"
-    ],
-    [
-     "3 DNI",
-     "m"
     ]
    ],
    [
     [
-     "CZY W ",
-     "w"
-    ],
-    [
-     "3 MIESIĄCE",
+     "KTO KŁAMIE?",
      "m"
-    ],
-    [
-     "?",
-     "w"
     ]
    ]
   ]
@@ -175,20 +167,20 @@
   "lines": [
    [
     [
-     "PŁACISZ ZA",
+     "DODANIE JEDNEGO",
      "w"
     ]
    ],
    [
     [
-     "KAŻDE NOWE POLE",
+     "POLA W ERP",
+     "w"
+    ]
+   ],
+   [
+    [
+     "ZA DUŻE PIENIĄDZE?",
      "m"
-    ]
-   ],
-   [
-    [
-     "W ERP?",
-     "w"
     ]
    ]
   ]
@@ -208,7 +200,7 @@
    ],
    [
     [
-     "KTÓRE SIĘ",
+     "A ONE SIĘ",
      "w"
     ]
    ],
@@ -228,19 +220,19 @@
   "lines": [
    [
     [
-     "CZAT AI",
+     "CZAT PRZESTAJE",
      "w"
     ]
    ],
    [
     [
-     "ZAPOMINA",
+     "PAMIĘTAĆ",
      "m"
     ]
    ],
    [
     [
-     "TWOJE WYTYCZNE?",
+     "WYTYCZNE?",
      "w"
     ]
    ]
@@ -292,11 +284,13 @@
    ],
    [
     [
-     "A ",
-     "w"
-    ],
+     "ILE BĘDZIE",
+     "m"
+    ]
+   ],
+   [
     [
-     "CENA INNA?",
+     "KOSZTOWAĆ?",
      "m"
     ]
    ]
@@ -308,7 +302,7 @@
   "branch": "PRODUKCJA",
   "old_top": 0.7,
   "min_top": 0.695,
-  "pill": "KARTOTEKA MATERIAŁU W ERP",
+  "pill": "NA POCZĄTKU W SYSTEMIE:",
   "lines": [
    [
     [
