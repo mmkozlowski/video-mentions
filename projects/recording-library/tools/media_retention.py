@@ -9,8 +9,8 @@ Reguły (każda ma nazwę w logu i w podglądzie):
   backups      kopie spisów `*.bak-<data>`: zostaje KEEP_BACKUPS najnowszych na plik
   worktree-dup final/samples w worktree: plik o rozmiarze identycznym z plikiem we wspólnym folderze (kopia) albo
                starszy od bieżącego pliku Studia o tej samej nazwie (wersja pośrednia) — po GRACE_DAYS
-  build        build/ w worktree poza library/ i work/: wideo i audio starsze niż BUILD_DAYS (rendery, podglądy,
-               montaże robocze — odtwarzalne z build/library). Plany (.json/.edl/.html) zostają.
+  build        wyniki renderu w build/ (packaging, rough-cuts, motion…; RENDER_DIRS): wideo i audio starsze niż
+               BUILD_DAYS. Źródła storyboardów (broll-real, screens, klocki) i plany (.json/.edl/.html) zostają.
   masters      finał do wgrania na YouTube (`*-1440p-publikacja.mp4`) z worktree → `masters/` we wspólnym folderze
                (przeniesienie, nie kopia; nowszy wygrywa). Odcinek „opublikowany” w Studiu: wersje archiwalne → 1
 
@@ -39,7 +39,12 @@ KEEP_VERSIONS = int(os.environ.get("RETENTION_KEEP_VERSIONS", "2"))
 KEEP_BACKUPS = int(os.environ.get("RETENTION_KEEP_BACKUPS", "10"))
 GRACE_DAYS = float(os.environ.get("RETENTION_GRACE_DAYS", "2"))
 BUILD_DAYS = float(os.environ.get("RETENTION_BUILD_DAYS", "7"))
-PROTECTED_BUILD = {"library", "work"}
+PROTECTED_BUILD = {"library", "work", "klocki"}
+# Reguła build kasuje TYLKO w katalogach wyników renderu. Pozostałe katalogi build/ trzymają źródła, na które wskazują
+# storyboardy (broll-real, screens, klocki…), i nie zawsze da się je odtworzyć narzędziem tego projektu (code review 16.12).
+RENDER_DIRS = {"packaging", "rough-cuts", "motion", "motion-samples", "night", "rounds", "review", "frames", "hook15",
+               "board", "render-logs"}
+RENDER_PREFIXES = ("covers-", "audit-")
 MEDIA_SUFFIXES = {".mp4", ".mov", ".m4a", ".wav", ".mkv", ".webm", ".aac", ".mp3"}
 PUBLISHED_MASTER = "__youtube-1440p-publikacja.mp4"
 DAY = 86400
@@ -102,13 +107,15 @@ def rule_worktree_duplicates(worktree_samples, out, now, grace=GRACE_DAYS):
     if not worktree_samples.is_dir() or worktree_samples.is_symlink():
         return []
     studio = out / "final" / "samples"
-    sizes = {p.stat().st_size for p in studio.glob("*") if p.is_file()}
-    sizes |= {p.stat().st_size for p in (out / "versions").glob("*/*") if p.is_file()}
     found = []
     for p in sorted(worktree_samples.iterdir()):
         if not p.is_file() or p.suffix.lower() not in MEDIA_SUFFIXES or not older_than(p, grace, now):
             continue
         current = studio / p.name
+        # kopia = ta sama NAZWA i ten sam rozmiar (bieżący plik albo wersja tego filmu) — sam rozmiar bywa przypadkiem
+        sizes = {v.stat().st_size for v in (out / "versions" / p.stem).glob("*") if v.is_file()}
+        if current.exists():
+            sizes.add(current.stat().st_size)
         if p.stat().st_size in sizes:
             found.append((p, "worktree-dup", "kopia pliku ze wspólnego folderu Studia"))
         elif current.exists() and current.stat().st_mtime > p.stat().st_mtime:
@@ -117,15 +124,16 @@ def rule_worktree_duplicates(worktree_samples, out, now, grace=GRACE_DAYS):
 
 
 def rule_build(build, now, days=BUILD_DAYS):
-    """Wideo/audio w build/ poza library/ i work/, starsze niż `days`. Plany i metadane zostają."""
+    """Wideo/audio w katalogach wyników renderu w build/ (RENDER_DIRS), starsze niż `days`. Plany i metadane zostają."""
     if not build.is_dir() or build.is_symlink():
         return []
     found = []
     for top in sorted(build.iterdir()):
-        if top.name in PROTECTED_BUILD or top.is_symlink():
+        if top.name in PROTECTED_BUILD or top.is_symlink() or not top.is_dir():
             continue
-        candidates = [top] if top.is_file() else top.rglob("*")
-        for p in candidates:
+        if top.name not in RENDER_DIRS and not top.name.startswith(RENDER_PREFIXES):
+            continue
+        for p in top.rglob("*"):
             if p.is_file() and not p.is_symlink() and p.suffix.lower() in MEDIA_SUFFIXES and older_than(p, days, now):
                 found.append((p, "build", f"półprodukt w build/{top.name} (odtwarzalny z build/library)"))
     return found

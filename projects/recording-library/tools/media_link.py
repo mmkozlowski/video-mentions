@@ -25,11 +25,12 @@ from pathlib import Path
 from media_retention import SHARED, log, shared_project, size_of
 
 PROJECT = Path(__file__).resolve().parent.parent
-LINKED = ("library", "work")
+# klocki: kopie animacji z projects/flowbiz/build, na które wskazują storyboardy („build/klocki/…”) — jedna kopia
+LINKED = ("library", "work", "klocki")
 # Jednostka scalania: library/<klip> (1 poziom) — klip to całość; work/<podkatalog>/<wpis> (2 poziomy) — final-words/
 # to niezależne pliki per odcinek, shorts/<short> to katalog jednego shorta. 16.12 (sesja cmo): scalanie work per wpis
 # najwyższego poziomu zastąpiłoby cały final-words „nowszym” i skasowało 16 plików innych odcinków.
-UNIT_DEPTH = {"library": 1, "work": 2}
+UNIT_DEPTH = {"library": 1, "work": 2, "klocki": 1}
 
 
 def newest_mtime(path):
@@ -56,53 +57,70 @@ def plan_merge(local, shared, depth=1):
     return steps
 
 
-def link(project_dir, shared_root, apply, out=print):
-    """Scal build/<library|work> tego projektu z <wspólny>/projects/<p>/build/<…> i podmień na symlink."""
+def merge_dir(src, shared, name, apply, shared_root, out=print):
+    """Scal katalog `src` do wspólnego `shared` (jednostka wg UNIT_DEPTH) i usuń `src` (przy --apply)."""
     at = datetime.datetime.now().isoformat(timespec="seconds")
+    steps = plan_merge(src, shared, UNIT_DEPTH[name]) if shared.exists() else [("move", e, shared / e.name) for e in sorted(src.iterdir())]
+    counts = {k: sum(1 for s in steps if s[0] == k) for k in ("move", "replace", "drop")}
+    dropped = sum(size_of(s[1]) for s in steps if s[0] == "drop") + sum(size_of(s[2]) for s in steps if s[0] == "replace")
+    out(f"  build/{name}: {counts['move']} do przeniesienia, {counts['replace']} nowszych od wspólnych, "
+        f"{counts['drop']} starszych/duplikatów → zwolni {dropped / 1e9:.2f} GB")
+    if not apply:
+        return
+    shared.mkdir(parents=True, exist_ok=True)
+    for kind, entry, target in steps:
+        target.parent.mkdir(parents=True, exist_ok=True)
+        if kind == "replace":
+            log(shared_root, {"at": at, "rule": "link", "action": "delete", "path": str(target),
+                              "bytes": size_of(target), "reason": f"zastąpiony nowszym z {entry}"})
+            shutil.rmtree(target) if target.is_dir() and not target.is_symlink() else target.unlink()
+        if kind in ("move", "replace"):
+            shutil.move(str(entry), str(target))
+        else:
+            log(shared_root, {"at": at, "rule": "link", "action": "delete", "path": str(entry),
+                              "bytes": size_of(entry), "reason": f"we wspólnym jest ten sam albo nowszy ({target})"})
+            shutil.rmtree(entry) if entry.is_dir() and not entry.is_symlink() else entry.unlink()
+    for folder in sorted((d for d in src.rglob("*") if d.is_dir() and not d.is_symlink()), reverse=True):
+        folder.rmdir()   # zostały tylko katalogi scalane w głąb, już puste
+    src.rmdir()
+
+
+def relink(path, shared, shared_root):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.symlink_to(shared)
+    log(shared_root, {"at": datetime.datetime.now().isoformat(timespec="seconds"), "rule": "link", "action": "symlink",
+                      "path": str(path), "to": str(shared)})
+
+
+def link(project_dir, shared_root, apply, out=print):
+    """Scal build/<katalog> tego projektu z <wspólny>/projects/<p>/build/<…> i podmień na symlink."""
     for name in LINKED:
         local = project_dir / "build" / name
         shared = shared_project(shared_root, project_dir.name) / "build" / name
         if local.is_symlink():
-            state = "OK" if local.resolve() == shared.resolve() else f"inny cel: {os.readlink(local)}"
-            out(f"  build/{name}: symlink ({state})")
-            if apply and local.resolve() != shared.resolve():
-                if not shared.exists():   # cel starego linku (cudzy worktree) staje się kopią wspólną
-                    shared.parent.mkdir(parents=True, exist_ok=True)
-                    shared.mkdir()
-                local.unlink()
-                local.symlink_to(shared)
-            continue
-        if not local.exists():
-            out(f"  build/{name}: brak — {'tworzę symlink' if apply else 'utworzę symlink'}")
-        else:
-            steps = plan_merge(local, shared, UNIT_DEPTH[name]) if shared.exists() else [("move", e, shared / e.name) for e in sorted(local.iterdir())]
-            counts = {k: sum(1 for s in steps if s[0] == k) for k in ("move", "replace", "drop")}
-            dropped = sum(size_of(s[1]) for s in steps if s[0] == "drop") + sum(size_of(s[2]) for s in steps if s[0] == "replace")
-            out(f"  build/{name}: {counts['move']} do przeniesienia, {counts['replace']} nowszych od wspólnych, "
-                f"{counts['drop']} starszych/duplikatów → zwolni {dropped / 1e9:.2f} GB")
-            if not apply:
+            if local.resolve() == shared.resolve():
+                out(f"  build/{name}: symlink (OK)")
                 continue
-            shared.mkdir(parents=True, exist_ok=True)
-            for kind, entry, target in steps:
-                target.parent.mkdir(parents=True, exist_ok=True)
-                if kind == "replace":
-                    log(shared_root, {"at": at, "rule": "link", "action": "delete", "path": str(target),
-                                      "bytes": size_of(target), "reason": f"zastąpiony nowszym z {entry}"})
-                    shutil.rmtree(target) if target.is_dir() else target.unlink()
-                if kind in ("move", "replace"):
-                    shutil.move(str(entry), str(target))
-                else:
-                    log(shared_root, {"at": at, "rule": "link", "action": "delete", "path": str(entry),
-                                      "bytes": size_of(entry), "reason": f"we wspólnym jest ten sam albo nowszy ({target})"})
-                    shutil.rmtree(entry) if entry.is_dir() and not entry.is_symlink() else entry.unlink()
-            for folder in sorted((d for d in local.rglob("*") if d.is_dir() and not d.is_symlink()), reverse=True):
-                folder.rmdir()   # zostały tylko katalogi scalane w głąb, już puste
-            local.rmdir()
+            other = local.resolve()
+            out(f"  build/{name}: symlink do innego worktree ({other}) — scalam jego zawartość")
+            if other.is_dir():
+                # zawartość celu (cudzy worktree, często jedyna kopia klipów) idzie do wspólnego, a sam cel staje się
+                # symlinkiem — tamten worktree dalej działa, nic nie zostaje tylko w nim
+                merge_dir(other, shared, name, apply, shared_root, out)
+                if apply:
+                    relink(other, shared, shared_root)
+            if apply:
+                shared.mkdir(parents=True, exist_ok=True)
+                local.unlink()
+                relink(local, shared, shared_root)
+            continue
+        if local.exists():
+            merge_dir(local, shared, name, apply, shared_root, out)
+        else:
+            out(f"  build/{name}: brak — {'tworzę symlink' if apply else 'utworzę symlink'}")
         if apply:
             shared.mkdir(parents=True, exist_ok=True)
-            local.parent.mkdir(parents=True, exist_ok=True)
-            local.symlink_to(shared)
-            log(shared_root, {"at": at, "rule": "link", "action": "symlink", "path": str(local), "to": str(shared)})
+            relink(local, shared, shared_root)
 
 
 def linked(project_dir, shared_root):

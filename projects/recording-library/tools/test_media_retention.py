@@ -72,6 +72,13 @@ class WorktreeTest(Fixture):
         found = sorted(p.name for p, _, _ in mr.rule_worktree_duplicates(samples, self.out, self.now, grace=2))
         self.assertEqual(found, ["a__reels-F.mp4", "b__reels-F.mp4"])
 
+    def test_same_size_other_name_is_not_a_copy(self):
+        """Code review 16.12: sam rozmiar zgodny z cudzą wersją nie robi z pliku kopii."""
+        touch(self.out / "versions" / "y__youtube-S" / "20261201-1200.mp4", size=777, age_days=5)
+        samples = self.project / "final" / "samples"
+        touch(samples / "x__reels-F.mp4", size=777, age_days=5)
+        self.assertEqual(mr.rule_worktree_duplicates(samples, self.out, self.now, grace=2), [])
+
     def test_build_protects_library_work_and_plans(self):
         build = self.project / "build"
         touch(build / "library" / "clip" / "master.mp4", age_days=30)
@@ -80,6 +87,8 @@ class WorktreeTest(Fixture):
         touch(build / "packaging" / "clip" / "index.html", age_days=30)
         touch(build / "rough-cuts" / "ai-22.edl", age_days=30)
         touch(build / "rough-cuts" / "ai-22--robocze.mp4", age_days=1)
+        touch(build / "broll-real" / "slupsk.mp4", age_days=30)          # źródło storyboardu — zostaje
+        touch(build / "klocki" / "system-moduly-16x9.mp4", age_days=30)  # jw.
         found = [p.relative_to(build).as_posix() for p, _, _ in mr.rule_build(build, self.now, days=7)]
         self.assertEqual(found, ["packaging/clip/render.mp4"])
 
@@ -127,6 +136,20 @@ class LinkTest(Fixture):
         self.assertEqual((shared_fw / "ep-rezon.json").stat().st_size, 2)
         self.assertTrue((shared_fw / "ep-vacuactiv.json").exists())
         self.assertTrue((self.project / "build" / "work").is_symlink())
+
+    def test_symlink_to_other_worktree_moves_its_clips(self):
+        """Code review 16.12: link do cudzego worktree przy pustym wspólnym nie może zostawić pustej biblioteki."""
+        other = self.root / "wt-b" / "projects" / "recording-library" / "build" / "library"
+        touch(other / "clip-a" / "master.mp4", size=9)
+        local = self.project / "build" / "library"
+        local.parent.mkdir(parents=True)
+        local.symlink_to(other)
+        ml.link(self.project, self.shared, apply=True, out=lambda *_: None)
+        shared = self.out / "build" / "library"
+        self.assertEqual((shared / "clip-a" / "master.mp4").stat().st_size, 9)
+        self.assertEqual(local.resolve(), shared.resolve())
+        self.assertTrue(other.is_symlink())                               # tamten worktree dalej widzi klipy
+        self.assertTrue((other / "clip-a" / "master.mp4").exists())
 
     def test_preview_changes_nothing(self):
         local = touch(self.project / "build" / "library" / "clip-a" / "master.mp4")
