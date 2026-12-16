@@ -113,6 +113,21 @@ class LinkTest(Fixture):
         self.assertTrue((self.project / "build" / "work").is_symlink())
         self.assertTrue(ml.linked(self.project, self.shared))
 
+    def test_work_merges_per_file_not_whole_final_words(self):
+        """16.12 (sesja cmo): nowszy lokalny final-words/ nie może zastąpić całego wspólnego — tylko swoje pliki."""
+        shared_fw = self.out / "build" / "work" / "final-words"
+        touch(shared_fw / "ep-doram.json", size=1, age_days=5)
+        touch(shared_fw / "ep-rezon.json", size=2, age_days=5)
+        local_fw = self.project / "build" / "work" / "final-words"
+        touch(local_fw / "ep-doram.json", size=3, age_days=1)            # nowszy → zastępuje
+        touch(local_fw / "ep-vacuactiv.json", size=4, age_days=1)        # nowy → przeniesiony
+        touch(self.project / "build" / "library" / "clip" / "m.mp4")
+        ml.link(self.project, self.shared, apply=True, out=lambda *_: None)
+        self.assertEqual((shared_fw / "ep-doram.json").stat().st_size, 3)
+        self.assertEqual((shared_fw / "ep-rezon.json").stat().st_size, 2)
+        self.assertTrue((shared_fw / "ep-vacuactiv.json").exists())
+        self.assertTrue((self.project / "build" / "work").is_symlink())
+
     def test_preview_changes_nothing(self):
         local = touch(self.project / "build" / "library" / "clip-a" / "master.mp4")
         ml.link(self.project, self.shared, apply=False, out=lambda *_: None)

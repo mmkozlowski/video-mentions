@@ -26,6 +26,10 @@ from media_retention import SHARED, log, shared_project, size_of
 
 PROJECT = Path(__file__).resolve().parent.parent
 LINKED = ("library", "work")
+# Jednostka scalania: library/<klip> (1 poziom) — klip to całość; work/<podkatalog>/<wpis> (2 poziomy) — final-words/
+# to niezależne pliki per odcinek, shorts/<short> to katalog jednego shorta. 16.12 (sesja cmo): scalanie work per wpis
+# najwyższego poziomu zastąpiłoby cały final-words „nowszym” i skasowało 16 plików innych odcinków.
+UNIT_DEPTH = {"library": 1, "work": 2}
 
 
 def newest_mtime(path):
@@ -35,14 +39,16 @@ def newest_mtime(path):
     return max(times, default=path.stat().st_mtime)
 
 
-def plan_merge(local, shared):
-    """Dla każdego wpisu local/<x>: 'move' (nie ma go we wspólnym), 'replace' (lokalny nowszy), 'drop' (wspólny nowszy
-    albo ten sam)."""
+def plan_merge(local, shared, depth=1):
+    """Dla każdego wpisu local/<x> na głębokości jednostki: 'move' (nie ma go we wspólnym), 'replace' (lokalny nowszy),
+    'drop' (wspólny nowszy albo ten sam). Katalogi płytsze niż jednostka scalane są w głąb, nie w całości."""
     steps = []
     for entry in sorted(local.iterdir()):
         target = shared / entry.name
         if not target.exists():
             steps.append(("move", entry, target))
+        elif depth > 1 and entry.is_dir() and not entry.is_symlink() and target.is_dir():
+            steps += plan_merge(entry, target, depth - 1)
         elif newest_mtime(entry) > newest_mtime(target):
             steps.append(("replace", entry, target))
         else:
@@ -69,7 +75,7 @@ def link(project_dir, shared_root, apply, out=print):
         if not local.exists():
             out(f"  build/{name}: brak — {'tworzę symlink' if apply else 'utworzę symlink'}")
         else:
-            steps = plan_merge(local, shared) if shared.exists() else [("move", e, shared / e.name) for e in sorted(local.iterdir())]
+            steps = plan_merge(local, shared, UNIT_DEPTH[name]) if shared.exists() else [("move", e, shared / e.name) for e in sorted(local.iterdir())]
             counts = {k: sum(1 for s in steps if s[0] == k) for k in ("move", "replace", "drop")}
             dropped = sum(size_of(s[1]) for s in steps if s[0] == "drop") + sum(size_of(s[2]) for s in steps if s[0] == "replace")
             out(f"  build/{name}: {counts['move']} do przeniesienia, {counts['replace']} nowszych od wspólnych, "
@@ -78,6 +84,7 @@ def link(project_dir, shared_root, apply, out=print):
                 continue
             shared.mkdir(parents=True, exist_ok=True)
             for kind, entry, target in steps:
+                target.parent.mkdir(parents=True, exist_ok=True)
                 if kind == "replace":
                     log(shared_root, {"at": at, "rule": "link", "action": "delete", "path": str(target),
                                       "bytes": size_of(target), "reason": f"zastąpiony nowszym z {entry}"})
@@ -88,6 +95,8 @@ def link(project_dir, shared_root, apply, out=print):
                     log(shared_root, {"at": at, "rule": "link", "action": "delete", "path": str(entry),
                                       "bytes": size_of(entry), "reason": f"we wspólnym jest ten sam albo nowszy ({target})"})
                     shutil.rmtree(entry) if entry.is_dir() and not entry.is_symlink() else entry.unlink()
+            for folder in sorted((d for d in local.rglob("*") if d.is_dir() and not d.is_symlink()), reverse=True):
+                folder.rmdir()   # zostały tylko katalogi scalane w głąb, już puste
             local.rmdir()
         if apply:
             shared.mkdir(parents=True, exist_ok=True)
