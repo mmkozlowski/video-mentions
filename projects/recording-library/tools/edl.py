@@ -516,11 +516,29 @@ EPISODES += [
          # bez ogona porzuconej próby przed „Pomogę zrozumieć”, zakończenie „do usłyszenia” z 697 s;
          # 22.10 (uwagi 3:18/3:19): po „rzecz,” od razu „prze…” falstartu (268,95), druga próba od dołka
          # przed „przez” (270,57, nie w środku głoski), „odcinek.” z wybrzmieniem (272,95)
-         ranges=[(27.5, 85.0), (89.8, 156.4, None, 156.48), (156.4, 211.6, 161.50, None), (212.7, 214.85, None, 215.15),
-                 (221.4, 249.5, 226.40, 249.08), (249.5, 264.0, 250.55, None), (267.5, 268.95, None, 268.95), (270.4, 272.95, 270.57, 272.95), (279.3, 388.2, 279.62, None),
+         # 16.12 (te same uwagi, nadal otwarte): 268,95 leżało W „rzecz” (głoska do 269,10) → koniec 269,21 (dołek −48 dB);
+         # 272,95 łapało nagłos „O…” z porzuconego „Open Mercato to jest w pewnym stopniu uproszczenie” → koniec 272,88
+         # w ciszy 272,83–272,91; druga próba od 270,61 (270,57 czytało „Ale przez” — ogon „ogóle”). Sklejka czyta
+         # „I tutaj wchodzi rzecz, | przez którą w ogóle nagrywam ten odcinek.”
+         # 16.12 (B2/B3 nocne, każde sprawdzone wycinkiem z podpowiedzią wypełniaczy, RMS i testem sklejki):
+         # falstart „ale to nie jest rozwiązanie,” (145,75–147,30, cisza −67 / −49 dB); „miłe i” zjadała automatyczna
+         # „cisza/yyy” 241,38–241,74 (B3: „I to jest bardzo… I to jest dokładnie”) — zakres dzielony w 241,95 (dołek −44 dB),
+         # żeby filler_spans jej nie wycinał; „Podłącz,” (285,40–286,10, cisze); „zaczyna,” w „on zaczyna, nie zaczyna”
+         # (288,66–289,20); falstart „I to są te…” (335,75–338,30); „Uh” przed „AI obniżyło” (start 540,72);
+         # „eee” po „do kontaktu i” (709,45–709,97, płaski garb −24 dB). Fałszywe tropy: „zainstalowałem” (jedno słowo
+         # „zainstalowały”, dołek w 133,71 to zwarcie), „jeszcze bym chciał to, jeszcze bym chciał” i „brakuje tego, tego
+         # i jeszcze innej rzeczy” (wyliczanka, celowa), „musi, musi” (wycinki 555,3–557,7 czytają raz „musi(sz) wymyślać”).
+         # 16.12 r2 (B2): start 677,58 łapał ogon porzuconej próby „…z którym się, mie-, ten…” przed „Pomogę zrozumieć
+         # ten proces” → start 678,60 (cisza −73 dB, „Po-” od 678,85); sklejka: „…ile będziesz potrzebował. | Pomogę…”
+         # 16.12 r2 (B3): „Pomogę [Dobrze, a…] dopasować” — szczątek 684,40–684,62 → cięcie 684,25–685,85;
+         # „napisz w komentarzu, co, na czym” → bez „co,” (645,30–646,05, cisze −55 / −73 dB)
+         # 16.12 r3 (B2): po 709,97 drugie płaskie „eee” 710,65–711,11 (−22 dB ±1) → start 711,35 (cisza −72 dB),
+         # sklejka „…do kontaktu. | Dziękuję za…”
+         ranges=[(27.5, 85.0), (89.8, 145.75, None, 145.75), (147.30, 156.4, 147.30, 156.48), (156.4, 211.6, 161.50, None), (212.7, 214.85, None, 215.15),
+                 (221.4, 241.95, 226.40, 241.95), (241.95, 249.5, 241.95, 249.08), (249.5, 264.0, 250.55, None), (267.5, 269.21, None, 269.21), (270.4, 272.88, 270.61, 272.88), (279.3, 285.40, 279.62, 285.40), (286.10, 288.66, 286.10, 288.66), (289.20, 335.75, 289.20, 335.75), (338.30, 388.2, 338.30, None),
                  (415.2, 442.6, None, 442.55), (450.4, 462.3), (464.0, 469.9), (502.4, 512.5),
-                 (523.3, 528.9), (539.8, 574.5), (577.7, 592.6), (637.2, 673.3, None, 673.30), (677.5, 687.4, 677.58, None),
-                 (697.0, 716.2)],
+                 (523.3, 528.9), (540.6, 574.5, 540.72, None), (577.7, 592.6), (637.2, 645.30, None, 645.30), (646.05, 673.3, 646.05, 673.30), (678.5, 684.25, 678.60, 684.25), (685.85, 687.4, 685.85, None),
+                 (697.0, 709.45, None, 709.45), (711.35, 716.2, 711.35, None)],
          hook=4, delivery=3, brand="flowbiz",
          notes="Kolega zrobił system z Codexem — dane w pamięci przeglądarki. Magiczne pierwsze sesje, "
                "paczki, które ze sobą nie gadają, AI przyznaje Ci rację, framework we frameworku, "

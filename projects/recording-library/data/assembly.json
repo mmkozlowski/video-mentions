@@ -254,46 +254,46 @@
     "ins-bye"
    ]
   ],
-  "chapters": "0:00 W tym odcinku\n0:24 Wstęp\n0:58 Producent pamiątek znad morza i proces na kartkach\n1:16 Kontrola po fakcie\n1:59 Najpierw jedna baza\n2:59 Integracja z PC Business\n3:33 Handlowiec w trasie\n5:30 Nadprodukcja\n6:55 Panel klienta B2B\n7:35 Handlowiec zamawia za klienta",
+  "chapters": "0:00 W tym odcinku\n0:24 Wstęp\n0:57 Producent pamiątek znad morza i proces na kartkach\n1:15 Kontrola po fakcie\n1:57 Najpierw jedna baza\n2:53 Integracja z PC Business\n3:26 Handlowiec w trasie\n5:17 Nadprodukcja\n6:30 Panel klienta B2B\n7:08 Handlowiec zamawia za klienta",
   "chapter_list": [
    {
     "t": 0.0,
     "title": "W tym odcinku"
    },
    {
-    "t": 24.8,
+    "t": 24.2,
     "title": "Wstęp"
    },
    {
-    "t": 58.4,
+    "t": 57.8,
     "title": "Producent pamiątek znad morza i proces na kartkach"
    },
    {
-    "t": 76.6,
+    "t": 75.4,
     "title": "Kontrola po fakcie"
    },
    {
-    "t": 119.6,
+    "t": 117.5,
     "title": "Najpierw jedna baza"
    },
    {
-    "t": 179.0,
+    "t": 173.5,
     "title": "Integracja z PC Business"
    },
    {
-    "t": 213.7,
+    "t": 206.5,
     "title": "Handlowiec w trasie"
    },
    {
-    "t": 330.0,
+    "t": 317.2,
     "title": "Nadprodukcja"
    },
    {
-    "t": 415.8,
+    "t": 390.1,
     "title": "Panel klienta B2B"
    },
    {
-    "t": 455.6,
+    "t": 428.9,
     "title": "Handlowiec zamawia za klienta"
    }
   ],
@@ -302,58 +302,58 @@
     "t": 0.0,
     "id": "teaser",
     "label": "w tym odcinku (fragmenty)",
-    "length": 24.8
+    "length": 24.2
    },
    {
-    "t": 24.8,
+    "t": 24.2,
     "id": "jingle-sting",
     "label": "jingle (stopklatka)",
     "length": 1.6
    },
    {
-    "t": 26.4,
+    "t": 25.8,
     "id": "ins-intro",
     "label": "przedstawienie",
     "length": 30.2
    },
    {
-    "t": 56.7,
+    "t": 56.1,
     "id": "ins-back",
     "label": "powrót do tematu",
     "length": 1.8
    },
    {
-    "t": 303.3,
+    "t": 288.6,
     "id": "ins-mid",
     "label": "wstawka w środku",
-    "length": 23.6
+    "length": 25.6
    },
    {
-    "t": 326.9,
+    "t": 314.1,
     "id": "ins-back-rezon",
     "label": "powrót do tematu",
     "length": 3.1
    },
    {
-    "t": 493.2,
+    "t": 461.2,
     "id": "ins-a4",
     "label": "ins-a4",
     "length": 3.0
    },
    {
-    "t": 496.2,
+    "t": 464.2,
     "id": "ins-outro",
     "label": "zakończenie",
     "length": 15.9
    },
    {
-    "t": 512.1,
+    "t": 480.1,
     "id": "ins-yt-sub",
     "label": "plansza Subskrybuj",
-    "length": 4.3
+    "length": 7.9
    },
    {
-    "t": 516.4,
+    "t": 487.9,
     "id": "ins-bye",
     "label": "ins-bye",
     "length": 4.9
@@ -673,7 +673,7 @@
     "ins-bye"
    ]
   ],
-  "chapters": "0:00 W tym odcinku\n0:23 Wstęp\n0:57 Oferta w 5 minut\n4:10 Zamówienia z Excela: 70% → 94%\n5:36 Kody kreskowe: kilka dni → 15 minut\n6:16 Etykiety: ok. 100 godzin miesięcznie\n8:10 Katalog AI z faktur\n11:12 Panel klienta B2B\n12:59 Kierownik produkcji w godzinę\n14:59 AI to dokręcanie śrubek",
+  "chapters": "0:00 W tym odcinku\n0:23 Wstęp\n0:57 Oferta w 5 minut\n4:10 Zamówienia z Excela: 70% → 94%\n5:47 Kody kreskowe: kilka dni → 15 minut\n6:26 Etykiety: ok. 100 godzin miesięcznie\n8:21 Katalog AI z faktur\n11:26 Panel klienta B2B\n13:12 Kierownik produkcji w godzinę\n15:12 AI to dokręcanie śrubek",
   "chapter_list": [
    {
     "t": 0.0,
@@ -688,31 +688,31 @@
     "title": "Oferta w 5 minut"
    },
    {
-    "t": 250.6,
+    "t": 250.5,
     "title": "Zamówienia z Excela: 70% → 94%"
    },
    {
-    "t": 336.5,
+    "t": 347.4,
     "title": "Kody kreskowe: kilka dni → 15 minut"
    },
    {
-    "t": 376.0,
+    "t": 386.7,
     "title": "Etykiety: ok. 100 godzin miesięcznie"
    },
    {
-    "t": 490.3,
+    "t": 501.1,
     "title": "Katalog AI z faktur"
    },
    {
-    "t": 672.3,
+    "t": 686.0,
     "title": "Panel klienta B2B"
    },
    {
-    "t": 779.0,
+    "t": 792.8,
     "title": "Kierownik produkcji w godzinę"
    },
    {
-    "t": 899.2,
+    "t": 912.9,
     "title": "AI to dokręcanie śrubek"
    }
   ],
@@ -742,61 +742,61 @@
     "length": 1.8
    },
    {
-    "t": 250.6,
+    "t": 250.5,
     "id": "ins-case-6",
     "label": "łącznik case'u",
     "length": 7.0
    },
    {
-    "t": 336.5,
+    "t": 347.4,
     "id": "ins-case-7",
     "label": "łącznik case'u",
     "length": 6.0
    },
    {
-    "t": 376.0,
+    "t": 386.7,
     "id": "ins-case-8",
     "label": "łącznik case'u",
     "length": 5.4
    },
    {
-    "t": 490.3,
+    "t": 501.1,
     "id": "ins-case-9",
     "label": "łącznik case'u",
     "length": 5.6
    },
    {
-    "t": 624.8,
+    "t": 635.6,
     "id": "ins-mid-long",
     "label": "wstawka w środku",
-    "length": 47.5
+    "length": 50.3
    },
    {
-    "t": 672.3,
+    "t": 686.0,
     "id": "ins-case-10",
     "label": "łącznik case'u",
     "length": 5.0
    },
    {
-    "t": 779.0,
+    "t": 792.8,
     "id": "ins-case-11",
     "label": "łącznik case'u",
     "length": 6.0
    },
    {
-    "t": 899.2,
+    "t": 912.9,
     "id": "ins-case-12",
     "label": "łącznik case'u",
     "length": 3.4
    },
    {
-    "t": 940.4,
+    "t": 954.1,
     "id": "ins-yt-sub",
     "label": "plansza Subskrybuj",
-    "length": 4.3
+    "length": 7.9
    },
    {
-    "t": 944.7,
+    "t": 962.0,
     "id": "ins-bye",
     "label": "ins-bye",
     "length": 4.9

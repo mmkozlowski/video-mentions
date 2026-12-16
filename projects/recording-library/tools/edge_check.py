@@ -63,6 +63,10 @@ def envelope(samples):
     return out
 
 
+def norm(word):
+    return re.sub(r"[^\wąćęłńóśźż]", "", word.lower())
+
+
 def transcribe(path, start, end, prompt=None):
     with tempfile.TemporaryDirectory() as tmp:
         wav = Path(tmp) / "slice.wav"
@@ -75,7 +79,7 @@ def transcribe(path, start, end, prompt=None):
         return " ".join(txt.read_text().split()) if txt.exists() else ""
 
 
-def check(path, splices=(), label=None, with_text=True):
+def check(path, splices=(), label=None, with_text=True, full_words=None):
     """→ {"ok": bool, "fail": [...], "warn": [...], "head": tekst, "tail": tekst}"""
     path = Path(path)
     env = envelope(pcm(path))
@@ -110,7 +114,14 @@ def check(path, splices=(), label=None, with_text=True):
         head_text = transcribe(path, 0, min(2.0, duration))
         tail_text = transcribe(path, max(0, duration - 2.0), duration)
         if tail_text and not tail_text.rstrip("”\"' ").endswith(SENTENCE_END):
-            fail.append(f"ostatnie słowo nie kończy zdania: „…{tail_text[-60:]}”")
+            # 14.12 (ep-vacuactiv v8): Whisper na 2-s wycinku bywa bez kropki („…i do usłyszenia”), choć pełna
+            # transkrypcja klipu ma ją na tym samym słowie, a koniec jest ciszą (pkt 1). Wtedy to ostrzeżenie, nie FAIL.
+            full_last = (full_words or [{}])[-1].get("word", "").strip()
+            same_word = full_last and norm(full_last) == norm(tail_text.split()[-1])
+            if same_word and full_last.rstrip("”\"' ").endswith(SENTENCE_END) and tail <= quiet:
+                warn.append(f"wycinek końca bez kropki („…{tail_text[-40:]}”), pełna transkrypcja: „{full_last}” — odsłuchaj")
+            else:
+                fail.append(f"ostatnie słowo nie kończy zdania: „…{tail_text[-60:]}”")
         if not tail_text:
             warn.append("brak mowy w ostatnich 2 s (sprawdź, czy to zamierzona cisza)")
     return {"label": label or path.stem, "file": str(path), "ok": not fail, "fail": fail, "warn": warn,
@@ -256,7 +267,9 @@ def check_clip(clip_id, with_text=True):
     folder = LIBRARY / clip_id
     splices_file = folder / "splices.json"
     splices = json.load(open(splices_file)) if splices_file.exists() else []
-    result = check(folder / "master.mp4", splices, clip_id, with_text)
+    words_file = folder / "words.json"
+    full_words = json.load(open(words_file)) if words_file.exists() else None
+    result = check(folder / "master.mp4", splices, clip_id, with_text, full_words)
     segments_file = folder / "segments.json"
     if segments_file.exists():
         segments = json.load(open(segments_file))

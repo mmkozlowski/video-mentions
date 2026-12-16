@@ -1,0 +1,104 @@
+{
+ "id": "ep-rezon",
+ "file": "final/samples/ep-rezon__youtube-F--with-inserts.mp4",
+ "model": "opus",
+ "checked_at": "2026-12-16T06:30:21",
+ "ok": false,
+ "items": {
+  "A": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "B": {
+   "ok": false,
+   "quote": "…AI sobie z tym nie poradzi|ł i nagle produkujemy tego dziesiątki tysięcy sztuk",
+   "time": 9.7,
+   "note": "Sklejka dwóch fragmentów w hooku. Oba odsłuchy słyszą „nie poradził i nagle”, a w źródle (145,3) to samo zdanie brzmi czysto „nie poradzi.”. Start drugiego kawałka („i nagle” ze źródła ~280,5) najpewniej łapie końcówkę „-ł” z „zwał jak zwał”. Start trzeba przesunąć za ogon tego słowa."
+  },
+  "C": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "D": {
+   "ok": false,
+   "quote": "Robię konsultacje, na które… w których przechodzimy przez Twój proces",
+   "time": 292.5,
+   "note": "Autopoprawka „na które… w których” w bloku CTA. Whisper wygładził ją do „na których”, ale odsłuch z podpowiedzią ją słyszy. Do sprawdzenia w tym samym przejściu: „ma swój indywidualny… dostosowanie” (328,2–330,4: słowo rozciągnięte do 2,2 s, zła końcówka, pewnie schowane „eee”) i „całe, całe wybrzeże” (~228,6) z odsłuchu z podpowiedzią."
+  },
+  "E": {
+   "ok": false,
+   "quote": "Dlaczego sposób pracy w firmie, która była oparta na tym, aby jeździć pomiędzy punktami, czyli typowy handlowiec…",
+   "time": 210.5,
+   "note": "Pytanie „Dlaczego…” jest zaczęte i porzucone. Zdanie przechodzi w opis handlowca i nigdy się nie domyka. Lepiej uciąć od „Typowy handlowiec…” albo wyciąć całe „Dlaczego sposób pracy… punktami, czyli”."
+  },
+  "F": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "G": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "uwaga w „uwagi” (G blokuje B2)"
+  },
+  "H": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "I": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "J": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "K": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "L": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "M": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "N": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  }
+ },
+ "notatka_mk": "W hooku przy sklejce „nie poradzi | i nagle” słychać „poradził”: start drugiego kawałka łapie końcówkę „zwał”, przesuń go za nią. W CTA wytnij „na które…” przed „w których”. Przy 210 s utnij porzucone „Dlaczego sposób pracy w firmie…” i sprawdź, czy w „indywidualny… dostosowanie” (328 s) i „całe, całe wybrzeże” nie siedzi wypełniacz albo powtórka.",
+ "uwagi": [
+  {
+   "G": {
+    "ok": false,
+    "quote": "",
+    "time": 98.83,
+    "note": "Uwaga, nie blokuje. Przy cięciach 10,24, 98,83, 166,26, 190,10, 194,59, 200,70, 229,50 i 251,48 klatki przed i po mają ten sam plan kamery, bez planszy i bez widocznego zbliżenia, a głowa przeskakuje."
+   }
+  }
+ ]
+}

@@ -22,27 +22,27 @@
    "Zamówienia z Excela: 70% → 94%"
   ],
   [
-   273.65,
+   284.55,
    "Kody kreskowe: kilka dni → 15 minut"
   ],
   [
-   306.987,
+   317.887,
    "Etykiety: ok. 100 godzin miesięcznie"
   ],
   [
-   415.987,
+   426.887,
    "Katalog AI z faktur"
   ],
   [
-   545.054,
+   555.954,
    "Panel klienta B2B"
   ],
   [
-   646.894,
+   657.794,
    "Kierownik produkcji w godzinę"
   ],
   [
-   760.66,
+   771.56,
    "AI to dokręcanie śrubek"
   ]
  ],
@@ -167,8 +167,8 @@
   },
   {
    "type": "slate",
-   "at": 194.59,
-   "until": 198.4,
+   "at": 191.18,
+   "until": 194.99,
    "kicker": "Wdrożenie · producent mebli ogrodowych",
    "text": "AI uczy się *zamówień",
    "pip": false
@@ -195,7 +195,7 @@
   },
   {
    "type": "title",
-   "at": "dopasowuje to",
+   "at": "dopasowuje w",
    "until": "Zostają",
    "kicker": "Kolejne zamówienie",
    "text": "AI dopasowuje *95% samo",
@@ -203,8 +203,8 @@
   },
   {
    "type": "slate",
-   "at": 273.703,
-   "until": 277.51,
+   "at": 276.213,
+   "until": 280.02,
    "kicker": "Wdrożenie · producent mebli ogrodowych",
    "text": "Kody kreskowe *w 15 minut",
    "pip": false
@@ -250,8 +250,8 @@
   },
   {
    "type": "slate",
-   "at": 307.037,
-   "until": 310.847,
+   "at": 309.547,
+   "until": 313.357,
    "kicker": "Wdrożenie · sklep z paszą dla zwierząt",
    "text": "Etykiety *jednym kliknięciem",
    "pip": false
@@ -325,8 +325,8 @@
   },
   {
    "type": "slate",
-   "at": 416.04,
-   "until": 419.847,
+   "at": 416.39,
+   "until": 420.197,
    "kicker": "Wdrożenie · sklep z paszą dla zwierząt",
    "text": "Katalog *z faktur",
    "pip": false
@@ -414,8 +414,8 @@
   },
   {
    "type": "slate",
-   "at": 545.101,
-   "until": 548.914,
+   "at": 543.251,
+   "until": 547.064,
    "kicker": "Wdrożenie · producent pamiątek znad morza",
    "text": "Klient zamawia *sam",
    "pip": false
@@ -491,8 +491,8 @@
   },
   {
    "type": "slate",
-   "at": 646.947,
-   "until": 650.754,
+   "at": 643.597,
+   "until": 647.404,
    "kicker": "Wdrożenie · producent sprzętu sportowego",
    "text": "System *jak Excel kierownika",
    "pip": false
@@ -540,8 +540,8 @@
   },
   {
    "type": "slate",
-   "at": 760.71,
-   "until": 764.52,
+   "at": 755.94,
+   "until": 759.75,
    "kicker": "Na koniec",
    "text": "AI to *dokręcanie śrubek",
    "pip": false
@@ -568,5 +568,5 @@
   }
  ],
  "music_db": -6.0,
-  "music_bed": false
+ "music_bed": false
 }

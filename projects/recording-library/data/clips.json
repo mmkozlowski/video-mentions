@@ -7144,6 +7144,10 @@
    ],
    [
     113.1,
+    145.75
+   ],
+   [
+    147.3,
     156.48
    ],
    [
@@ -7168,10 +7172,10 @@
    ],
    [
     226.4,
-    241.38
+    241.95
    ],
    [
-    241.74,
+    241.95,
     249.08
    ],
    [
@@ -7184,18 +7188,30 @@
    ],
    [
     267.38,
-    268.95
+    269.21
    ],
    [
-    270.57,
-    272.95
+    270.61,
+    272.88
    ],
    [
     279.62,
+    285.4
+   ],
+   [
+    286.1,
+    288.66
+   ],
+   [
+    289.2,
     329.12
    ],
    [
     329.66,
+    335.75
+   ],
+   [
+    338.3,
     365.32
    ],
    [
@@ -7235,7 +7251,7 @@
     529.66
    ],
    [
-    539.68,
+    540.72,
     558.48
    ],
    [
@@ -7252,43 +7268,51 @@
    ],
    [
     637.04,
-    657.28
+    645.3
    ],
    [
-    657.72,
+    646.05,
+    657.27
+   ],
+   [
+    657.71,
     673.3
    ],
    [
-    677.58,
+    678.6,
     681.22
    ],
    [
     681.66,
-    684.82
+    684.25
    ],
    [
-    685.8,
+    685.85,
     688.58
    ],
    [
     697.1,
-    712.88
+    709.45
    ],
    [
-    713.94,
-    715.58
+    711.35,
+    712.89
    ],
    [
-    715.9,
+    713.93,
+    715.59
+   ],
+   [
+    715.89,
     717.3
    ]
   ],
   "start": 27.21,
   "end": 717.3,
-  "duration": 484.39,
-  "splices": 41,
+  "duration": 474.27,
+  "splices": 47,
   "hook_line": "Kolega pokazał mi ostatnio system, który zrobił sam dla swojej firmy vibe kodując razem",
-  "transcript": "Kolega pokazał mi ostatnio system, który zrobił sam dla swojej firmy vibe kodując razem z kodeksem. Zarządzanie pracownikami Europy i wszystko ładnie klikane. Zrobił to z agentem sam, bez programisty za pomocą kodeksa. Patrzył i mówię super, a ja mówię, a jak zrobiłeś tą bazę danych, która tam pod spodem działa? A on po chwili pyta, ale jaką danych. I tutaj się lekko uśmiecham, bo musiałem mu powiedzieć, że w momencie, kiedy wyczyści cash przeglądarki, cała jego praca po prostu pójdzie na marne, zniknie. Wszystkie dane pracowników, historia, po prostu wszystko. I będzie wielka frustracja. I teraz uwaga, bo to nie jest odcinek o tym, że kolega czegoś nie umie. Ja jestem wielkim entuzjastą tego, żeby ludzie biznesu zaczynali programować. Naprawdę, serio. To skraca dystans między biznesem a software housem i osobami, które tworzą oprogramowanie. Robi się to szybciej, taniej i bliżej tego, co naprawdę jest potrzebne dla biznesu. Tylko, że przy takim budowaniu jest jeden moment, w którym wszystko się wywraca. I ten moment nie ma nic wspólnego z tym, jak dobry jest model. Kiedy zaczynasz budować z agentem AI pierwsze dwie sesje wyglądają magiczne. Prosisz o ekran, dostajesz ekran. Prosisz o formularz, jest formularz. I pojawia się ekscytacja. Widzę to bardzo często u osób nietechnicznych. Jeszcze bym chciał to, jeszcze bym chciał kolejny moduł i jeszcze kolejny moduł. I nagle się okazuje, że zainstalowały się paczki i moduły, które ze sobą po prostu nie grają, nie gadają. Nie gadają ze sobą i nie są w stanie współpracować. Powstaje coś, co działa i wygląda jak system, ale to jest rozwiązanie do jednorazowego użytku, potocznie mówiąc vibe coding. Na lokalnym komputerze to wszystko działa pięknie. Produkcyjnie już nie, którą zrobisz, może wywalić całą resztę. Najgorsze jest to, że sam się o tym nie dowiesz. Nie masz jak, nie wiesz czego szukać. Nie wiesz jakich słów używać, żeby dostać dobrą odpowiedź. I teraz dlaczego to się dzieje? Nie dlatego, że model jest słaby. i naprawdę przyspieszają pracę programistom kilkukrotnie. AI zrobiło mocnego fikołka w tym, jak się dzisiaj tworzy oprogramowanie. Dwa lata temu agent podpowiadał linijkę i podnosił produktywność o 10%. Dzisiaj to jest razy 5, może nawet razy 10. I może nawet trochę przesadzam, ale rząd wielkości jest na pewno kilkukrotny. Problem jest gdzie indziej. AI przyznaje Ci rację cokolwiek go poprosisz w 90 -90 % to zrobi i jeszcze Ci powie, że to jest super pomysł że na pewno tym razem to będzie świetnie działało i że jesteś niespaniałszym programistą na świecie i to jest bardzo miłe jest dokładnie ten problem, bo przy pustym projekcie agent musi podjąć setki decyzji architektonicznych, żeby zbudować fundamenty, zbudować infrastrukturę. A skoro nikt mu nie powiedział jak, to podejmuje je za każdym razem inaczej. I tutaj wchodzi rzecz, Wam ten odcinek. Open Mercato Open Mercato to jest w pewnym uproszczeniu framework we frameworku. Podłączasz swojego cloud 'a albo kodeksa i on nie zaczyna od pustej kartki. On wpada w pewną strukturę, już przygotowane fundamenty i architekturę. I ta struktura mu mówi, hej, w tym, co chcesz zrobić, brakuje tego i jeszcze innej rzeczy. Tego nie możesz zrobić. Jeśli to zrobisz, to na własne ryzyko i coś się może zepsuć. A jeśli chcesz zrobić, żeby to było zrobione dobrze, to zrób w ten sposób, jak my to Ci zalecamy. I teraz wróćmy do mojego kolegi. Czy on popełni ten sam błąd tutaj przy Open Mercato? No właśnie nie, bo pod spodem odpalają się mechanizmy, które wiedzą, co mają robić. To jest ten drugi framework. Wiedząc, jakie dane mogą zostać w pamięci przeglądarki, a jakie muszą trafić do bazy danych. I to nie są dwie warstwy. Tych warstw jest dużo więcej. Są użytkownicy, jeśli użytkownicy, to role. Jeśli role, to uprawnienia. a jeżeli uprawnienia, to stoją za nimi konkretne moduły i funkcjonalności. Cała ta siatka matryca powstaje wokół modułu od razu, a nie po roku. Ta struktura ma w repozytorium konkretne miejsce, specyfikacja powstaje zanim powstanie kod, a każdy moduł na osobny plik z zasadami dla agenta. I teraz rzecz, której nie powie Ci nikt, kto sprzedaje oprogramowanie. To nie jest narzędzie dla każdego. to zrobić bez zespołu deweloperskiego, to Ci od razu powiem, że raczej nie. To jest narzędzie dla programistów, to jest narzędzie dla osób technicznych. Jeśli nie znasz cyklu wytwarzania oprogramowania, to i tak na Open Mercatus budujesz system. W przypadku tworzenia od postaw systemu i bez wiedzy na temat cyklu wytwarzania oprogramowania Twój soft wywali się na pierwszym zakręcie, którym jest produkcja. Taki system stoi na glinianych nogach. Dopóki bawisz się lokalnie, wszystko w porządku. Zabawa zaczyna się, kiedy ma działać na produkcji. W przypadku budowania za pomocą Open Mercato te fundamenty nie są gliniane i ale są to mocne fundamenty, które pilnują tego, jak to robić zgodnie ze sztuką. Ma być stabilne, bez błędów, a jak będą błędy, to musisz wiedzieć, gdzie te błędy są. I teraz kolejna rzecz, najbardziej uczciwa. Utrzymanie masz na własnych barkach. aktualizacje, serwer, błędy na tym serwerze, to wszystko jest po Twojej stronie, w gotowym sasie oczywiście płacisz za to, żeby ktoś inny się tym martwił i chciałbym Cię zostawić właśnie z tą myślą i taką puentą tego odcinka. AI obniżyło mocno barierę, jeżeli chodzi o wytwarzanie kodu. Bardzo mocno. ale nie obniżyło bariery projektowania i decyzji architektonicznych. Agent nie gubi się dlatego, że jest słaby. Gubi się dlatego, że przy pustym projekcie musi wymyślać wszystko od nowa. Za każdym razem inaczej. Framework nie robi go mądrzejszym. Framework zabiera mu wybór, narzuca mu pewne granice. I to jest różnica między czymś, co działa u Ciebie na laptopie lokalnie, a czymś, co można oddać w firmie. A jeśli chcesz zobaczyć, jak to wygląda od strony biznesu, czym w ogóle jest moduł i co dostajesz gotowe, a co musisz dopisać, to jest o tym mój inny odcinek, do którego zachęcam Cię oglądać. A jeśli sam coś budujesz z agentem i masz wrażenie, że zaczyna Ci się to rozjeżdżać, to napisz w komentarzu, na czym się wyłożyłeś. Jestem bardzo ciekawy, z jakimi wyzwaniami się u siebie mierzysz. A jeżeli potrzebujesz jeszcze większego pogłębienia tematu i porozmawiania na przykład ze mną o tym, to zapraszam Cię na moją stronę, która tutaj właśnie się wyświetla. Mam możliwość umówienia się na bezpłatną konsultację 30 minut, godzina, w zależności od tego, ile będziesz potrzebował. Pomogę zrozumieć ten proces, który macie w firmie. Pomogę dopasować też narzędzie. podpowiem Ci w którym miejscu warto Open Mercato wykorzystać w jaki sposób do tego można w ogóle zacząć i od czego zacząć, więc zachęcam Cię do kontaktu i dziękuję za wysłuchanie tego odcinka do usłyszenia",
+  "transcript": "Kolega pokazał mi ostatnio system, który zrobił sam dla swojej firmy vibe kodując razem z kodeksem. Zarządzanie pracownikami Europy i wszystko ładnie klikane. Zrobił to z agentem sam, bez programisty za pomocą kodeksa. Patrzył i mówię super, a ja mówię, a jak zrobiłeś tą bazę danych, która tam pod spodem działa? A on po chwili pyta, ale jaką danych. I tutaj się lekko uśmiecham, bo musiałem mu powiedzieć, że w momencie, kiedy wyczyści cash przeglądarki, cała jego praca po prostu pójdzie na marne, zniknie. Wszystkie dane pracowników, historia, po prostu wszystko. I będzie wielka frustracja. I teraz uwaga, bo to nie jest odcinek o tym, że kolega czegoś nie umie. Ja jestem wielkim entuzjastą tego, żeby ludzie biznesu zaczynali programować. Naprawdę, serio. To skraca dystans między biznesem a software housem i osobami, które tworzą oprogramowanie. Robi się to szybciej, taniej i bliżej tego, co naprawdę jest potrzebne dla biznesu. Tylko, że przy takim budowaniu jest jeden moment, w którym wszystko się wywraca. I ten moment nie ma nic wspólnego z tym, jak dobry jest model. Kiedy zaczynasz budować z agentem AI pierwsze dwie sesje wyglądają magiczne. Prosisz o ekran, dostajesz ekran. Prosisz o formularz, jest formularz. I pojawia się ekscytacja. Widzę to bardzo często u osób nietechnicznych. Jeszcze bym chciał to, jeszcze bym chciał kolejny moduł i jeszcze kolejny moduł. I nagle się okazuje, że zainstalowały się paczki i moduły, które ze sobą po prostu nie grają, nie gadają. Nie gadają ze sobą i nie są w stanie współpracować. Powstaje coś, co działa i wygląda jak system, ale to jednorazowego użytku, potocznie mówiąc vibe coding. Na lokalnym komputerze to wszystko działa pięknie. Produkcyjnie już nie, którą zrobisz, może wywalić całą resztę. Najgorsze jest to, że sam się o tym nie dowiesz. Nie masz jak, nie wiesz czego szukać. Nie wiesz jakich słów używać, żeby dostać dobrą odpowiedź. I teraz dlaczego to się dzieje? Nie dlatego, że model jest słaby. i naprawdę przyspieszają pracę programistom kilkukrotnie. AI zrobiło mocnego fikołka w tym, jak się dzisiaj tworzy oprogramowanie. Dwa lata temu agent podpowiadał linijkę i podnosił produktywność o 10%. Dzisiaj to jest razy 5, może nawet razy 10. I może nawet trochę przesadzam, ale rząd wielkości jest na pewno kilkukrotny. Problem jest gdzie indziej. AI przyznaje Ci rację cokolwiek go poprosisz w 90 -90 % to zrobi i jeszcze Ci powie, że to jest super pomysł że na pewno tym razem to będzie świetnie działało i że jesteś niespaniałszym programistą na świecie i to jest bardzo miłe jest dokładnie ten problem, bo przy pustym projekcie agent musi podjąć setki decyzji architektonicznych, żeby zbudować fundamenty, zbudować infrastrukturę. A skoro nikt mu nie powiedział jak, to podejmuje je za każdym razem inaczej. I tutaj wchodzi rzecz, przez Wam ten odcinek. Open Open Mercato to jest w pewnym uproszczeniu framework we frameworku. swojego cloud 'a albo kodeksa i on nie zaczyna od pustej kartki. On wpada w pewną strukturę, już przygotowane fundamenty i architekturę. I ta struktura mu mówi, hej, w tym, co chcesz zrobić, brakuje tego i jeszcze innej rzeczy. Tego nie możesz zrobić. Jeśli to zrobisz, to na własne ryzyko i coś się może zepsuć. A jeśli chcesz zrobić, żeby to było zrobione dobrze, to zrób w ten sposób, jak my to Ci zalecamy. I teraz wróćmy do mojego kolegi. Czy on popełni ten sam błąd tutaj przy Open Mercato? No właśnie nie, bo pod spodem odpalają się mechanizmy, które wiedzą, co mają robić. To jest ten drugi framework. Wiedząc, jakie dane mogą zostać w pamięci przeglądarki, a jakie muszą trafić do bazy danych. są dwie warstwy. Tych warstw jest dużo więcej. Są użytkownicy, jeśli użytkownicy, to role. Jeśli role, to uprawnienia. a jeżeli uprawnienia, to stoją za nimi konkretne moduły i funkcjonalności. Cała ta siatka matryca powstaje wokół modułu od razu, a nie po roku. Ta struktura ma w repozytorium konkretne miejsce, specyfikacja powstaje zanim powstanie kod, a każdy moduł na osobny plik z zasadami dla agenta. I teraz rzecz, której nie powie Ci nikt, kto sprzedaje oprogramowanie. To nie jest narzędzie dla każdego. to zrobić bez zespołu deweloperskiego, to Ci od razu powiem, że raczej nie. To jest narzędzie dla programistów, to jest narzędzie dla osób technicznych. Jeśli nie znasz cyklu wytwarzania oprogramowania, to i tak na Open Mercatus budujesz system. W przypadku tworzenia od postaw systemu i bez wiedzy na temat cyklu wytwarzania oprogramowania Twój soft wywali się na pierwszym zakręcie, którym jest produkcja. Taki system stoi na glinianych nogach. Dopóki bawisz się lokalnie, wszystko w porządku. Zabawa zaczyna się, kiedy ma działać na produkcji. W przypadku budowania za pomocą Open Mercato te fundamenty nie są gliniane i ale są to mocne fundamenty, które pilnują tego, jak to robić zgodnie ze sztuką. Ma być stabilne, bez błędów, a jak będą błędy, to musisz wiedzieć, gdzie te błędy są. I teraz kolejna rzecz, najbardziej uczciwa. Utrzymanie masz na własnych barkach. aktualizacje, serwer, błędy na tym serwerze, to wszystko jest po Twojej stronie, w gotowym sasie oczywiście płacisz za to, żeby ktoś inny się tym martwił i chciałbym Cię zostawić właśnie z tą myślą i taką puentą tego odcinka. obniżyło mocno barierę, jeżeli chodzi o wytwarzanie kodu. Bardzo mocno. ale nie obniżyło bariery projektowania i decyzji architektonicznych. Agent nie gubi się dlatego, że jest słaby. Gubi się dlatego, że przy pustym projekcie musi wymyślać wszystko od nowa. Za każdym razem inaczej. Framework nie robi go mądrzejszym. Framework zabiera mu wybór, narzuca mu pewne granice. I to jest różnica między czymś, co działa u Ciebie na laptopie lokalnie, a czymś, co można oddać w firmie. A jeśli chcesz zobaczyć, jak to wygląda od strony biznesu, czym w ogóle jest moduł i co dostajesz gotowe, a co musisz dopisać, to jest o tym mój inny odcinek, do którego zachęcam Cię oglądać. A jeśli sam coś budujesz z agentem i masz wrażenie, że zaczyna Ci się to rozjeżdżać, to napisz w komentarzu, na czym się wyłożyłeś. Jestem bardzo ciekawy, z jakimi wyzwaniami się u siebie mierzysz. A jeżeli potrzebujesz jeszcze większego pogłębienia tematu i porozmawiania na przykład ze mną o tym, to zapraszam Cię na moją stronę, która tutaj właśnie się wyświetla. Mam możliwość umówienia się na bezpłatną konsultację 30 minut, godzina, w zależności od tego, ile będziesz potrzebował. zrozumieć ten proces, który macie w firmie. Pomogę dopasować też narzędzie. podpowiem Ci w którym miejscu warto Open Mercato wykorzystać w jaki sposób do tego można w ogóle zacząć i od czego zacząć, więc zachęcam Cię do kontaktu i za wysłuchanie tego odcinka do usłyszenia",
   "scores": {
    "hook": 4,
    "delivery": 3,

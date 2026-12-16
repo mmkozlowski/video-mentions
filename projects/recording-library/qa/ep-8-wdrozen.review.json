@@ -1,0 +1,104 @@
+{
+ "id": "ep-8-wdrozen",
+ "file": "final/samples/ep-8-wdrozen__youtube-F--with-inserts.mp4",
+ "model": "opus",
+ "checked_at": "2026-12-16T06:28:31",
+ "ok": false,
+ "items": {
+  "A": {
+   "ok": false,
+   "quote": "…zamówienia z Excela od niemieckich konta.",
+   "time": 250.08,
+   "note": "Słowo „kontrahentów” jest ucięte na cięciu 6 i słychać „konta”. Koniec zakresu trzeba przesunąć do pełnego wybrzmienia słowa."
+  },
+  "B": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "C": {
+   "ok": false,
+   "quote": "…z kilku dni pracy dostajemy 15 minut pracy. Klient zamawiał cztery worki paszy po 25 kilo, więc nie mogliśmy wsadzić tego w jedno zamówienie. | Trzeci przykład. Sklep z paszą…",
+   "time": 376.8,
+   "note": "Zdanie o workach paszy pada w sekcji o kodach kreskowych u producenta mebli, zanim w ogóle pojawia się sklep z paszą. Trzeba je przenieść za „Trzeci przykład”. Ten sam błąd jest ok. 777–791: „My wychodzimy z innego założenia, czyli Excel miał pewien plan produkcji…” pada przed „I ostatni przykład. Kierownik produkcji…”. Do tego ok. 874–886 zostało „Excel, który, przepraszam, nie Excel, tylko PDF” — przejęzyczenie z poprawką zostawione razem."
+  },
+  "D": {
+   "ok": false,
+   "quote": "żeby te | Eee, oferty jeszcze lepiej sprzedawały · Katalog AI, jak to wygląda? Eee, wcześniej klient · Bierzemy, bierzemy przez…",
+   "time": 171.24,
+   "note": "Wypełniacze i powtórki są na samych cięciach: 171,24 (eee), 491,28 (eee), 646,62 (bierzemy, bierzemy). W długich zakresach jest ich więcej: „layoutcie, yyy, sekcjach” ok. 176; „Nie dawało, nie dawało rady” ok. 389; „bardzo, bardzo obciążająca” ok. 452; „zaostrzydziliśmy” ok. 467; „złą, złą relację” ok. 695; „panelu… panelu klienta” ok. 701; „na, w biurze, na produkcji” ok. 719; „To się, to jest rzecz normalna” ok. 743; „dla firmy i handlu, dla handlu B2B” ok. 771; „Eee, miał na tyle” ok. 797; „I, ale nauka” ok. 816; „Jedną, jedną, jedną konkretną” ok. 846; „żeby, żeby tutaj” ok. 855."
+  },
+  "E": {
+   "ok": false,
+   "quote": "z informacji, jakie widziałem, jakie klientka do mnie tutaj przyszła z tymi informacjami. Wprowadzenie…",
+   "time": 533.0,
+   "note": "Zdanie jest porzucone i nie da się go zrozumieć. To samo jest ok. 864–867 („na Whatsappie i zapytam, w pytaniu się, jak coś…”). W haku ok. 15–17 s zapis ze słuchu daje „Nie. Wyobraźcie sobie. I mów sobie…”, więc trzeba odsłuchać sklejkę teasera."
+  },
+  "F": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "G": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "uwaga w „uwagi” (G blokuje B2)"
+  },
+  "H": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "I": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "J": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "K": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "L": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "M": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "N": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  }
+ },
+ "notatka_mk": "Przykład z paszą zaczyna się za wcześnie: worki po 25 kg padają przy kodach kreskowych mebli, a „Excel miał plan produkcji” pada przed zapowiedzią ostatniego przykładu. Przenieś te zdania na właściwe miejsca. Wytnij eee na cięciach 171 i 491, „bierzemy, bierzemy” na 646 i serię powtórek w końcówce (panelu/panelu, jedną×3, żeby żeby, „Excel, przepraszam, PDF”). Na 250 ucina się „kontrahentów”.",
+ "uwagi": [
+  {
+   "G": {
+    "ok": false,
+    "quote": "cięcia 171,24 / 200,04 / 314,25 / 317,75 / 375,24",
+    "time": 171.24,
+    "note": "Na tych cięciach kadr na kamerę jest ten sam przed i po (ta sama poza, nie ma zoom-cutu ani planszy), więc widać skok głowy i rąk. Na 22,00 (przejście teaser → przedstawienie się) też jest ten sam kadr. Uwaga, nie blokuje."
+   }
+  }
+ ]
+}

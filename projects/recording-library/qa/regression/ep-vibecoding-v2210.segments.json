@@ -1,0 +1,34 @@
+[
+ {
+  "file": "/Users/mac/Youtube Projects/odcinek-cloud vs openmerrcaot.mov",
+  "start": 258.99,
+  "end": 264.7,
+  "prev_word_end": 258.9,
+  "next_word_start": 267.46,
+  "padded": false
+ },
+ {
+  "file": "/Users/mac/Youtube Projects/odcinek-cloud vs openmerrcaot.mov",
+  "start": 267.5,
+  "end": 268.95,
+  "prev_word_end": 264.76,
+  "next_word_start": 269.24,
+  "padded": false
+ },
+ {
+  "file": "/Users/mac/Youtube Projects/odcinek-cloud vs openmerrcaot.mov",
+  "start": 270.57,
+  "end": 272.95,
+  "prev_word_end": 270.3,
+  "next_word_start": 272.93,
+  "padded": false
+ },
+ {
+  "file": "/Users/mac/Youtube Projects/odcinek-cloud vs openmerrcaot.mov",
+  "start": 279.62,
+  "end": 290.0,
+  "prev_word_end": 279.3,
+  "next_word_start": 290.1,
+  "padded": false
+ }
+]

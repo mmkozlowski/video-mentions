@@ -158,6 +158,246 @@
   "parent": "ep-rezon"
  },
  {
+  "id": "ep-8-wdrozen",
+  "title": "8 wdrożeń Open Mercato — co dały firmom",
+  "brand": "flowbiz",
+  "kind": "episode",
+  "source": "8wins",
+  "duration": 794.33,
+  "priority": "A",
+  "scores": {
+   "total": 0
+  },
+  "parts": [
+   {
+    "clip": "ch-offers-0-z-wstepem-8-wdrozen",
+    "start": 0.0
+   },
+   {
+    "clip": "ch-doram-5-70-94--8w",
+    "start": 194.54
+   },
+   {
+    "clip": "ch-doram-6-kody-15-minut--8w",
+    "start": 284.55
+   },
+   {
+    "clip": "ch-marpasz-2-100-godzin--8w",
+    "start": 317.887
+   },
+   {
+    "clip": "ch-marpasz-3-katalog-ai--8w",
+    "start": 426.887
+   },
+   {
+    "clip": "ch-rezon-3-panel-klienta",
+    "start": 555.954
+   },
+   {
+    "clip": "ch-vacu-5-kierownik-w-godzine",
+    "start": 657.794
+   },
+   {
+    "clip": "ch-marpasz-4-srubki",
+    "start": 771.56
+   }
+  ],
+  "splices": 14,
+  "origin": "tools/episode_recut.py (master v1 — surówki brak na dysku)",
+  "inserted": [
+   {
+    "at": 201.89,
+    "donor": "ch-doram-5-70-94--zajawka",
+    "donor_from": 7.35,
+    "donor_to": 18.25,
+    "delta": 10.9
+   }
+  ],
+  "ranges": [
+   [
+    0.0,
+    23.1
+   ],
+   [
+    23.79,
+    176.95
+   ],
+   [
+    179.08,
+    182.62
+   ],
+   [
+    183.21,
+    213.45
+   ],
+   [
+    215.2,
+    257.4
+   ],
+   [
+    258.2,
+    268.54
+   ],
+   [
+    269.46,
+    277.09
+   ],
+   [
+    278.6,
+    338.35
+   ],
+   [
+    339.2,
+    342.88
+   ],
+   [
+    343.74,
+    404.1
+   ],
+   [
+    404.55,
+    484.69
+   ],
+   [
+    485.37,
+    527.07
+   ],
+   [
+    528.59,
+    618.8
+   ],
+   [
+    620.3,
+    693.2
+   ],
+   [
+    694.62,
+    810.0
+   ]
+  ],
+  "parent": "ep-8-wdrozen (master v1 z 23.11)"
+ },
+ {
+  "id": "ep-rezon",
+  "kind": "episode",
+  "source": "rezonm",
+  "n": null,
+  "code": null,
+  "block": null,
+  "parent": "ep-rezon (master v1 z 23.11)",
+  "client": "Rezon",
+  "title": "Pamiątki znad morza: system B2B",
+  "brand": "flowbiz",
+  "ranges": [
+   [
+    0.0,
+    10.75
+   ],
+   [
+    11.6,
+    31.81
+   ],
+   [
+    32.85,
+    105.66
+   ],
+   [
+    106.26,
+    112.19
+   ],
+   [
+    116.29,
+    136.94
+   ],
+   [
+    137.39,
+    173.87
+   ],
+   [
+    174.33,
+    178.4
+   ],
+   [
+    179.11,
+    182.78
+   ],
+   [
+    184.76,
+    198.41
+   ],
+   [
+    198.93,
+    210.31
+   ],
+   [
+    211.11,
+    215.83
+   ],
+   [
+    216.47,
+    222.89
+   ],
+   [
+    224.99,
+    249.65
+   ],
+   [
+    256.04,
+    261.62
+   ],
+   [
+    262.92,
+    275.54
+   ],
+   [
+    276.25,
+    286.7
+   ],
+   [
+    290.82,
+    325.2
+   ],
+   [
+    326.0,
+    331.14
+   ],
+   [
+    331.79,
+    349.73
+   ],
+   [
+    350.25,
+    371.1
+   ],
+   [
+    373.35,
+    401.9
+   ],
+   [
+    404.38,
+    408.4
+   ]
+  ],
+  "start": 2775.3,
+  "end": 3225.96,
+  "duration": 374.93,
+  "splices": 21,
+  "hook_line": "Firma produkująca pamiątki w",
+  "transcript": "Firma produkująca pamiątki w do mnie z dość dużym problemem, bo cały proces obsługi w firmie funkcjonuje na karce. Potrzebowali stworzyć i scentralizować dane do tego, aby po prostu mieć kontrolę Aktualnie ta kontrola była, ale była bardzo w ograniczonym zakresie. Kontrola była głównie od księgowych i od raportów miesięcznych, kwartalnych, rocznych do tego jak firma pracuje i jak firma, w jakiej jest firma kondycji. Tylko, że to już jest po fakcie, jeżeli chodzi o dane z księgowości. My jako osoby, które prowadzą firmę potrzebujemy danych na zawołanie, danych codziennie, tygodniowo, miesięcznie, kwartalnie. Dzięki temu jesteśmy w stanie szybciej podejmować decyzje, szybciej rozwiązywać problemy w naszej firmie, bo wiemy gdzie one się pojawiają. I sama centralizacja danych, gdzie nawet AI nie jest tutaj jeszcze w tym wszystkim potrzebne, powoduje, że dane mamy w jednym miejscu i to jest ta rzecz, na której często zaczynamy, czyli scentralizowanie danych w jedno miejsce tak, aby zbudować fundament pod sztuczną inteligencję. Dlaczego fundament pod sztuczną inteligencję? Bo jeżeli będziemy mieć w firmie bardzo rozproszone dane na kilku Excelach, w kilku systemach, to uwierz mi, ale AI sobie z tym nie poradzi. Nie będzie wiedziało, które dane są prawidłowo, nie będzie się mogło z niektórymi systemami połączyć, bo duża część systemów typu klasy ERP, CRM są systemami zamkniętymi. Masa klientów ma jeszcze systemy, które są instalowane na Windowsie, nie są w chmurze i nie ma do nich dostępu. I to jest realny problem, który często i głównie, może nawet nie często, ale bardzo w większości przypadków rozwiązujemy. I tak samo było w przypadku tej firmy. z systemem PC Business, który jest systemem księgowym, sprzedażowym, po to, żeby mieć jedno źródło prawdy i synchronizujemy go codziennie, po to, aby wszyscy pracownicy, nie tylko szef i osoby, które są księgowymi miały do tych danych dostęp. Pobieramy dane typu cenę, zamówienia, ileś rzeczy na magazynie. One się aktualizują raz dziennie. Dzięki temu handlowcy, firmy, osoby z produkcji mają na bieżąco do nich dostęp. I już teraz widzimy, jak dużo czasu to zaoszczędziło. Jak sposób pracy handlowca będzie się w takiej branży zmieniał. Dlaczego sposób pracy w firmie, która była oparta na tym, aby jeździć pomiędzy punktami, czyli typowy handlowiec pracującej w branży pamiątkarskiej sezonowej musiał wejść, wsiąść w samochód i objechać z towarem już wyprodukowanym całe wybrzeże albo w okresie zimowym całe tutaj południe Polski. Schemat pracy się zmienia. Koszty firmy się zwiększają, koszty produkcji się zwiększają. Liczba nadprodukcji, która nie jest wykorzystywana również powoduje straty w firmie, ale wiemy dopiero o tym bardzo późno. I teraz co ten system pozwolił zmienić w sposobie pracy i jak na ten proces wpłynął? A zmienił to tak mocno na tyle, że handlowiec teraz będzie zamawiał takie ilości i tyle po prostu będą to robione na zamówienie produkty, czyli oczywiście mając flagowe produkty na tak zwanej, na pace, czyli naszym dostawczaku, będziemy mieć te flagowe produkty, które możemy dać od ręki, ale często pojawiało się problem taki, że nagle wydawało nam się, że jakaś rzecz siądzie, pójdzie zwał jak zwał i nagle produkujemy tego dziesiątki tysięcy sztuk, a finalnie okazuje się, że one się nie sprzedały. Ta braża też jest tutaj specyficzna, że dla każdej nadmorskiej miejscowości albo południowo tutaj, albo na każdej nadmorskiej miejscowości każdy, jak dobrze wiecie, każdy wzór, każda miejscowość ma swój napis, ma swoją jakby jakby taką indywidualne dostosowanie do potrzeb danej miejscowości. To powoduje, że jeżeli wyprodukowaliśmy tysiące sztuk na miejscowość, przypuśćmy ustka, nie zrobisz tego samego na tych samych półproduktach do rowów albo do łeby na przykład, bo już zostały wykorzystane. Dzięki temu możemy zmienić sposób pracy na to, żeby firma mogła, handlowiec jeżdżący z tabletem po prostu prezentował nam te produkty i w momencie, kiedy klient się zdecyduje składać je na zamówienie i przyspieszyć sposób dostawy. w sposobie pracy? Zmieniliśmy to, że klient przestaje zamawiać mailowo przez jakieś formularze, które są bardzo nieczytelne, na jakichś karteczkach odręcznie napisanych które były bardzo trudne do zrozumienia, często powodowały błędy, często powodowały nadprodukcje, często powodowały złą relację z klientem i nieporozumienia. Dzięki wprowadzeniu systemu i panelu klienta, który właśnie został zrobiony w oparciu o Open Mercato, klient sam się loguje, sam może złożyć zamówienie, sam widzi statusy, w których to zamówienie jest Dzięki temu mamy zaoszczędzone bardzo dużo czasu, bo nasz pracownik w biurze, na produkcji dostaje powiadomienie, że wpadło nowe zamówienie i dzięki temu może już przystąpić do realizacji. Oczywiście nie zawsze jest tak, że klient musi to zrobić sam, bo powiedzmy nie każdy klient sobie poradzi z takim systemem. Dzięki temu wiemy, że na przykład daliśmy możliwości handlowcowi składania zamówień za klienta, tak? To jest rzecz normalna, to się zawsze odbywało, jednak dajemy dwie drogi. Jeśli klient sobie nie radzi, handlowiec przejmuje tą rolę, którą zawsze miał i wprowadza za klienta zamówienie i oczywiście handlowiec ma swój do tego panel, handlowiec widzi zamówienia swoich klientów, a klient dalej widzi tylko swoje zamówienie. Więc to jest ten przypadek, jeżeli chodzi o zastosowanie Open Mercato i jak to zastosowanie jest dla firmy i handlu B2B w branży pamiątkarskiej.",
+  "scores": {
+   "hook": 3,
+   "delivery": 3,
+   "total": 9
+  },
+  "priority": "C",
+  "cta": null,
+  "uses": [
+   "youtube-16x9"
+  ],
+  "notes": "Firma z Kołobrzegu, proces na kartkach, integracja z PC Business, handlowiec z tabletem, produkcja na zamówienie, panel klienta na Open Mercato.",
+  "origin": "tools/episode_recut.py (master v1 — surówki brak na dysku)"
+ },
+ {
   "id": "o14-b1",
   "kind": "chapter",
   "source": "o14",

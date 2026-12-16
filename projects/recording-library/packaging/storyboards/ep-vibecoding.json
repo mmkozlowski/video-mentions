@@ -403,10 +403,17 @@
    "type": "slate",
    "at": "stronę",
    "until": "Pomogę dopasować",
-   "kicker": "Bezpłatna konsultacja · 30–60 min",
+   "kicker": "Bezpłatna konsultacja",
    "text": "*flowbiz.pl",
    "sub": "proces w Twojej firmie · dobór narzędzia",
    "pip": true
+  }
+ ],
+ "facts": [
+  {
+   "text": "Bezpłatna konsultacja",
+   "verified": "2026-12-16",
+   "source": "flowbiz.pl 16.12: „Umów bezpłatną konsultację (30 min)” — długość tylko w mowie MK (30 min–godzina), z planszy zdjęta"
   }
  ]
 }

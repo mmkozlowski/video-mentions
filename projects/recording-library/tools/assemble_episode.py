@@ -66,22 +66,22 @@ TEASERS = {
     "ep-open-mercato-offers": [(24.42, 30.32),  # „Każdy w tej firmie ma swoją wersję jakiegoś PDF-a.”
                              (164.58, 171.87),  # „zaczynamy tworzenie tej oferty prawdopodobnie w poniedziałek rano, …”
                              (145.57, 152.61)],  # „Wszystko w ciągu 5 minut. Wcześniej ta sama oferta zajmowała nawet …”
-    "ep-rezon": [(80.45, 89.85),  # „jeżeli będziemy mieć w firmie bardzo rozproszone dane na kilku Exce…”
-               (237.54, 245.21),  # „nagle produkujemy tego dziesiątki tysięcy sztuk, a finalnie okazuje…”
-               (336.36, 344.12)],  # 23.11: −2,05 s po wycięciu falstartu, granice z dołków sygnału i próbnej sklejki — „Open Mercato, klient sam się loguje sam może złożyć zamówienie sam widzi statusy, w których to zamówienie jest.”
-    "ep-8-wdrozen": [(167.02, 174.05),  # „Wszystko w ciągu 5 minut. Wcześniej ta sama oferta zajmowała nawet …”
-                   (303.80, 307.11),  # „z kilku dni pracy dostajemy 15 minut pracy.”
-                   (680.67, 688.40),  # „nauka i wdrożenie tego u tego kierownika produkcji naprawdę, uwierz…”
-                   (360.60, 366.07)],  # „Wyobraź sobie, że ściąga ktoś z Ciebie 100 godzin miesięcznie”
+    "ep-rezon": [(78.33, 87.96),  # „jeżeli będziemy mieć w firmie bardzo rozproszone dane na kilku Exce…”
+               (223.29, 230.96),  # „nagle produkujemy tego dziesiątki tysięcy sztuk, a finalnie okazuje…”
+               (308.98, 315.9)],  # 23.11: −2,05 s po wycięciu falstartu, granice z dołków sygnału i próbnej sklejki — „Open Mercato, klient sam się loguje sam może złożyć zamówienie sam widzi statusy, w których to zamówienie jest.”
+    "ep-8-wdrozen": [(166.33, 173.36),  # „Wszystko w ciągu 5 minut. Wcześniej ta sama oferta zajmowała nawet …”
+                   (306.31, 309.62),  # „z kilku dni pracy dostajemy 15 minut pracy.”
+                   (677.32, 683.63),  # „nauka i wdrożenie tego u tego kierownika produkcji naprawdę, uwierz…”
+                   (361.4, 366.87)],  # „Wyobraź sobie, że ściąga ktoś z Ciebie 100 godzin miesięcznie”
     "ep-marpasz": [(68.96, 75.39),  # „Klient zamawiał cztery worki paszy po 25 kg, więc nie mogliśmy wsad…”
                  (152.46, 156.99),  # „zajmowało jedno zamówienie około 10 minut do 15,”
                  (347.24, 351.33),  # „kilkanaście produktów potrafiło być wprowadzanych na przykład cały …”
                  (226.47, 235.48)],  # „Wyobraź sobie, że ściąga ktoś z ciebie 100 godzin miesięcznie ręczn…”
-    "ep-vacuactiv": [(130.22, 135.33),  # 23.11: −1,18 s (bez „z Podsłupska”), ostatni −6,75 s (+ falstart kierownika)
-                    # „dane są w głowach, na kartkach, na mailach”
-                   (205.29, 209.48),  # „było między 100 a 150 giga różnych danych.”
-                   (347.03, 355.04),  # „Duże systemy wdrażają, wdraża się kilka miesięcy i te wdrożenia też…”
-                   (421.44, 429.10)],  # „nauka i wdrożenie tego u tego kierownika produkcji naprawdę, uwierz…”
+    "ep-vacuactiv": [(120.64, 125.62),  # „Dane są w głowach, na kartkach, na mailach.” — 14.12 MK: nowy teaser, czasy mastera v15
+                     (577.69, 585.75),  # „I dostajesz project managera, który przypomina Ci o ważnych sprawach… opóźnienia na produkcji.”
+                     (385.155, 391.655)],  # „Ale nauka i wdrożenie tego kierownika produkcji naprawdę, uwierzcie mi, że zajęła godzinę.”
+                     # 14.12 MK „dziwne przyspieszenia i ucina »zajęła godzi…«”: stary fragment 2 („Duże systemy…”) miał 3 sklejki
+                     # w 4,4 s, koniec 3. fragmentu był 0,19 s przed końcem „godzinę”. Fragmenty teasera: bez sklejek, koniec w ciszy.
     "ep-module": [(52.43, 55.73),  # „Odpalają agenta, proszą o system, dostają system.”
                 (181.56, 188.59),  # „Tej jednej kartki dotyka kilka, czasem kilkadziesiąt osób w zależno…”
                 (409.28, 414.56),  # „Zaczynasz od kart technicznych, a po miesiącu budujesz wielkiego ER…”
@@ -111,7 +111,7 @@ SKIP_GREETING = {"ep-8-wdrozen": 1.34,   # „Cześć!” 0,68–1,28 → „Zro
                  "ep-marpasz": 0.76}     # urywek przed „Bardzo dużo czytam” (0,82) — słychać jak „Dobra, kolejny dzień”
 STING = "jingle-sting"
 STING_LEN = 1.6
-STING_FILE = P.MUSIC_DIR / "jingle-przedstawienie.mp3"
+STING_FILE = P.MUSIC_DIR / "jingle-odcinek-startup.mp3"   # MK 13.12: „Technology startup” (B) — jingiel odcinków i podcastu
 STING_DB = -3.0
 FADE = 0.012
 ABBREVIATIONS = {"np.", "tzn.", "itp.", "itd.", "m.in.", "ok.", "tj.", "pt.", "ul.", "nr.", "tzw."}
@@ -171,7 +171,8 @@ PLAN = {
                  ("END", "ins-a4"), ("END", "ins-outro"), ("END", "ins-yt-sub"), ("END", "ins-bye")],
     "ep-marpasz": [("START", STING), ("START", "ins-intro"), ("START", "ins-back"), ("Katalog AI: faktura → produkty → opisy", "ins-mid"), ("END", "ins-outro")],
     "ep-vacuactiv": [("START", STING), ("START", "ins-intro"), ("START", "ins-back"), ("Obsidian + Hermes + Codex", "ins-mid"),
-                     ("before:No dobra", "gag-przymiotnik"), ("before:No dobra", "ins-outro")],
+                     # MK 13.12: gag „przymiotnik” (18:18, 3 s) usunięty
+                     ("before:No dobra", "ins-outro")],
     "ep-module": [("START", STING), ("START", "ins-intro"), ("START", "ins-back"), ("Słownik pojęć", "ins-mid-long"), ("END", "ins-outro")],
 }
 
@@ -213,7 +214,10 @@ def cut_after_sentence(words, t, back=12.0, ahead=8.0):
             if best is None or abs(gap[0] - t) < abs(best[0] - t):
                 best = gap
     if best is None:
-        return t
+        # 15.12 (VacuActiv v16): Whisper zapisał „ofertę,” z przecinkiem — bez końca zdania cięcie szło w początek
+        # słowa z kotwicy (550,86), a mowa rusza 0,13 s wcześniej: wstawka zjadła „Wy-” z „Wybranie” (B2 E).
+        # Bez końca zdania → środek najbliższej przerwy między słowami.
+        return word_gap_near(words, t)
     return round((best[0] + best[1]) / 2 if best[1] - best[0] < 1.2 else best[0] + 0.35, 3)
 
 

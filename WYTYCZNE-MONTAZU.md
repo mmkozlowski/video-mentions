@@ -96,6 +96,14 @@ traci to, co ma najcenniejsze.
    `assets/broll/` (MK: „tu może być b-roll”). Nie piszesz na planszach, że coś było przygotowane przed nagraniem —
    skok w nagraniu oznaczasz planszą „X minut później” (MK 10.12, [19:07], [19:48], [20:00]).
 
+16. **Brak początku wątku wraca, dopóki kontekst żyje tylko w jednym pliku** (MK ep-8-wdrozen 3:17, 5:07, 3:36 —
+   trzy uwagi o tym samym). Zdanie, które dołożyliśmy do zajawki albo rolki, żeby case miał sens („Kontrahent…
+   nazywał tę samą rzecz na kilkanaście sposobów”), musi wejść też do odcinka z tym fragmentem (i odwrotnie).
+   Gdy surówki nie ma na dysku: wycinanie — `tools/episode_recut.py`, dokładanie zdania z innego mastera biblioteki
+   w punkcie tej samej sklejki źródła — `tools/master_insert.py` (16.12). Odpowiedź na uwagę bez dowodu w gotowym
+   pliku (transkrypcja okna wokół [mm:ss]) się nie liczy — uwagi z 22.10 (ep-vibecoding) „naprawione” w edl.py
+   nadal urywały „rze(cz)” i „O(pen)”, bo koniec zakresu wziął się ze znacznika Whispera.
+
 ### Korekta znaczeniowa transkryptu — PRZED cięciem (✅ 08.12)
 
 Skaner zająknięć łapie powtórki akustyczne, ale nie przejęzyczenia znaczeniowe. Dwa przykłady, które przeszły

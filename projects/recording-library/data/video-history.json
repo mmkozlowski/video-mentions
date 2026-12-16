@@ -56,6 +56,15 @@
     "Okna systemu i karta rozmowy (Telegram) jasne zamiast zielonych",
     "Przekreślenie białe, ciągłe, na szerokość napisu"
    ]
+  },
+  {
+   "date": "2026-12-16",
+   "by": "Mateusz (uwagi ze Studia 22.10), wykonanie: Claude (noc 16.12)",
+   "changes": [
+    "3:18–3:19 (uwagi MK 22.10) — „I tutaj wchodzi rzecz, przez którą w ogóle nagrywam ten odcinek. Open Mercato…” [3:18–3:22] bez urwania: „rzecz” wybrzmiewa do końca, wycięty porzucony początek „O(pen)…” przed powtórką",
+    "Nocna kontrola B2/B3 16.12: wycięte falstarty i wypełniacze [1:47] „ale to nie jest rozwiązanie”, [3:27] „Podłącz,”, [3:30] „zaczyna,”, [4:16] „I to są te…”, [6:06] „Uh”, [7:03] „co,”, [7:29–7:35] CTA bez „mie-, ten…” i „Dobrze, a”, [7:50] „eee” przed „Dziękuję”; [2:59] wróciło zjedzone „miłe i”",
+    "Do decyzji MK: „nie grają, nie gadają” [1:39] (cięcie gotowe), skok głowy na cięciach 1:10 i 6:05 (zoom-cut), „90… 90%” [2:46]"
+   ]
   }
  ],
  "ep-doram": [
@@ -1810,6 +1819,15 @@
     "Muzyka ciszej o 3 dB (pole musicGainDb); start utworu przesunięty (musicOffset 30,5 s), żeby plansza końcowa nie wypadła na wyciszeniu utworu",
     "Film dłuższy o ok. 23 s — rozdziały od 4:33 przesunięte (Kody kreskowe 4:40, Etykiety 5:14, Katalog AI 7:02, Panel B2B 9:00, Kierownik 10:47, Śrubki 12:46)"
    ]
+  },
+  {
+   "date": "2026-12-16",
+   "by": "Mateusz (uwaga ze Studia 15.11), wykonanie: Claude (noc 16.12)",
+   "changes": [
+    "4:05–4:31 (uwaga MK 15.11 3:36) — drugi przykład ma początek: po „Klient dostawał od swoich kontrahentów niemieckich zamówienia w Excelu.” wchodzi zdanie z nagrania zajawki „Kontrahent, który zamawiał, potrafił tą samą rzecz nazwać na kilkanaście różnych sposobów. Potrafił raz napisać po niemiecku, raz po angielsku.” [4:19]; wycięte porzucone „do tego klienta… mmm” — „I w tym przypadku polegało to na tym…” [4:31]",
+    "Nocna kontrola B2/B3 16.12: hook bez „tego, u tego, u” („Nauka i wdrożenie tego kierownika produkcji”), wycięte powtórki i wypełniacze („najczęściej, najczęściej”, „zanim ta, eee”, „która, która”, „yyy” w „dopasowaliśmy”, „w podobnym, w podobnym”, „to, eee, eee”, „o, o tutaj”, „podobne, podobne”, „eee” po „tak?”, „yyy” przed „Nieraz”, „eee, eee” przed „księgowych”, „składania zamówień, eee”)",
+    "STAN: render v16.12 r3 w worktree, NIE w Studiu — B2/B3 czerwone (dalsze wypełniacze, kolejność zdań o paszy i planie produkcji — decyzja MK)"
+   ]
   }
  ],
  "ep-marpasz": [
@@ -1872,6 +1890,15 @@
     "Etykieta serii „AI w praktyce · w firmie” — bursztyn, czarny tekst",
     "Okna systemu i karta rozmowy (Telegram) jasne zamiast zielonych",
     "Przekreślenie białe, ciągłe, na szerokość napisu"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "by": "Mateusz (uwaga ze Studia 01.12), wykonanie: Claude (noc 16.12)",
+   "changes": [
+    "5:20 (uwaga MK 01.12) — wycięty niedokończony falstart „albo południowo tutaj, albo na każdej nadmorskiej miejscowości”; zostaje „Ta branża też jest tutaj specyficzna, że dla każdej nadmorskiej miejscowości, jak dobrze wiecie, każdy wzór…” (cięcie w ciszy, bez nazwy miejscowości klienta)",
+    "Nocna kontrola B2/B3 16.12: wycięte wypełniacze i autopoprawki [1:07] „Yyy”, [2:46] „często i głównie, może nawet nie często”, [3:08] „do niego,”, [4:13] „yyy” w „handlowiec”, [4:21] „na zamówie…”, [4:24] „na, yyy, na pace”, [5:20] „każdy,”, [5:26] „swoją jakby taką”, [5:40] „yyy”, [7:34] „dla firmy i handlu,”; teaser od „Bo jeżeli…”, trzeci fragment od „Klient sam się loguje”",
+    "STAN: render v16.12 r7 w worktree, NIE w Studiu — B3 czerwone (zaczęte pytanie „Dlaczego sposób pracy w firmie…” ok. 3:30, autopoprawka „na które… w których” we wspólnej wstawce CTA)"
    ]
   }
  ],

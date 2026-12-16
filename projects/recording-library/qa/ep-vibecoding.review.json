@@ -1,0 +1,95 @@
+{
+ "id": "ep-vibecoding",
+ "file": "final/samples/ep-vibecoding__youtube-F.mp4",
+ "model": "opus",
+ "checked_at": "2026-12-16T05:49:54",
+ "ok": false,
+ "items": {
+  "A": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Na żadnym cięciu nie widać urwanego słowa. Przy cięciach 7 (70,66 s), 9 (110,50 s), 26 (270,18 s) i 35 (365,37 s) transkrypcja okna po cięciu się zapętla, więc nie da się z niej odczytać krawędzi. Dodatkowo cięcia 9, 26 i 35 według znaczników Whispera wypadają w środku słów („mówiąc”, „siatka”, „odcinka”). Trzeba ich posłuchać, ale to tylko wątpliwość."
+  },
+  "B": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Pierwsze słowo („Kolega”, 0,6 s) jest całe."
+  },
+  "C": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "D": {
+   "ok": false,
+   "quote": "I nagle się okazuje, że zainstalowałem… zainstalowały się paczki i moduły",
+   "time": 94.5,
+   "note": "Falstart z autopoprawką „zainstalowałem → zainstalowały się”. Whisper skleił obie próby w jedno rozciągnięte „zainstalowały” (94,5–95,4 s) i pokazuje je w zapisie ze słuchu. Do sprawdzenia przy tej samej okazji: „bardzo często często” (84,9–86,2 s; drugie „często” trwa 0,8 s) i „w 90… 90%” (166,2–167,6 s), bo w obu miejscach wygląda na powtórkę."
+  },
+  "E": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "F": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "G": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Cięcia kamera→kamera (np. 4, 6, 7, 21, 31, 41) mają zoom-cut, plan zmienia się z ciasnego na szeroki. Pozostałe cięcia przykrywają plansze, split albo belki."
+  },
+  "H": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Na planszach nie ma cen, licencji ani znaczników roboczych. Liczby „+10% → ×5–10” to moja opinia z mowy, nie fakt o produkcie."
+  },
+  "I": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "J": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "K": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "L": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "M": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "N": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  }
+ },
+ "notatka_mk": "Przy 1:34 wytnij falstart „zainstalowałem…”, zdanie ma ruszać od „okazuje się, że zainstalowały się paczki”. Przy okazji posłuchaj „bardzo często często” (1:25) i „w 90… 90%” (2:46). Do odsłuchu jeszcze cięcia przy 1:10, 1:50, 4:30 i 6:05, bo transkrypcja nie pozwoliła ocenić, czy nie urywają słowa.",
+ "uwagi": []
+}
