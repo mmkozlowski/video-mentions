@@ -85,3 +85,6 @@ projects/*/exports/
 !projects/youtube/final/**/referencje/*.mp4
 # surowe dogrywki audio (16.11) — poza repo, jak każda surówka
 projects/recording-library/raw/
+
+# Symlink do wspólnego folderu (tools/media_link.py, 17.12): b-roll h01–h18 z Higgsfield, MP4 poza gitem
+projects/*/assets/broll/hf/video

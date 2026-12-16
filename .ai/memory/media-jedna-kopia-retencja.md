@@ -16,6 +16,10 @@ Od 16.12.2026 (MK: „jeden worktree, jedne kopie, nie trzymamy wersji trzy dale
 - **Finał do YouTube** `*-1440p-publikacja.mp4` → `~/Media/flowbiz-wideo/projects/<p>/masters/`, nie w worktree.
 - **Retencja:** `tools/media_retention.py` (podgląd) / `--apply`; launchd `pl.flowbiz.video-retention` (nd 04:30, z origin/main,
   bez `--raw`, żeby nie dotykać `~/Downloads` z launchd). Log: `~/Media/flowbiz-wideo/retention-log.jsonl`.
+- **B-roll spoza gita też we wspólnym (17.12):** `assets/broll/hf/video` (h01–h18), `build/broll-real`, `build/screens`
+  są w `media_link.LINKED`. Nowy katalog mediów, na który wskazuje storyboard, dopisz do `LINKED`, bo inaczej
+  `test_storyboard_media.py` padnie (plik tylko w worktree = zginie z worktree). 24 pliki broll-real/screens przepadły
+  z cerith (`KNOWN_LOST`). ADR `projects/recording-library/ai/decisions/2026-12-17-broll-we-wspolnym-folderze-guard-storyboardow.md`.
 - **Bilans miejsca licz z `df`.** Kopie są klonami APFS (`cp -c`), więc usunięcie jednej z dwóch nic nie zwalnia.
 
 **Why:** 16.12 dysk miał 26 GB wolnego. Każdy worktree trzymał własne build/final (cerith 73 GB), a odcinki po 17 wersji.

@@ -39,7 +39,7 @@ KEEP_VERSIONS = int(os.environ.get("RETENTION_KEEP_VERSIONS", "2"))
 KEEP_BACKUPS = int(os.environ.get("RETENTION_KEEP_BACKUPS", "10"))
 GRACE_DAYS = float(os.environ.get("RETENTION_GRACE_DAYS", "2"))
 BUILD_DAYS = float(os.environ.get("RETENTION_BUILD_DAYS", "7"))
-PROTECTED_BUILD = {"library", "work", "klocki"}
+PROTECTED_BUILD = {"library", "work", "klocki", "broll-real", "screens"}   # = katalogi build/ z media_link.LINKED
 # Reguła build kasuje TYLKO w katalogach wyników renderu. Pozostałe katalogi build/ trzymają źródła, na które wskazują
 # storyboardy (broll-real, screens, klocki…), i nie zawsze da się je odtworzyć narzędziem tego projektu (code review 16.12).
 RENDER_DIRS = {"packaging", "rough-cuts", "motion", "motion-samples", "night", "rounds", "review", "frames", "hook15",

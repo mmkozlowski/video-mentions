@@ -31,6 +31,14 @@ import subprocess
 from pathlib import Path
 
 from sources import load_clips, BUILD, DATA, FACE_CENTER_X, LIBRARY, PROJECT, SOURCE_W
+from media_link import stable_path
+
+
+def media_source(src):
+    """Plik mediów ze storyboardu: z worktree, a gdy go tam nie ma (worktree bez symlinków media_link) — ze wspólnego
+    folderu (17.12: b-roll h01–h18 leżał tylko w usuniętym worktree cerith)."""
+    local = PROJECT / src
+    return local.resolve() if local.exists() else stable_path(src)
 
 PACK = PROJECT / "packaging"
 BRAND = PACK / "brand"
@@ -802,7 +810,7 @@ class Composition:
         w ramce twarzy (1080×1215) zostałby obcięty."""
         src = ev.get("src_v", ev["src"]) if self.vertical else ev["src"]
         name = Path(src).name
-        self.media[name] = (PROJECT / src).resolve() if not Path(src).is_absolute() else Path(src)
+        self.media[name] = media_source(src)
         if ev.get("full") and self.vertical:
             bid, start, end = self.uid("b"), self.q(start), self.q(end)
             self.slates.append((start, end))
@@ -860,7 +868,7 @@ class Composition:
         if not self.vertical:
             raise SystemExit("split: układ tylko dla pionu 9:16")
         name = Path(ev["src"]).name
-        self.media[name] = (PROJECT / ev["src"]).resolve()
+        self.media[name] = media_source(ev["src"])
         sid, start, end = self.uid("sp"), self.q(start), self.q(end)
         dur = round(end - start, 4)
         self.panel_busy.append((start, end))
