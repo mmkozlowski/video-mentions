@@ -1,7 +1,7 @@
 {
  "id": "ch-offers-1-oferta-5-minut",
  "file": "final/samples/ch-offers-1-oferta-5-minut--anim__feed-F.mp4",
- "checked_at": "2026-12-14T20:09:58",
+ "checked_at": "2026-12-16T19:21:25",
  "ok": false,
  "items": {
   "A": {
@@ -20,25 +20,25 @@
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Brak zdania wyrwanego z kontekstu ani słowa-poprawki zostawionego samego."
+   "note": "Brak wyrwanego zdania ani słowa-poprawki. Problem przy 46,1 s ujęto w E."
   },
   "D": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Tropy detektora to szum Whispera („my asylki”, „Awe...”). W transkrypcie z podpowiedzią nie widać wypełniacza ani powtórzonej frazy. „zanim się do niej zabraliśmy, zanim odkopaliśmy” to retoryczne powtórzenie."
+   "note": "Tropy z detektora to szum Whispera (Diciamo, Awe, ta). Wersja z podpowiedzią wypełniaczy nie pokazuje yyy ani eee."
   },
   "E": {
    "ok": false,
    "time": 46.1,
    "quote": "która to była ta najlepsza oferta, | powoduje, że zaczynamy tworzenie tej oferty",
-   "note": "Zdanie rozpoczęte od „zanim…” nie ma domknięcia. Po wyliczance „zanim odkopaliśmy…, która to była najlepsza” pada „powoduje, że…” bez podmiotu. Widz nie zrozumie, co co powoduje. Wygląda to na sklejkę dwóch podejść (sklejki 43.63 i 47.69)."
+   "note": "Po sklejce zdanie jest urwane. „Zanim się zabraliśmy, zanim odkopaliśmy…, która była najlepsza” nie ma orzeczenia. „Powoduje, że” nie ma podmiotu i nie łączy się z poprzednim zdaniem. Widz nie zrozumie, co co powoduje."
   },
   "F": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Pojęcia (asystent AI, szkic oferty, Telegram) tłumaczą mowa i plansze („Zabieranie się”, „Odkopywanie ofert”, „Szukanie najlepszej”)."
+   "note": "Pojęcia (szkic oferty, Telegram, wycena) są wyjaśnione w mowie albo na planszach."
   },
   "G": {
    "ok": true,
@@ -828,8 +828,8 @@
   }
  ],
  "override": {
-  "reason": "E: „zanim… zanim… powoduje, że” to zdanie MK z nagrania, nie sklejka (ten sam wyjątek co 13.12 i 14.12); 14.12 tylko okładka covers/v5",
-  "by": "monti (wyjątek sprawdzony na źródle)",
-  "at": "2026-12-14T20:11:17"
+  "reason": "E 46,1 s: „zanim… zanim… powoduje, że” to zdanie MK z nagrania, nie sklejka (ten sam wyjątek co 13.12 i 14.12); 16.12 podmienione tylko klatki 0–35 (okładka v6), obraz dalej i cały dźwięk z wersji 14.12",
+  "by": "monti",
+  "at": "2026-12-16T19:21:57"
  }
 }

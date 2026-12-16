@@ -1,7 +1,7 @@
 {
  "id": "ch-vibe-5-gliniane-nogi",
  "file": "final/samples/ch-vibe-5-gliniane-nogi--anim__reels-F.mp4",
- "checked_at": "2026-12-14T19:55:15",
+ "checked_at": "2026-12-16T19:13:30",
  "ok": true,
  "items": {
   "A": {
@@ -26,19 +26,19 @@
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Brak wypełniaczy i powtórzeń. Wersja z podpowiedzią wypełniaczy też ich nie pokazuje, a tropy z detektora są puste. „ale są to mocne” (26,4–27,1) to styl mówienia, nie zająknięcie."
+   "note": "Detektor nie dał tropów. Transkrypt z podpowiedzią wypełniaczy nie pokazuje yyy ani eee. „ale są to mocne” (26,4–27,1) trwa 0,7 s i to nie jest zająknięcie."
   },
   "E": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Sklejka 25,26 („nie | są gliniane”) czyta się poprawnie. Hook jest domknięty, a rolka kończy się pełnym zdaniem."
+   "note": "Sklejka w 25,26 daje „te fundamenty nie są gliniane, ale są to mocne fundamenty” i zdanie się domyka. Hook jest domknięty, a „gdzie te błędy są” kończy zdanie."
   },
   "F": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "„Cykl wytwarzania oprogramowania” i „produkcja” wynikają z kontekstu i z plansz („Bez fundamentów”, „Fundamenty Open Mercato”)."
+   "note": "„Cykl wytwarzania oprogramowania” i „produkcja” są wyjaśnione kontekstem i planszami („Bez fundamentów”, „Fundamenty Open Mercato”). Nie ma eliptycznych wyliczanek."
   },
   "G": {
    "ok": true,

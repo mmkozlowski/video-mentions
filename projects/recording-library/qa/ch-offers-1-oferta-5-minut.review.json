@@ -2,44 +2,44 @@
  "id": "ch-offers-1-oferta-5-minut",
  "file": "final/samples/ch-offers-1-oferta-5-minut--anim__feed-F.mp4",
  "model": "opus",
- "checked_at": "2026-12-14T20:11:17",
+ "checked_at": "2026-12-16T19:27:35",
  "ok": true,
  "items": {
   "A": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Na wszystkich 9 cięciach zapis ze słuchu czyta się płynnie, bez uciętej końcówki. Krótkie urywki w oknach („Cię.”, „starym...”, „w pod...”) to tylko granica okna transkrypcji. W pełnym zapisie te słowa są całe."
+   "note": "Na żadnym cięciu nie słychać urwanego słowa. Kontekst przy cięciach 3 i 9 kończy się w połowie słowa („inny kod.”, „w pod...”), ale to tylko koniec 2-sekundowego okna transkrypcji — w transkrypcji całości są pełne słowa „komunikator” i „poniedziałek”."
   },
   "B": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Rolka zaczyna się od pełnego „Zobacz, jak to wygląda”. Po cięciach nic nie rusza w środku słowa."
+   "note": "Rolka zaczyna się od pełnego „Zobacz”. Kontekst przy cięciu 8 zaczyna się od „Mieliśmy”, ale to początek okna: w całości jest „odkopaliśmy”."
   },
   "C": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "„drobną korektę, zmianę” to naturalne doprecyzowanie, a nie poprawka zostawiona sama."
+   "note": ""
   },
   "D": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Rozciągnięte słowa („Zobacz”, „AI”, „szkic”, „godzin”) w zapisie ze słuchu nie mają yyy/eee ani powtórek. „Dziękuje” na końcu to ostatnie słowo rolki."
+   "note": "„Który... po prostu” (ok. 11,8–12,5 s) to tylko pauza w zdaniu, bez yyy i eee. Słowa oznaczone jako rozciągnięte („AI”, „szkic”, „godzin”) mają poprawne końcówki, a zapis ze słuchu nie pokazuje przy nich wypełniaczy."
   },
   "E": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Zdanie „zanim się do niej zabraliśmy, zanim odkopaliśmy…, powoduje, że…” jest potoczne, ale da się je zrozumieć. Hak („jak przed, a jak po”) zostaje spłacony planszą przed→po."
+   "note": "Zdanie „zanim się do niej zabraliśmy, zanim odkopaliśmy…, powoduje, że…” jest niezgrabne, ale to naturalna mowa i sens jest jasny. Dopisek „Dzięki za oglądanie” w kontekście cięcia 4 i na końcu rolki to najpewniej halucynacja Whispera: zapis ze słuchu go nie ma."
   },
   "F": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": ""
+   "note": "Telegram jest wyjaśniony w mowie („albo na inny komunikator”), a „przed” i „po” wyjaśniają plansze."
   },
   "G": {
    "ok": true,
@@ -51,7 +51,7 @@
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Plansze pokazują przykład z case study (12 ławek, 5% rabatu, 5 min, kilkanaście h). Nie ma na nich ceny ani licencji, nie ma też znaczników roboczych."
+   "note": "Na planszach nie ma cen, licencji ani znaczników roboczych. „5% rabatu” i „12 ławek, Hamburg” to przykład z treści, nie fakt o produkcie."
   },
   "I": {
    "ok": true,
@@ -90,14 +90,14 @@
    "note": ""
   }
  },
- "notatka_mk": "Dźwięk i treść ok. Do poprawy tylko skoki obrazu na cięciach 10,4 / 18,2 / 37,1 / 40,5 s: kadr jest ten sam i głowa skacze. Daj tam zoom-cut albo przebitkę.",
+ "notatka_mk": "Rolka OK do publikacji. Drobiazg na przyszłość: przy cięciach 10,4 s i 18,2 s ten sam kadr bez zoom-cutu, głowa lekko skacze. Warto dać 1,1× albo zmienić planszę.",
  "uwagi": [
   {
    "G": {
     "ok": false,
-    "quote": "asystenta AI, który | …dotyczą wycen | …kilkanaście godzin. Czemu | zabraliśmy, zanim",
+    "quote": "Wdrożyliśmy asystenta AI, który | …czyta mail",
     "time": 10.42,
-    "note": "Na cięciach 1 (10,42), 2 (18,17), 5 (37,11) i 6 (40,48) kadr jest ten sam, bez zoom-cutu, a plansza w dolnej części się nie zmienia. Głowa i ręce widocznie przeskakują. Cięcie 9 ma zmianę planu, a 7 i 8 przykrywa przebitka. Uwaga, nie blokuje."
+    "note": "Uwaga, nie blokuje. Na cięciach 1 (10,42 s) i 2 (18,17 s) kadr przed i po jest ten sam, bez zbliżenia. Plansza na dole się nie zmienia, więc widać tylko lekki skok głowy i dłoni. Przy cięciu 4 zmienia się plansza „Jedna oferta”, więc ono jest przykryte."
    }
   }
  ]

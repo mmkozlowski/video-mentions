@@ -1,7 +1,7 @@
 {
  "id": "ad-14-r4--organiczna",
  "file": "final/samples/ad-14-r4--organiczna--anim__reels-F.mp4",
- "checked_at": "2026-12-14T19:46:08",
+ "checked_at": "2026-12-16T19:07:33",
  "ok": true,
  "items": {
   "A": {
@@ -20,25 +20,25 @@
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Brak zdań wyrwanych z kontekstu. Obie sklejki (3,92 i 6,34) wypadają na granicy zdań."
+   "note": "Brak zdań wyrwanych z kontekstu ani słów-poprawek zostawionych samych. „Tak, aby ludzie…” dobrze kontynuuje „W tempie firmy.”"
   },
   "D": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Brak wypełniaczy i powtórzeń. Tropów z detektora nie ma. „Jedną” i „Prawie aż” w drugiej transkrypcji to szum Whispera, bo w głównym transkrypcie jest „jedno” i „Nie naprawiasz”."
+   "note": "Ani transkrypt, ani wersja z podpowiedzią wypełniaczy nie pokazują yyy/eee ani powtórzonej frazy. Rozciągnięte słowa (np. „materiału” ok. 0,8 s) nie przekraczają 1,2 s. Rozbieżności w wersji z podpowiedzią („jedną”, „Prawie aż”) wyglądają na szum Whispera."
   },
   "E": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Hook jest domknięty. Zdania są zrozumiałe, a „Tak, aby ludzie…” to dopowiedzenie w stylu mówionym."
+   "note": "Obie sklejki (3,92 s i 6,34 s) wypadają na granicach zdań. Hook „Twój ERP mówi jedno, hala robi drugie” jest domknięty, a puenta pojawia się dalej."
   },
   "F": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Nie ma pojęć branżowych bez wyjaśnienia. Etapy opisują plansze: „Jeden ból na start”, „Moduły etapami”."
+   "note": "Nie ma pojęcia branżowego bez wyjaśnienia. ERP jest oczywiste w kontekście, a etapy wdrożenia tłumaczą plansze („Jeden ból na start”, „Moduły etapami”)."
   },
   "G": {
    "ok": true,

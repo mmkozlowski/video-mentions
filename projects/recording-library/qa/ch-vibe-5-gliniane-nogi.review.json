@@ -2,56 +2,56 @@
  "id": "ch-vibe-5-gliniane-nogi",
  "file": "final/samples/ch-vibe-5-gliniane-nogi--anim__reels-F.mp4",
  "model": "opus",
- "checked_at": "2026-12-14T19:55:47",
+ "checked_at": "2026-12-16T19:31:48",
  "ok": true,
  "items": {
   "A": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Na cięciu 25,26 s „fundamenty | nie są” słowo jest całe. Koniec rolki „gdzie te błędy są.” jest domknięty."
+   "note": ""
   },
   "B": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Rolka startuje od „Jeśli”, bez końcówki poprzedniego zdania."
+   "note": ""
   },
   "C": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "„od postaw systemu” to moja wymowa „od podstaw”. Czyta się w kontekście, nie flaguję."
+   "note": "„od postaw systemu” w obu zapisach: prawdopodobnie szybko powiedziane „od podstaw”, nie przejęzyczenie do poprawki"
   },
   "D": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Zapis ze słuchu nie ma yyy/eee ani powtórek. „musisz wiedzieć... gdzie” to pauza dla akcentu, nie zająknięcie."
+   "note": ""
   },
   "E": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Hook jest domknięty: „Jeśli nie znasz cyklu…, to i tak na Open Mercato zbudujesz system”. Napięcie spłaca się później (gliniane nogi kontra fundamenty)."
+   "note": ""
   },
   "F": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "„produkcja” wyjaśniona w mowie (lokalnie kontra na produkcji). Cykl wytwarzania oprogramowania jest dość ogólny."
+   "note": ""
   },
   "G": {
    "ok": true,
-   "quote": "fundamenty | Nie są",
-   "time": 25.26,
-   "note": "Ta sama poza po obu stronach cięcia, kadr lekko przesunięty i przybliżony. Skok jest słabo widoczny, uwaga nieblokująca."
+   "quote": "",
+   "time": null,
+   "note": "uwaga w „uwagi” (G blokuje B2)"
   },
   "H": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Na planszach nie ma cen, licencji ani znaczników roboczych."
+   "note": ""
   },
   "I": {
    "ok": true,
@@ -90,6 +90,15 @@
    "note": ""
   }
  },
- "notatka_mk": "",
- "uwagi": []
+ "notatka_mk": "Dźwięk na cięciu 25,26 s („fundamenty | nie są gliniane”) jest czysty, ale w obrazie głowa skacze przy tym samym kadrze. Dajcie tam zoom-cut albo przebitkę z planszą „Fundamenty Open Mercato”.",
+ "uwagi": [
+  {
+   "G": {
+    "ok": false,
+    "quote": "fundamenty | nie są gliniane",
+    "time": 25.26,
+    "note": "Klatki przed i po cięciu mają ten sam kadr, a głowa przesuwa się w bok i lekko w górę. Nie widać ani zbliżenia, ani planszy. Uwaga, nie blokuje."
+   }
+  }
+ ]
 }

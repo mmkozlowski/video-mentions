@@ -1,7 +1,7 @@
 {
  "id": "o14-b3",
  "file": "final/samples/o14-b3--anim__reels-F.mp4",
- "checked_at": "2026-12-14T20:21:50",
+ "checked_at": "2026-12-16T19:20:26",
  "ok": true,
  "items": {
   "A": {
@@ -20,25 +20,25 @@
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Brak zdań wyrwanych z kontekstu ani samotnych słów-poprawek."
+   "note": "Brak zdań wyrwanych z kontekstu."
   },
   "D": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Brak wypełniaczy i powtórzeń. Trop 45,4 s (przerwa ok. 0,9 s w „robić ponad normę”) to zwykła pauza, nie słowo rozciągnięte powyżej 1,2 s. Trop 5,44 s („Trzy…”) to prawdopodobnie normalne „trzy” po „piętnaście”. Wątpliwość bez dowodu, więc przepuszczam."
+   "note": "Nie widać wypełniacza ani powtórki frazy. „ponad” ma ok. 0,9 s, czyli poniżej progu 1,2 s. Trop „Cześć!/Trzy” przy 5,4 s jest szumny i niepotwierdzony."
   },
   "E": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Hook „Raz, dwa… osiem pól” jest domknięty i spłacony dalej. Transkrypcja z podpowiedzią potwierdza, że „zmienić architekturę systemu” jest w nagraniu, a zwykły transkrypt je tylko pominął."
+   "note": "„dziesięć, piętnaście, trzy” brzmi jak wyliczanka. „Wszystko zależy to, od czego” to potoczna usterka składni, a nie zbitka po sklejce."
   },
   "F": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "„Specyfikacje”, „Open Mercato” i „pola” tłumaczą plansze albo mowa."
+   "note": "Pojęcia („specyfikacje”, „pola”) wyjaśnia mowa albo plansze na ekranie."
   },
   "G": {
    "ok": true,

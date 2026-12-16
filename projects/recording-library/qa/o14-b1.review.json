@@ -2,56 +2,56 @@
  "id": "o14-b1",
  "file": "final/samples/o14-b1--anim__reels-F.mp4",
  "model": "opus",
- "checked_at": "2026-12-14T20:25:32",
+ "checked_at": "2026-12-16T19:32:42",
  "ok": true,
  "items": {
   "A": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Końcówki przy cięciach całe: „Materials.”, „zużywa,”, „zamówienia.”, „poduszkę.”, „minutach.”, „wyrób,”, „kolorem.”, „tysięcy.”, „tkaninę,”."
+   "note": "Końcówki przy cięciach brzmią całe: „Materials.”, „zużywa,”, „zamówienia.”, „minutach.”, „kolorem.”, a rolka kończy się pełnym „kosztować.”"
   },
   "B": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Po cięciach słowa zaczynają się od nagłosu: „Wyrób”, „którą”, „Popatrz”, „Tkanina”, „Dlaczego”, „a zamówienie”, „No to”, „ona”, „Wybierzemy”, „to już”."
+   "note": "Rolka zaczyna się od pełnego „Tkanina”. Po cięciach starty są czyste: „Wyrób”, „którą”, „Popatrz”, „Tkanina”, „Dlaczego”, „No to”."
   },
   "C": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Przejęzyczenie „wyboru, wyrobu” jest wycięte i nie zostało po nim samotne „wyrobu.” Przejście z teorii do pokazu („No to powiedzmy…”) ma sens, bo na ekranie jest zapotrzebowanie."
+   "note": "Tym razem nie ma „wyboru, wyrobu”. Po „Bill of Materials.” od razu idzie „Wyrób wie tylko…”, więc nie zostało samotne słowo-poprawka."
   },
   "D": {
    "ok": true,
    "quote": "",
-   "time": 32.68,
-   "note": "Przy 32,68 s Whisper zapętlił się na „a, a, a…”, ale zapis ze słuchu daje płynne „kosztowała niecałe 8000”, bez eee. To halucynacja, nie dowód zająknięcia. Wątpliwe, więc ok."
+   "time": null,
+   "note": "Ani w transkrypcji, ani w zapisie ze słuchu nie widać wypełniaczy ani powtórek. Przy cięciu 9 (32,68 s) transkrypcja okna się zapętliła, ale oba zapisy i napis na ekranie mają czyste „tutaj kosztowała niecałe 8”."
   },
   "E": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Pierwsze zdanie jest domknięte. Zdanie „…5 tysięcy, bo | tkanina definiuje…” ma ciąg dalszy."
+   "note": "Hook jest domknięty. Przeskok z wyjaśnienia na pokaz („No to powiedzmy, że jak wybierzemy tkaninę premium…”) da się zrozumieć, bo ekran systemu pokazuje zmianę tkaniny."
   },
   "F": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "„Bill of Materials” wyjaśnia od razu następne zdanie („Wyrób wie tylko ile metrów zużywa”), a na ekranie jest „Kartoteka wyrobu”."
+   "note": "„Bill of Materials” zaraz wyjaśnia mowa („Wyrób wie tylko, ile metrów zużywa”) i plansza „Kartoteka wyrobu”. Podział katalog/zamówienie wyjaśnia plansza „Kto odpowiada na co”."
   },
   "G": {
    "ok": true,
    "quote": "",
-   "time": null,
-   "note": "uwaga w „uwagi” (G blokuje B2)"
+   "time": 32.68,
+   "note": "Przy cięciach 1 i 9 widać zoom-cut: zmienia się plan twarzy, a ekran jest u góry. Nie ma gołego skoku głowy."
   },
   "H": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Kwoty 4 961 zł i 7 946 zł to wyliczenie z demo na 200 poduszek, a nie cennik produktu. Nie widać znaczników roboczych."
+   "note": "Kwoty 7 946 zł i 4 961 zł pochodzą z demo systemu, a nie z cennika. Nie ma znaczników roboczych."
   },
   "I": {
    "ok": true,
@@ -90,15 +90,6 @@
    "note": ""
   }
  },
- "notatka_mk": "Merytorycznie rolka czysta: słowa całe, bez eee i bez „wyboru, wyrobu”. Tylko w części z ekranem (32–36 s) trzy cięcia w splicie bez przybliżenia, głowa na dole lekko skacze, a lista rozwijana miga. Daj tam zoom-cut albo przytrzymaj ekran.",
- "uwagi": [
-  {
-   "G": {
-    "ok": false,
-    "quote": "tutaj kosztowała | niecałe 8 … Wybierzemy inną tkaninę, | tu już mamy",
-    "time": 35.33,
-    "note": "Uwaga, nie blokuje. Przy 32,68 / 34,05 / 35,33 s jest układ split bez zoom-cutu: w dolnej ramce lekko przeskakuje głowa, a u góry rozwijana lista miga (zamknięta → otwarta). Najbardziej widać to przy 35,33 s."
-   }
-  }
- ]
+ "notatka_mk": "",
+ "uwagi": []
 }

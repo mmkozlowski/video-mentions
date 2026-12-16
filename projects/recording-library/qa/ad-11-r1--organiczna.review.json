@@ -2,20 +2,20 @@
  "id": "ad-11-r1--organiczna",
  "file": "final/samples/ad-11-r1--organiczna--anim__reels-F.mp4",
  "model": "opus",
- "checked_at": "2026-12-14T19:45:29",
+ "checked_at": "2026-12-16T19:22:35",
  "ok": true,
  "items": {
   "A": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Cięcie @3,61 przy „…w Excelu. | 6 godzin”: zapis ze słuchu czyta „Excelu” w całości, a koniec rolki to domknięte „…żeby się tego uczyć.”"
+   "note": "Na cięciu @3,61 „Excelu” słychać w całości. Ostatnie „uczyć.” w zapisie ze słuchu też jest pełne."
   },
   "B": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Rolka zaczyna się od pełnego „11 stron”. Po cięciu jest „6 godzin” bez końcówki poprzedniego słowa."
+   "note": "Rolka zaczyna się czysto od „11 stron”. W zapisie ze słuchu na starcie jest „Wyjście”, ale to Whisper na krawędzi okna. Zapis z pełnej rolki zaczyna się od „11”."
   },
   "C": {
    "ok": true,
@@ -27,31 +27,31 @@
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Rozciągnięte „11” na starcie i „6” zaraz po cięciu to w zapisie ze słuchu czyste „11 stron”, „6 godzin”, bez yyy/eee. „tak… Tak, aby” wygląda na zdublowaną granicę segmentów, bo w transkrypcji słów jest jedno „Tak”. Nie flaguję, ale przy odsłuchu warto sprawdzić 21,0–21,7 s."
+   "note": "Przy „11” i „6” rozciągnięte są tylko pauzy po haku i po „Excelu”. Ze słuchu nie ma tam wypełniacza. „firmy tak… [21,6] Tak, aby” wygląda na granicę okien zapisu ze słuchu, a nie na powtórkę. Zapis z czasami ma jedno „Tak,” (21,1–21,5), więc to wątpliwość i zostaje ok."
   },
   "E": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Hook (plansza „Ile trwa przepisanie 11 stron zamówienia?”) dostaje odpowiedź w mowie. Zdania są domknięte. „Dzień dobry.” w podglądzie cięcia to halucynacja Whispera na krótkim oknie i nie ma tego w zapisie ze słuchu."
+   "note": "Hak „11 stron… 6 godzin” zostaje spłacony zdaniem „Dziś system wczytuje takie zamówienie sam”. Wszystkie zdania są domknięte."
   },
   "F": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "ERP to pojęcie powszechne, a plansza „Zamiast wielkiego ERP” stoi w tej samej scenie."
+   "note": "Kontekst daje samo zdanie z „ERP”: „wielkiego systemu”. Do tego jest plansza „Zamiast wielkiego ERP”."
   },
   "G": {
    "ok": true,
    "quote": "",
    "time": 3.61,
-   "note": "Cięcie przykrywa przejście ze smugą światła i lekka zmiana kadru. Głowa nie skacze bez przykrycia."
+   "note": "Cięcie @3,61 przykrywa przejście (zielony błysk po przekątnej). Kadr przed cięciem i po nim jest ten sam, ale przeskok przykrywa efekt."
   },
   "H": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Na planszach nie ma cen, licencji ani znaczników roboczych. Liczby (11 stron, 6 godzin) to fakty z wdrożenia u klienta, nie cennik."
+   "note": "Na planszach nie ma cen, licencji ani znaczników roboczych. „6 godzin” i „11 stron” to fakty z projektu klienta i się nie zdezaktualizują."
   },
   "I": {
    "ok": true,

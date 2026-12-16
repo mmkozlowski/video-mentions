@@ -1,7 +1,7 @@
 {
  "id": "o14-b1",
  "file": "final/samples/o14-b1--anim__reels-F.mp4",
- "checked_at": "2026-12-14T20:24:22",
+ "checked_at": "2026-12-16T19:19:29",
  "ok": true,
  "items": {
   "A": {
@@ -20,25 +20,25 @@
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Brak wyrwanych zdań ani słów-poprawek. Sklejki wypadają na granicach zdań lub fraz."
+   "note": "Brak wyrwanych fragmentów; zdania domknięte."
   },
   "D": {
    "ok": true,
-   "time": 37.5,
-   "quote": "bo tkanina definiuje nam to",
-   "note": "Trop z detektora: „definiuje” trwa 1,18 s, czyli poniżej progu 1,2 s. Transkrypt z podpowiedzią wypełniaczy nie pokazuje yyy/eee ani powtórzonej sylaby. Jest tylko pauza po „bo”. Brak konkretnego dowodu, więc przepuszczam."
+   "time": null,
+   "quote": "definiuje 1.18 s",
+   "note": "Trop to szum: transkrypt z podpowiedzią wypełniaczy daje czyste „Tkanina definiuje nam to”, bez yyy/eee i bez powtórki. Długie „definiuje” (1,18 s) jest poniżej progu 1,2 s."
   },
   "E": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "„Wyrób wie tylko ile metrów zużywa, którą tkaninę wybierasz dopiero przy tworzeniu zamówienia” jest lekko eliptyczne, ale zrozumiałe. Hook jest domknięty."
+   "note": "Całość zrozumiała. „No to powiedzmy, że jak wybierzemy…” jest domknięte w kolejnych zdaniach."
   },
   "F": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Wyrób, katalog i zamówienie tłumaczy mowa oraz plansze („Kartoteka wyrobu”, „Katalog: jaki wyrób”, „Zamówienie: w czym”). Bill of Materials jest wprowadzony w pierwszym zdaniu i omówiony dalej."
+   "note": "Rozróżnienie katalog/zamówienie tłumaczy mowa, a plansze „Katalog: jaki wyrób” i „Zamówienie: w czym” je wspierają. „Bill of Materials” jest przedstawiony w pierwszym zdaniu."
   },
   "G": {
    "ok": true,

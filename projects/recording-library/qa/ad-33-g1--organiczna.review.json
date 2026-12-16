@@ -2,56 +2,56 @@
  "id": "ad-33-g1--organiczna",
  "file": "final/samples/ad-33-g1--organiczna--anim__reels-F.mp4",
  "model": "opus",
- "checked_at": "2026-12-14T20:07:12",
+ "checked_at": "2026-12-16T19:23:48",
  "ok": true,
  "items": {
   "A": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Na żadnym cięciu nie słychać urwanego słowa. Przy cięciu 3 (13,90) Whisper stawia cięcie w środku „dane”, a przy cięciu 5 (20,16) tuż przed końcem „pracy”, ale okna 2 s przed i po każdym cięciu czytają oba słowa w całości. Rolka kończy się pełnym „software house”."
+   "note": "Na żadnym z cięć nie słychać urwanego słowa. Przy 5,81 „kłamie?” wybrzmiewa całe, zanim padnie „Nikt.”. Rolka kończy się pełnym „software house.”"
   },
   "B": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Rolka zaczyna się od pełnego „Programista”, a po żadnym cięciu nie słychać końcówki poprzedniego słowa."
+   "note": "Rolka zaczyna się od „Programista”, bez końcówki poprzedniego zdania. Po cięciach „Nikt.”, „Mówią”, „uprawnienia”, „To jest kilka” i „Ja robię” zaczynają się czysto."
   },
   "C": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Każde zdanie ma swój kontekst. „Nikt.” to odpowiedź na „Kto kłamie?”, a nie słowo-poprawka zostawione samo."
+   "note": "Każdy kawałek należy do swojego zdania. Nie ma samotnego słowa-poprawki."
   },
   "D": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Nie słychać yyy/eee ani powtórzonych słów. W zapisie ze słuchu „historia zmian to, że... Żeby działało” wygląda na zawahanie, ale w transkrypcji to płynne „to, żeby działało”. Przy wątpliwości zostawiam ok. „To jest długi czas pracy. To jest kilka miesięcy pracy.” to celowe doprecyzowanie, nie powtórka."
+   "note": "W zapisie ze słuchu „to, że… Żeby działało” to tylko granica fragmentu zapisu (16,3 s), a Whisper ma tu ciągłe „to, żeby działało”. To nie falstart. Nie słychać wypełniaczy ani powtórek."
   },
   "E": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Hook jest domknięty: pytanie „Kto kłamie?” i odpowiedź spłacona w dalszej części. Wywód od prototypu przez system do „to drugie” jest spójny."
+   "note": "Hak „Programista mówi 3 miesiące, ChatGPT mówi 3 dni. Kto kłamie?” to zamknięte pytanie, a odpowiedź pada zaraz potem. Wywód jest spójny."
   },
   "F": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "„Prototyp” mowa wyjaśnia od razu jako „coś, co wygląda jak system”, a braki wylicza w mowie i na liście. „Software house” to termin powszechnie zrozumiały."
+   "note": "„To drugie” wyjaśniają mowa i plansza „To drugie, tylko szybciej”. Prototyp jest objaśniony w mowie: „Coś, co wygląda jak system”."
   },
   "G": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Przy cięciu 2 układ zmienia się na split z planszą. Przy cięciach 3–5 wejście kolejnego punktu listy, kafelek „kilka miesięcy” albo przygaszenie listy przykrywają lekkie przesunięcie kadru. Przy cięciu 1 zmienia się kadr i wchodzi napis „Nikt.”."
+   "note": "Każde cięcie przykrywa zmiana kadru albo zbliżenia, a przy 6,36 dodatkowo plansza w układzie split. Głowa nie skacze w tym samym kadrze."
   },
   "H": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Na planszach nie ma ceny, licencji, limitu ani znacznika roboczego. „3 dni” i „3 miesiące” to teza z mowy, nie fakt o produkcie."
+   "note": "Plansze nie zawierają cen, licencji ani płatnych funkcji. Liczby „3 dni” i „3 miesiące” to teza rolki, a nie fakt o produkcie. Nie widać znaczników roboczych."
   },
   "I": {
    "ok": true,

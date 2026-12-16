@@ -1,7 +1,7 @@
 {
  "id": "ch-om-5-erp-lat-90--v2",
  "file": "final/samples/ch-om-5-erp-lat-90--v2--anim__reels-F.mp4",
- "checked_at": "2026-12-14T20:34:17",
+ "checked_at": "2026-12-16T19:11:18",
  "ok": true,
  "items": {
   "A": {
@@ -20,25 +20,25 @@
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Brak zdania wyrwanego z kontekstu ani samotnej poprawki po przejęzyczeniu."
+   "note": "Brak wyrwanych fragmentów."
   },
   "D": {
    "ok": true,
    "time": null,
-   "quote": "no w końcu, w końcu rynek",
-   "note": "To retoryczne powtórzenie i nie widać zająknięcia ani wypełniacza. Trop 'i w...' to 'w' rozciągnięte do 0,7 s, czyli poniżej progu 1,2 s."
+   "quote": "",
+   "note": "Trop 6.94 to „i w” z transkrypcji z podpowiedzią (I w których) — zwykłe słowa, nie wypełniacz. Brak yyy/eee, powtórek ani rozciągniętych słów."
   },
   "E": {
    "ok": true,
    "time": null,
-   "quote": "i dostał te zasady dzięki AI, żeby właśnie zmienić te zasady gry",
-   "note": "Zdanie jest nieco niezgrabne, bo hint słyszy 'zasoby', a nie 'zasady'. Sens jednak da się odczytać, a dowodu na zbitkę po sklejce w 40,06 brak."
+   "quote": "",
+   "note": "Zdania domknięte, hook „Były systemy…” spójny. „Po prostu koszmar” po sklejce 29.5 zaczyna się od małej litery „po”, ale sens zrozumiały."
   },
   "F": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "ERP, CRM, API i Open Mercato są zrozumiałe z kontekstu, a plansze 'Jedna firma', 'Dzięki AI' i 'Rynek zmienia zasady gry' dopowiadają resztę."
+   "note": "ERP, CRM, API to pojęcia ogólnie znane; Open Mercato wyjaśnia plansza i kontekst."
   },
   "G": {
    "ok": true,

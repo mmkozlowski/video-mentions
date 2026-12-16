@@ -2,20 +2,20 @@
  "id": "ch-doram-6-kody-15-minut",
  "file": "final/samples/ch-doram-6-kody-15-minut--anim__reels-F.mp4",
  "model": "opus",
- "checked_at": "2026-12-14T20:27:21",
+ "checked_at": "2026-12-16T19:24:44",
  "ok": true,
  "items": {
   "A": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Na 8 cięciach słowa są całe („samych kodów”, „kreskowych. To”, „AI. Po prostu”, „od razu, gotowego”, „wydrukować, przykleić”). Rolka kończy się pełnym „15 minut pracy.”"
+   "note": "Na żadnym z 8 cięć nie słychać uciętego słowa. Koniec rolki „15 minut pracy.” jest domknięty, a dalej idzie już muzyka."
   },
   "B": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Start od pełnego „Jeżeli chodzi…”, bez końcówki poprzedniego zdania."
+   "note": "Rolka zaczyna się od pełnego „Jeżeli chodzi o tą część”. Żaden początek po cięciu nie łapie końcówki poprzedniego słowa."
   },
   "C": {
    "ok": true,
@@ -27,31 +27,31 @@
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "„nagle” ⟨rozciągnięte⟩ (23,7–24,6). W zapisie ze słuchu jest czyste „i nagle z kilku dni”, bez eee, więc to pauza akcentująca. „czasochłoną” brzmi jak „czasem chłoną”, ale tak to wypowiedziałem, to nie zająknięcie."
+   "note": "„nagle” jest rozciągnięte (23,7–24,6), ale w zapisie ze słuchu nie ma przy nim wypełniacza ani powtórki. To akcent, nie zająknięcie. „czasem chłoną” to wymowa słowa „czasochłonną”, nie falstart."
   },
   "E": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "„Dziękuje za oglądanie!” na 30,0 s to halucynacja Whispera na muzyce, bo ze słuchu jest tam „Muzyka”."
+   "note": "Na cięciu 1 (4,71 s) wypadło „czy” i zostało „czasochłonną, generowanie samych kodów”. Brzmi jak wyliczenie i czyta się poprawnie."
   },
   "F": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Słowa „cztery numery” wyjaśnia ta sama scena: plansza z polami Zamówienie, Produkt, Część i Paczka."
+   "note": "Kody kreskowe i etykiety na paczki widać na planszy i na przebitce z magazynu."
   },
   "G": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Każde cięcie ma zmianę skali (zoom-cut) albo przebitkę z magazynem, więc skoku głowy w tej samej skali nie ma."
+   "note": "Każde cięcie ma przykrycie. Cięcia 1, 4, 5, 6, 7 i 8 to zoom-cut, czyli zmiana kadru twarzy. Cięcie 2 przechodzi z przebitki AI w planszę „Bez magii”, cięcie 3 z przebitki w kamerę z panelem „Etykiety do zamówienia”."
   },
   "H": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Plansze nie podają cen ani licencji. Nie ma też znaczników roboczych."
+   "note": "Na planszach nie ma cen, licencji ani płatnych funkcji. „40 stron” i „15 minut” to fakty z wdrożenia, nie z cennika. Nie ma znaczników roboczych."
   },
   "I": {
    "ok": true,

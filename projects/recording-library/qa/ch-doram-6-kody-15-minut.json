@@ -1,7 +1,7 @@
 {
  "id": "ch-doram-6-kody-15-minut",
  "file": "final/samples/ch-doram-6-kody-15-minut--anim__reels-F.mp4",
- "checked_at": "2026-12-14T20:26:19",
+ "checked_at": "2026-12-16T19:08:35",
  "ok": true,
  "items": {
   "A": {
@@ -20,25 +20,25 @@
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Brak zdań wyrwanych z kontekstu ani samotnych słów-poprawek."
+   "note": "Brak wyrwanych fragmentów ani słów-poprawek."
   },
   "D": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Tropy detektora (200 ms mowy w luce 8.48–8.88 s, 'nagle' 0,88 s) bez konkretnego dowodu wypełniacza w transkrypcie z podpowiedzią: tam 'Przykleić i nagle z kilku dni pracy' brzmi płynnie, a 'AI. Po prostu system' bez wypełniacza. Nie zgłaszam."
+   "note": "Trop 8.48 ('AI po prostu' / 'system') to szum połówek; transkrypt z podpowiedzią wypełniaczy nie pokazuje yyy/eee ani powtórki. Trop 23.73 ('nagle' 0,88 s) to zwykłe rozciągnięcie bez dowodu zająknięcia. Brak dowodu, więc przepuszczam."
   },
   "E": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Zdania są domknięte i zrozumiałe. Hook 'Jeżeli chodzi o tę część…' jest dokończony ('nie było żadnej magii'). Lekka niezborność 'Etykiet, które po prostu trzeba… wydrukować' to naturalna mowa, nie błąd."
+   "note": "Zdania są zrozumiałe po sklejkach. Wersja z podpowiedzią czyta 'Etykiet, które… przykleić' ciągłe. 'Dziękuje za oglądanie!' na końcu to halucynacja Whispera na muzyce."
   },
   "F": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Pojęcia (kody kreskowe, PDF, etykiety, 'cztery numery') są zrozumiałe z mowy i z plansz ('Cztery numery', 'PDF po minucie', '40 stron etykiet')."
+   "note": "'Kody kreskowe' i 'PDF' są wyjaśnione mową i planszami (Cztery numery, PDF po minucie, 40 stron etykiet). Brak niewyjaśnionych pojęć branżowych."
   },
   "G": {
    "ok": true,

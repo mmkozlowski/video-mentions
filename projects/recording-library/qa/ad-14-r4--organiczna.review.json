@@ -2,20 +2,20 @@
  "id": "ad-14-r4--organiczna",
  "file": "final/samples/ad-14-r4--organiczna--anim__reels-F.mp4",
  "model": "opus",
- "checked_at": "2026-12-14T19:46:38",
+ "checked_at": "2026-12-16T19:23:03",
  "ok": true,
  "items": {
   "A": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Na obu cięciach (3,92 s i 6,34 s) słowa są całe. „drugie.” kończy się o 3,7 s, a „zgadza.” o 6,2 s. W obu miejscach przed następnym słowem jest pauza około 0,4 s. „wdrożenia.” na końcu rolki też brzmi do końca."
+   "note": "Na obu cięciach (3,92 s i 6,34 s) słowa są całe: „drugie.” i „zgadza.” wybrzmiewają przed cięciem, a „W” i „A” zaczynają się po nim."
   },
   "B": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "„Twój” zaczyna się o 0,7 s. Po cięciach „W systemie” startuje o 4,1 s, a „A na hali” o 6,6 s, czyli obydwa po ciszy i nie łapią ogona poprzedniego słowa."
+   "note": "Rolka zaczyna się od pełnego „Twój ERP”. „Prawie aż” w zapisie ze słuchu przy 12,8 s to raczej źle odczytane „Nie naprawiasz”, bo transkrypcja słów ma oba słowa całe i w tym miejscu nie ma cięcia."
   },
   "C": {
    "ok": true,
@@ -27,31 +27,31 @@
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Zapis ze słuchu daje „Prawie aż tego” w miejscu „Nie naprawiasz tego” (12,5–13,3). To środek ciągłego zakresu bez cięcia, a słowa z transkrypcji mają zwykłą długość, więc uznaję to za błąd rozpoznawania, nie zająknięcie. Wypełniaczy ani powtórek nie ma."
+   "note": "Nie słychać wypełniaczy ani powtórek. „Ja zacznę… i dokładamy” to niezgrabność samej wypowiedzi, nie zająknięcie."
   },
   "E": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Hook „Twój ERP mówi jedno, hala robi drugie” to domknięte zdanie z napięciem, a dalszy ciąg rolki je spłaca."
+   "note": "Hak „Twój ERP mówi jedno, hala robi drugie” jest domknięty, a puenta przychodzi później."
   },
   "F": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "ERP to pojęcie znane widzowi z tej grupy docelowej, a kontekst „system vs hala” wyjaśnia, o co chodzi."
+   "note": "ERP to pojęcie znane widzowi tej rolki. Słowo „moduły” wyjaśnia plansza „Moduły etapami”."
   },
   "G": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Na obu cięciach zmienia się kadr (zbliżenie przy pierwszym, układ z planszą przy drugim) i przechodzi zielony błysk, więc skok jest przykryty."
+   "note": "Oba cięcia przykrywa zmiana kadru albo flara przejścia. Przy 3,92 s jest też przeskok z pełnego kadru do układu z planszą."
   },
   "H": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Na planszach nie ma cen, licencji ani znaczników roboczych. Uwaga redakcyjna, która nie blokuje: plansza „Ten sam dzień” w sekcji PRZED pod „plan / w systemie wszystko się zgadza” słabo pasuje do tego, co wtedy mówię."
+   "note": "Na planszach nie ma cen, licencji ani znaczników roboczych."
   },
   "I": {
    "ok": true,

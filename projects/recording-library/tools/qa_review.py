@@ -367,9 +367,9 @@ def split_cover(clip, final_file):
     if episode(clip):
         return []
     # MK 14.12 („o to chodziło!”): nowy standard okładki — pełny kadr MK + pytanie z kontekstem rolki + element
-    # systemu w kadrze (packaging/covers/v5, Higgsfield z prawdziwej klatki). Zastępuje pół na pół z 10.12.
+    # systemu w kadrze (packaging/covers/v5 i nowsze — v6 16.12: hasło w polu x ≤ 950, Higgsfield z prawdziwej klatki). Zastępuje pół na pół z 10.12.
     anim = STORYBOARDS / f"{Path(final_file).name.split('__')[0]}.json"
-    if anim.exists() and any(el.get("type") == "cover_image" and "/covers/v5/" in el.get("img", "")
+    if anim.exists() and any(el.get("type") == "cover_image" and re.search(r"/covers/v([5-9]|\d{2,})/", el.get("img", ""))
                              for el in json.load(open(anim)).get("motion", {}).get("elements", [])):
         return []
     board_file = STORYBOARDS / f"{clip}.json"

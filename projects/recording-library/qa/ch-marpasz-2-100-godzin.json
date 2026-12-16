@@ -1,7 +1,7 @@
 {
  "id": "ch-marpasz-2-100-godzin",
  "file": "final/samples/ch-marpasz-2-100-godzin--anim__reels-F.mp4",
- "checked_at": "2026-12-14T20:28:58",
+ "checked_at": "2026-12-16T19:09:48",
  "ok": true,
  "items": {
   "A": {
@@ -20,25 +20,25 @@
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Brak zdań wyrwanych z kontekstu ani samotnych słów-poprawek."
+   "note": "Nie widzę zdania wyrwanego z kontekstu ani słowa-poprawki zostawionego samo."
   },
   "D": {
    "ok": true,
-   "time": null,
-   "quote": "",
-   "note": "Tropy (zaoszczędził 1,48 s, podobne 1,30 s, człowieka 1,28 s) wyglądają na pauzy między sklejkami, które Whisper rozciągnął na słowo. Transkrypt z podpowiedzią wypełniaczy nie pokazuje yyy/eee ani powtórzonej frazy, więc nie ma dowodu na zająknięcie. „Wszystkie etykiety. Etykiety…” i „dać ją… dać ją…” to retoryczne powtórzenia."
+   "time": 24.3,
+   "quote": "i zaoszczędził klient",
+   "note": "„zaoszczędził” trwa 1,4 s, a detektor dzieli je na „i za” i „oszczędził”. Zająknięcia ani wypełniacza nie widać ani w transkrypcie, ani w wersji z podpowiedzią wypełniaczy, więc przepuszczam. Warto tylko posłuchać."
   },
   "E": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Wszystkie zdania są domknięte i zrozumiałe, hook też. „Opierasz się też o AI” brzmi potocznie, ale nie jest błędem."
+   "note": "Wszystkie zdania są zrozumiałe. Niezgrabna składnia („opierasz się też o AI”) to styl mówienia, nie błąd."
   },
   "F": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Nie ma pojęcia branżowego bez wyjaśnienia. „Gaszenie pożarów” to idiom zrozumiały bez objaśnienia, a plansze dopowiadają resztę."
+   "note": "„Koszyk” i „wygeneruj etykiety” wyjaśniają plansze („Jeden koszyk”, „Wygeneruj etykiety”). Pozostałe pojęcia są potoczne."
   },
   "G": {
    "ok": true,
@@ -993,8 +993,8 @@
   }
  ],
  "override": {
-  "reason": "„eee” po „bardzo monotonna” (~48,7 s) jest spleciony z końcówką słowa bez ciszy: próbne cięcie 50,80–51,20 osi biblioteki urwało „monotonna” (edge_check A, źródło 60,31) — zostaje do odsłuchu MK; reszta jak baza v5 (B1 ✓)",
-  "by": "monti (wyjątek sprawdzony na źródle)",
-  "at": "2026-12-14T20:31:06"
+  "reason": "B3 D 48,7 s: „eee” po „bardzo monotonna” spleciony z końcówką słowa bez ciszy; próbne cięcie 14.12 urwało „monotonna” (edge_check A) — zostaje do odsłuchu MK; 16.12 zmieniona tylko klatka 0 (okładka v6), dźwięk identyczny z 14.12 (korelacja 1,0000)",
+  "by": "monti",
+  "at": "2026-12-16T19:34:10"
  }
 }

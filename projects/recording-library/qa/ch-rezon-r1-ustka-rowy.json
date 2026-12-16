@@ -1,7 +1,7 @@
 {
  "id": "ch-rezon-r1-ustka-rowy",
  "file": "final/samples/ch-rezon-r1-ustka-rowy--anim__reels-F.mp4",
- "checked_at": "2026-12-14T19:52:58",
+ "checked_at": "2026-12-16T19:12:13",
  "ok": true,
  "items": {
   "A": {
@@ -20,25 +20,25 @@
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Brak zdania wyrwanego z kontekstu ani samotnej poprawki."
+   "note": "Brak zdania wyrwanego z kontekstu ani samotnego słowa-poprawki."
   },
   "D": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Tropy 1–4 nie mają potwierdzenia w transkrypcie. W wersji z podpowiedzią nie ma yyy ani eee. „miejscowość” (1,46 s) stoi przed przecinkiem i pauzą przed „przypuśćmy”, więc to naturalne wybrzmienie. „składać” trwa ok. 1 s, poniżej progu 1,2 s. Powtórzone „kiedy” w wersji z podpowiedzią to najpewniej nakładanie się okien. W głównym transkrypcie „kiedy” występuje raz. „Dzień dobry.” to artefakt Whispera."
+   "note": "Nie widać wypełniacza ani powtórzonej frazy. „miejscowość” (1,46 s) to prawdopodobnie pauza przed „przypuśćmy”. „składać” trwa 1,04 s, czyli poniżej progu 1,2 s. Połówki z detektora („Dzień dobry.”, „wkładać je”, „da miejscowość”) wyglądają na halucynacje Whispera, a nie na zająknięcie."
   },
   "E": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Hook jest domknięty, a zdania są zrozumiałe i spłacone dalej. Zakończenie „…i przyspieszyć sposób dostawy.” jest kompletne."
+   "note": "Sklejki nie zostawiły zbitki, a hook jest domknięty. Przejście „bo już zostały wykorzystane. | Dzięki temu…” jest luźne, ale zrozumiałe."
   },
   "F": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Pojęcia są wyjaśnione mową albo planszami: „Produkcja na zapas”, „Każda miejscowość ma swój napis”, „Tablet”, „Decyzja”, „Produkcja na zamówienie”, „Dostawa szybciej”."
+   "note": "„Półprodukty” i miejscowości (Ustka, Rowy, Łeba) wyjaśnia mowa razem z planszami „Każda miejscowość”, „Wzór z nazwą miejscowości” i „Produkcja na zapas”. Wyliczanka Tablet → Decyzja → Produkcja → Dostawa jest opisana na ekranie."
   },
   "G": {
    "ok": true,

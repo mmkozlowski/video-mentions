@@ -2,20 +2,20 @@
  "id": "ch-vacu-1-chatgpt-zapomina--pion",
  "file": "final/samples/ch-vacu-1-chatgpt-zapomina--pion--anim__reels-F.mp4",
  "model": "opus",
- "checked_at": "2026-12-14T20:09:02",
+ "checked_at": "2026-12-16T19:31:19",
  "ok": true,
  "items": {
   "A": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Pierwsze słowo „Jaki” i ostatnie „frustrację.” są całe. Przy cięciach 1–10 tekst przed i po czyta się w całości."
+   "note": "Na końcach przy cięciach nic nie urwane, ostatnie słowo „frustrację.” jest domknięte."
   },
   "B": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Rolka zaczyna się od pytania „Jaki był problem?”, bez końcówki poprzedniego zdania."
+   "note": "Rolka startuje od pełnego „Jaki był problem?”. Starty po cięciach brzmią czysto."
   },
   "C": {
    "ok": true,
@@ -27,31 +27,31 @@
    "ok": true,
    "quote": "w takim mniej więcej języku potocznym",
    "time": 28.67,
-   "note": "„języku” jest rozciągnięte (1,2 s), a cięcie 7 wypada w jego środku. Zapis ze słuchu nie pokazuje tu wypełniacza, a fraza brzmi gładko, więc nie flaguję. „Kontekst. Kontekst to…” to celowe podjęcie słowa do definicji, nie powtórka. „Haucynować” w 17 s to raczej szybka wymowa niż przejęzyczenie."
+   "note": "„języku” jest rozciągnięte (1,2 s), a cięcie 7 wypada w jego środku. W zapisie ze słuchu nie ma wypełniacza, ale klatka po cięciu pokazuje zamknięte usta i złożone ręce. Warto odsłuchać, czy na sklejce nie został ogon „eee” albo cisza w słowie. To tylko wątpliwość, nie blokuje."
   },
   "E": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Hak to pytanie z odpowiedzią. Każde zdanie jest domknięte."
+   "note": ""
   },
   "F": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "„Kontekst” wyjaśniam w mowie („to jest po prostu pamięć, która się kończy”), a plansza „PAMIĘĆ CZATU się KOŃCZY” jest w tej samej scenie."
+   "note": "„Kontekst” wyjaśniam w mowie („to jest po prostu pamięć, która się kończy”) i na planszy „PAMIĘĆ CZATU się KOŃCZY.”"
   },
   "G": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Cięcia 1–3 przy kamerze przykrywa błysk przejścia. Cięcia 4–6 lecą na animacji czatu, 8 na planszy, a 9 to przebitka AI. Cięcie 10 (40,46 s) to ta sama poza bez wyraźnej zmiany kadru, ale jest pod napisem i licznikiem, więc to tylko uwaga."
+   "note": "uwaga w „uwagi” (G blokuje B2)"
   },
   "H": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Na planszach nie ma cen ani licencji. „Rabat max 8%” jest przykładem w animacji, a nie faktem o produkcie. Nie ma znaczników roboczych."
+   "note": "„Rabat max 8%” i „Rabat 15%?” to ilustracja na makiecie czatu, a nie fakty o produkcie. Nie widać znaczników roboczych."
   },
   "I": {
    "ok": true,
@@ -90,6 +90,15 @@
    "note": ""
   }
  },
- "notatka_mk": "",
- "uwagi": []
+ "notatka_mk": "Na 28,67 s („mniej więcej | języku”) głowa i ręce skaczą w tym samym planie: daj zoom-cut albo przytrzymaj planszę „ograniczony kontekst” dłużej. Przy okazji odsłuchaj, czy rozciągnięte „języku” nie chowa „eee” na tej sklejce.",
+ "uwagi": [
+  {
+   "G": {
+    "ok": false,
+    "quote": "…mniej więcej | języku potocznym",
+    "time": 28.67,
+    "note": "Kamera, ten sam plan i ta sama skala. Przed cięciem gestykuluję z otwartymi ustami, po cięciu mam złożone ręce i zamknięte usta. Widać skok pozy bez zoom-cutu i bez nowej planszy. Cięcie 9 (34,63) przykrywa wejście kafla „kilkanaście miesięcy”, a 10 (40,46) ma lekką zmianę kadru."
+   }
+  }
+ ]
 }

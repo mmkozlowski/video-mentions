@@ -1,7 +1,7 @@
 {
  "id": "ad-11-r1--organiczna",
  "file": "final/samples/ad-11-r1--organiczna--anim__reels-F.mp4",
- "checked_at": "2026-12-14T19:45:01",
+ "checked_at": "2026-12-16T19:07:05",
  "ok": true,
  "items": {
   "A": {
@@ -20,25 +20,25 @@
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Brak słów-poprawek ani zdań wyrwanych z kontekstu."
+   "note": "Brak zdań wyrwanych z kontekstu; całość składna."
   },
   "D": {
    "ok": true,
    "time": null,
-   "quote": "firmy tak... Tak, aby",
-   "note": "Drugie „tak” widać tylko w transkrypcie z podpowiedzią, gdzie okno 8 s przecina to miejsce. Zwykły transkrypt ma jedno „Tak,” (0,6 s), więc to najpewniej artefakt granicy okna, a nie powtórka. Tropów z detektora brak, wypełniaczy nie słychać."
+   "quote": "",
+   "note": "Brak wypełniaczy ani powtórek. Transkrypt z podpowiedzią wypełniaczy nie pokazuje yyy/eee. „Zaczliśmy” to błąd Whispera, a „tak...” to retoryczne powtórzenie przed „Tak, aby”, nie zająknięcie."
   },
   "E": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Hook jest domknięty. Sklejka przy 3,61 s czyta się płynnie: „11 stron zamówienia w Excelu. 6 godzin…”."
+   "note": "Sklejka przy 3,61 s („Excelu. 6 godzin”) jest zrozumiała. Hook ma domknięte zdania: wyliczenie, potem „Tak to wyglądało…”."
   },
   "F": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "„ERP” i „moduły” wyjaśniają plansze „Zamiast wielkiego ERP” i „Zamówienia / Produkcja / Wysyłka”. Nic z wyliczanki nie wisi bez kontekstu."
+   "note": "ERP rozwija plansza „Zamiast wielkiego ERP”. Etapy „Zamówienia / Produkcja / Wysyłka” są pokazane na ekranie. Pozostałe pojęcia są potoczne."
   },
   "G": {
    "ok": true,

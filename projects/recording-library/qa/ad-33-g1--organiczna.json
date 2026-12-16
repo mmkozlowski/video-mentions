@@ -1,7 +1,7 @@
 {
  "id": "ad-33-g1--organiczna",
  "file": "final/samples/ad-33-g1--organiczna--anim__reels-F.mp4",
- "checked_at": "2026-12-14T20:06:22",
+ "checked_at": "2026-12-16T19:21:49",
  "ok": false,
  "items": {
   "A": {
@@ -25,20 +25,20 @@
   "D": {
    "ok": true,
    "time": null,
-   "quote": "historia zmian, to, żeby działało",
-   "note": "Transkrypt z podpowiedzią daje 'to, że...' przed 'Żeby działało'. To prawdopodobnie artefakt Whispera, bo 'to, żeby działało, to jest...' jest poprawnym zdaniem. Nie ma yyy/eee, a żadne słowo nie jest rozciągnięte powyżej 1,2 s. Wątpliwość bez dowodu, więc ok."
+   "quote": "",
+   "note": "Brak wypełniaczy i powtórek. „to, że...” w transkrypcji z podpowiedzią wypada na granicy okna 16,3 s, a zwykły transkrypt ma w tym miejscu płynne „to, żeby działało”. To za mało na zajęknięcie."
   },
   "E": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Hook jest domknięty (pytanie 'Kto kłamie?' dostaje odpowiedź 'Nikt'), a sklejki nie zostawiły zbitek."
+   "note": "Hook jest domknięty: pytanie „Kto kłamie? Nikt.” dostaje odpowiedź. Sklejki nie zostawiły zbitek."
   },
   "F": {
    "ok": true,
    "time": null,
-   "quote": "Ja robię to drugie",
-   "note": "'To drugie' tłumaczy plansza 'To drugie, tylko szybciej'. Uprawnienia, dane klientów i historię zmian pokazują plansze. 'Software house' jest zrozumiały."
+   "quote": "",
+   "note": "Prototyp tłumaczy mowa („coś, co wygląda jak system”). Uprawnienia, dane klientów i historia zmian są też na planszach."
   },
   "G": {
    "ok": false,
@@ -392,8 +392,8 @@
  ],
  "hints": [],
  "override": {
-  "reason": "G 6,36 s: sklejkę przykrywa whip warstwy --anim (B2 widzi tylko zdarzenia storyboardu); treść bez zmian od 13.12 (wtedy B1 ✓ B3 ✓); 14.12 zmieniona tylko okładka (covers/v5)",
-  "by": "monti (wyjątek sprawdzony na źródle)",
-  "at": "2026-12-14T20:07:12"
+  "reason": "G 6,36 s: sklejkę przykrywa whip warstwy --anim (B2 widzi tylko zdarzenia storyboardu); 16.12 zmieniona tylko klatka 0 (okładka v6), dźwięk identyczny z wersją 14.12 (korelacja 1,0000)",
+  "by": "monti",
+  "at": "2026-12-16T19:21:57"
  }
 }

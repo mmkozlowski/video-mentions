@@ -2,56 +2,56 @@
  "id": "o14-b3",
  "file": "final/samples/o14-b3--anim__reels-F.mp4",
  "model": "opus",
- "checked_at": "2026-12-14T20:23:41",
+ "checked_at": "2026-12-16T19:33:57",
  "ok": true,
  "items": {
   "A": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Słowa na wszystkich 10 cięciach są całe. Odsłuchałem 21,6–25,0 s: „…system, który funkcjonuje rok. Jest to możliwe.” jest czyste, a „To jest możliwe” w opisie cięcia 5 to błąd transkrypcji okna."
+   "note": "Na żadnym z cięć nie słychać ani nie widać w napisach urwanego słowa. Na 26.35 z obu stron napis to „bo trzeba te dane”, na 29.54 i 30.23 „architekturę systemu, więc”. Rolka kończy się całym „Dziękuję za oglądanie”."
   },
   "B": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": ""
+   "note": "Rolka zaczyna się od pełnego „Raz, dwa…”. Po cięciach napisy zaczynają się od całych słów."
   },
   "C": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": ""
+   "note": "„Wszystko zależy to, od czego potrzebujesz” to mój zwykły styl mówienia, a nie wyrwane słowo ani zostawiona sama poprawka przejęzyczenia."
   },
   "D": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Rozciągnięte „ponad” (43,2–44,1) odsłuchane z podpowiedzią wypełniaczy: „I nie robić ponad normę tych rzeczy.”, bez „eee”. Przeciągnięte „Dziękuję” stoi na końcu rolki, więc to nie D."
+   "note": "Transkrypcja oznacza „ponad” jako rozciągnięte (43.2–44.1). Zapis ze słuchu ma tam czyste „nie robić ponad normę tych rzeczy”, bez wypełniacza, więc tego nie flaguję. Przeciągnięte „Dziękuję” na końcu rolki nie liczy się jako D."
   },
   "E": {
    "ok": true,
-   "quote": "najlepiej przewidzieć to. | O wiele szybciej do tego dojść…",
-   "time": 13.76,
-   "note": "Na sklejce oba zdania czytają się trochę jak jedno („przewidzieć to o wiele szybciej”). Tak samo mówię w źródle, sens zostaje, więc to tylko wątpliwość."
+   "quote": "",
+   "time": null,
+   "note": "Hook z odliczaniem pól jest domknięty („…osiem pól. Ty możesz mieć dziesięć, piętnaście, trzy.”), a myśl płynie bez przeskoków."
   },
   "F": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "„Specyfikacja” i „Open Mercato” mają swoje plansze w tej samej scenie."
+   "note": "„Specyfikacja” i „Open Mercato” mają planszę w tej samej scenie: „budowanie samych specyfikacji”, a obok etap 2 „Po roku / działający system”."
   },
   "G": {
    "ok": true,
-   "quote": "bo | trzeba te dane",
-   "time": 26.35,
-   "note": "Na cięciu 7 głowa lekko się przesuwa w tej samej pozie. Kryje to półprzezroczysta plansza „TRUDNIEJ” z dwiema kartami. Cięcia 8–10 (28,8 / 29,5 / 30,2 s) leżą pod pełną animacją, a cięcia 2 i 5 pod pełnymi planszami."
+   "quote": "",
+   "time": null,
+   "note": "Wszystkie 10 cięć przykrywa animowana plansza na pełnym kadrze (Pola na start, Kiedy ustalić pola, schemat baza→architektura). Cięcie 6 przechodzi z planszy na kamerę, więc to zmiana planu, nie skok głowy."
   },
   "H": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Na planszach nie ma cen ani licencji."
+   "note": "Na planszach nie ma ceny, licencji ani płatnej funkcji. Nie ma też znaczników roboczych."
   },
   "I": {
    "ok": true,

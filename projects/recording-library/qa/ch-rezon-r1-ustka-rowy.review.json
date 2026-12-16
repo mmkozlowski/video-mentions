@@ -2,50 +2,50 @@
  "id": "ch-rezon-r1-ustka-rowy",
  "file": "final/samples/ch-rezon-r1-ustka-rowy--anim__reels-F.mp4",
  "model": "opus",
- "checked_at": "2026-12-14T19:54:28",
- "ok": false,
+ "checked_at": "2026-12-16T19:29:52",
+ "ok": true,
  "items": {
   "A": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Na żadnym cięciu nie słychać urwanego słowa. Koniec „…przyspieszyć sposób dostawy.” jest cały."
+   "note": "Końcówki słów w oknach cięć brzmią w całości (np. „sprzedały”, „napis”, „wykorzystane”, „pracy”, „dostawy”)."
   },
   "B": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Start „Ale często pojawiało się…” zaczyna się od pełnego słowa. Po cięciach nic nie startuje w środku słowa."
+   "note": "Rolka zaczyna się czysto od „Ale często…”. Żaden start po cięciu nie łapie ogona poprzedniego słowa."
   },
   "C": {
-   "ok": false,
-   "quote": "…bo już zostały wykorzystane. Dzięki temu możemy zmienić sposób pracy.",
-   "time": 28.6,
-   "note": "„Dzięki temu” nie odnosi się do niczego, co padło w mowie. Wcześniej był tylko problem: półprodukty zużyte na Ustkę, towar na zapas. Ze słuchu wychodzi, że to zużycie półproduktów pozwala zmienić sposób pracy. Rozwiązanie (tablet i zamówienia) pojawia się dopiero później. Plansza „Produkcja na zamówienie” trochę pomaga, ale w mowie zostaje dziura."
+   "ok": true,
+   "quote": "…bo już zostały wykorzystane. | Dzięki temu możemy zmienić sposób pracy.",
+   "time": 28.61,
+   "note": "Słabe miejsce, ale go nie blokuję. „Dzięki temu” po cięciu nie ma się do czego odnieść, bo przed nim pada tylko opis problemu. Plansza „Produkcja na zamówienie zamiast towaru na zapas” ratuje sens."
   },
   "D": {
    "ok": true,
-   "quote": "",
-   "time": null,
-   "note": "„miejscowość” ⟨rozciągnięte⟩ to fałszywy alarm, sprawdzony już wcześniej. Okno przy cięciu 21,97 s pokazuje „eee”, ale zapis z podpowiedzią wypełniaczy go nie ma. Powtórzone „kiedy… Kiedy” leży na granicy okna transkrypcji, a przy cięciu 12 słychać pojedyncze „kiedy”. Przy wątpliwości: ok."
+   "quote": "przypuśćmy, Ustka, eee, nie zrobisz",
+   "time": 21.97,
+   "note": "Okno cięcia 6 słyszy „eee” między „Ustka” a „nie”, ale pełny zapis ze słuchu z podpowiedzią wypełniaczy go nie ma, więc zostaje jako wątpliwość. „Miejscowość ⟨rozciągnięte⟩” to znany fałszywy alarm. „Kiedy… Kiedy klient” w zapisie ze słuchu wypada na granicy okna, a okna cięć 11–12 słyszą jedno „kiedy”."
   },
   "E": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Zdanie o handlowcu jest składniowo luźne („klient się zdecyduje składać je na zamówienie”), ale da się je zrozumieć. Hook jest napięciem (towar się nie sprzedał), które rolka potem spłaca."
+   "note": "Zdanie o handlowcu jest gramatycznie luźne („prezentował… kiedy klient się zdecyduje składać je na zamówienie”), ale da się je zrozumieć. „Dzień dobry” na końcu zapisu ze słuchu to halucynacja, bo okno cięcia 13 kończy się na „sposób dostawy”."
   },
   "F": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "„Półprodukty” wyjaśnia plansza „Wzór z nazwą miejscowości” z mapą Ustka/Rowy/Łeba w tej samej scenie."
+   "note": "„Półprodukty” i nazwy miejscowości wyjaśnia ta sama scena: mapa „Wzór z nazwą miejscowości” z Ustką, Rowami i Łebą."
   },
   "G": {
    "ok": true,
-   "quote": "",
-   "time": null,
-   "note": "uwaga w „uwagi” (G blokuje B2)"
+   "quote": "wyprodukowaliśmy | tysiące",
+   "time": 17.71,
+   "note": "Uwaga, nie blokuje. Przy cięciu 5 (17,71 s) i cięciu 4 (15,59 s) twarz jest w tym samym kadrze przed i po cięciu, bez wyraźnego zbliżenia. Pozostałe cięcia przykrywają plansze albo przebitki."
   },
   "H": {
    "ok": true,
@@ -90,15 +90,6 @@
    "note": ""
   }
  },
- "notatka_mk": "Na 28,6 s „Dzięki temu możemy zmienić sposób pracy” wisi w powietrzu. Brzmi, jakby to zużyte półprodukty pozwalały zmienić pracę. Dołóż zdanie z rozwiązaniem albo zacznij od „Handlowiec z tabletem…”. Na 30,66 s cięcie twarz na twarz bez zoomu, głowa skacze — daj zoom-cut.",
- "uwagi": [
-  {
-   "G": {
-    "ok": false,
-    "quote": "sposób pracy. | Handlowiec jeżdżący z tabletem",
-    "time": 30.66,
-    "note": "Uwaga, nie blokuje: twarz na twarz w tym samym kadrze i pozie. Na klatkach przed i po nie widać zbliżenia ani planszy, więc głowa skacze. Reszta cięć jest przykryta planszami albo przebitką (magazyn, tablet)."
-   }
-  }
- ]
+ "notatka_mk": "Rolka OK. Dwie rzeczy do odsłuchu: czy przy 21,97 s między „Ustka” a „nie zrobisz” nie zostało krótkie „eee” oraz czy przy 17,71 s widać skok głowy bez zbliżenia. „Dzięki temu” przy 28,61 s brzmi trochę z powietrza, ale plansza „na zamówienie” domyka sens.",
+ "uwagi": []
 }
