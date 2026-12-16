@@ -1,0 +1,12815 @@
+{
+ "id": "ep-vacuactiv",
+ "file": "final/samples/ep-vacuactiv__youtube-F--with-inserts.mp4",
+ "checked_at": "2026-12-17T00:12:48",
+ "ok": false,
+ "items": {
+  "A": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "edge_check"
+  },
+  "B": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "edge_check"
+  },
+  "C": {
+   "ok": true,
+   "time": null,
+   "quote": "",
+   "note": "Nie widzę zdania wyrwanego z kontekstu ani samotnej poprawki po przejęzyczeniu."
+  },
+  "D": {
+   "ok": true,
+   "time": null,
+   "quote": "",
+   "note": "Nie widzę wypełniacza ani powtórzonej frazy do zgłoszenia. Tropy detektora to w większości halucynacje Whispera na krótkich połówkach. Rozbieganie „w bardzo w następny i banalny” (588.6) to prawdopodobnie błąd transkrypcji („wstępny”), więc przepuszczam."
+  },
+  "E": {
+   "ok": false,
+   "time": 814.3,
+   "quote": "zrobienie dużego kroku dla firmy nie jest źliwe",
+   "note": "Słowo „źliwe” jest niezrozumiałe. Wygląda na „możliwe” z uciętym początkiem „mo-”. Ta sama usterka jest w obu transkryptach i występuje też w wcześniejszej rolce v14. To najpewniej błąd krawędzi (A), ale widz słyszy bezsensowne słowo w kluczowym zdaniu puenty."
+  },
+  "F": {
+   "ok": true,
+   "time": null,
+   "quote": "",
+   "note": "Pojęcia (kontekst, Obsidian, Hermes, Codex, Open Mercato, mózg firmy) wyjaśnia mowa albo plansze na ekranie."
+  },
+  "G": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "zoom-cut albo przebitka z rysunkiem (WYTYCZNE §2)"
+  },
+  "H": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "fakt na planszy → storyboard „facts” z datą weryfikacji ≤ 14 dni; zero znaczników roboczych (MK 09.12)"
+  },
+  "I": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "punkt listy pojawia się, gdy o nim mówię; reszta rozmyta (MK 09.12)"
+  },
+  "J": {
+   "ok": true,
+   "warn": [],
+   "quote": "",
+   "time": null,
+   "note": "ostrzeżenie — przybliżenie na element, o którym mówię (MK 09.12)"
+  },
+  "M": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "rolka z ekranem = ekran u góry, twarz na dole (MK 10.12, WYTYCZNE §7, KATALOG `split`)"
+  },
+  "N": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "okładka pół na pół: system u góry, twarz na dole (MK 10.12, WYTYCZNE §7, KATALOG `poster_split`)"
+  }
+ },
+ "transcript": [
+  {
+   "word": "Dane",
+   "start": 0.0,
+   "end": 0.82
+  },
+  {
+   "word": "są",
+   "start": 0.82,
+   "end": 1.5
+  },
+  {
+   "word": "w",
+   "start": 1.5,
+   "end": 2.26
+  },
+  {
+   "word": "głowach,",
+   "start": 2.26,
+   "end": 2.78
+  },
+  {
+   "word": "na",
+   "start": 3.02,
+   "end": 3.26
+  },
+  {
+   "word": "kartkach,",
+   "start": 3.26,
+   "end": 3.82
+  },
+  {
+   "word": "na",
+   "start": 4.24,
+   "end": 4.34
+  },
+  {
+   "word": "mailach",
+   "start": 4.34,
+   "end": 4.88
+  },
+  {
+   "word": "i",
+   "start": 4.88,
+   "end": 5.18
+  },
+  {
+   "word": "dostajesz",
+   "start": 5.18,
+   "end": 5.64
+  },
+  {
+   "word": "project",
+   "start": 5.64,
+   "end": 6.04
+  },
+  {
+   "word": "managera,",
+   "start": 6.04,
+   "end": 6.58
+  },
+  {
+   "word": "który",
+   "start": 6.74,
+   "end": 6.92
+  },
+  {
+   "word": "przypomina",
+   "start": 6.92,
+   "end": 7.86
+  },
+  {
+   "word": "Ci",
+   "start": 7.86,
+   "end": 7.98
+  },
+  {
+   "word": "o",
+   "start": 7.98,
+   "end": 8.14
+  },
+  {
+   "word": "ważnych",
+   "start": 8.14,
+   "end": 8.38
+  },
+  {
+   "word": "sprawach,",
+   "start": 8.38,
+   "end": 8.82
+  },
+  {
+   "word": "przypomina",
+   "start": 8.98,
+   "end": 9.38
+  },
+  {
+   "word": "Ci",
+   "start": 9.38,
+   "end": 9.58
+  },
+  {
+   "word": "o",
+   "start": 9.58,
+   "end": 9.88
+  },
+  {
+   "word": "tym,",
+   "start": 9.88,
+   "end": 10.04
+  },
+  {
+   "word": "jakie",
+   "start": 10.04,
+   "end": 10.28
+  },
+  {
+   "word": "są",
+   "start": 10.28,
+   "end": 11.38
+  },
+  {
+   "word": "opóźnienia",
+   "start": 11.38,
+   "end": 12.2
+  },
+  {
+   "word": "na",
+   "start": 12.2,
+   "end": 12.38
+  },
+  {
+   "word": "produkcji.",
+   "start": 12.38,
+   "end": 12.92
+  },
+  {
+   "word": "Ale",
+   "start": 13.16,
+   "end": 13.36
+  },
+  {
+   "word": "nauka",
+   "start": 13.36,
+   "end": 14.28
+  },
+  {
+   "word": "i",
+   "start": 14.28,
+   "end": 14.44
+  },
+  {
+   "word": "wdrożenie",
+   "start": 14.44,
+   "end": 14.88
+  },
+  {
+   "word": "tego",
+   "start": 14.88,
+   "end": 15.12
+  },
+  {
+   "word": "kierownika",
+   "start": 15.12,
+   "end": 15.56
+  },
+  {
+   "word": "produkcji",
+   "start": 15.56,
+   "end": 16.02
+  },
+  {
+   "word": "naprawdę,",
+   "start": 16.02,
+   "end": 16.96
+  },
+  {
+   "word": "uwierzcie",
+   "start": 17.3,
+   "end": 17.88
+  },
+  {
+   "word": "mi,",
+   "start": 17.88,
+   "end": 17.98
+  },
+  {
+   "word": "że",
+   "start": 18.0,
+   "end": 18.12
+  },
+  {
+   "word": "zajęła",
+   "start": 18.12,
+   "end": 18.6
+  },
+  {
+   "word": "godzinę.",
+   "start": 18.6,
+   "end": 19.5
+  },
+  {
+   "word": "Cześć,",
+   "start": 21.48,
+   "end": 22.24
+  },
+  {
+   "word": "jestem",
+   "start": 22.4,
+   "end": 22.64
+  },
+  {
+   "word": "Mateusz",
+   "start": 22.64,
+   "end": 23.16
+  },
+  {
+   "word": "Kozłowski,",
+   "start": 23.16,
+   "end": 23.66
+  },
+  {
+   "word": "a",
+   "start": 23.92,
+   "end": 24.3
+  },
+  {
+   "word": "na",
+   "start": 24.3,
+   "end": 24.58
+  },
+  {
+   "word": "tym",
+   "start": 24.58,
+   "end": 24.72
+  },
+  {
+   "word": "kanale",
+   "start": 24.72,
+   "end": 25.1
+  },
+  {
+   "word": "pokazuję",
+   "start": 25.1,
+   "end": 25.66
+  },
+  {
+   "word": "prawdziwe",
+   "start": 25.66,
+   "end": 26.26
+  },
+  {
+   "word": "wdrożenia",
+   "start": 26.26,
+   "end": 26.68
+  },
+  {
+   "word": "AI",
+   "start": 26.68,
+   "end": 27.08
+  },
+  {
+   "word": "i",
+   "start": 27.08,
+   "end": 27.68
+  },
+  {
+   "word": "systemów",
+   "start": 27.68,
+   "end": 28.1
+  },
+  {
+   "word": "w",
+   "start": 28.1,
+   "end": 28.24
+  },
+  {
+   "word": "firmach.",
+   "start": 28.24,
+   "end": 28.54
+  },
+  {
+   "word": "Co",
+   "start": 28.54,
+   "end": 29.16
+  },
+  {
+   "word": "zadziałało,",
+   "start": 29.16,
+   "end": 29.68
+  },
+  {
+   "word": "ile",
+   "start": 29.82,
+   "end": 30.02
+  },
+  {
+   "word": "to",
+   "start": 30.02,
+   "end": 30.16
+  },
+  {
+   "word": "dało",
+   "start": 30.16,
+   "end": 30.44
+  },
+  {
+   "word": "i",
+   "start": 30.44,
+   "end": 30.66
+  },
+  {
+   "word": "gdzie",
+   "start": 30.66,
+   "end": 30.84
+  },
+  {
+   "word": "był",
+   "start": 30.84,
+   "end": 31.1
+  },
+  {
+   "word": "haczyk.",
+   "start": 31.1,
+   "end": 31.88
+  },
+  {
+   "word": "Open",
+   "start": 32.24,
+   "end": 32.84
+  },
+  {
+   "word": "Mercato",
+   "start": 32.84,
+   "end": 33.24
+  },
+  {
+   "word": "to",
+   "start": 33.24,
+   "end": 33.36
+  },
+  {
+   "word": "fundament",
+   "start": 33.36,
+   "end": 33.86
+  },
+  {
+   "word": "do",
+   "start": 33.86,
+   "end": 34.16
+  },
+  {
+   "word": "zbudowania",
+   "start": 34.16,
+   "end": 34.76
+  },
+  {
+   "word": "własnego",
+   "start": 34.76,
+   "end": 35.22
+  },
+  {
+   "word": "systemu,",
+   "start": 35.22,
+   "end": 35.72
+  },
+  {
+   "word": "a",
+   "start": 35.84,
+   "end": 36.0
+  },
+  {
+   "word": "nie",
+   "start": 36.0,
+   "end": 36.1
+  },
+  {
+   "word": "gotowy",
+   "start": 36.1,
+   "end": 36.44
+  },
+  {
+   "word": "program",
+   "start": 36.44,
+   "end": 36.84
+  },
+  {
+   "word": "z",
+   "start": 36.84,
+   "end": 36.98
+  },
+  {
+   "word": "pudełka.",
+   "start": 36.98,
+   "end": 37.36
+  },
+  {
+   "word": "80",
+   "start": 37.62,
+   "end": 38.02
+  },
+  {
+   "word": "%",
+   "start": 38.02,
+   "end": 38.5
+  },
+  {
+   "word": "systemu",
+   "start": 38.5,
+   "end": 39.1
+  },
+  {
+   "word": "już",
+   "start": 39.1,
+   "end": 39.48
+  },
+  {
+   "word": "jest",
+   "start": 39.48,
+   "end": 39.64
+  },
+  {
+   "word": "gotowe,",
+   "start": 39.64,
+   "end": 40.06
+  },
+  {
+   "word": "a",
+   "start": 40.26,
+   "end": 40.86
+  },
+  {
+   "word": "resztę",
+   "start": 40.86,
+   "end": 41.08
+  },
+  {
+   "word": "dokładamy",
+   "start": 41.08,
+   "end": 41.54
+  },
+  {
+   "word": "po",
+   "start": 41.54,
+   "end": 41.84
+  },
+  {
+   "word": "to,",
+   "start": 41.84,
+   "end": 42.04
+  },
+  {
+   "word": "jak",
+   "start": 42.2,
+   "end": 42.52
+  },
+  {
+   "word": "naprawdę",
+   "start": 42.52,
+   "end": 43.0
+  },
+  {
+   "word": "pracuje",
+   "start": 43.0,
+   "end": 43.52
+  },
+  {
+   "word": "Wasza",
+   "start": 43.52,
+   "end": 44.34
+  },
+  {
+   "word": "firma.",
+   "start": 44.34,
+   "end": 44.64
+  },
+  {
+   "word": "Produkcja",
+   "start": 44.84,
+   "end": 45.32
+  },
+  {
+   "word": "mebli,",
+   "start": 45.32,
+   "end": 45.66
+  },
+  {
+   "word": "pamiątki,",
+   "start": 45.82,
+   "end": 46.4
+  },
+  {
+   "word": "e",
+   "start": 46.56,
+   "end": 46.68
+  },
+  {
+   "word": "-commerce,",
+   "start": 46.68,
+   "end": 46.98
+  },
+  {
+   "word": "wyroby",
+   "start": 47.32,
+   "end": 47.6
+  },
+  {
+   "word": "medyczne,",
+   "start": 47.6,
+   "end": 48.08
+  },
+  {
+   "word": "opakowania.",
+   "start": 48.24,
+   "end": 48.8
+  },
+  {
+   "word": "W",
+   "start": 49.04,
+   "end": 49.3
+  },
+  {
+   "word": "tych",
+   "start": 49.3,
+   "end": 49.46
+  },
+  {
+   "word": "branżach",
+   "start": 49.46,
+   "end": 50.0
+  },
+  {
+   "word": "to",
+   "start": 50.0,
+   "end": 50.3
+  },
+  {
+   "word": "już",
+   "start": 50.3,
+   "end": 50.56
+  },
+  {
+   "word": "działa.",
+   "start": 50.56,
+   "end": 51.06
+  },
+  {
+   "word": "Dobra,",
+   "start": 51.42,
+   "end": 51.68
+  },
+  {
+   "word": "wracamy",
+   "start": 51.96,
+   "end": 52.34
+  },
+  {
+   "word": "do",
+   "start": 52.34,
+   "end": 52.48
+  },
+  {
+   "word": "tematu.",
+   "start": 52.48,
+   "end": 52.86
+  },
+  {
+   "word": "Klient",
+   "start": 52.86,
+   "end": 53.56
+  },
+  {
+   "word": "zgłosił",
+   "start": 53.56,
+   "end": 54.34
+  },
+  {
+   "word": "się",
+   "start": 54.34,
+   "end": 54.52
+  },
+  {
+   "word": "do",
+   "start": 54.52,
+   "end": 55.1
+  },
+  {
+   "word": "nas",
+   "start": 55.1,
+   "end": 55.42
+  },
+  {
+   "word": "z",
+   "start": 55.42,
+   "end": 55.94
+  },
+  {
+   "word": "takim",
+   "start": 55.94,
+   "end": 56.24
+  },
+  {
+   "word": "problemem,",
+   "start": 56.24,
+   "end": 56.94
+  },
+  {
+   "word": "żebyśmy",
+   "start": 56.98,
+   "end": 57.32
+  },
+  {
+   "word": "pomogli",
+   "start": 57.32,
+   "end": 57.9
+  },
+  {
+   "word": "mu",
+   "start": 57.9,
+   "end": 58.1
+  },
+  {
+   "word": "zbudować",
+   "start": 58.1,
+   "end": 58.6
+  },
+  {
+   "word": "asystenta",
+   "start": 58.6,
+   "end": 59.32
+  },
+  {
+   "word": "AI",
+   "start": 59.32,
+   "end": 59.72
+  },
+  {
+   "word": "do",
+   "start": 59.72,
+   "end": 60.6
+  },
+  {
+   "word": "zarządzania",
+   "start": 60.6,
+   "end": 61.52
+  },
+  {
+   "word": "jego",
+   "start": 61.52,
+   "end": 62.06
+  },
+  {
+   "word": "firmą.",
+   "start": 62.06,
+   "end": 62.96
+  },
+  {
+   "word": "Jest",
+   "start": 63.18,
+   "end": 63.64
+  },
+  {
+   "word": "to",
+   "start": 63.64,
+   "end": 63.76
+  },
+  {
+   "word": "firma,",
+   "start": 63.76,
+   "end": 64.22
+  },
+  {
+   "word": "która",
+   "start": 64.54,
+   "end": 64.82
+  },
+  {
+   "word": "produkuje",
+   "start": 64.82,
+   "end": 65.46
+  },
+  {
+   "word": "sprzęt",
+   "start": 65.46,
+   "end": 66.16
+  },
+  {
+   "word": "sportowy",
+   "start": 66.16,
+   "end": 66.76
+  },
+  {
+   "word": "bardzo",
+   "start": 66.76,
+   "end": 67.56
+  },
+  {
+   "word": "wysokiej",
+   "start": 67.56,
+   "end": 68.04
+  },
+  {
+   "word": "jakości",
+   "start": 68.04,
+   "end": 68.5
+  },
+  {
+   "word": "i",
+   "start": 68.5,
+   "end": 68.76
+  },
+  {
+   "word": "wysyła",
+   "start": 68.76,
+   "end": 69.7
+  },
+  {
+   "word": "go",
+   "start": 69.7,
+   "end": 69.86
+  },
+  {
+   "word": "na",
+   "start": 69.86,
+   "end": 70.42
+  },
+  {
+   "word": "cały",
+   "start": 70.42,
+   "end": 71.0
+  },
+  {
+   "word": "świat,",
+   "start": 71.0,
+   "end": 71.38
+  },
+  {
+   "word": "więc",
+   "start": 71.4,
+   "end": 71.74
+  },
+  {
+   "word": "jestem",
+   "start": 71.74,
+   "end": 72.4
+  },
+  {
+   "word": "bardzo",
+   "start": 72.4,
+   "end": 72.68
+  },
+  {
+   "word": "dumny",
+   "start": 72.68,
+   "end": 73.06
+  },
+  {
+   "word": "z",
+   "start": 73.06,
+   "end": 73.16
+  },
+  {
+   "word": "tego,",
+   "start": 73.16,
+   "end": 73.36
+  },
+  {
+   "word": "że",
+   "start": 73.42,
+   "end": 73.54
+  },
+  {
+   "word": "mogę",
+   "start": 73.54,
+   "end": 73.74
+  },
+  {
+   "word": "z",
+   "start": 73.74,
+   "end": 73.84
+  },
+  {
+   "word": "taką",
+   "start": 73.84,
+   "end": 74.0
+  },
+  {
+   "word": "firmą",
+   "start": 74.0,
+   "end": 74.36
+  },
+  {
+   "word": "współpracować",
+   "start": 74.36,
+   "end": 75.02
+  },
+  {
+   "word": "i",
+   "start": 75.02,
+   "end": 75.18
+  },
+  {
+   "word": "że",
+   "start": 75.18,
+   "end": 75.3
+  },
+  {
+   "word": "takie",
+   "start": 75.3,
+   "end": 75.6
+  },
+  {
+   "word": "produkty",
+   "start": 75.6,
+   "end": 76.16
+  },
+  {
+   "word": "dzieją",
+   "start": 76.16,
+   "end": 76.92
+  },
+  {
+   "word": "się",
+   "start": 76.92,
+   "end": 77.14
+  },
+  {
+   "word": "i",
+   "start": 77.14,
+   "end": 77.48
+  },
+  {
+   "word": "są",
+   "start": 77.48,
+   "end": 77.76
+  },
+  {
+   "word": "produkowane",
+   "start": 77.76,
+   "end": 78.34
+  },
+  {
+   "word": "u",
+   "start": 78.34,
+   "end": 78.58
+  },
+  {
+   "word": "nas",
+   "start": 78.58,
+   "end": 78.84
+  },
+  {
+   "word": "lokalnie,",
+   "start": 78.84,
+   "end": 80.16
+  },
+  {
+   "word": "ale",
+   "start": 80.26,
+   "end": 80.44
+  },
+  {
+   "word": "do",
+   "start": 80.44,
+   "end": 80.9
+  },
+  {
+   "word": "rzeczy.",
+   "start": 80.9,
+   "end": 81.18
+  },
+  {
+   "word": "Jaki",
+   "start": 81.18,
+   "end": 81.8
+  },
+  {
+   "word": "był",
+   "start": 81.8,
+   "end": 81.96
+  },
+  {
+   "word": "problem?",
+   "start": 81.96,
+   "end": 82.28
+  },
+  {
+   "word": "Problem",
+   "start": 82.4,
+   "end": 82.6
+  },
+  {
+   "word": "był",
+   "start": 82.6,
+   "end": 82.76
+  },
+  {
+   "word": "taki,",
+   "start": 82.76,
+   "end": 83.0
+  },
+  {
+   "word": "że",
+   "start": 83.16,
+   "end": 83.26
+  },
+  {
+   "word": "właściciel",
+   "start": 83.26,
+   "end": 84.28
+  },
+  {
+   "word": "tutaj",
+   "start": 84.28,
+   "end": 84.52
+  },
+  {
+   "word": "korzystając",
+   "start": 84.52,
+   "end": 85.32
+  },
+  {
+   "word": "z",
+   "start": 85.32,
+   "end": 85.58
+  },
+  {
+   "word": "tych",
+   "start": 85.58,
+   "end": 86.38
+  },
+  {
+   "word": "narzędzi",
+   "start": 86.38,
+   "end": 86.86
+  },
+  {
+   "word": "najbardziej",
+   "start": 86.86,
+   "end": 87.38
+  },
+  {
+   "word": "popularnych",
+   "start": 87.38,
+   "end": 88.04
+  },
+  {
+   "word": "jak",
+   "start": 88.04,
+   "end": 88.2
+  },
+  {
+   "word": "chat",
+   "start": 88.2,
+   "end": 88.4
+  },
+  {
+   "word": "GPT",
+   "start": 88.4,
+   "end": 88.84
+  },
+  {
+   "word": "miał",
+   "start": 88.84,
+   "end": 89.3
+  },
+  {
+   "word": "dosyć",
+   "start": 89.3,
+   "end": 89.78
+  },
+  {
+   "word": "dużo",
+   "start": 89.78,
+   "end": 90.02
+  },
+  {
+   "word": "frustracji",
+   "start": 90.02,
+   "end": 90.68
+  },
+  {
+   "word": "do",
+   "start": 90.68,
+   "end": 90.8
+  },
+  {
+   "word": "tego,",
+   "start": 90.8,
+   "end": 91.0
+  },
+  {
+   "word": "że",
+   "start": 91.18,
+   "end": 91.34
+  },
+  {
+   "word": "ten",
+   "start": 91.34,
+   "end": 91.9
+  },
+  {
+   "word": "czat",
+   "start": 91.9,
+   "end": 92.2
+  },
+  {
+   "word": "w",
+   "start": 92.2,
+   "end": 92.48
+  },
+  {
+   "word": "pewnym",
+   "start": 92.48,
+   "end": 92.78
+  },
+  {
+   "word": "momencie",
+   "start": 92.78,
+   "end": 93.04
+  },
+  {
+   "word": "przestaje",
+   "start": 93.04,
+   "end": 93.6
+  },
+  {
+   "word": "pamiętać",
+   "start": 93.6,
+   "end": 94.14
+  },
+  {
+   "word": "moje",
+   "start": 94.14,
+   "end": 94.42
+  },
+  {
+   "word": "wcześniej",
+   "start": 94.42,
+   "end": 94.74
+  },
+  {
+   "word": "się",
+   "start": 94.74,
+   "end": 94.92
+  },
+  {
+   "word": "wytyczne.",
+   "start": 94.92,
+   "end": 95.4
+  },
+  {
+   "word": "Ten",
+   "start": 95.4,
+   "end": 96.02
+  },
+  {
+   "word": "czat",
+   "start": 96.02,
+   "end": 96.38
+  },
+  {
+   "word": "przestaje",
+   "start": 96.38,
+   "end": 97.2
+  },
+  {
+   "word": "rozumieć",
+   "start": 97.2,
+   "end": 97.88
+  },
+  {
+   "word": "i",
+   "start": 97.88,
+   "end": 98.14
+  },
+  {
+   "word": "zaczyna",
+   "start": 98.14,
+   "end": 98.46
+  },
+  {
+   "word": "haucynować",
+   "start": 98.46,
+   "end": 99.16
+  },
+  {
+   "word": "i",
+   "start": 99.16,
+   "end": 99.4
+  },
+  {
+   "word": "to",
+   "start": 99.4,
+   "end": 99.52
+  },
+  {
+   "word": "jest",
+   "start": 99.52,
+   "end": 99.66
+  },
+  {
+   "word": "bardzo",
+   "start": 99.66,
+   "end": 100.0
+  },
+  {
+   "word": "frustrujące,",
+   "start": 100.0,
+   "end": 100.68
+  },
+  {
+   "word": "zdaję",
+   "start": 100.76,
+   "end": 101.02
+  },
+  {
+   "word": "sobie",
+   "start": 101.02,
+   "end": 101.22
+  },
+  {
+   "word": "z",
+   "start": 101.22,
+   "end": 101.62
+  },
+  {
+   "word": "tego",
+   "start": 101.62,
+   "end": 101.78
+  },
+  {
+   "word": "sprawę",
+   "start": 101.78,
+   "end": 102.28
+  },
+  {
+   "word": "i",
+   "start": 102.28,
+   "end": 103.16
+  },
+  {
+   "word": "powodował,",
+   "start": 103.16,
+   "end": 104.76
+  },
+  {
+   "word": "że",
+   "start": 104.88,
+   "end": 105.1
+  },
+  {
+   "word": "często",
+   "start": 105.1,
+   "end": 105.8
+  },
+  {
+   "word": "to",
+   "start": 105.8,
+   "end": 106.2
+  },
+  {
+   "word": "AI",
+   "start": 106.2,
+   "end": 106.52
+  },
+  {
+   "word": "było",
+   "start": 106.52,
+   "end": 107.1
+  },
+  {
+   "word": "naszym",
+   "start": 107.1,
+   "end": 107.62
+  },
+  {
+   "word": "wrogiem,",
+   "start": 107.62,
+   "end": 108.28
+  },
+  {
+   "word": "a",
+   "start": 108.36,
+   "end": 108.52
+  },
+  {
+   "word": "nie",
+   "start": 108.52,
+   "end": 108.62
+  },
+  {
+   "word": "sprzymierzęcym",
+   "start": 108.62,
+   "end": 109.36
+  },
+  {
+   "word": "w",
+   "start": 109.36,
+   "end": 109.46
+  },
+  {
+   "word": "tym",
+   "start": 109.46,
+   "end": 109.52
+  },
+  {
+   "word": "wszystkim",
+   "start": 109.52,
+   "end": 109.92
+  },
+  {
+   "word": "i",
+   "start": 109.92,
+   "end": 110.46
+  },
+  {
+   "word": "żeby",
+   "start": 110.46,
+   "end": 110.6
+  },
+  {
+   "word": "nam",
+   "start": 110.6,
+   "end": 110.84
+  },
+  {
+   "word": "pomagało",
+   "start": 110.84,
+   "end": 111.68
+  },
+  {
+   "word": "w",
+   "start": 111.68,
+   "end": 111.82
+  },
+  {
+   "word": "pracy,",
+   "start": 111.82,
+   "end": 112.08
+  },
+  {
+   "word": "a",
+   "start": 112.16,
+   "end": 112.28
+  },
+  {
+   "word": "nie",
+   "start": 112.28,
+   "end": 112.38
+  },
+  {
+   "word": "utrudniało.",
+   "start": 112.38,
+   "end": 112.98
+  },
+  {
+   "word": "I",
+   "start": 112.98,
+   "end": 113.74
+  },
+  {
+   "word": "niestety",
+   "start": 113.74,
+   "end": 114.22
+  },
+  {
+   "word": "to",
+   "start": 114.22,
+   "end": 114.42
+  },
+  {
+   "word": "jest",
+   "start": 114.42,
+   "end": 114.62
+  },
+  {
+   "word": "ten",
+   "start": 114.62,
+   "end": 114.82
+  },
+  {
+   "word": "syndrom",
+   "start": 114.82,
+   "end": 115.22
+  },
+  {
+   "word": "tego,",
+   "start": 115.22,
+   "end": 115.46
+  },
+  {
+   "word": "że",
+   "start": 115.7,
+   "end": 115.94
+  },
+  {
+   "word": "te",
+   "start": 115.94,
+   "end": 116.6
+  },
+  {
+   "word": "narzędzia",
+   "start": 116.6,
+   "end": 117.14
+  },
+  {
+   "word": "mają",
+   "start": 117.14,
+   "end": 117.76
+  },
+  {
+   "word": "ograniczony",
+   "start": 117.76,
+   "end": 118.78
+  },
+  {
+   "word": "kontekst.",
+   "start": 118.78,
+   "end": 119.28
+  },
+  {
+   "word": "Kontekst",
+   "start": 119.42,
+   "end": 119.84
+  },
+  {
+   "word": "to",
+   "start": 119.84,
+   "end": 119.94
+  },
+  {
+   "word": "możemy",
+   "start": 119.94,
+   "end": 120.14
+  },
+  {
+   "word": "powiedzieć",
+   "start": 120.14,
+   "end": 120.58
+  },
+  {
+   "word": "w",
+   "start": 120.58,
+   "end": 120.76
+  },
+  {
+   "word": "takim",
+   "start": 120.76,
+   "end": 121.0
+  },
+  {
+   "word": "mniej",
+   "start": 121.0,
+   "end": 121.54
+  },
+  {
+   "word": "więcej",
+   "start": 121.54,
+   "end": 121.9
+  },
+  {
+   "word": "języku",
+   "start": 121.9,
+   "end": 123.1
+  },
+  {
+   "word": "potocznym,",
+   "start": 123.1,
+   "end": 123.64
+  },
+  {
+   "word": "że",
+   "start": 123.68,
+   "end": 123.8
+  },
+  {
+   "word": "to",
+   "start": 123.8,
+   "end": 123.98
+  },
+  {
+   "word": "jest",
+   "start": 123.98,
+   "end": 124.16
+  },
+  {
+   "word": "pamięć,",
+   "start": 124.16,
+   "end": 124.66
+  },
+  {
+   "word": "która",
+   "start": 124.78,
+   "end": 125.26
+  },
+  {
+   "word": "się",
+   "start": 125.26,
+   "end": 125.42
+  },
+  {
+   "word": "kończy.",
+   "start": 125.42,
+   "end": 126.08
+  },
+  {
+   "word": "I",
+   "start": 126.56,
+   "end": 127.16
+  },
+  {
+   "word": "przypuśćmy,",
+   "start": 127.16,
+   "end": 127.86
+  },
+  {
+   "word": "duża",
+   "start": 127.98,
+   "end": 128.34
+  },
+  {
+   "word": "część",
+   "start": 128.34,
+   "end": 128.48
+  },
+  {
+   "word": "narzędzi",
+   "start": 128.48,
+   "end": 128.78
+  },
+  {
+   "word": "ma",
+   "start": 128.78,
+   "end": 128.96
+  },
+  {
+   "word": "to",
+   "start": 128.96,
+   "end": 129.1
+  },
+  {
+   "word": "powiedzmy",
+   "start": 129.1,
+   "end": 129.5
+  },
+  {
+   "word": "milion",
+   "start": 129.5,
+   "end": 131.24
+  },
+  {
+   "word": "kontekstu",
+   "start": 131.24,
+   "end": 132.52
+  },
+  {
+   "word": "samego",
+   "start": 132.52,
+   "end": 133.26
+  },
+  {
+   "word": "w",
+   "start": 133.26,
+   "end": 133.38
+  },
+  {
+   "word": "sobie,",
+   "start": 133.38,
+   "end": 133.62
+  },
+  {
+   "word": "albo",
+   "start": 133.64,
+   "end": 134.0
+  },
+  {
+   "word": "duże",
+   "start": 134.0,
+   "end": 135.02
+  },
+  {
+   "word": "liczby,",
+   "start": 135.02,
+   "end": 135.74
+  },
+  {
+   "word": "które",
+   "start": 135.84,
+   "end": 135.96
+  },
+  {
+   "word": "wydają",
+   "start": 135.96,
+   "end": 136.26
+  },
+  {
+   "word": "się",
+   "start": 136.26,
+   "end": 136.46
+  },
+  {
+   "word": "wręcz",
+   "start": 136.46,
+   "end": 137.02
+  },
+  {
+   "word": "osiągalne,",
+   "start": 137.02,
+   "end": 137.66
+  },
+  {
+   "word": "żeby",
+   "start": 137.72,
+   "end": 138.14
+  },
+  {
+   "word": "to",
+   "start": 138.14,
+   "end": 138.44
+  },
+  {
+   "word": "wypełnić",
+   "start": 138.44,
+   "end": 139.06
+  },
+  {
+   "word": "to",
+   "start": 139.06,
+   "end": 139.16
+  },
+  {
+   "word": "wszystko.",
+   "start": 139.16,
+   "end": 139.42
+  },
+  {
+   "word": "tylko",
+   "start": 139.42,
+   "end": 139.5
+  },
+  {
+   "word": "jednak",
+   "start": 139.5,
+   "end": 139.74
+  },
+  {
+   "word": "siedząc",
+   "start": 139.74,
+   "end": 140.26
+  },
+  {
+   "word": "nad",
+   "start": 140.26,
+   "end": 140.36
+  },
+  {
+   "word": "danym",
+   "start": 140.36,
+   "end": 140.7
+  },
+  {
+   "word": "czatem",
+   "start": 140.7,
+   "end": 141.1
+  },
+  {
+   "word": "powiedzmy",
+   "start": 141.1,
+   "end": 141.96
+  },
+  {
+   "word": "kilkanaście",
+   "start": 141.96,
+   "end": 143.7
+  },
+  {
+   "word": "miesięcy,",
+   "start": 143.7,
+   "end": 144.38
+  },
+  {
+   "word": "ten",
+   "start": 144.92,
+   "end": 145.22
+  },
+  {
+   "word": "czat",
+   "start": 145.22,
+   "end": 145.44
+  },
+  {
+   "word": "zaczyna",
+   "start": 145.44,
+   "end": 145.84
+  },
+  {
+   "word": "nam",
+   "start": 145.84,
+   "end": 145.96
+  },
+  {
+   "word": "się",
+   "start": 145.96,
+   "end": 146.04
+  },
+  {
+   "word": "zacinać,",
+   "start": 146.04,
+   "end": 146.9
+  },
+  {
+   "word": "ten",
+   "start": 147.04,
+   "end": 147.16
+  },
+  {
+   "word": "czat",
+   "start": 147.16,
+   "end": 147.38
+  },
+  {
+   "word": "zaczyna",
+   "start": 147.38,
+   "end": 147.84
+  },
+  {
+   "word": "nam",
+   "start": 147.84,
+   "end": 148.14
+  },
+  {
+   "word": "haucynować,",
+   "start": 148.14,
+   "end": 148.88
+  },
+  {
+   "word": "ten",
+   "start": 149.24,
+   "end": 149.4
+  },
+  {
+   "word": "czat",
+   "start": 149.4,
+   "end": 149.78
+  },
+  {
+   "word": "zaczyna",
+   "start": 149.78,
+   "end": 150.08
+  },
+  {
+   "word": "wymyślać",
+   "start": 150.08,
+   "end": 150.84
+  },
+  {
+   "word": "i",
+   "start": 150.84,
+   "end": 151.12
+  },
+  {
+   "word": "powoduje",
+   "start": 151.12,
+   "end": 151.76
+  },
+  {
+   "word": "jeszcze",
+   "start": 151.76,
+   "end": 152.02
+  },
+  {
+   "word": "większą",
+   "start": 152.02,
+   "end": 152.4
+  },
+  {
+   "word": "frustrację,",
+   "start": 152.4,
+   "end": 153.0
+  },
+  {
+   "word": "więc",
+   "start": 153.08,
+   "end": 153.22
+  },
+  {
+   "word": "ten",
+   "start": 153.22,
+   "end": 153.7
+  },
+  {
+   "word": "klient",
+   "start": 153.7,
+   "end": 153.96
+  },
+  {
+   "word": "do",
+   "start": 153.96,
+   "end": 154.1
+  },
+  {
+   "word": "nas",
+   "start": 154.1,
+   "end": 154.24
+  },
+  {
+   "word": "się",
+   "start": 154.24,
+   "end": 154.38
+  },
+  {
+   "word": "zgłosił",
+   "start": 154.38,
+   "end": 154.74
+  },
+  {
+   "word": "z",
+   "start": 154.74,
+   "end": 154.8
+  },
+  {
+   "word": "takim",
+   "start": 154.8,
+   "end": 154.98
+  },
+  {
+   "word": "dosyć",
+   "start": 154.98,
+   "end": 155.28
+  },
+  {
+   "word": "dużym",
+   "start": 155.28,
+   "end": 155.54
+  },
+  {
+   "word": "problemem",
+   "start": 155.54,
+   "end": 156.12
+  },
+  {
+   "word": "i",
+   "start": 156.12,
+   "end": 156.78
+  },
+  {
+   "word": "zaczęliśmy",
+   "start": 156.78,
+   "end": 158.08
+  },
+  {
+   "word": "myśleć",
+   "start": 158.08,
+   "end": 158.68
+  },
+  {
+   "word": "jak",
+   "start": 158.68,
+   "end": 158.9
+  },
+  {
+   "word": "mu",
+   "start": 158.9,
+   "end": 159.08
+  },
+  {
+   "word": "to",
+   "start": 159.08,
+   "end": 159.26
+  },
+  {
+   "word": "uprościć.",
+   "start": 159.26,
+   "end": 159.94
+  },
+  {
+   "word": "No",
+   "start": 160.26,
+   "end": 160.34
+  },
+  {
+   "word": "więc",
+   "start": 160.34,
+   "end": 160.54
+  },
+  {
+   "word": "pierwsze",
+   "start": 160.54,
+   "end": 160.94
+  },
+  {
+   "word": "tutaj",
+   "start": 160.94,
+   "end": 161.18
+  },
+  {
+   "word": "hasło",
+   "start": 161.18,
+   "end": 161.6
+  },
+  {
+   "word": "agent",
+   "start": 161.6,
+   "end": 162.1
+  },
+  {
+   "word": "AI",
+   "start": 162.1,
+   "end": 162.54
+  },
+  {
+   "word": "dla",
+   "start": 162.54,
+   "end": 163.36
+  },
+  {
+   "word": "tego",
+   "start": 163.36,
+   "end": 163.74
+  },
+  {
+   "word": "właściciela.",
+   "start": 163.74,
+   "end": 164.42
+  },
+  {
+   "word": "Jednak",
+   "start": 164.72,
+   "end": 165.18
+  },
+  {
+   "word": "problem",
+   "start": 165.18,
+   "end": 165.76
+  },
+  {
+   "word": "się",
+   "start": 165.76,
+   "end": 165.92
+  },
+  {
+   "word": "stał",
+   "start": 165.92,
+   "end": 166.22
+  },
+  {
+   "word": "o",
+   "start": 166.22,
+   "end": 166.38
+  },
+  {
+   "word": "wiele",
+   "start": 166.38,
+   "end": 166.52
+  },
+  {
+   "word": "bardziej",
+   "start": 166.52,
+   "end": 167.06
+  },
+  {
+   "word": "złożony,",
+   "start": 167.06,
+   "end": 168.42
+  },
+  {
+   "word": "bo",
+   "start": 168.42,
+   "end": 168.66
+  },
+  {
+   "word": "w",
+   "start": 168.66,
+   "end": 168.82
+  },
+  {
+   "word": "momencie,",
+   "start": 168.82,
+   "end": 168.98
+  },
+  {
+   "word": "kiedy",
+   "start": 169.0,
+   "end": 169.24
+  },
+  {
+   "word": "weszliśmy",
+   "start": 169.24,
+   "end": 170.08
+  },
+  {
+   "word": "do",
+   "start": 170.08,
+   "end": 170.2
+  },
+  {
+   "word": "tej",
+   "start": 170.2,
+   "end": 170.34
+  },
+  {
+   "word": "firmy,",
+   "start": 170.34,
+   "end": 170.7
+  },
+  {
+   "word": "okazało",
+   "start": 170.88,
+   "end": 171.82
+  },
+  {
+   "word": "się,",
+   "start": 171.82,
+   "end": 172.04
+  },
+  {
+   "word": "że",
+   "start": 172.16,
+   "end": 172.4
+  },
+  {
+   "word": "dane",
+   "start": 172.4,
+   "end": 173.22
+  },
+  {
+   "word": "są",
+   "start": 173.22,
+   "end": 173.94
+  },
+  {
+   "word": "w",
+   "start": 173.94,
+   "end": 174.7
+  },
+  {
+   "word": "głowach,",
+   "start": 174.7,
+   "end": 175.24
+  },
+  {
+   "word": "na",
+   "start": 175.38,
+   "end": 175.7
+  },
+  {
+   "word": "kartkach,",
+   "start": 175.7,
+   "end": 176.3
+  },
+  {
+   "word": "na",
+   "start": 176.66,
+   "end": 176.78
+  },
+  {
+   "word": "mailach",
+   "start": 176.78,
+   "end": 177.34
+  },
+  {
+   "word": "i",
+   "start": 177.34,
+   "end": 177.82
+  },
+  {
+   "word": "niestety",
+   "start": 177.82,
+   "end": 178.54
+  },
+  {
+   "word": "agent",
+   "start": 178.54,
+   "end": 179.24
+  },
+  {
+   "word": "AI",
+   "start": 179.24,
+   "end": 179.56
+  },
+  {
+   "word": "nie",
+   "start": 179.56,
+   "end": 180.24
+  },
+  {
+   "word": "ma",
+   "start": 180.24,
+   "end": 180.44
+  },
+  {
+   "word": "skąd",
+   "start": 180.44,
+   "end": 180.84
+  },
+  {
+   "word": "tych",
+   "start": 180.84,
+   "end": 181.08
+  },
+  {
+   "word": "danych",
+   "start": 181.08,
+   "end": 181.42
+  },
+  {
+   "word": "pobierać.",
+   "start": 181.42,
+   "end": 182.08
+  },
+  {
+   "word": "I",
+   "start": 182.08,
+   "end": 182.32
+  },
+  {
+   "word": "oczywiście",
+   "start": 182.32,
+   "end": 182.72
+  },
+  {
+   "word": "mogliśmy",
+   "start": 182.72,
+   "end": 184.22
+  },
+  {
+   "word": "częściowo",
+   "start": 184.22,
+   "end": 185.1
+  },
+  {
+   "word": "ten",
+   "start": 185.1,
+   "end": 185.44
+  },
+  {
+   "word": "problem",
+   "start": 185.44,
+   "end": 185.7
+  },
+  {
+   "word": "rozwiązać",
+   "start": 185.7,
+   "end": 186.32
+  },
+  {
+   "word": "i",
+   "start": 186.32,
+   "end": 186.56
+  },
+  {
+   "word": "tylko",
+   "start": 186.56,
+   "end": 186.9
+  },
+  {
+   "word": "ten",
+   "start": 186.9,
+   "end": 187.12
+  },
+  {
+   "word": "jeden",
+   "start": 187.12,
+   "end": 187.48
+  },
+  {
+   "word": "prompt,",
+   "start": 187.48,
+   "end": 188.6
+  },
+  {
+   "word": "który",
+   "start": 188.8,
+   "end": 188.94
+  },
+  {
+   "word": "na",
+   "start": 188.94,
+   "end": 189.08
+  },
+  {
+   "word": "przykład",
+   "start": 189.08,
+   "end": 189.3
+  },
+  {
+   "word": "dany",
+   "start": 189.3,
+   "end": 189.74
+  },
+  {
+   "word": "właściwie",
+   "start": 189.74,
+   "end": 190.0
+  },
+  {
+   "word": "powtarzał,",
+   "start": 190.0,
+   "end": 190.58
+  },
+  {
+   "word": "ale",
+   "start": 190.68,
+   "end": 190.92
+  },
+  {
+   "word": "wiedzieliśmy",
+   "start": 190.92,
+   "end": 192.08
+  },
+  {
+   "word": "razem",
+   "start": 192.08,
+   "end": 193.26
+  },
+  {
+   "word": "tutaj",
+   "start": 193.26,
+   "end": 193.44
+  },
+  {
+   "word": "z",
+   "start": 193.44,
+   "end": 193.56
+  },
+  {
+   "word": "Marcinem,",
+   "start": 193.56,
+   "end": 193.92
+  },
+  {
+   "word": "którym",
+   "start": 193.98,
+   "end": 194.14
+  },
+  {
+   "word": "tutaj",
+   "start": 194.14,
+   "end": 194.52
+  },
+  {
+   "word": "tworzymy",
+   "start": 194.52,
+   "end": 195.02
+  },
+  {
+   "word": "ten",
+   "start": 195.02,
+   "end": 195.26
+  },
+  {
+   "word": "projekt,",
+   "start": 195.26,
+   "end": 195.7
+  },
+  {
+   "word": "że",
+   "start": 195.96,
+   "end": 196.62
+  },
+  {
+   "word": "to",
+   "start": 196.62,
+   "end": 197.44
+  },
+  {
+   "word": "nie",
+   "start": 197.44,
+   "end": 197.64
+  },
+  {
+   "word": "da",
+   "start": 197.64,
+   "end": 197.84
+  },
+  {
+   "word": "takiego",
+   "start": 197.84,
+   "end": 198.22
+  },
+  {
+   "word": "przełożenia",
+   "start": 198.22,
+   "end": 198.86
+  },
+  {
+   "word": "i",
+   "start": 198.86,
+   "end": 198.98
+  },
+  {
+   "word": "takiej",
+   "start": 198.98,
+   "end": 199.16
+  },
+  {
+   "word": "siły",
+   "start": 199.16,
+   "end": 199.6
+  },
+  {
+   "word": "we",
+   "start": 199.6,
+   "end": 200.52
+  },
+  {
+   "word": "wdrożeniu",
+   "start": 200.52,
+   "end": 201.06
+  },
+  {
+   "word": "i",
+   "start": 201.06,
+   "end": 201.66
+  },
+  {
+   "word": "trzeba",
+   "start": 201.66,
+   "end": 202.14
+  },
+  {
+   "word": "to",
+   "start": 202.14,
+   "end": 202.3
+  },
+  {
+   "word": "zrobić",
+   "start": 202.3,
+   "end": 202.54
+  },
+  {
+   "word": "całościowo",
+   "start": 202.54,
+   "end": 203.28
+  },
+  {
+   "word": "i",
+   "start": 203.28,
+   "end": 203.44
+  },
+  {
+   "word": "porządnie.",
+   "start": 203.44,
+   "end": 203.96
+  },
+  {
+   "word": "A",
+   "start": 203.96,
+   "end": 204.64
+  },
+  {
+   "word": "porządnie",
+   "start": 204.64,
+   "end": 205.24
+  },
+  {
+   "word": "to",
+   "start": 205.24,
+   "end": 205.38
+  },
+  {
+   "word": "oznacza",
+   "start": 205.38,
+   "end": 205.74
+  },
+  {
+   "word": "tyle,",
+   "start": 205.74,
+   "end": 205.92
+  },
+  {
+   "word": "że",
+   "start": 206.0,
+   "end": 206.08
+  },
+  {
+   "word": "trzeba",
+   "start": 206.08,
+   "end": 206.3
+  },
+  {
+   "word": "zbudować",
+   "start": 206.3,
+   "end": 206.68
+  },
+  {
+   "word": "fundamenty.",
+   "start": 206.68,
+   "end": 207.28
+  },
+  {
+   "word": "Fundamenty",
+   "start": 207.38,
+   "end": 207.92
+  },
+  {
+   "word": "pod",
+   "start": 207.92,
+   "end": 208.1
+  },
+  {
+   "word": "AI,",
+   "start": 208.1,
+   "end": 208.4
+  },
+  {
+   "word": "czyli",
+   "start": 208.56,
+   "end": 208.74
+  },
+  {
+   "word": "AI",
+   "start": 208.74,
+   "end": 209.62
+  },
+  {
+   "word": "musi",
+   "start": 209.62,
+   "end": 210.14
+  },
+  {
+   "word": "mieć",
+   "start": 210.14,
+   "end": 210.56
+  },
+  {
+   "word": "skąd",
+   "start": 210.56,
+   "end": 211.14
+  },
+  {
+   "word": "te",
+   "start": 211.14,
+   "end": 211.32
+  },
+  {
+   "word": "dane",
+   "start": 211.32,
+   "end": 211.54
+  },
+  {
+   "word": "pobierać,",
+   "start": 211.54,
+   "end": 212.1
+  },
+  {
+   "word": "musi",
+   "start": 212.28,
+   "end": 212.44
+  },
+  {
+   "word": "mieć",
+   "start": 212.44,
+   "end": 212.74
+  },
+  {
+   "word": "możliwość",
+   "start": 212.74,
+   "end": 213.58
+  },
+  {
+   "word": "tych",
+   "start": 213.58,
+   "end": 214.14
+  },
+  {
+   "word": "danych,",
+   "start": 214.14,
+   "end": 214.58
+  },
+  {
+   "word": "żeby",
+   "start": 214.88,
+   "end": 215.6
+  },
+  {
+   "word": "one",
+   "start": 215.6,
+   "end": 215.82
+  },
+  {
+   "word": "były",
+   "start": 215.82,
+   "end": 216.06
+  },
+  {
+   "word": "w",
+   "start": 216.06,
+   "end": 217.1
+  },
+  {
+   "word": "jakimś",
+   "start": 217.1,
+   "end": 217.4
+  },
+  {
+   "word": "konkretnym",
+   "start": 217.4,
+   "end": 217.88
+  },
+  {
+   "word": "miejscu,",
+   "start": 217.88,
+   "end": 218.24
+  },
+  {
+   "word": "cyfrowym",
+   "start": 218.32,
+   "end": 218.78
+  },
+  {
+   "word": "miejscu,",
+   "start": 218.78,
+   "end": 219.24
+  },
+  {
+   "word": "a",
+   "start": 219.34,
+   "end": 219.42
+  },
+  {
+   "word": "nie",
+   "start": 219.42,
+   "end": 219.5
+  },
+  {
+   "word": "w",
+   "start": 219.5,
+   "end": 219.6
+  },
+  {
+   "word": "głowach,",
+   "start": 219.6,
+   "end": 220.02
+  },
+  {
+   "word": "no",
+   "start": 220.1,
+   "end": 220.18
+  },
+  {
+   "word": "bo",
+   "start": 220.18,
+   "end": 220.38
+  },
+  {
+   "word": "tam",
+   "start": 220.38,
+   "end": 221.02
+  },
+  {
+   "word": "nam",
+   "start": 221.02,
+   "end": 221.22
+  },
+  {
+   "word": "AI",
+   "start": 221.22,
+   "end": 221.54
+  },
+  {
+   "word": "jeszcze,",
+   "start": 221.54,
+   "end": 222.14
+  },
+  {
+   "word": "na",
+   "start": 222.3,
+   "end": 222.52
+  },
+  {
+   "word": "razie",
+   "start": 222.52,
+   "end": 222.74
+  },
+  {
+   "word": "jeszcze",
+   "start": 222.74,
+   "end": 223.08
+  },
+  {
+   "word": "nie",
+   "start": 223.08,
+   "end": 223.26
+  },
+  {
+   "word": "zajrzy,",
+   "start": 223.26,
+   "end": 223.62
+  },
+  {
+   "word": "kto",
+   "start": 223.84,
+   "end": 223.98
+  },
+  {
+   "word": "wie",
+   "start": 223.98,
+   "end": 224.14
+  },
+  {
+   "word": "w",
+   "start": 224.14,
+   "end": 224.64
+  },
+  {
+   "word": "jakim",
+   "start": 224.64,
+   "end": 224.78
+  },
+  {
+   "word": "kierunku",
+   "start": 224.78,
+   "end": 225.1
+  },
+  {
+   "word": "to",
+   "start": 225.1,
+   "end": 225.22
+  },
+  {
+   "word": "dalej",
+   "start": 225.22,
+   "end": 225.44
+  },
+  {
+   "word": "pójdzie.",
+   "start": 225.44,
+   "end": 225.76
+  },
+  {
+   "word": "I",
+   "start": 225.76,
+   "end": 226.64
+  },
+  {
+   "word": "idąc",
+   "start": 226.64,
+   "end": 227.38
+  },
+  {
+   "word": "tym",
+   "start": 227.38,
+   "end": 227.54
+  },
+  {
+   "word": "tropem,",
+   "start": 227.54,
+   "end": 228.1
+  },
+  {
+   "word": "poszliśmy",
+   "start": 228.44,
+   "end": 229.48
+  },
+  {
+   "word": "w",
+   "start": 229.48,
+   "end": 229.6
+  },
+  {
+   "word": "tym",
+   "start": 229.6,
+   "end": 229.68
+  },
+  {
+   "word": "kierunku,",
+   "start": 229.68,
+   "end": 230.1
+  },
+  {
+   "word": "ok,",
+   "start": 230.36,
+   "end": 230.5
+  },
+  {
+   "word": "tworzymy",
+   "start": 230.94,
+   "end": 231.62
+  },
+  {
+   "word": "mózg",
+   "start": 231.62,
+   "end": 232.26
+  },
+  {
+   "word": "firmy.",
+   "start": 232.26,
+   "end": 232.82
+  },
+  {
+   "word": "Mózg",
+   "start": 233.14,
+   "end": 233.52
+  },
+  {
+   "word": "firmy",
+   "start": 233.52,
+   "end": 233.84
+  },
+  {
+   "word": "polega",
+   "start": 233.84,
+   "end": 234.32
+  },
+  {
+   "word": "na",
+   "start": 234.32,
+   "end": 234.46
+  },
+  {
+   "word": "tym,",
+   "start": 234.46,
+   "end": 234.66
+  },
+  {
+   "word": "że",
+   "start": 234.72,
+   "end": 234.82
+  },
+  {
+   "word": "dostaliśmy",
+   "start": 234.82,
+   "end": 235.76
+  },
+  {
+   "word": "dostęp",
+   "start": 235.76,
+   "end": 236.78
+  },
+  {
+   "word": "do",
+   "start": 236.78,
+   "end": 236.98
+  },
+  {
+   "word": "dysku,",
+   "start": 236.98,
+   "end": 237.34
+  },
+  {
+   "word": "dostaliśmy",
+   "start": 237.52,
+   "end": 237.84
+  },
+  {
+   "word": "dostęp",
+   "start": 237.84,
+   "end": 238.16
+  },
+  {
+   "word": "do",
+   "start": 238.16,
+   "end": 238.34
+  },
+  {
+   "word": "danych,",
+   "start": 238.34,
+   "end": 238.7
+  },
+  {
+   "word": "około",
+   "start": 239.42,
+   "end": 239.82
+  },
+  {
+   "word": "wydaje",
+   "start": 239.82,
+   "end": 240.38
+  },
+  {
+   "word": "mi",
+   "start": 240.38,
+   "end": 240.6
+  },
+  {
+   "word": "się,",
+   "start": 240.6,
+   "end": 240.74
+  },
+  {
+   "word": "że",
+   "start": 240.74,
+   "end": 240.8
+  },
+  {
+   "word": "tam",
+   "start": 240.8,
+   "end": 240.92
+  },
+  {
+   "word": "było",
+   "start": 240.92,
+   "end": 241.1
+  },
+  {
+   "word": "między",
+   "start": 241.1,
+   "end": 241.4
+  },
+  {
+   "word": "100",
+   "start": 241.4,
+   "end": 241.9
+  },
+  {
+   "word": "a",
+   "start": 241.9,
+   "end": 242.2
+  },
+  {
+   "word": "150",
+   "start": 242.2,
+   "end": 243.1
+  },
+  {
+   "word": "giga",
+   "start": 243.1,
+   "end": 243.68
+  },
+  {
+   "word": "różnych",
+   "start": 243.68,
+   "end": 244.48
+  },
+  {
+   "word": "danych.",
+   "start": 244.48,
+   "end": 244.92
+  },
+  {
+   "word": "manuali,",
+   "start": 244.92,
+   "end": 245.8
+  },
+  {
+   "word": "procedur,",
+   "start": 246.1,
+   "end": 246.86
+  },
+  {
+   "word": "filmów",
+   "start": 247.38,
+   "end": 248.1
+  },
+  {
+   "word": "instruktażowych,",
+   "start": 248.1,
+   "end": 249.54
+  },
+  {
+   "word": "ofert,",
+   "start": 250.32,
+   "end": 250.62
+  },
+  {
+   "word": "wycen,",
+   "start": 250.74,
+   "end": 251.02
+  },
+  {
+   "word": "wielki,",
+   "start": 251.6,
+   "end": 252.22
+  },
+  {
+   "word": "gigantyczny",
+   "start": 252.32,
+   "end": 252.94
+  },
+  {
+   "word": "mishmasz,",
+   "start": 252.94,
+   "end": 254.06
+  },
+  {
+   "word": "jeżeli",
+   "start": 254.12,
+   "end": 254.3
+  },
+  {
+   "word": "chodzi",
+   "start": 254.3,
+   "end": 254.58
+  },
+  {
+   "word": "o",
+   "start": 254.58,
+   "end": 254.92
+  },
+  {
+   "word": "te",
+   "start": 254.92,
+   "end": 255.66
+  },
+  {
+   "word": "dane.",
+   "start": 255.66,
+   "end": 255.88
+  },
+  {
+   "word": "No",
+   "start": 256.2,
+   "end": 256.56
+  },
+  {
+   "word": "i",
+   "start": 256.56,
+   "end": 256.68
+  },
+  {
+   "word": "zaczęliśmy",
+   "start": 256.68,
+   "end": 257.22
+  },
+  {
+   "word": "z",
+   "start": 257.22,
+   "end": 258.14
+  },
+  {
+   "word": "nich",
+   "start": 258.14,
+   "end": 258.3
+  },
+  {
+   "word": "budować",
+   "start": 258.3,
+   "end": 258.7
+  },
+  {
+   "word": "wiedzę",
+   "start": 258.7,
+   "end": 259.24
+  },
+  {
+   "word": "dla",
+   "start": 259.24,
+   "end": 259.36
+  },
+  {
+   "word": "tej",
+   "start": 259.36,
+   "end": 259.52
+  },
+  {
+   "word": "firmy.",
+   "start": 259.52,
+   "end": 259.82
+  },
+  {
+   "word": "I",
+   "start": 260.16,
+   "end": 260.52
+  },
+  {
+   "word": "efekt",
+   "start": 260.52,
+   "end": 261.04
+  },
+  {
+   "word": "był",
+   "start": 261.04,
+   "end": 261.2
+  },
+  {
+   "word": "o",
+   "start": 261.2,
+   "end": 261.36
+  },
+  {
+   "word": "tyle",
+   "start": 261.36,
+   "end": 261.54
+  },
+  {
+   "word": "imponujący,",
+   "start": 261.54,
+   "end": 262.9
+  },
+  {
+   "word": "że",
+   "start": 263.18,
+   "end": 263.74
+  },
+  {
+   "word": "nagle",
+   "start": 263.74,
+   "end": 264.2
+  },
+  {
+   "word": "pytania",
+   "start": 264.2,
+   "end": 265.44
+  },
+  {
+   "word": "właściciela",
+   "start": 265.44,
+   "end": 266.94
+  },
+  {
+   "word": "do",
+   "start": 266.94,
+   "end": 267.16
+  },
+  {
+   "word": "tego",
+   "start": 267.16,
+   "end": 267.36
+  },
+  {
+   "word": "agenta",
+   "start": 267.36,
+   "end": 267.88
+  },
+  {
+   "word": "AI",
+   "start": 267.88,
+   "end": 268.32
+  },
+  {
+   "word": "powodował,",
+   "start": 268.32,
+   "end": 269.44
+  },
+  {
+   "word": "że",
+   "start": 269.5,
+   "end": 269.6
+  },
+  {
+   "word": "dostawał",
+   "start": 269.6,
+   "end": 270.02
+  },
+  {
+   "word": "bardzo",
+   "start": 270.02,
+   "end": 270.32
+  },
+  {
+   "word": "konkretną",
+   "start": 270.32,
+   "end": 270.72
+  },
+  {
+   "word": "odpowiedź.",
+   "start": 270.72,
+   "end": 271.2
+  },
+  {
+   "word": "I",
+   "start": 271.2,
+   "end": 271.56
+  },
+  {
+   "word": "to",
+   "start": 271.56,
+   "end": 271.68
+  },
+  {
+   "word": "o",
+   "start": 271.68,
+   "end": 271.88
+  },
+  {
+   "word": "tyle",
+   "start": 271.88,
+   "end": 271.94
+  },
+  {
+   "word": "rozpaliło",
+   "start": 271.94,
+   "end": 272.52
+  },
+  {
+   "word": "ciekawość",
+   "start": 272.52,
+   "end": 273.22
+  },
+  {
+   "word": "i",
+   "start": 273.22,
+   "end": 273.48
+  },
+  {
+   "word": "chęć",
+   "start": 273.48,
+   "end": 273.94
+  },
+  {
+   "word": "dalszych",
+   "start": 273.94,
+   "end": 274.34
+  },
+  {
+   "word": "wdrożeń",
+   "start": 274.34,
+   "end": 274.84
+  },
+  {
+   "word": "u",
+   "start": 274.84,
+   "end": 275.02
+  },
+  {
+   "word": "tego",
+   "start": 275.02,
+   "end": 275.24
+  },
+  {
+   "word": "właściciela",
+   "start": 275.24,
+   "end": 276.12
+  },
+  {
+   "word": "do",
+   "start": 276.12,
+   "end": 276.26
+  },
+  {
+   "word": "tego,",
+   "start": 276.26,
+   "end": 276.5
+  },
+  {
+   "word": "że",
+   "start": 276.66,
+   "end": 276.86
+  },
+  {
+   "word": "ja",
+   "start": 276.86,
+   "end": 277.68
+  },
+  {
+   "word": "chcę",
+   "start": 277.68,
+   "end": 277.82
+  },
+  {
+   "word": "wiedzieć,",
+   "start": 277.82,
+   "end": 278.1
+  },
+  {
+   "word": "co",
+   "start": 278.14,
+   "end": 278.42
+  },
+  {
+   "word": "się",
+   "start": 278.42,
+   "end": 278.64
+  },
+  {
+   "word": "dzisiaj",
+   "start": 278.64,
+   "end": 279.12
+  },
+  {
+   "word": "dzieje",
+   "start": 279.12,
+   "end": 279.48
+  },
+  {
+   "word": "w",
+   "start": 279.48,
+   "end": 279.6
+  },
+  {
+   "word": "firmie.",
+   "start": 279.6,
+   "end": 279.86
+  },
+  {
+   "word": "Ja",
+   "start": 279.94,
+   "end": 280.02
+  },
+  {
+   "word": "chcę",
+   "start": 280.02,
+   "end": 280.14
+  },
+  {
+   "word": "mieć",
+   "start": 280.14,
+   "end": 280.36
+  },
+  {
+   "word": "codzienny",
+   "start": 280.36,
+   "end": 280.86
+  },
+  {
+   "word": "brief",
+   "start": 280.86,
+   "end": 281.22
+  },
+  {
+   "word": "tego,",
+   "start": 281.22,
+   "end": 282.04
+  },
+  {
+   "word": "co",
+   "start": 282.22,
+   "end": 282.56
+  },
+  {
+   "word": "się",
+   "start": 282.56,
+   "end": 282.74
+  },
+  {
+   "word": "w",
+   "start": 282.74,
+   "end": 282.84
+  },
+  {
+   "word": "firmie",
+   "start": 282.84,
+   "end": 283.06
+  },
+  {
+   "word": "wydarzyło",
+   "start": 283.06,
+   "end": 283.62
+  },
+  {
+   "word": "rano,",
+   "start": 283.62,
+   "end": 284.08
+  },
+  {
+   "word": "po",
+   "start": 284.22,
+   "end": 284.34
+  },
+  {
+   "word": "południu,",
+   "start": 284.34,
+   "end": 284.86
+  },
+  {
+   "word": "chcę",
+   "start": 284.98,
+   "end": 285.38
+  },
+  {
+   "word": "wiedzieć",
+   "start": 285.38,
+   "end": 285.58
+  },
+  {
+   "word": "po",
+   "start": 285.58,
+   "end": 285.78
+  },
+  {
+   "word": "tygodniu.",
+   "start": 285.78,
+   "end": 286.24
+  },
+  {
+   "word": "No",
+   "start": 286.6,
+   "end": 286.7
+  },
+  {
+   "word": "więc",
+   "start": 286.7,
+   "end": 286.96
+  },
+  {
+   "word": "zakasaliśmy",
+   "start": 286.96,
+   "end": 287.86
+  },
+  {
+   "word": "rękawy",
+   "start": 287.86,
+   "end": 288.34
+  },
+  {
+   "word": "i",
+   "start": 288.34,
+   "end": 288.54
+  },
+  {
+   "word": "zaczęliśmy",
+   "start": 288.54,
+   "end": 288.96
+  },
+  {
+   "word": "drążyć",
+   "start": 288.96,
+   "end": 289.5
+  },
+  {
+   "word": "ten",
+   "start": 289.5,
+   "end": 289.68
+  },
+  {
+   "word": "temat",
+   "start": 289.68,
+   "end": 289.94
+  },
+  {
+   "word": "dalej,",
+   "start": 289.94,
+   "end": 290.18
+  },
+  {
+   "word": "zaczęliśmy",
+   "start": 290.3,
+   "end": 290.68
+  },
+  {
+   "word": "wdrażać",
+   "start": 290.68,
+   "end": 291.26
+  },
+  {
+   "word": "kolejne",
+   "start": 291.26,
+   "end": 291.84
+  },
+  {
+   "word": "rozwiązania",
+   "start": 291.84,
+   "end": 292.3
+  },
+  {
+   "word": "dla",
+   "start": 292.3,
+   "end": 292.54
+  },
+  {
+   "word": "produkcji,",
+   "start": 292.54,
+   "end": 292.98
+  },
+  {
+   "word": "żeby",
+   "start": 293.02,
+   "end": 293.2
+  },
+  {
+   "word": "produkcja",
+   "start": 293.2,
+   "end": 294.28
+  },
+  {
+   "word": "mogła",
+   "start": 294.28,
+   "end": 294.72
+  },
+  {
+   "word": "zostawiać",
+   "start": 294.72,
+   "end": 295.7
+  },
+  {
+   "word": "status",
+   "start": 295.7,
+   "end": 296.2
+  },
+  {
+   "word": "i",
+   "start": 296.2,
+   "end": 296.48
+  },
+  {
+   "word": "ślad,",
+   "start": 296.48,
+   "end": 296.84
+  },
+  {
+   "word": "w",
+   "start": 296.94,
+   "end": 297.26
+  },
+  {
+   "word": "jakim",
+   "start": 297.26,
+   "end": 297.44
+  },
+  {
+   "word": "jest",
+   "start": 297.44,
+   "end": 297.78
+  },
+  {
+   "word": "dana",
+   "start": 297.78,
+   "end": 298.06
+  },
+  {
+   "word": "produkcja.",
+   "start": 298.06,
+   "end": 298.6
+  },
+  {
+   "word": "Nagle",
+   "start": 298.6,
+   "end": 299.44
+  },
+  {
+   "word": "trzeba",
+   "start": 299.44,
+   "end": 300.34
+  },
+  {
+   "word": "było",
+   "start": 300.34,
+   "end": 300.58
+  },
+  {
+   "word": "scyfryzować",
+   "start": 300.58,
+   "end": 301.24
+  },
+  {
+   "word": "wszystkie",
+   "start": 301.24,
+   "end": 301.58
+  },
+  {
+   "word": "dane,",
+   "start": 301.58,
+   "end": 302.7
+  },
+  {
+   "word": "scentralizować,",
+   "start": 302.92,
+   "end": 303.74
+  },
+  {
+   "word": "wrzucić",
+   "start": 304.3,
+   "end": 304.58
+  },
+  {
+   "word": "wszystkie",
+   "start": 304.58,
+   "end": 305.22
+  },
+  {
+   "word": "produkty",
+   "start": 305.22,
+   "end": 306.26
+  },
+  {
+   "word": "jednego",
+   "start": 306.26,
+   "end": 306.6
+  },
+  {
+   "word": "systemu,",
+   "start": 306.6,
+   "end": 307.34
+  },
+  {
+   "word": "całą",
+   "start": 307.82,
+   "end": 308.0
+  },
+  {
+   "word": "tablicę",
+   "start": 308.0,
+   "end": 308.46
+  },
+  {
+   "word": "produkcyjną,",
+   "start": 308.46,
+   "end": 309.02
+  },
+  {
+   "word": "etapy",
+   "start": 309.18,
+   "end": 309.8
+  },
+  {
+   "word": "zamówienia",
+   "start": 309.8,
+   "end": 311.22
+  },
+  {
+   "word": "do",
+   "start": 311.22,
+   "end": 311.98
+  },
+  {
+   "word": "jednego",
+   "start": 311.98,
+   "end": 312.28
+  },
+  {
+   "word": "systemu.",
+   "start": 312.28,
+   "end": 312.82
+  },
+  {
+   "word": "Tutaj",
+   "start": 312.82,
+   "end": 313.4
+  },
+  {
+   "word": "naszymi",
+   "start": 313.4,
+   "end": 313.84
+  },
+  {
+   "word": "podstawami",
+   "start": 313.84,
+   "end": 314.52
+  },
+  {
+   "word": "genialnie",
+   "start": 314.52,
+   "end": 315.2
+  },
+  {
+   "word": "się",
+   "start": 315.2,
+   "end": 315.34
+  },
+  {
+   "word": "sprawdził",
+   "start": 315.34,
+   "end": 315.96
+  },
+  {
+   "word": "system",
+   "start": 315.96,
+   "end": 316.38
+  },
+  {
+   "word": "Open",
+   "start": 316.38,
+   "end": 316.76
+  },
+  {
+   "word": "Mercato,",
+   "start": 316.76,
+   "end": 317.3
+  },
+  {
+   "word": "który",
+   "start": 317.88,
+   "end": 318.0
+  },
+  {
+   "word": "naprawdę",
+   "start": 318.0,
+   "end": 318.46
+  },
+  {
+   "word": "dał",
+   "start": 318.46,
+   "end": 318.9
+  },
+  {
+   "word": "dużo",
+   "start": 318.9,
+   "end": 319.36
+  },
+  {
+   "word": "rzeczy",
+   "start": 319.36,
+   "end": 319.68
+  },
+  {
+   "word": "z",
+   "start": 319.68,
+   "end": 319.9
+  },
+  {
+   "word": "pudełka",
+   "start": 319.9,
+   "end": 320.36
+  },
+  {
+   "word": "i",
+   "start": 320.36,
+   "end": 320.92
+  },
+  {
+   "word": "pozwolił",
+   "start": 320.92,
+   "end": 321.44
+  },
+  {
+   "word": "nam",
+   "start": 321.44,
+   "end": 321.58
+  },
+  {
+   "word": "zbudować,",
+   "start": 321.58,
+   "end": 322.28
+  },
+  {
+   "word": "co",
+   "start": 322.42,
+   "end": 323.1
+  },
+  {
+   "word": "najciekawsze,",
+   "start": 323.1,
+   "end": 323.68
+  },
+  {
+   "word": "system,",
+   "start": 323.9,
+   "end": 324.4
+  },
+  {
+   "word": "który",
+   "start": 324.56,
+   "end": 324.76
+  },
+  {
+   "word": "niedużo",
+   "start": 324.76,
+   "end": 325.44
+  },
+  {
+   "word": "się",
+   "start": 325.44,
+   "end": 325.6
+  },
+  {
+   "word": "różnił",
+   "start": 325.6,
+   "end": 326.04
+  },
+  {
+   "word": "od",
+   "start": 326.04,
+   "end": 326.32
+  },
+  {
+   "word": "samego",
+   "start": 326.32,
+   "end": 327.08
+  },
+  {
+   "word": "sposobu",
+   "start": 327.08,
+   "end": 327.48
+  },
+  {
+   "word": "pracy",
+   "start": 327.48,
+   "end": 327.78
+  },
+  {
+   "word": "osoby,",
+   "start": 327.78,
+   "end": 328.16
+  },
+  {
+   "word": "która",
+   "start": 328.38,
+   "end": 328.66
+  },
+  {
+   "word": "jest",
+   "start": 328.66,
+   "end": 328.78
+  },
+  {
+   "word": "kierownikiem",
+   "start": 328.78,
+   "end": 329.36
+  },
+  {
+   "word": "produkcji.",
+   "start": 329.36,
+   "end": 329.82
+  },
+  {
+   "word": "A",
+   "start": 329.82,
+   "end": 330.28
+  },
+  {
+   "word": "to",
+   "start": 330.28,
+   "end": 330.38
+  },
+  {
+   "word": "dlatego,",
+   "start": 330.38,
+   "end": 330.66
+  },
+  {
+   "word": "że",
+   "start": 330.82,
+   "end": 330.96
+  },
+  {
+   "word": "ja",
+   "start": 330.96,
+   "end": 331.5
+  },
+  {
+   "word": "mam",
+   "start": 331.5,
+   "end": 331.6
+  },
+  {
+   "word": "takie",
+   "start": 331.6,
+   "end": 331.78
+  },
+  {
+   "word": "odczucie,",
+   "start": 331.78,
+   "end": 332.2
+  },
+  {
+   "word": "że",
+   "start": 332.26,
+   "end": 332.36
+  },
+  {
+   "word": "często",
+   "start": 332.36,
+   "end": 332.78
+  },
+  {
+   "word": "kupując",
+   "start": 332.78,
+   "end": 334.36
+  },
+  {
+   "word": "gotowca",
+   "start": 334.36,
+   "end": 335.1
+  },
+  {
+   "word": "system",
+   "start": 335.1,
+   "end": 336.2
+  },
+  {
+   "word": "dla",
+   "start": 336.2,
+   "end": 336.78
+  },
+  {
+   "word": "produkcji,",
+   "start": 336.78,
+   "end": 337.34
+  },
+  {
+   "word": "bierzemy",
+   "start": 337.52,
+   "end": 338.76
+  },
+  {
+   "word": "coś,",
+   "start": 338.76,
+   "end": 339.02
+  },
+  {
+   "word": "co",
+   "start": 339.1,
+   "end": 339.18
+  },
+  {
+   "word": "do",
+   "start": 339.18,
+   "end": 339.34
+  },
+  {
+   "word": "czegoś",
+   "start": 339.34,
+   "end": 339.6
+  },
+  {
+   "word": "musimy",
+   "start": 339.6,
+   "end": 339.9
+  },
+  {
+   "word": "dostosować",
+   "start": 339.9,
+   "end": 340.46
+  },
+  {
+   "word": "i",
+   "start": 340.46,
+   "end": 340.6
+  },
+  {
+   "word": "nagle",
+   "start": 340.6,
+   "end": 340.88
+  },
+  {
+   "word": "z",
+   "start": 340.88,
+   "end": 341.58
+  },
+  {
+   "word": "pewnego",
+   "start": 341.58,
+   "end": 341.94
+  },
+  {
+   "word": "układu",
+   "start": 341.94,
+   "end": 342.42
+  },
+  {
+   "word": "nawet",
+   "start": 342.42,
+   "end": 342.56
+  },
+  {
+   "word": "w",
+   "start": 342.56,
+   "end": 343.2
+  },
+  {
+   "word": "Excelu,",
+   "start": 343.2,
+   "end": 343.58
+  },
+  {
+   "word": "jaki",
+   "start": 343.58,
+   "end": 343.74
+  },
+  {
+   "word": "mieliśmy,",
+   "start": 343.74,
+   "end": 344.2
+  },
+  {
+   "word": "musimy",
+   "start": 344.82,
+   "end": 345.1
+  },
+  {
+   "word": "się",
+   "start": 345.1,
+   "end": 345.46
+  },
+  {
+   "word": "kompletnie",
+   "start": 345.46,
+   "end": 346.38
+  },
+  {
+   "word": "przestawić",
+   "start": 346.38,
+   "end": 347.04
+  },
+  {
+   "word": "na",
+   "start": 347.04,
+   "end": 347.26
+  },
+  {
+   "word": "to,",
+   "start": 347.26,
+   "end": 347.44
+  },
+  {
+   "word": "jak",
+   "start": 347.52,
+   "end": 347.76
+  },
+  {
+   "word": "to",
+   "start": 347.76,
+   "end": 348.06
+  },
+  {
+   "word": "używać,",
+   "start": 348.06,
+   "end": 348.9
+  },
+  {
+   "word": "bo",
+   "start": 349.04,
+   "end": 349.22
+  },
+  {
+   "word": "nagle",
+   "start": 349.22,
+   "end": 349.98
+  },
+  {
+   "word": "jakaś",
+   "start": 349.98,
+   "end": 350.82
+  },
+  {
+   "word": "firma",
+   "start": 350.82,
+   "end": 351.62
+  },
+  {
+   "word": "sobie",
+   "start": 351.62,
+   "end": 351.88
+  },
+  {
+   "word": "wymyśliła",
+   "start": 351.88,
+   "end": 352.4
+  },
+  {
+   "word": "w",
+   "start": 352.4,
+   "end": 352.62
+  },
+  {
+   "word": "ten",
+   "start": 352.62,
+   "end": 352.74
+  },
+  {
+   "word": "sposób,",
+   "start": 352.74,
+   "end": 353.08
+  },
+  {
+   "word": "a",
+   "start": 353.18,
+   "end": 353.3
+  },
+  {
+   "word": "nie",
+   "start": 353.3,
+   "end": 353.38
+  },
+  {
+   "word": "inny,",
+   "start": 353.38,
+   "end": 353.78
+  },
+  {
+   "word": "a",
+   "start": 353.78,
+   "end": 354.4
+  },
+  {
+   "word": "my,",
+   "start": 354.4,
+   "end": 354.66
+  },
+  {
+   "word": "kurde,",
+   "start": 354.74,
+   "end": 355.62
+  },
+  {
+   "word": "chcieliśmy",
+   "start": 356.14,
+   "end": 356.58
+  },
+  {
+   "word": "tylko",
+   "start": 356.58,
+   "end": 356.88
+  },
+  {
+   "word": "mieć",
+   "start": 356.88,
+   "end": 357.36
+  },
+  {
+   "word": "system,",
+   "start": 357.36,
+   "end": 358.08
+  },
+  {
+   "word": "który",
+   "start": 358.24,
+   "end": 358.42
+  },
+  {
+   "word": "dużo",
+   "start": 358.42,
+   "end": 359.16
+  },
+  {
+   "word": "będzie",
+   "start": 359.16,
+   "end": 359.42
+  },
+  {
+   "word": "się",
+   "start": 359.42,
+   "end": 359.58
+  },
+  {
+   "word": "nie",
+   "start": 359.58,
+   "end": 359.7
+  },
+  {
+   "word": "różnił",
+   "start": 359.7,
+   "end": 360.1
+  },
+  {
+   "word": "od",
+   "start": 360.1,
+   "end": 360.22
+  },
+  {
+   "word": "tego,",
+   "start": 360.22,
+   "end": 360.4
+  },
+  {
+   "word": "co",
+   "start": 360.42,
+   "end": 360.56
+  },
+  {
+   "word": "na",
+   "start": 360.56,
+   "end": 360.68
+  },
+  {
+   "word": "co",
+   "start": 360.68,
+   "end": 360.8
+  },
+  {
+   "word": "dzień",
+   "start": 360.8,
+   "end": 360.94
+  },
+  {
+   "word": "robimy",
+   "start": 360.94,
+   "end": 361.3
+  },
+  {
+   "word": "i",
+   "start": 361.3,
+   "end": 361.46
+  },
+  {
+   "word": "to",
+   "start": 361.46,
+   "end": 361.6
+  },
+  {
+   "word": "powoduje,",
+   "start": 361.6,
+   "end": 362.08
+  },
+  {
+   "word": "że",
+   "start": 362.16,
+   "end": 362.34
+  },
+  {
+   "word": "jest",
+   "start": 362.34,
+   "end": 363.16
+  },
+  {
+   "word": "duża",
+   "start": 363.16,
+   "end": 363.6
+  },
+  {
+   "word": "niechęć",
+   "start": 363.6,
+   "end": 364.02
+  },
+  {
+   "word": "do",
+   "start": 364.02,
+   "end": 364.16
+  },
+  {
+   "word": "dużych",
+   "start": 364.16,
+   "end": 364.46
+  },
+  {
+   "word": "wdrożeń,",
+   "start": 364.46,
+   "end": 364.9
+  },
+  {
+   "word": "dużych",
+   "start": 365.02,
+   "end": 365.26
+  },
+  {
+   "word": "systemów,",
+   "start": 365.26,
+   "end": 365.8
+  },
+  {
+   "word": "bo",
+   "start": 365.84,
+   "end": 366.12
+  },
+  {
+   "word": "widzę",
+   "start": 366.12,
+   "end": 366.88
+  },
+  {
+   "word": "to",
+   "start": 366.88,
+   "end": 367.1
+  },
+  {
+   "word": "i",
+   "start": 367.1,
+   "end": 367.26
+  },
+  {
+   "word": "to",
+   "start": 367.26,
+   "end": 367.38
+  },
+  {
+   "word": "jest",
+   "start": 367.38,
+   "end": 367.54
+  },
+  {
+   "word": "powtarzający",
+   "start": 367.54,
+   "end": 368.2
+  },
+  {
+   "word": "się",
+   "start": 368.2,
+   "end": 368.32
+  },
+  {
+   "word": "problem,",
+   "start": 368.32,
+   "end": 368.66
+  },
+  {
+   "word": "że",
+   "start": 368.84,
+   "end": 368.94
+  },
+  {
+   "word": "duże",
+   "start": 368.94,
+   "end": 369.34
+  },
+  {
+   "word": "systemy",
+   "start": 369.34,
+   "end": 369.98
+  },
+  {
+   "word": "nie",
+   "start": 369.98,
+   "end": 370.9
+  },
+  {
+   "word": "udaje",
+   "start": 370.9,
+   "end": 371.38
+  },
+  {
+   "word": "się",
+   "start": 371.38,
+   "end": 371.54
+  },
+  {
+   "word": "wdrożyć.",
+   "start": 371.54,
+   "end": 372.06
+  },
+  {
+   "word": "duże",
+   "start": 372.06,
+   "end": 372.76
+  },
+  {
+   "word": "systemy,",
+   "start": 372.76,
+   "end": 373.32
+  },
+  {
+   "word": "wdraża",
+   "start": 373.38,
+   "end": 373.68
+  },
+  {
+   "word": "się",
+   "start": 373.68,
+   "end": 373.8
+  },
+  {
+   "word": "kilka",
+   "start": 373.8,
+   "end": 374.04
+  },
+  {
+   "word": "miesięcy",
+   "start": 374.04,
+   "end": 374.58
+  },
+  {
+   "word": "i",
+   "start": 374.58,
+   "end": 374.74
+  },
+  {
+   "word": "te",
+   "start": 374.74,
+   "end": 374.88
+  },
+  {
+   "word": "wdrożenia",
+   "start": 374.88,
+   "end": 375.36
+  },
+  {
+   "word": "też",
+   "start": 375.36,
+   "end": 375.68
+  },
+  {
+   "word": "nie",
+   "start": 375.68,
+   "end": 375.9
+  },
+  {
+   "word": "kończą",
+   "start": 375.9,
+   "end": 376.22
+  },
+  {
+   "word": "się",
+   "start": 376.22,
+   "end": 376.36
+  },
+  {
+   "word": "sukcesem,",
+   "start": 376.36,
+   "end": 376.74
+  },
+  {
+   "word": "dlatego",
+   "start": 376.82,
+   "end": 376.94
+  },
+  {
+   "word": "że",
+   "start": 376.94,
+   "end": 377.18
+  },
+  {
+   "word": "te",
+   "start": 377.18,
+   "end": 377.3
+  },
+  {
+   "word": "systemy",
+   "start": 377.3,
+   "end": 377.7
+  },
+  {
+   "word": "są",
+   "start": 377.7,
+   "end": 377.94
+  },
+  {
+   "word": "oderwane",
+   "start": 377.94,
+   "end": 378.56
+  },
+  {
+   "word": "od",
+   "start": 378.56,
+   "end": 378.72
+  },
+  {
+   "word": "rzeczywistości.",
+   "start": 378.72,
+   "end": 379.38
+  },
+  {
+   "word": "One",
+   "start": 379.96,
+   "end": 380.1
+  },
+  {
+   "word": "wymagają",
+   "start": 380.1,
+   "end": 380.82
+  },
+  {
+   "word": "od",
+   "start": 380.82,
+   "end": 381.0
+  },
+  {
+   "word": "nas,",
+   "start": 381.0,
+   "end": 381.1
+  },
+  {
+   "word": "żeby",
+   "start": 381.18,
+   "end": 381.3
+  },
+  {
+   "word": "się",
+   "start": 381.3,
+   "end": 381.48
+  },
+  {
+   "word": "dostosować",
+   "start": 381.48,
+   "end": 382.12
+  },
+  {
+   "word": "do",
+   "start": 382.12,
+   "end": 382.36
+  },
+  {
+   "word": "tych",
+   "start": 382.36,
+   "end": 382.5
+  },
+  {
+   "word": "systemów,",
+   "start": 382.5,
+   "end": 383.06
+  },
+  {
+   "word": "a",
+   "start": 383.16,
+   "end": 383.32
+  },
+  {
+   "word": "nie",
+   "start": 383.32,
+   "end": 383.42
+  },
+  {
+   "word": "dostosowują",
+   "start": 383.42,
+   "end": 384.02
+  },
+  {
+   "word": "się",
+   "start": 384.02,
+   "end": 384.18
+  },
+  {
+   "word": "do",
+   "start": 384.18,
+   "end": 384.3
+  },
+  {
+   "word": "nas.",
+   "start": 384.3,
+   "end": 384.52
+  },
+  {
+   "word": "A",
+   "start": 384.94,
+   "end": 385.08
+  },
+  {
+   "word": "jeżeli",
+   "start": 385.08,
+   "end": 385.2
+  },
+  {
+   "word": "w",
+   "start": 385.2,
+   "end": 385.38
+  },
+  {
+   "word": "ogóle",
+   "start": 385.38,
+   "end": 385.6
+  },
+  {
+   "word": "chcemy,",
+   "start": 385.6,
+   "end": 385.92
+  },
+  {
+   "word": "żeby",
+   "start": 386.0,
+   "end": 386.18
+  },
+  {
+   "word": "system",
+   "start": 386.18,
+   "end": 386.98
+  },
+  {
+   "word": "się",
+   "start": 386.98,
+   "end": 387.12
+  },
+  {
+   "word": "dostosował",
+   "start": 387.12,
+   "end": 387.56
+  },
+  {
+   "word": "do",
+   "start": 387.56,
+   "end": 387.7
+  },
+  {
+   "word": "nas",
+   "start": 387.7,
+   "end": 387.86
+  },
+  {
+   "word": "i",
+   "start": 387.86,
+   "end": 387.98
+  },
+  {
+   "word": "chcemy",
+   "start": 387.98,
+   "end": 388.24
+  },
+  {
+   "word": "jakiejś",
+   "start": 388.24,
+   "end": 388.5
+  },
+  {
+   "word": "customowej,",
+   "start": 388.5,
+   "end": 389.18
+  },
+  {
+   "word": "niestandardowej",
+   "start": 390.3,
+   "end": 390.78
+  },
+  {
+   "word": "integracji,",
+   "start": 390.78,
+   "end": 391.26
+  },
+  {
+   "word": "no",
+   "start": 391.48,
+   "end": 392.0
+  },
+  {
+   "word": "to",
+   "start": 392.0,
+   "end": 392.2
+  },
+  {
+   "word": "firmy",
+   "start": 392.2,
+   "end": 392.72
+  },
+  {
+   "word": "tutaj",
+   "start": 392.72,
+   "end": 393.04
+  },
+  {
+   "word": "jakby",
+   "start": 393.04,
+   "end": 393.42
+  },
+  {
+   "word": "powodują,",
+   "start": 393.42,
+   "end": 394.2
+  },
+  {
+   "word": "że",
+   "start": 394.3,
+   "end": 394.4
+  },
+  {
+   "word": "nasze",
+   "start": 394.4,
+   "end": 394.76
+  },
+  {
+   "word": "budżety",
+   "start": 394.76,
+   "end": 395.24
+  },
+  {
+   "word": "wykraczają",
+   "start": 395.24,
+   "end": 396.02
+  },
+  {
+   "word": "na",
+   "start": 396.02,
+   "end": 396.22
+  },
+  {
+   "word": "rozwiązania",
+   "start": 396.22,
+   "end": 396.82
+  },
+  {
+   "word": "IT",
+   "start": 396.82,
+   "end": 397.2
+  },
+  {
+   "word": "bardzo",
+   "start": 397.2,
+   "end": 398.16
+  },
+  {
+   "word": "mocno",
+   "start": 398.16,
+   "end": 398.64
+  },
+  {
+   "word": "poza",
+   "start": 398.64,
+   "end": 399.04
+  },
+  {
+   "word": "planowane",
+   "start": 399.04,
+   "end": 399.68
+  },
+  {
+   "word": "budżety",
+   "start": 399.68,
+   "end": 400.22
+  },
+  {
+   "word": "i",
+   "start": 400.22,
+   "end": 400.9
+  },
+  {
+   "word": "to",
+   "start": 400.9,
+   "end": 401.32
+  },
+  {
+   "word": "jest",
+   "start": 401.32,
+   "end": 401.46
+  },
+  {
+   "word": "też",
+   "start": 401.46,
+   "end": 401.66
+  },
+  {
+   "word": "częsta",
+   "start": 401.66,
+   "end": 402.06
+  },
+  {
+   "word": "blokada",
+   "start": 402.06,
+   "end": 402.48
+  },
+  {
+   "word": "dla",
+   "start": 402.48,
+   "end": 402.7
+  },
+  {
+   "word": "firm,",
+   "start": 402.7,
+   "end": 402.96
+  },
+  {
+   "word": "które",
+   "start": 403.06,
+   "end": 403.36
+  },
+  {
+   "word": "by",
+   "start": 403.36,
+   "end": 404.08
+  },
+  {
+   "word": "chciały",
+   "start": 404.08,
+   "end": 404.36
+  },
+  {
+   "word": "takie",
+   "start": 404.36,
+   "end": 404.52
+  },
+  {
+   "word": "rozwiązania.",
+   "start": 404.52,
+   "end": 405.02
+  },
+  {
+   "word": "My",
+   "start": 405.36,
+   "end": 405.68
+  },
+  {
+   "word": "wychodzimy",
+   "start": 405.68,
+   "end": 406.08
+  },
+  {
+   "word": "z",
+   "start": 406.08,
+   "end": 406.2
+  },
+  {
+   "word": "innego",
+   "start": 406.2,
+   "end": 406.44
+  },
+  {
+   "word": "założenia,",
+   "start": 406.44,
+   "end": 406.94
+  },
+  {
+   "word": "czyli",
+   "start": 406.98,
+   "end": 407.18
+  },
+  {
+   "word": "Excel",
+   "start": 407.18,
+   "end": 407.58
+  },
+  {
+   "word": "miał",
+   "start": 407.58,
+   "end": 407.86
+  },
+  {
+   "word": "pewien",
+   "start": 407.86,
+   "end": 409.06
+  },
+  {
+   "word": "plan",
+   "start": 409.06,
+   "end": 409.44
+  },
+  {
+   "word": "produkcji.",
+   "start": 409.44,
+   "end": 410.1
+  },
+  {
+   "word": "Nie",
+   "start": 410.48,
+   "end": 410.74
+  },
+  {
+   "word": "był",
+   "start": 410.74,
+   "end": 410.98
+  },
+  {
+   "word": "to",
+   "start": 410.98,
+   "end": 411.16
+  },
+  {
+   "word": "może",
+   "start": 411.16,
+   "end": 411.44
+  },
+  {
+   "word": "idealny",
+   "start": 411.44,
+   "end": 412.08
+  },
+  {
+   "word": "sposób",
+   "start": 412.08,
+   "end": 412.34
+  },
+  {
+   "word": "planowania,",
+   "start": 412.34,
+   "end": 413.0
+  },
+  {
+   "word": "nie",
+   "start": 413.1,
+   "end": 413.18
+  },
+  {
+   "word": "był",
+   "start": 413.18,
+   "end": 413.36
+  },
+  {
+   "word": "to",
+   "start": 413.36,
+   "end": 413.7
+  },
+  {
+   "word": "taki,",
+   "start": 413.7,
+   "end": 414.34
+  },
+  {
+   "word": "że",
+   "start": 414.42,
+   "end": 414.5
+  },
+  {
+   "word": "tak",
+   "start": 414.5,
+   "end": 414.6
+  },
+  {
+   "word": "powiem,",
+   "start": 414.6,
+   "end": 414.84
+  },
+  {
+   "word": "książkowy",
+   "start": 414.94,
+   "end": 415.54
+  },
+  {
+   "word": "planowanie",
+   "start": 415.54,
+   "end": 416.26
+  },
+  {
+   "word": "produkcji,",
+   "start": 416.26,
+   "end": 416.88
+  },
+  {
+   "word": "ale",
+   "start": 417.08,
+   "end": 417.64
+  },
+  {
+   "word": "miał",
+   "start": 417.64,
+   "end": 418.2
+  },
+  {
+   "word": "swój",
+   "start": 418.2,
+   "end": 418.44
+  },
+  {
+   "word": "sposób.",
+   "start": 418.44,
+   "end": 418.8
+  },
+  {
+   "word": "Miał",
+   "start": 419.06,
+   "end": 419.18
+  },
+  {
+   "word": "na",
+   "start": 419.18,
+   "end": 419.3
+  },
+  {
+   "word": "tyle",
+   "start": 419.3,
+   "end": 419.42
+  },
+  {
+   "word": "ten",
+   "start": 419.42,
+   "end": 419.58
+  },
+  {
+   "word": "sposób",
+   "start": 419.58,
+   "end": 419.96
+  },
+  {
+   "word": "ułożony,",
+   "start": 419.96,
+   "end": 420.66
+  },
+  {
+   "word": "że",
+   "start": 421.08,
+   "end": 421.36
+  },
+  {
+   "word": "mi",
+   "start": 421.36,
+   "end": 421.7
+  },
+  {
+   "word": "zależał",
+   "start": 421.7,
+   "end": 422.1
+  },
+  {
+   "word": "na",
+   "start": 422.1,
+   "end": 422.22
+  },
+  {
+   "word": "tym,",
+   "start": 422.22,
+   "end": 422.34
+  },
+  {
+   "word": "żeby",
+   "start": 422.4,
+   "end": 422.54
+  },
+  {
+   "word": "odzwierciedlić",
+   "start": 422.54,
+   "end": 423.32
+  },
+  {
+   "word": "jak",
+   "start": 423.32,
+   "end": 423.42
+  },
+  {
+   "word": "najbliżej",
+   "start": 423.42,
+   "end": 423.92
+  },
+  {
+   "word": "tego,",
+   "start": 423.92,
+   "end": 424.12
+  },
+  {
+   "word": "co",
+   "start": 424.16,
+   "end": 424.32
+  },
+  {
+   "word": "on",
+   "start": 424.32,
+   "end": 424.48
+  },
+  {
+   "word": "ma.",
+   "start": 424.48,
+   "end": 424.64
+  },
+  {
+   "word": "I",
+   "start": 424.64,
+   "end": 425.1
+  },
+  {
+   "word": "finalnie",
+   "start": 425.1,
+   "end": 425.6
+  },
+  {
+   "word": "widoki,",
+   "start": 425.6,
+   "end": 426.52
+  },
+  {
+   "word": "które",
+   "start": 426.66,
+   "end": 426.78
+  },
+  {
+   "word": "udało",
+   "start": 426.78,
+   "end": 427.44
+  },
+  {
+   "word": "się",
+   "start": 427.44,
+   "end": 427.58
+  },
+  {
+   "word": "ułożyć,",
+   "start": 427.58,
+   "end": 427.98
+  },
+  {
+   "word": "były",
+   "start": 428.12,
+   "end": 428.22
+  },
+  {
+   "word": "bardzo",
+   "start": 428.22,
+   "end": 428.6
+  },
+  {
+   "word": "bliskie",
+   "start": 428.6,
+   "end": 429.06
+  },
+  {
+   "word": "temu",
+   "start": 429.06,
+   "end": 429.34
+  },
+  {
+   "word": "Excelowi.",
+   "start": 429.34,
+   "end": 429.96
+  },
+  {
+   "word": "Były",
+   "start": 430.22,
+   "end": 430.74
+  },
+  {
+   "word": "o",
+   "start": 430.74,
+   "end": 430.88
+  },
+  {
+   "word": "wiele",
+   "start": 430.88,
+   "end": 431.04
+  },
+  {
+   "word": "bardziej",
+   "start": 431.04,
+   "end": 431.28
+  },
+  {
+   "word": "oczywiście",
+   "start": 431.28,
+   "end": 431.56
+  },
+  {
+   "word": "funkcjonalne,",
+   "start": 431.56,
+   "end": 432.18
+  },
+  {
+   "word": "zapisywały",
+   "start": 432.28,
+   "end": 433.18
+  },
+  {
+   "word": "historię",
+   "start": 433.18,
+   "end": 433.64
+  },
+  {
+   "word": "każdego",
+   "start": 433.64,
+   "end": 434.06
+  },
+  {
+   "word": "z",
+   "start": 434.06,
+   "end": 434.18
+  },
+  {
+   "word": "etapów,",
+   "start": 434.18,
+   "end": 434.56
+  },
+  {
+   "word": "dawały",
+   "start": 435.06,
+   "end": 435.42
+  },
+  {
+   "word": "gigantyczne",
+   "start": 435.42,
+   "end": 436.28
+  },
+  {
+   "word": "możliwości,",
+   "start": 436.28,
+   "end": 436.88
+  },
+  {
+   "word": "ale",
+   "start": 437.08,
+   "end": 437.28
+  },
+  {
+   "word": "nauka",
+   "start": 437.28,
+   "end": 438.18
+  },
+  {
+   "word": "i",
+   "start": 438.18,
+   "end": 438.34
+  },
+  {
+   "word": "wdrożenie",
+   "start": 438.34,
+   "end": 438.78
+  },
+  {
+   "word": "tego",
+   "start": 438.78,
+   "end": 439.02
+  },
+  {
+   "word": "kierownika",
+   "start": 439.02,
+   "end": 439.46
+  },
+  {
+   "word": "produkcji",
+   "start": 439.46,
+   "end": 439.92
+  },
+  {
+   "word": "naprawdę,",
+   "start": 439.92,
+   "end": 440.88
+  },
+  {
+   "word": "uwierzcie",
+   "start": 440.92,
+   "end": 441.78
+  },
+  {
+   "word": "mi,",
+   "start": 441.78,
+   "end": 441.88
+  },
+  {
+   "word": "że",
+   "start": 441.9,
+   "end": 442.02
+  },
+  {
+   "word": "zajęła",
+   "start": 442.02,
+   "end": 442.48
+  },
+  {
+   "word": "godzinę",
+   "start": 442.48,
+   "end": 443.42
+  },
+  {
+   "word": "i",
+   "start": 443.42,
+   "end": 443.92
+  },
+  {
+   "word": "ewentualnie",
+   "start": 443.92,
+   "end": 444.52
+  },
+  {
+   "word": "później",
+   "start": 444.52,
+   "end": 444.84
+  },
+  {
+   "word": "jakieś",
+   "start": 444.84,
+   "end": 445.14
+  },
+  {
+   "word": "tam",
+   "start": 445.14,
+   "end": 445.38
+  },
+  {
+   "word": "uwagi,",
+   "start": 445.38,
+   "end": 445.9
+  },
+  {
+   "word": "czy",
+   "start": 445.94,
+   "end": 446.2
+  },
+  {
+   "word": "możemy",
+   "start": 446.2,
+   "end": 446.6
+  },
+  {
+   "word": "jeszcze",
+   "start": 446.6,
+   "end": 446.94
+  },
+  {
+   "word": "ten",
+   "start": 446.94,
+   "end": 447.22
+  },
+  {
+   "word": "przycisk",
+   "start": 447.22,
+   "end": 447.62
+  },
+  {
+   "word": "tak",
+   "start": 447.62,
+   "end": 447.76
+  },
+  {
+   "word": "zrobić,",
+   "start": 447.76,
+   "end": 448.08
+  },
+  {
+   "word": "a",
+   "start": 448.28,
+   "end": 448.52
+  },
+  {
+   "word": "czy",
+   "start": 448.52,
+   "end": 448.98
+  },
+  {
+   "word": "tu",
+   "start": 448.98,
+   "end": 449.14
+  },
+  {
+   "word": "może",
+   "start": 449.14,
+   "end": 449.34
+  },
+  {
+   "word": "się",
+   "start": 449.34,
+   "end": 449.48
+  },
+  {
+   "word": "inaczej",
+   "start": 449.48,
+   "end": 449.82
+  },
+  {
+   "word": "wyświetlać,",
+   "start": 449.82,
+   "end": 450.46
+  },
+  {
+   "word": "a",
+   "start": 450.62,
+   "end": 451.04
+  },
+  {
+   "word": "jakieś",
+   "start": 451.04,
+   "end": 451.76
+  },
+  {
+   "word": "drobne",
+   "start": 451.76,
+   "end": 452.12
+  },
+  {
+   "word": "tutaj",
+   "start": 452.12,
+   "end": 452.36
+  },
+  {
+   "word": "jakby",
+   "start": 452.36,
+   "end": 452.92
+  },
+  {
+   "word": "poprawki.",
+   "start": 452.92,
+   "end": 453.64
+  },
+  {
+   "word": "ale",
+   "start": 454.64,
+   "end": 455.1
+  },
+  {
+   "word": "to",
+   "start": 455.1,
+   "end": 455.26
+  },
+  {
+   "word": "możliwości",
+   "start": 455.26,
+   "end": 455.8
+  },
+  {
+   "word": "dało",
+   "start": 455.8,
+   "end": 456.14
+  },
+  {
+   "word": "naprawdę",
+   "start": 456.14,
+   "end": 456.54
+  },
+  {
+   "word": "potężne",
+   "start": 456.54,
+   "end": 457.28
+  },
+  {
+   "word": "Open",
+   "start": 457.28,
+   "end": 457.5
+  },
+  {
+   "word": "Mercato,",
+   "start": 457.5,
+   "end": 457.96
+  },
+  {
+   "word": "które",
+   "start": 458.1,
+   "end": 458.28
+  },
+  {
+   "word": "dawało",
+   "start": 458.28,
+   "end": 459.32
+  },
+  {
+   "word": "gigantyczne",
+   "start": 459.32,
+   "end": 460.18
+  },
+  {
+   "word": "podstawy",
+   "start": 460.18,
+   "end": 460.68
+  },
+  {
+   "word": "gotowych",
+   "start": 460.68,
+   "end": 461.22
+  },
+  {
+   "word": "modułów,",
+   "start": 461.22,
+   "end": 461.86
+  },
+  {
+   "word": "z",
+   "start": 462.02,
+   "end": 462.16
+  },
+  {
+   "word": "których",
+   "start": 462.16,
+   "end": 462.28
+  },
+  {
+   "word": "tak",
+   "start": 462.28,
+   "end": 462.42
+  },
+  {
+   "word": "naprawdę",
+   "start": 462.42,
+   "end": 462.72
+  },
+  {
+   "word": "trzeba",
+   "start": 462.72,
+   "end": 462.9
+  },
+  {
+   "word": "było",
+   "start": 462.9,
+   "end": 463.12
+  },
+  {
+   "word": "złożyć",
+   "start": 463.12,
+   "end": 463.56
+  },
+  {
+   "word": "jeden",
+   "start": 463.56,
+   "end": 463.92
+  },
+  {
+   "word": "konkretny",
+   "start": 463.92,
+   "end": 464.7
+  },
+  {
+   "word": "moduł,",
+   "start": 464.7,
+   "end": 466.08
+  },
+  {
+   "word": "jedną",
+   "start": 466.78,
+   "end": 466.94
+  },
+  {
+   "word": "konkretną",
+   "start": 466.94,
+   "end": 467.58
+  },
+  {
+   "word": "tutaj",
+   "start": 467.58,
+   "end": 468.14
+  },
+  {
+   "word": "dla",
+   "start": 468.14,
+   "end": 469.24
+  },
+  {
+   "word": "danego",
+   "start": 469.24,
+   "end": 469.68
+  },
+  {
+   "word": "kierownika",
+   "start": 469.68,
+   "end": 471.2
+  },
+  {
+   "word": "produkcji",
+   "start": 471.2,
+   "end": 471.76
+  },
+  {
+   "word": "konkretny",
+   "start": 471.76,
+   "end": 472.9
+  },
+  {
+   "word": "proces,",
+   "start": 472.9,
+   "end": 473.88
+  },
+  {
+   "word": "do",
+   "start": 474.16,
+   "end": 474.4
+  },
+  {
+   "word": "tego,",
+   "start": 474.4,
+   "end": 474.6
+  },
+  {
+   "word": "żeby",
+   "start": 474.72,
+   "end": 474.9
+  },
+  {
+   "word": "tutaj",
+   "start": 474.9,
+   "end": 475.24
+  },
+  {
+   "word": "to",
+   "start": 475.24,
+   "end": 475.54
+  },
+  {
+   "word": "wdrożenie",
+   "start": 475.54,
+   "end": 476.16
+  },
+  {
+   "word": "zajęło",
+   "start": 476.16,
+   "end": 476.74
+  },
+  {
+   "word": "dosłownie",
+   "start": 476.74,
+   "end": 477.22
+  },
+  {
+   "word": "kilka",
+   "start": 477.22,
+   "end": 477.86
+  },
+  {
+   "word": "godzin.",
+   "start": 477.86,
+   "end": 478.26
+  },
+  {
+   "word": "kilka",
+   "start": 478.26,
+   "end": 479.3
+  },
+  {
+   "word": "godzin",
+   "start": 479.3,
+   "end": 479.64
+  },
+  {
+   "word": "też",
+   "start": 479.64,
+   "end": 479.86
+  },
+  {
+   "word": "mówię",
+   "start": 479.86,
+   "end": 480.14
+  },
+  {
+   "word": "o",
+   "start": 480.14,
+   "end": 480.26
+  },
+  {
+   "word": "takich",
+   "start": 480.26,
+   "end": 480.46
+  },
+  {
+   "word": "godzinach",
+   "start": 480.46,
+   "end": 480.92
+  },
+  {
+   "word": "gdzieś",
+   "start": 480.92,
+   "end": 481.18
+  },
+  {
+   "word": "tam",
+   "start": 481.18,
+   "end": 481.58
+  },
+  {
+   "word": "na",
+   "start": 481.58,
+   "end": 481.72
+  },
+  {
+   "word": "wymianie",
+   "start": 481.72,
+   "end": 482.02
+  },
+  {
+   "word": "na",
+   "start": 482.02,
+   "end": 482.18
+  },
+  {
+   "word": "Whatsappie",
+   "start": 482.18,
+   "end": 482.68
+  },
+  {
+   "word": "i",
+   "start": 482.68,
+   "end": 483.66
+  },
+  {
+   "word": "zapytaniu",
+   "start": 483.66,
+   "end": 484.64
+  },
+  {
+   "word": "się",
+   "start": 484.64,
+   "end": 484.78
+  },
+  {
+   "word": "dlaczego",
+   "start": 484.78,
+   "end": 485.58
+  },
+  {
+   "word": "tak",
+   "start": 485.58,
+   "end": 485.8
+  },
+  {
+   "word": "działa,",
+   "start": 485.8,
+   "end": 486.08
+  },
+  {
+   "word": "a",
+   "start": 486.24,
+   "end": 486.36
+  },
+  {
+   "word": "czy",
+   "start": 486.36,
+   "end": 486.46
+  },
+  {
+   "word": "mogę",
+   "start": 486.46,
+   "end": 486.68
+  },
+  {
+   "word": "tak",
+   "start": 486.68,
+   "end": 486.92
+  },
+  {
+   "word": "żeby",
+   "start": 486.92,
+   "end": 487.12
+  },
+  {
+   "word": "tak",
+   "start": 487.12,
+   "end": 487.28
+  },
+  {
+   "word": "działało",
+   "start": 487.28,
+   "end": 487.7
+  },
+  {
+   "word": "i",
+   "start": 487.7,
+   "end": 487.9
+  },
+  {
+   "word": "na",
+   "start": 487.9,
+   "end": 488.42
+  },
+  {
+   "word": "takiej",
+   "start": 488.42,
+   "end": 488.66
+  },
+  {
+   "word": "zasadzie",
+   "start": 488.66,
+   "end": 489.14
+  },
+  {
+   "word": "wymiany",
+   "start": 489.14,
+   "end": 489.82
+  },
+  {
+   "word": "zdań",
+   "start": 489.82,
+   "end": 490.14
+  },
+  {
+   "word": "i",
+   "start": 490.14,
+   "end": 491.0
+  },
+  {
+   "word": "najlepsze",
+   "start": 491.0,
+   "end": 491.62
+  },
+  {
+   "word": "było",
+   "start": 491.62,
+   "end": 491.76
+  },
+  {
+   "word": "to,",
+   "start": 491.76,
+   "end": 491.88
+  },
+  {
+   "word": "że",
+   "start": 491.94,
+   "end": 492.0
+  },
+  {
+   "word": "efektem",
+   "start": 492.0,
+   "end": 492.48
+  },
+  {
+   "word": "był",
+   "start": 492.48,
+   "end": 492.78
+  },
+  {
+   "word": "wydrukowany",
+   "start": 492.78,
+   "end": 494.0
+  },
+  {
+   "word": "jeden",
+   "start": 494.9,
+   "end": 495.56
+  },
+  {
+   "word": "do",
+   "start": 495.56,
+   "end": 496.14
+  },
+  {
+   "word": "jednego",
+   "start": 496.14,
+   "end": 496.6
+  },
+  {
+   "word": "PDF,",
+   "start": 496.6,
+   "end": 497.04
+  },
+  {
+   "word": "który",
+   "start": 497.54,
+   "end": 497.7
+  },
+  {
+   "word": "przypominał",
+   "start": 497.7,
+   "end": 498.28
+  },
+  {
+   "word": "tego",
+   "start": 498.28,
+   "end": 498.8
+  },
+  {
+   "word": "Excela",
+   "start": 498.8,
+   "end": 499.22
+  },
+  {
+   "word": "wyjściowego",
+   "start": 499.22,
+   "end": 499.92
+  },
+  {
+   "word": "więc",
+   "start": 499.92,
+   "end": 500.82
+  },
+  {
+   "word": "kierownik",
+   "start": 500.82,
+   "end": 501.56
+  },
+  {
+   "word": "produkcji",
+   "start": 501.56,
+   "end": 501.86
+  },
+  {
+   "word": "naprawy",
+   "start": 501.86,
+   "end": 502.14
+  },
+  {
+   "word": "dużo",
+   "start": 502.14,
+   "end": 502.48
+  },
+  {
+   "word": "z",
+   "start": 502.48,
+   "end": 502.76
+  },
+  {
+   "word": "tego",
+   "start": 502.76,
+   "end": 502.94
+  },
+  {
+   "word": "wszystkiego",
+   "start": 502.94,
+   "end": 503.46
+  },
+  {
+   "word": "miał",
+   "start": 503.46,
+   "end": 504.16
+  },
+  {
+   "word": "radości,",
+   "start": 504.16,
+   "end": 504.96
+  },
+  {
+   "word": "że",
+   "start": 505.1,
+   "end": 505.22
+  },
+  {
+   "word": "to",
+   "start": 505.22,
+   "end": 505.62
+  },
+  {
+   "word": "wdrożenie",
+   "start": 505.62,
+   "end": 506.2
+  },
+  {
+   "word": "poszło",
+   "start": 506.2,
+   "end": 506.52
+  },
+  {
+   "word": "bardzo",
+   "start": 506.52,
+   "end": 506.76
+  },
+  {
+   "word": "sprawnie,",
+   "start": 506.76,
+   "end": 507.16
+  },
+  {
+   "word": "a",
+   "start": 507.66,
+   "end": 507.72
+  },
+  {
+   "word": "jak",
+   "start": 507.72,
+   "end": 508.0
+  },
+  {
+   "word": "to",
+   "start": 508.0,
+   "end": 508.1
+  },
+  {
+   "word": "wpłynęło",
+   "start": 508.1,
+   "end": 508.46
+  },
+  {
+   "word": "dalej",
+   "start": 508.46,
+   "end": 508.68
+  },
+  {
+   "word": "na",
+   "start": 508.68,
+   "end": 508.94
+  },
+  {
+   "word": "właściciela,",
+   "start": 508.94,
+   "end": 509.62
+  },
+  {
+   "word": "który",
+   "start": 509.7,
+   "end": 509.82
+  },
+  {
+   "word": "temu",
+   "start": 509.82,
+   "end": 510.16
+  },
+  {
+   "word": "wszystkiemu",
+   "start": 510.16,
+   "end": 510.74
+  },
+  {
+   "word": "chciał,",
+   "start": 510.74,
+   "end": 511.18
+  },
+  {
+   "word": "żeby",
+   "start": 511.2,
+   "end": 511.34
+  },
+  {
+   "word": "te",
+   "start": 511.34,
+   "end": 511.48
+  },
+  {
+   "word": "dane",
+   "start": 511.48,
+   "end": 511.66
+  },
+  {
+   "word": "wszystkie",
+   "start": 511.66,
+   "end": 511.9
+  },
+  {
+   "word": "mieć",
+   "start": 511.9,
+   "end": 512.06
+  },
+  {
+   "word": "w",
+   "start": 512.06,
+   "end": 512.14
+  },
+  {
+   "word": "jednym",
+   "start": 512.14,
+   "end": 512.28
+  },
+  {
+   "word": "miejscu?",
+   "start": 512.28,
+   "end": 512.64
+  },
+  {
+   "word": "No",
+   "start": 512.84,
+   "end": 513.24
+  },
+  {
+   "word": "tak,",
+   "start": 513.24,
+   "end": 513.52
+  },
+  {
+   "word": "że",
+   "start": 513.6,
+   "end": 513.7
+  },
+  {
+   "word": "jeżeli",
+   "start": 513.7,
+   "end": 513.94
+  },
+  {
+   "word": "kierownik",
+   "start": 513.94,
+   "end": 514.64
+  },
+  {
+   "word": "produkcji",
+   "start": 514.64,
+   "end": 515.18
+  },
+  {
+   "word": "uzupełnia",
+   "start": 515.18,
+   "end": 516.1
+  },
+  {
+   "word": "te",
+   "start": 516.1,
+   "end": 516.24
+  },
+  {
+   "word": "dane",
+   "start": 516.24,
+   "end": 516.5
+  },
+  {
+   "word": "i",
+   "start": 516.5,
+   "end": 516.84
+  },
+  {
+   "word": "je",
+   "start": 516.84,
+   "end": 517.14
+  },
+  {
+   "word": "robi,",
+   "start": 517.14,
+   "end": 517.42
+  },
+  {
+   "word": "bo",
+   "start": 517.52,
+   "end": 517.66
+  },
+  {
+   "word": "może",
+   "start": 517.66,
+   "end": 518.18
+  },
+  {
+   "word": "je",
+   "start": 518.18,
+   "end": 518.38
+  },
+  {
+   "word": "łatwo",
+   "start": 518.38,
+   "end": 518.84
+  },
+  {
+   "word": "uzupełniać,",
+   "start": 518.84,
+   "end": 519.56
+  },
+  {
+   "word": "nie",
+   "start": 519.7,
+   "end": 520.1
+  },
+  {
+   "word": "ma",
+   "start": 520.1,
+   "end": 520.32
+  },
+  {
+   "word": "strachu",
+   "start": 520.32,
+   "end": 521.14
+  },
+  {
+   "word": "przed",
+   "start": 521.14,
+   "end": 521.38
+  },
+  {
+   "word": "nowym",
+   "start": 521.38,
+   "end": 521.68
+  },
+  {
+   "word": "systemem,",
+   "start": 521.68,
+   "end": 522.22
+  },
+  {
+   "word": "przed",
+   "start": 522.32,
+   "end": 522.4
+  },
+  {
+   "word": "dużym",
+   "start": 522.4,
+   "end": 522.66
+  },
+  {
+   "word": "wdrożeniem,",
+   "start": 522.66,
+   "end": 523.16
+  },
+  {
+   "word": "zaczyna",
+   "start": 523.28,
+   "end": 523.5
+  },
+  {
+   "word": "z",
+   "start": 523.5,
+   "end": 523.6
+  },
+  {
+   "word": "niego",
+   "start": 523.6,
+   "end": 523.7
+  },
+  {
+   "word": "korzystać,",
+   "start": 523.7,
+   "end": 524.28
+  },
+  {
+   "word": "to",
+   "start": 524.38,
+   "end": 524.92
+  },
+  {
+   "word": "nagle",
+   "start": 524.92,
+   "end": 525.18
+  },
+  {
+   "word": "się",
+   "start": 525.18,
+   "end": 525.38
+  },
+  {
+   "word": "okazało,",
+   "start": 525.38,
+   "end": 525.8
+  },
+  {
+   "word": "że",
+   "start": 525.92,
+   "end": 526.14
+  },
+  {
+   "word": "codzienny",
+   "start": 526.14,
+   "end": 527.08
+  },
+  {
+   "word": "briefing",
+   "start": 527.08,
+   "end": 527.44
+  },
+  {
+   "word": "właściciela",
+   "start": 527.44,
+   "end": 528.74
+  },
+  {
+   "word": "firmy",
+   "start": 528.74,
+   "end": 529.06
+  },
+  {
+   "word": "staje",
+   "start": 529.06,
+   "end": 529.56
+  },
+  {
+   "word": "się",
+   "start": 529.56,
+   "end": 529.68
+  },
+  {
+   "word": "przyjemnością.",
+   "start": 529.68,
+   "end": 530.3
+  },
+  {
+   "word": "Właściciel",
+   "start": 530.82,
+   "end": 531.38
+  },
+  {
+   "word": "dostaje",
+   "start": 531.38,
+   "end": 531.78
+  },
+  {
+   "word": "codziennie",
+   "start": 531.78,
+   "end": 532.18
+  },
+  {
+   "word": "powiadomienie",
+   "start": 532.18,
+   "end": 532.82
+  },
+  {
+   "word": "na",
+   "start": 532.82,
+   "end": 533.46
+  },
+  {
+   "word": "temat",
+   "start": 533.46,
+   "end": 533.86
+  },
+  {
+   "word": "postępów",
+   "start": 533.86,
+   "end": 534.36
+  },
+  {
+   "word": "produkcji,",
+   "start": 534.36,
+   "end": 534.8
+  },
+  {
+   "word": "na",
+   "start": 534.8,
+   "end": 534.94
+  },
+  {
+   "word": "temat",
+   "start": 534.94,
+   "end": 535.1
+  },
+  {
+   "word": "opóźnień",
+   "start": 535.1,
+   "end": 535.6
+  },
+  {
+   "word": "produkcji,",
+   "start": 535.6,
+   "end": 536.02
+  },
+  {
+   "word": "na",
+   "start": 536.1,
+   "end": 536.14
+  },
+  {
+   "word": "temat",
+   "start": 536.14,
+   "end": 536.52
+  },
+  {
+   "word": "tego",
+   "start": 536.52,
+   "end": 537.26
+  },
+  {
+   "word": "danego",
+   "start": 537.26,
+   "end": 538.48
+  },
+  {
+   "word": "zamówienia,",
+   "start": 538.48,
+   "end": 538.96
+  },
+  {
+   "word": "czyli",
+   "start": 539.04,
+   "end": 539.22
+  },
+  {
+   "word": "jak",
+   "start": 539.22,
+   "end": 540.28
+  },
+  {
+   "word": "wygląda",
+   "start": 540.28,
+   "end": 540.68
+  },
+  {
+   "word": "zamówienie",
+   "start": 540.68,
+   "end": 541.24
+  },
+  {
+   "word": "dla",
+   "start": 541.24,
+   "end": 541.5
+  },
+  {
+   "word": "kluczowych",
+   "start": 541.5,
+   "end": 541.92
+  },
+  {
+   "word": "klientów.",
+   "start": 541.92,
+   "end": 542.48
+  },
+  {
+   "word": "I",
+   "start": 542.6,
+   "end": 542.82
+  },
+  {
+   "word": "dostaje",
+   "start": 542.82,
+   "end": 543.16
+  },
+  {
+   "word": "listę",
+   "start": 543.16,
+   "end": 543.48
+  },
+  {
+   "word": "tych",
+   "start": 543.48,
+   "end": 543.58
+  },
+  {
+   "word": "kluczowych",
+   "start": 543.58,
+   "end": 543.94
+  },
+  {
+   "word": "klientów.",
+   "start": 543.94,
+   "end": 544.36
+  },
+  {
+   "word": "Dostaje",
+   "start": 544.64,
+   "end": 545.2
+  },
+  {
+   "word": "możliwość",
+   "start": 545.2,
+   "end": 546.18
+  },
+  {
+   "word": "generowania",
+   "start": 546.18,
+   "end": 547.56
+  },
+  {
+   "word": "oferty",
+   "start": 547.56,
+   "end": 548.68
+  },
+  {
+   "word": "z",
+   "start": 548.68,
+   "end": 549.58
+  },
+  {
+   "word": "samego",
+   "start": 549.58,
+   "end": 550.32
+  },
+  {
+   "word": "komunikatora.",
+   "start": 550.32,
+   "end": 551.14
+  },
+  {
+   "word": "Czy",
+   "start": 551.26,
+   "end": 551.4
+  },
+  {
+   "word": "to",
+   "start": 551.4,
+   "end": 551.48
+  },
+  {
+   "word": "będzie",
+   "start": 551.48,
+   "end": 551.62
+  },
+  {
+   "word": "WhatsApp,",
+   "start": 551.62,
+   "end": 551.96
+  },
+  {
+   "word": "czy",
+   "start": 552.04,
+   "end": 552.14
+  },
+  {
+   "word": "Slack,",
+   "start": 552.14,
+   "end": 552.38
+  },
+  {
+   "word": "nie",
+   "start": 552.46,
+   "end": 552.6
+  },
+  {
+   "word": "ma",
+   "start": 552.6,
+   "end": 552.7
+  },
+  {
+   "word": "to",
+   "start": 552.7,
+   "end": 552.8
+  },
+  {
+   "word": "dużego",
+   "start": 552.8,
+   "end": 553.32
+  },
+  {
+   "word": "znaczenia,",
+   "start": 553.32,
+   "end": 553.78
+  },
+  {
+   "word": "jeżeli",
+   "start": 553.78,
+   "end": 554.0
+  },
+  {
+   "word": "chodzi",
+   "start": 554.0,
+   "end": 554.18
+  },
+  {
+   "word": "o",
+   "start": 554.18,
+   "end": 554.28
+  },
+  {
+   "word": "konfigurację.",
+   "start": 554.28,
+   "end": 554.92
+  },
+  {
+   "word": "Sam",
+   "start": 555.62,
+   "end": 555.9
+  },
+  {
+   "word": "właściciel",
+   "start": 555.9,
+   "end": 556.28
+  },
+  {
+   "word": "w",
+   "start": 556.28,
+   "end": 556.38
+  },
+  {
+   "word": "ogóle",
+   "start": 556.38,
+   "end": 556.52
+  },
+  {
+   "word": "nie",
+   "start": 556.52,
+   "end": 556.82
+  },
+  {
+   "word": "jest",
+   "start": 556.82,
+   "end": 557.16
+  },
+  {
+   "word": "potrzebny",
+   "start": 557.16,
+   "end": 557.74
+  },
+  {
+   "word": "do",
+   "start": 557.74,
+   "end": 557.86
+  },
+  {
+   "word": "tego,",
+   "start": 557.86,
+   "end": 558.02
+  },
+  {
+   "word": "żeby",
+   "start": 558.1,
+   "end": 558.24
+  },
+  {
+   "word": "w",
+   "start": 558.24,
+   "end": 558.38
+  },
+  {
+   "word": "tym",
+   "start": 558.38,
+   "end": 558.5
+  },
+  {
+   "word": "systemie",
+   "start": 558.5,
+   "end": 559.04
+  },
+  {
+   "word": "do",
+   "start": 559.04,
+   "end": 559.58
+  },
+  {
+   "word": "niego",
+   "start": 559.58,
+   "end": 559.96
+  },
+  {
+   "word": "wchodzić,",
+   "start": 559.96,
+   "end": 560.42
+  },
+  {
+   "word": "bo",
+   "start": 560.44,
+   "end": 560.56
+  },
+  {
+   "word": "jeżeli",
+   "start": 560.56,
+   "end": 560.82
+  },
+  {
+   "word": "wiemy,",
+   "start": 560.82,
+   "end": 561.54
+  },
+  {
+   "word": "jak",
+   "start": 561.54,
+   "end": 561.72
+  },
+  {
+   "word": "praca",
+   "start": 561.72,
+   "end": 562.06
+  },
+  {
+   "word": "właściciela",
+   "start": 562.06,
+   "end": 562.56
+  },
+  {
+   "word": "często",
+   "start": 562.56,
+   "end": 562.76
+  },
+  {
+   "word": "wygląda",
+   "start": 562.76,
+   "end": 563.22
+  },
+  {
+   "word": "tak,",
+   "start": 563.22,
+   "end": 563.5
+  },
+  {
+   "word": "że",
+   "start": 563.5,
+   "end": 563.66
+  },
+  {
+   "word": "siedzimy",
+   "start": 563.66,
+   "end": 564.22
+  },
+  {
+   "word": "na",
+   "start": 564.22,
+   "end": 564.32
+  },
+  {
+   "word": "telefonie,",
+   "start": 564.32,
+   "end": 564.88
+  },
+  {
+   "word": "to",
+   "start": 565.48,
+   "end": 565.66
+  },
+  {
+   "word": "ten",
+   "start": 565.66,
+   "end": 566.98
+  },
+  {
+   "word": "asystent",
+   "start": 566.98,
+   "end": 567.54
+  },
+  {
+   "word": "AI",
+   "start": 567.54,
+   "end": 567.86
+  },
+  {
+   "word": "w",
+   "start": 567.86,
+   "end": 568.52
+  },
+  {
+   "word": "połączeniu",
+   "start": 568.52,
+   "end": 568.9
+  },
+  {
+   "word": "z",
+   "start": 568.9,
+   "end": 569.04
+  },
+  {
+   "word": "mózgiem",
+   "start": 569.04,
+   "end": 569.4
+  },
+  {
+   "word": "spowodował,",
+   "start": 569.4,
+   "end": 569.96
+  },
+  {
+   "word": "że",
+   "start": 570.06,
+   "end": 570.24
+  },
+  {
+   "word": "właściciel",
+   "start": 570.24,
+   "end": 571.66
+  },
+  {
+   "word": "wpisuje",
+   "start": 571.66,
+   "end": 572.46
+  },
+  {
+   "word": "utwórz",
+   "start": 572.46,
+   "end": 573.5
+  },
+  {
+   "word": "mi",
+   "start": 573.5,
+   "end": 573.62
+  },
+  {
+   "word": "zamówienie",
+   "start": 573.62,
+   "end": 574.2
+  },
+  {
+   "word": "dla",
+   "start": 574.2,
+   "end": 574.72
+  },
+  {
+   "word": "tego",
+   "start": 574.72,
+   "end": 574.9
+  },
+  {
+   "word": "klienta",
+   "start": 574.9,
+   "end": 575.44
+  },
+  {
+   "word": "i",
+   "start": 575.44,
+   "end": 576.14
+  },
+  {
+   "word": "dostajesz",
+   "start": 576.14,
+   "end": 576.62
+  },
+  {
+   "word": "informację,",
+   "start": 576.62,
+   "end": 577.16
+  },
+  {
+   "word": "że",
+   "start": 577.24,
+   "end": 577.36
+  },
+  {
+   "word": "takie",
+   "start": 577.36,
+   "end": 577.76
+  },
+  {
+   "word": "i",
+   "start": 577.76,
+   "end": 577.82
+  },
+  {
+   "word": "takie",
+   "start": 577.82,
+   "end": 577.98
+  },
+  {
+   "word": "zamówienie",
+   "start": 577.98,
+   "end": 578.46
+  },
+  {
+   "word": "było",
+   "start": 578.46,
+   "end": 578.8
+  },
+  {
+   "word": "w",
+   "start": 578.8,
+   "end": 580.08
+  },
+  {
+   "word": "niedawnym",
+   "start": 580.08,
+   "end": 580.5
+  },
+  {
+   "word": "czasie",
+   "start": 580.5,
+   "end": 580.68
+  },
+  {
+   "word": "stworzone,",
+   "start": 580.68,
+   "end": 581.2
+  },
+  {
+   "word": "czy",
+   "start": 581.4,
+   "end": 581.68
+  },
+  {
+   "word": "chcesz",
+   "start": 581.68,
+   "end": 581.94
+  },
+  {
+   "word": "które",
+   "start": 581.94,
+   "end": 582.1
+  },
+  {
+   "word": "zduplikować,",
+   "start": 582.1,
+   "end": 583.0
+  },
+  {
+   "word": "czy",
+   "start": 583.08,
+   "end": 583.12
+  },
+  {
+   "word": "chcesz",
+   "start": 583.12,
+   "end": 583.32
+  },
+  {
+   "word": "całkowicie",
+   "start": 583.32,
+   "end": 583.78
+  },
+  {
+   "word": "nowe",
+   "start": 583.78,
+   "end": 584.02
+  },
+  {
+   "word": "stworzyć",
+   "start": 584.02,
+   "end": 584.42
+  },
+  {
+   "word": "dla",
+   "start": 584.42,
+   "end": 584.56
+  },
+  {
+   "word": "tego",
+   "start": 584.56,
+   "end": 584.68
+  },
+  {
+   "word": "klienta",
+   "start": 584.68,
+   "end": 585.1
+  },
+  {
+   "word": "i",
+   "start": 585.1,
+   "end": 585.7
+  },
+  {
+   "word": "nie",
+   "start": 585.7,
+   "end": 586.24
+  },
+  {
+   "word": "wychodząc",
+   "start": 586.24,
+   "end": 586.7
+  },
+  {
+   "word": "z",
+   "start": 586.7,
+   "end": 586.98
+  },
+  {
+   "word": "żadnego",
+   "start": 586.98,
+   "end": 587.32
+  },
+  {
+   "word": "komunikatora",
+   "start": 587.32,
+   "end": 588.06
+  },
+  {
+   "word": "i",
+   "start": 588.06,
+   "end": 588.2
+  },
+  {
+   "word": "robiąc",
+   "start": 588.2,
+   "end": 588.46
+  },
+  {
+   "word": "to",
+   "start": 588.46,
+   "end": 588.58
+  },
+  {
+   "word": "w",
+   "start": 588.58,
+   "end": 588.76
+  },
+  {
+   "word": "bardzo",
+   "start": 588.76,
+   "end": 588.96
+  },
+  {
+   "word": "w",
+   "start": 588.96,
+   "end": 589.16
+  },
+  {
+   "word": "następny",
+   "start": 589.16,
+   "end": 589.54
+  },
+  {
+   "word": "i",
+   "start": 589.54,
+   "end": 589.84
+  },
+  {
+   "word": "banalny",
+   "start": 589.84,
+   "end": 590.8
+  },
+  {
+   "word": "wręcz",
+   "start": 590.8,
+   "end": 591.04
+  },
+  {
+   "word": "sposób,",
+   "start": 591.04,
+   "end": 591.52
+  },
+  {
+   "word": "w",
+   "start": 591.76,
+   "end": 592.2
+  },
+  {
+   "word": "zasadzie",
+   "start": 592.2,
+   "end": 592.42
+  },
+  {
+   "word": "tylko",
+   "start": 592.42,
+   "end": 592.58
+  },
+  {
+   "word": "klikania",
+   "start": 592.58,
+   "end": 593.08
+  },
+  {
+   "word": "w",
+   "start": 593.08,
+   "end": 594.08
+  },
+  {
+   "word": "menu,",
+   "start": 594.08,
+   "end": 594.38
+  },
+  {
+   "word": "na",
+   "start": 594.56,
+   "end": 594.7
+  },
+  {
+   "word": "przykład",
+   "start": 594.7,
+   "end": 594.86
+  },
+  {
+   "word": "w",
+   "start": 594.86,
+   "end": 594.98
+  },
+  {
+   "word": "Telegramie,",
+   "start": 594.98,
+   "end": 595.56
+  },
+  {
+   "word": "powoduje,",
+   "start": 595.68,
+   "end": 596.46
+  },
+  {
+   "word": "że",
+   "start": 596.54,
+   "end": 596.72
+  },
+  {
+   "word": "w",
+   "start": 596.72,
+   "end": 596.96
+  },
+  {
+   "word": "trzech",
+   "start": 596.96,
+   "end": 597.26
+  },
+  {
+   "word": "kliknięcia",
+   "start": 597.26,
+   "end": 597.86
+  },
+  {
+   "word": "masz",
+   "start": 597.86,
+   "end": 598.66
+  },
+  {
+   "word": "gotowe",
+   "start": 598.66,
+   "end": 599.1
+  },
+  {
+   "word": "nowe",
+   "start": 599.1,
+   "end": 599.54
+  },
+  {
+   "word": "zamówienie,",
+   "start": 599.54,
+   "end": 600.0
+  },
+  {
+   "word": "masz",
+   "start": 600.42,
+   "end": 600.72
+  },
+  {
+   "word": "gotową",
+   "start": 600.72,
+   "end": 601.04
+  },
+  {
+   "word": "nową",
+   "start": 601.04,
+   "end": 601.32
+  },
+  {
+   "word": "ofertę.",
+   "start": 601.32,
+   "end": 601.88
+  },
+  {
+   "word": "Poczekaj,",
+   "start": 602.04,
+   "end": 602.44
+  },
+  {
+   "word": "zatrzymam",
+   "start": 602.5,
+   "end": 602.84
+  },
+  {
+   "word": "Cię",
+   "start": 602.84,
+   "end": 602.96
+  },
+  {
+   "word": "tu",
+   "start": 602.96,
+   "end": 603.06
+  },
+  {
+   "word": "na",
+   "start": 603.06,
+   "end": 604.04
+  },
+  {
+   "word": "chwilę.",
+   "start": 604.04,
+   "end": 604.38
+  },
+  {
+   "word": "Robię",
+   "start": 604.52,
+   "end": 604.8
+  },
+  {
+   "word": "konsultacje,",
+   "start": 604.8,
+   "end": 605.7
+  },
+  {
+   "word": "na",
+   "start": 605.92,
+   "end": 606.06
+  },
+  {
+   "word": "których",
+   "start": 606.06,
+   "end": 606.46
+  },
+  {
+   "word": "przechodzimy",
+   "start": 606.46,
+   "end": 607.1
+  },
+  {
+   "word": "przez",
+   "start": 607.1,
+   "end": 607.38
+  },
+  {
+   "word": "Twój",
+   "start": 607.38,
+   "end": 607.74
+  },
+  {
+   "word": "proces",
+   "start": 607.74,
+   "end": 608.16
+  },
+  {
+   "word": "i",
+   "start": 608.16,
+   "end": 608.56
+  },
+  {
+   "word": "wychodzisz",
+   "start": 608.56,
+   "end": 609.0
+  },
+  {
+   "word": "z",
+   "start": 609.0,
+   "end": 609.18
+  },
+  {
+   "word": "odpowiedzią,",
+   "start": 609.18,
+   "end": 609.72
+  },
+  {
+   "word": "czy",
+   "start": 609.76,
+   "end": 609.88
+  },
+  {
+   "word": "to",
+   "start": 609.88,
+   "end": 610.0
+  },
+  {
+   "word": "w",
+   "start": 610.0,
+   "end": 610.16
+  },
+  {
+   "word": "ogóle",
+   "start": 610.16,
+   "end": 610.36
+  },
+  {
+   "word": "się",
+   "start": 610.36,
+   "end": 610.56
+  },
+  {
+   "word": "opłaca,",
+   "start": 610.56,
+   "end": 611.12
+  },
+  {
+   "word": "czy",
+   "start": 611.22,
+   "end": 611.32
+  },
+  {
+   "word": "to",
+   "start": 611.32,
+   "end": 611.42
+  },
+  {
+   "word": "jest",
+   "start": 611.42,
+   "end": 611.54
+  },
+  {
+   "word": "dla",
+   "start": 611.54,
+   "end": 611.68
+  },
+  {
+   "word": "Ciebie,",
+   "start": 611.68,
+   "end": 612.04
+  },
+  {
+   "word": "bez",
+   "start": 612.2,
+   "end": 612.4
+  },
+  {
+   "word": "zobowiązań,",
+   "start": 612.4,
+   "end": 613.12
+  },
+  {
+   "word": "że",
+   "start": 613.24,
+   "end": 613.72
+  },
+  {
+   "word": "cokolwiek",
+   "start": 613.72,
+   "end": 614.48
+  },
+  {
+   "word": "budujemy.",
+   "start": 614.48,
+   "end": 615.02
+  },
+  {
+   "word": "Link",
+   "start": 615.74,
+   "end": 616.3
+  },
+  {
+   "word": "na",
+   "start": 616.3,
+   "end": 616.44
+  },
+  {
+   "word": "dole",
+   "start": 616.44,
+   "end": 616.64
+  },
+  {
+   "word": "masz",
+   "start": 616.64,
+   "end": 616.88
+  },
+  {
+   "word": "w",
+   "start": 616.88,
+   "end": 617.0
+  },
+  {
+   "word": "opisie,",
+   "start": 617.0,
+   "end": 617.3
+  },
+  {
+   "word": "odezwij",
+   "start": 617.38,
+   "end": 617.68
+  },
+  {
+   "word": "się",
+   "start": 617.68,
+   "end": 617.8
+  },
+  {
+   "word": "do",
+   "start": 617.8,
+   "end": 617.92
+  },
+  {
+   "word": "mnie",
+   "start": 617.92,
+   "end": 618.04
+  },
+  {
+   "word": "na",
+   "start": 618.04,
+   "end": 618.22
+  },
+  {
+   "word": "Whatsapp,",
+   "start": 618.22,
+   "end": 618.62
+  },
+  {
+   "word": "albo",
+   "start": 618.62,
+   "end": 618.96
+  },
+  {
+   "word": "na",
+   "start": 618.96,
+   "end": 619.34
+  },
+  {
+   "word": "LinkedIn,",
+   "start": 619.34,
+   "end": 619.92
+  },
+  {
+   "word": "ewentualnie",
+   "start": 620.2,
+   "end": 621.36
+  },
+  {
+   "word": "umów,",
+   "start": 621.36,
+   "end": 621.84
+  },
+  {
+   "word": "spotkanie",
+   "start": 621.94,
+   "end": 622.74
+  },
+  {
+   "word": "tutaj,",
+   "start": 622.74,
+   "end": 623.18
+  },
+  {
+   "word": "gdzie",
+   "start": 623.42,
+   "end": 624.02
+  },
+  {
+   "word": "będziesz,",
+   "start": 624.02,
+   "end": 624.44
+  },
+  {
+   "word": "masz",
+   "start": 624.64,
+   "end": 625.06
+  },
+  {
+   "word": "na",
+   "start": 625.06,
+   "end": 625.18
+  },
+  {
+   "word": "stronie",
+   "start": 625.18,
+   "end": 625.54
+  },
+  {
+   "word": "opcję",
+   "start": 625.54,
+   "end": 626.52
+  },
+  {
+   "word": "umów,",
+   "start": 626.52,
+   "end": 626.84
+  },
+  {
+   "word": "konsultacje.",
+   "start": 626.92,
+   "end": 627.48
+  },
+  {
+   "word": "Wybranie",
+   "start": 627.66,
+   "end": 628.22
+  },
+  {
+   "word": "na",
+   "start": 628.22,
+   "end": 628.34
+  },
+  {
+   "word": "przykład",
+   "start": 628.34,
+   "end": 628.54
+  },
+  {
+   "word": "do",
+   "start": 628.54,
+   "end": 629.16
+  },
+  {
+   "word": "tego",
+   "start": 629.16,
+   "end": 629.46
+  },
+  {
+   "word": "wszystkiego",
+   "start": 629.46,
+   "end": 630.0
+  },
+  {
+   "word": "jako",
+   "start": 630.0,
+   "end": 630.76
+  },
+  {
+   "word": "bazy",
+   "start": 630.76,
+   "end": 631.32
+  },
+  {
+   "word": "narzędzia,",
+   "start": 631.32,
+   "end": 632.36
+  },
+  {
+   "word": "jakim",
+   "start": 632.42,
+   "end": 632.56
+  },
+  {
+   "word": "jest",
+   "start": 632.56,
+   "end": 632.72
+  },
+  {
+   "word": "Obsidian",
+   "start": 632.72,
+   "end": 633.26
+  },
+  {
+   "word": "i",
+   "start": 633.26,
+   "end": 634.24
+  },
+  {
+   "word": "narzędzia,",
+   "start": 634.24,
+   "end": 634.66
+  },
+  {
+   "word": "jakim",
+   "start": 634.66,
+   "end": 634.9
+  },
+  {
+   "word": "jest",
+   "start": 634.9,
+   "end": 635.12
+  },
+  {
+   "word": "Hermes",
+   "start": 635.12,
+   "end": 636.02
+  },
+  {
+   "word": "i",
+   "start": 636.02,
+   "end": 636.18
+  },
+  {
+   "word": "połączenie",
+   "start": 636.18,
+   "end": 636.7
+  },
+  {
+   "word": "tego",
+   "start": 636.7,
+   "end": 636.96
+  },
+  {
+   "word": "jeszcze",
+   "start": 636.96,
+   "end": 637.36
+  },
+  {
+   "word": "z",
+   "start": 637.36,
+   "end": 637.72
+  },
+  {
+   "word": "kodeksem,",
+   "start": 637.72,
+   "end": 638.84
+  },
+  {
+   "word": "czyli",
+   "start": 639.02,
+   "end": 639.14
+  },
+  {
+   "word": "te",
+   "start": 639.14,
+   "end": 639.28
+  },
+  {
+   "word": "trzy",
+   "start": 639.28,
+   "end": 639.5
+  },
+  {
+   "word": "narzędzia",
+   "start": 639.5,
+   "end": 639.92
+  },
+  {
+   "word": "łączymy",
+   "start": 639.92,
+   "end": 640.36
+  },
+  {
+   "word": "w",
+   "start": 640.36,
+   "end": 640.52
+  },
+  {
+   "word": "jedno,",
+   "start": 640.52,
+   "end": 640.76
+  },
+  {
+   "word": "powoduje,",
+   "start": 641.02,
+   "end": 641.74
+  },
+  {
+   "word": "że",
+   "start": 641.8,
+   "end": 641.88
+  },
+  {
+   "word": "dostajesz",
+   "start": 641.88,
+   "end": 642.48
+  },
+  {
+   "word": "naprawdę",
+   "start": 642.48,
+   "end": 643.06
+  },
+  {
+   "word": "gigantyczne",
+   "start": 643.06,
+   "end": 644.12
+  },
+  {
+   "word": "fundamenty",
+   "start": 644.12,
+   "end": 644.86
+  },
+  {
+   "word": "pod",
+   "start": 644.86,
+   "end": 645.18
+  },
+  {
+   "word": "agenta",
+   "start": 645.18,
+   "end": 645.78
+  },
+  {
+   "word": "AI,",
+   "start": 645.78,
+   "end": 646.12
+  },
+  {
+   "word": "który",
+   "start": 646.42,
+   "end": 646.86
+  },
+  {
+   "word": "wymaga",
+   "start": 646.86,
+   "end": 647.62
+  },
+  {
+   "word": "fundamentów,",
+   "start": 647.62,
+   "end": 648.5
+  },
+  {
+   "word": "ale",
+   "start": 648.66,
+   "end": 648.76
+  },
+  {
+   "word": "daje",
+   "start": 648.76,
+   "end": 649.06
+  },
+  {
+   "word": "też",
+   "start": 649.06,
+   "end": 649.24
+  },
+  {
+   "word": "tą",
+   "start": 649.24,
+   "end": 649.42
+  },
+  {
+   "word": "możliwość",
+   "start": 649.42,
+   "end": 650.04
+  },
+  {
+   "word": "zarządzania",
+   "start": 650.04,
+   "end": 651.2
+  },
+  {
+   "word": "naprawdę",
+   "start": 651.2,
+   "end": 652.6
+  },
+  {
+   "word": "wszechstronnego",
+   "start": 652.6,
+   "end": 654.16
+  },
+  {
+   "word": "firmą",
+   "start": 654.16,
+   "end": 654.7
+  },
+  {
+   "word": "i",
+   "start": 654.7,
+   "end": 654.92
+  },
+  {
+   "word": "dostajesz",
+   "start": 654.92,
+   "end": 655.38
+  },
+  {
+   "word": "project",
+   "start": 655.38,
+   "end": 655.8
+  },
+  {
+   "word": "managera,",
+   "start": 655.8,
+   "end": 656.32
+  },
+  {
+   "word": "który",
+   "start": 656.5,
+   "end": 656.66
+  },
+  {
+   "word": "przypomina",
+   "start": 656.66,
+   "end": 657.62
+  },
+  {
+   "word": "Ci",
+   "start": 657.62,
+   "end": 657.74
+  },
+  {
+   "word": "o",
+   "start": 657.74,
+   "end": 657.86
+  },
+  {
+   "word": "ważnych",
+   "start": 657.86,
+   "end": 658.12
+  },
+  {
+   "word": "sprawach,",
+   "start": 658.12,
+   "end": 658.58
+  },
+  {
+   "word": "przypomina",
+   "start": 658.72,
+   "end": 659.12
+  },
+  {
+   "word": "Ci",
+   "start": 659.12,
+   "end": 659.32
+  },
+  {
+   "word": "o",
+   "start": 659.32,
+   "end": 659.62
+  },
+  {
+   "word": "tym,",
+   "start": 659.62,
+   "end": 659.8
+  },
+  {
+   "word": "jakie",
+   "start": 659.8,
+   "end": 660.04
+  },
+  {
+   "word": "są",
+   "start": 660.04,
+   "end": 661.16
+  },
+  {
+   "word": "opóźnienia",
+   "start": 661.16,
+   "end": 661.94
+  },
+  {
+   "word": "na",
+   "start": 661.94,
+   "end": 662.12
+  },
+  {
+   "word": "produkcji.",
+   "start": 662.12,
+   "end": 662.68
+  },
+  {
+   "word": "I",
+   "start": 663.24,
+   "end": 663.34
+  },
+  {
+   "word": "co",
+   "start": 663.34,
+   "end": 663.82
+  },
+  {
+   "word": "najciekawsze",
+   "start": 663.82,
+   "end": 664.5
+  },
+  {
+   "word": "w",
+   "start": 664.5,
+   "end": 664.62
+  },
+  {
+   "word": "tym",
+   "start": 664.62,
+   "end": 664.72
+  },
+  {
+   "word": "wszystkim,",
+   "start": 664.72,
+   "end": 665.08
+  },
+  {
+   "word": "ten",
+   "start": 665.28,
+   "end": 665.68
+  },
+  {
+   "word": "kontekst",
+   "start": 665.68,
+   "end": 666.32
+  },
+  {
+   "word": "jest",
+   "start": 666.32,
+   "end": 666.66
+  },
+  {
+   "word": "cały",
+   "start": 666.66,
+   "end": 666.9
+  },
+  {
+   "word": "czas",
+   "start": 666.9,
+   "end": 667.1
+  },
+  {
+   "word": "odświeżany,",
+   "start": 667.1,
+   "end": 667.74
+  },
+  {
+   "word": "dlatego,",
+   "start": 667.74,
+   "end": 668.54
+  },
+  {
+   "word": "że",
+   "start": 668.8,
+   "end": 668.88
+  },
+  {
+   "word": "pamięć",
+   "start": 668.88,
+   "end": 669.56
+  },
+  {
+   "word": "w",
+   "start": 669.56,
+   "end": 670.26
+  },
+  {
+   "word": "Hermesie,",
+   "start": 670.26,
+   "end": 670.96
+  },
+  {
+   "word": "w",
+   "start": 671.02,
+   "end": 671.08
+  },
+  {
+   "word": "Obsidianie",
+   "start": 671.08,
+   "end": 671.64
+  },
+  {
+   "word": "jest",
+   "start": 671.64,
+   "end": 671.94
+  },
+  {
+   "word": "na",
+   "start": 671.94,
+   "end": 672.16
+  },
+  {
+   "word": "bieżąco",
+   "start": 672.16,
+   "end": 672.5
+  },
+  {
+   "word": "zapisywana.",
+   "start": 672.5,
+   "end": 673.18
+  },
+  {
+   "word": "Hermes",
+   "start": 673.92,
+   "end": 674.32
+  },
+  {
+   "word": "też",
+   "start": 674.32,
+   "end": 674.56
+  },
+  {
+   "word": "uczy",
+   "start": 674.56,
+   "end": 675.3
+  },
+  {
+   "word": "się",
+   "start": 675.3,
+   "end": 675.6
+  },
+  {
+   "word": "i",
+   "start": 675.6,
+   "end": 676.46
+  },
+  {
+   "word": "buduje",
+   "start": 676.46,
+   "end": 676.92
+  },
+  {
+   "word": "skillę",
+   "start": 676.92,
+   "end": 677.36
+  },
+  {
+   "word": "na",
+   "start": 677.36,
+   "end": 677.52
+  },
+  {
+   "word": "podstawie",
+   "start": 677.52,
+   "end": 677.94
+  },
+  {
+   "word": "tego,",
+   "start": 677.94,
+   "end": 678.12
+  },
+  {
+   "word": "jak",
+   "start": 678.16,
+   "end": 678.3
+  },
+  {
+   "word": "Ty",
+   "start": 678.3,
+   "end": 678.4
+  },
+  {
+   "word": "pracujesz.",
+   "start": 678.4,
+   "end": 678.94
+  },
+  {
+   "word": "I",
+   "start": 679.18,
+   "end": 679.68
+  },
+  {
+   "word": "nie",
+   "start": 679.68,
+   "end": 680.18
+  },
+  {
+   "word": "ma",
+   "start": 680.18,
+   "end": 680.32
+  },
+  {
+   "word": "tam",
+   "start": 680.32,
+   "end": 680.48
+  },
+  {
+   "word": "możliwości",
+   "start": 680.48,
+   "end": 681.18
+  },
+  {
+   "word": "takiej,",
+   "start": 681.18,
+   "end": 681.56
+  },
+  {
+   "word": "że",
+   "start": 681.84,
+   "end": 682.22
+  },
+  {
+   "word": "on",
+   "start": 682.22,
+   "end": 682.44
+  },
+  {
+   "word": "straci",
+   "start": 682.44,
+   "end": 682.9
+  },
+  {
+   "word": "kontekst",
+   "start": 682.9,
+   "end": 683.5
+  },
+  {
+   "word": "albo",
+   "start": 683.5,
+   "end": 683.72
+  },
+  {
+   "word": "za",
+   "start": 683.72,
+   "end": 683.86
+  },
+  {
+   "word": "mocno",
+   "start": 683.86,
+   "end": 684.14
+  },
+  {
+   "word": "go",
+   "start": 684.14,
+   "end": 684.24
+  },
+  {
+   "word": "wypełni,",
+   "start": 684.24,
+   "end": 684.7
+  },
+  {
+   "word": "bo",
+   "start": 684.88,
+   "end": 685.28
+  },
+  {
+   "word": "na",
+   "start": 685.28,
+   "end": 685.82
+  },
+  {
+   "word": "bieżąco",
+   "start": 685.82,
+   "end": 686.32
+  },
+  {
+   "word": "on",
+   "start": 686.32,
+   "end": 686.8
+  },
+  {
+   "word": "ma",
+   "start": 686.8,
+   "end": 687.52
+  },
+  {
+   "word": "dostęp",
+   "start": 687.52,
+   "end": 687.88
+  },
+  {
+   "word": "do",
+   "start": 687.88,
+   "end": 688.18
+  },
+  {
+   "word": "najnowszej",
+   "start": 688.18,
+   "end": 689.18
+  },
+  {
+   "word": "pamięci,",
+   "start": 689.18,
+   "end": 689.72
+  },
+  {
+   "word": "ma",
+   "start": 689.9,
+   "end": 689.96
+  },
+  {
+   "word": "dostęp",
+   "start": 689.96,
+   "end": 690.26
+  },
+  {
+   "word": "do",
+   "start": 690.26,
+   "end": 690.38
+  },
+  {
+   "word": "najnowszych",
+   "start": 690.38,
+   "end": 690.8
+  },
+  {
+   "word": "plików,",
+   "start": 690.8,
+   "end": 691.14
+  },
+  {
+   "word": "najnowszych",
+   "start": 691.22,
+   "end": 691.6
+  },
+  {
+   "word": "zmian",
+   "start": 691.6,
+   "end": 691.94
+  },
+  {
+   "word": "i",
+   "start": 691.94,
+   "end": 692.88
+  },
+  {
+   "word": "za",
+   "start": 692.88,
+   "end": 693.5
+  },
+  {
+   "word": "każdym",
+   "start": 693.5,
+   "end": 693.84
+  },
+  {
+   "word": "razem",
+   "start": 693.84,
+   "end": 694.0
+  },
+  {
+   "word": "je",
+   "start": 694.0,
+   "end": 694.14
+  },
+  {
+   "word": "pobiera",
+   "start": 694.14,
+   "end": 694.42
+  },
+  {
+   "word": "na",
+   "start": 694.42,
+   "end": 694.56
+  },
+  {
+   "word": "świeżo.",
+   "start": 694.56,
+   "end": 694.92
+  },
+  {
+   "word": "nie",
+   "start": 694.92,
+   "end": 695.54
+  },
+  {
+   "word": "musi",
+   "start": 695.54,
+   "end": 696.06
+  },
+  {
+   "word": "wracać",
+   "start": 696.06,
+   "end": 696.56
+  },
+  {
+   "word": "tak",
+   "start": 696.56,
+   "end": 696.66
+  },
+  {
+   "word": "jak",
+   "start": 696.66,
+   "end": 696.8
+  },
+  {
+   "word": "to",
+   "start": 696.8,
+   "end": 696.92
+  },
+  {
+   "word": "właśnie",
+   "start": 696.92,
+   "end": 697.12
+  },
+  {
+   "word": "w",
+   "start": 697.12,
+   "end": 697.24
+  },
+  {
+   "word": "chatu",
+   "start": 697.24,
+   "end": 697.48
+  },
+  {
+   "word": "GPT",
+   "start": 697.48,
+   "end": 697.86
+  },
+  {
+   "word": "na",
+   "start": 697.86,
+   "end": 698.0
+  },
+  {
+   "word": "zasadzie,",
+   "start": 698.0,
+   "end": 698.34
+  },
+  {
+   "word": "jeżeli",
+   "start": 698.38,
+   "end": 698.5
+  },
+  {
+   "word": "mamy",
+   "start": 698.5,
+   "end": 698.72
+  },
+  {
+   "word": "okno",
+   "start": 698.72,
+   "end": 699.26
+  },
+  {
+   "word": "tutaj",
+   "start": 699.26,
+   "end": 699.82
+  },
+  {
+   "word": "rozmowy",
+   "start": 699.82,
+   "end": 700.26
+  },
+  {
+   "word": "sprzed",
+   "start": 700.26,
+   "end": 700.5
+  },
+  {
+   "word": "miesiąca",
+   "start": 700.5,
+   "end": 700.96
+  },
+  {
+   "word": "i",
+   "start": 700.96,
+   "end": 701.14
+  },
+  {
+   "word": "my",
+   "start": 701.14,
+   "end": 701.28
+  },
+  {
+   "word": "byśmy",
+   "start": 701.28,
+   "end": 701.56
+  },
+  {
+   "word": "chcieli",
+   "start": 701.56,
+   "end": 701.8
+  },
+  {
+   "word": "wrócić",
+   "start": 701.8,
+   "end": 702.06
+  },
+  {
+   "word": "do",
+   "start": 702.06,
+   "end": 702.2
+  },
+  {
+   "word": "tego,",
+   "start": 702.2,
+   "end": 702.38
+  },
+  {
+   "word": "co",
+   "start": 702.4,
+   "end": 702.5
+  },
+  {
+   "word": "było",
+   "start": 702.5,
+   "end": 702.68
+  },
+  {
+   "word": "pół",
+   "start": 702.68,
+   "end": 702.84
+  },
+  {
+   "word": "roku",
+   "start": 702.84,
+   "end": 703.1
+  },
+  {
+   "word": "wcześniej,",
+   "start": 703.1,
+   "end": 703.48
+  },
+  {
+   "word": "to",
+   "start": 703.72,
+   "end": 704.18
+  },
+  {
+   "word": "system",
+   "start": 704.18,
+   "end": 705.42
+  },
+  {
+   "word": "typu",
+   "start": 705.42,
+   "end": 706.22
+  },
+  {
+   "word": "chat",
+   "start": 706.22,
+   "end": 706.54
+  },
+  {
+   "word": "GPT",
+   "start": 706.54,
+   "end": 707.02
+  },
+  {
+   "word": "musi",
+   "start": 707.02,
+   "end": 707.54
+  },
+  {
+   "word": "odnieść",
+   "start": 707.54,
+   "end": 708.16
+  },
+  {
+   "word": "się",
+   "start": 708.16,
+   "end": 708.3
+  },
+  {
+   "word": "i",
+   "start": 708.3,
+   "end": 708.46
+  },
+  {
+   "word": "znaleźć",
+   "start": 708.46,
+   "end": 708.76
+  },
+  {
+   "word": "na",
+   "start": 708.76,
+   "end": 708.84
+  },
+  {
+   "word": "przykład",
+   "start": 708.84,
+   "end": 708.96
+  },
+  {
+   "word": "coś,",
+   "start": 708.96,
+   "end": 709.16
+  },
+  {
+   "word": "co",
+   "start": 709.2,
+   "end": 709.28
+  },
+  {
+   "word": "było",
+   "start": 709.28,
+   "end": 709.44
+  },
+  {
+   "word": "rok",
+   "start": 709.44,
+   "end": 709.62
+  },
+  {
+   "word": "temu.",
+   "start": 709.62,
+   "end": 709.88
+  },
+  {
+   "word": "A",
+   "start": 710.6,
+   "end": 710.8
+  },
+  {
+   "word": "jak",
+   "start": 710.8,
+   "end": 711.12
+  },
+  {
+   "word": "wiemy,",
+   "start": 711.12,
+   "end": 711.38
+  },
+  {
+   "word": "technicznie",
+   "start": 711.46,
+   "end": 713.04
+  },
+  {
+   "word": "nie",
+   "start": 713.04,
+   "end": 713.18
+  },
+  {
+   "word": "jest",
+   "start": 713.18,
+   "end": 713.3
+  },
+  {
+   "word": "to",
+   "start": 713.3,
+   "end": 713.42
+  },
+  {
+   "word": "możliwe,",
+   "start": 713.42,
+   "end": 713.78
+  },
+  {
+   "word": "żeby",
+   "start": 713.84,
+   "end": 713.98
+  },
+  {
+   "word": "tu",
+   "start": 713.98,
+   "end": 714.12
+  },
+  {
+   "word": "się",
+   "start": 714.12,
+   "end": 714.22
+  },
+  {
+   "word": "cofnąć,",
+   "start": 714.22,
+   "end": 714.52
+  },
+  {
+   "word": "bo",
+   "start": 714.6,
+   "end": 714.7
+  },
+  {
+   "word": "chat",
+   "start": 714.7,
+   "end": 715.18
+  },
+  {
+   "word": "GPT",
+   "start": 715.18,
+   "end": 715.54
+  },
+  {
+   "word": "nie",
+   "start": 715.54,
+   "end": 715.64
+  },
+  {
+   "word": "zapisuje",
+   "start": 715.64,
+   "end": 716.06
+  },
+  {
+   "word": "tych",
+   "start": 716.06,
+   "end": 716.22
+  },
+  {
+   "word": "plików.",
+   "start": 716.22,
+   "end": 716.62
+  },
+  {
+   "word": "Nasza",
+   "start": 716.84,
+   "end": 717.1
+  },
+  {
+   "word": "rozmowa",
+   "start": 717.1,
+   "end": 717.46
+  },
+  {
+   "word": "jest",
+   "start": 717.46,
+   "end": 717.76
+  },
+  {
+   "word": "jednym",
+   "start": 717.76,
+   "end": 718.38
+  },
+  {
+   "word": "wielkim",
+   "start": 718.38,
+   "end": 718.76
+  },
+  {
+   "word": "plikiem,",
+   "start": 718.76,
+   "end": 719.12
+  },
+  {
+   "word": "a",
+   "start": 719.22,
+   "end": 719.3
+  },
+  {
+   "word": "ten",
+   "start": 719.3,
+   "end": 719.5
+  },
+  {
+   "word": "plik",
+   "start": 719.5,
+   "end": 719.74
+  },
+  {
+   "word": "kiedyś",
+   "start": 719.74,
+   "end": 720.1
+  },
+  {
+   "word": "kończy",
+   "start": 720.1,
+   "end": 720.62
+  },
+  {
+   "word": "i",
+   "start": 720.62,
+   "end": 720.76
+  },
+  {
+   "word": "ona",
+   "start": 720.76,
+   "end": 720.94
+  },
+  {
+   "word": "nadpisuje",
+   "start": 720.94,
+   "end": 722.08
+  },
+  {
+   "word": "te",
+   "start": 722.08,
+   "end": 722.24
+  },
+  {
+   "word": "dane",
+   "start": 722.24,
+   "end": 722.52
+  },
+  {
+   "word": "i",
+   "start": 722.52,
+   "end": 723.08
+  },
+  {
+   "word": "dlatego",
+   "start": 723.08,
+   "end": 723.38
+  },
+  {
+   "word": "też",
+   "start": 723.38,
+   "end": 723.8
+  },
+  {
+   "word": "to",
+   "start": 723.8,
+   "end": 723.96
+  },
+  {
+   "word": "zaczyna",
+   "start": 723.96,
+   "end": 724.32
+  },
+  {
+   "word": "haucynować.",
+   "start": 724.32,
+   "end": 724.9
+  },
+  {
+   "word": "A",
+   "start": 725.04,
+   "end": 725.36
+  },
+  {
+   "word": "w",
+   "start": 725.36,
+   "end": 725.46
+  },
+  {
+   "word": "przypadku,",
+   "start": 725.46,
+   "end": 725.78
+  },
+  {
+   "word": "kiedy",
+   "start": 725.84,
+   "end": 726.02
+  },
+  {
+   "word": "te",
+   "start": 726.02,
+   "end": 726.18
+  },
+  {
+   "word": "dane",
+   "start": 726.18,
+   "end": 726.4
+  },
+  {
+   "word": "są",
+   "start": 726.4,
+   "end": 726.58
+  },
+  {
+   "word": "na",
+   "start": 726.58,
+   "end": 726.72
+  },
+  {
+   "word": "bieżąco",
+   "start": 726.72,
+   "end": 727.08
+  },
+  {
+   "word": "zapisywane",
+   "start": 727.08,
+   "end": 727.68
+  },
+  {
+   "word": "i",
+   "start": 727.68,
+   "end": 727.96
+  },
+  {
+   "word": "co",
+   "start": 727.96,
+   "end": 728.46
+  },
+  {
+   "word": "najciekawsze,",
+   "start": 728.46,
+   "end": 728.94
+  },
+  {
+   "word": "możesz",
+   "start": 729.3,
+   "end": 729.58
+  },
+  {
+   "word": "do",
+   "start": 729.58,
+   "end": 729.72
+  },
+  {
+   "word": "tych",
+   "start": 729.72,
+   "end": 729.84
+  },
+  {
+   "word": "wszystkich",
+   "start": 729.84,
+   "end": 730.16
+  },
+  {
+   "word": "całej",
+   "start": 730.16,
+   "end": 730.7
+  },
+  {
+   "word": "pamięci",
+   "start": 730.7,
+   "end": 731.08
+  },
+  {
+   "word": "mieć",
+   "start": 731.08,
+   "end": 731.28
+  },
+  {
+   "word": "wgląd.",
+   "start": 731.28,
+   "end": 731.68
+  },
+  {
+   "word": "I",
+   "start": 731.82,
+   "end": 732.1
+  },
+  {
+   "word": "to",
+   "start": 732.1,
+   "end": 732.2
+  },
+  {
+   "word": "nie",
+   "start": 732.2,
+   "end": 732.32
+  },
+  {
+   "word": "wgląd",
+   "start": 732.32,
+   "end": 732.8
+  },
+  {
+   "word": "do",
+   "start": 732.8,
+   "end": 733.02
+  },
+  {
+   "word": "0",
+   "start": 733.02,
+   "end": 733.4
+  },
+  {
+   "word": "i",
+   "start": 733.4,
+   "end": 734.7
+  },
+  {
+   "word": "1,",
+   "start": 734.7,
+   "end": 734.9
+  },
+  {
+   "word": "jak",
+   "start": 735.28,
+   "end": 735.68
+  },
+  {
+   "word": "to",
+   "start": 735.68,
+   "end": 735.82
+  },
+  {
+   "word": "myślimy",
+   "start": 735.82,
+   "end": 736.22
+  },
+  {
+   "word": "o",
+   "start": 736.22,
+   "end": 736.34
+  },
+  {
+   "word": "pamięci",
+   "start": 736.34,
+   "end": 736.7
+  },
+  {
+   "word": "na",
+   "start": 736.7,
+   "end": 736.78
+  },
+  {
+   "word": "przykład",
+   "start": 736.78,
+   "end": 736.92
+  },
+  {
+   "word": "RAM,",
+   "start": 736.92,
+   "end": 737.2
+  },
+  {
+   "word": "pamięci",
+   "start": 737.38,
+   "end": 738.28
+  },
+  {
+   "word": "tak",
+   "start": 738.28,
+   "end": 738.4
+  },
+  {
+   "word": "nam",
+   "start": 738.4,
+   "end": 738.52
+  },
+  {
+   "word": "się",
+   "start": 738.52,
+   "end": 738.64
+  },
+  {
+   "word": "kojarzą",
+   "start": 738.64,
+   "end": 739.06
+  },
+  {
+   "word": "w",
+   "start": 739.06,
+   "end": 739.16
+  },
+  {
+   "word": "tym",
+   "start": 739.16,
+   "end": 739.26
+  },
+  {
+   "word": "wszystkim,",
+   "start": 739.26,
+   "end": 739.6
+  },
+  {
+   "word": "gdzie",
+   "start": 739.8,
+   "end": 739.96
+  },
+  {
+   "word": "nie",
+   "start": 739.96,
+   "end": 740.8
+  },
+  {
+   "word": "wiemy,",
+   "start": 740.8,
+   "end": 741.04
+  },
+  {
+   "word": "co",
+   "start": 741.06,
+   "end": 741.2
+  },
+  {
+   "word": "ten",
+   "start": 741.2,
+   "end": 741.34
+  },
+  {
+   "word": "ciąg",
+   "start": 741.34,
+   "end": 741.66
+  },
+  {
+   "word": "znaków",
+   "start": 741.66,
+   "end": 742.42
+  },
+  {
+   "word": "znaczy.",
+   "start": 742.42,
+   "end": 742.82
+  },
+  {
+   "word": "W",
+   "start": 743.54,
+   "end": 744.1
+  },
+  {
+   "word": "przypadku",
+   "start": 744.1,
+   "end": 744.36
+  },
+  {
+   "word": "Obsidiana",
+   "start": 744.36,
+   "end": 745.16
+  },
+  {
+   "word": "Hermesa",
+   "start": 745.16,
+   "end": 745.72
+  },
+  {
+   "word": "wchodzisz",
+   "start": 745.72,
+   "end": 746.74
+  },
+  {
+   "word": "nawet",
+   "start": 746.74,
+   "end": 746.94
+  },
+  {
+   "word": "na",
+   "start": 746.94,
+   "end": 747.38
+  },
+  {
+   "word": "taki",
+   "start": 747.38,
+   "end": 747.7
+  },
+  {
+   "word": "serwer,",
+   "start": 747.7,
+   "end": 748.2
+  },
+  {
+   "word": "wchodzisz",
+   "start": 748.68,
+   "end": 749.06
+  },
+  {
+   "word": "na",
+   "start": 749.06,
+   "end": 749.24
+  },
+  {
+   "word": "ten",
+   "start": 749.24,
+   "end": 749.52
+  },
+  {
+   "word": "profil",
+   "start": 749.52,
+   "end": 750.52
+  },
+  {
+   "word": "Obsidiana",
+   "start": 750.52,
+   "end": 751.52
+  },
+  {
+   "word": "i",
+   "start": 751.52,
+   "end": 752.38
+  },
+  {
+   "word": "Ty",
+   "start": 752.38,
+   "end": 752.56
+  },
+  {
+   "word": "widzisz",
+   "start": 752.56,
+   "end": 752.98
+  },
+  {
+   "word": "pliki",
+   "start": 752.98,
+   "end": 753.36
+  },
+  {
+   "word": "tak",
+   "start": 753.36,
+   "end": 753.56
+  },
+  {
+   "word": "zwane",
+   "start": 753.56,
+   "end": 753.82
+  },
+  {
+   "word": "markdown.",
+   "start": 753.82,
+   "end": 754.4
+  },
+  {
+   "word": "Pliki",
+   "start": 754.62,
+   "end": 755.18
+  },
+  {
+   "word": "o",
+   "start": 755.18,
+   "end": 755.52
+  },
+  {
+   "word": "tej",
+   "start": 755.52,
+   "end": 755.86
+  },
+  {
+   "word": "samej",
+   "start": 755.86,
+   "end": 756.14
+  },
+  {
+   "word": "strukturze,",
+   "start": 756.14,
+   "end": 756.78
+  },
+  {
+   "word": "powtarzające",
+   "start": 756.9,
+   "end": 757.64
+  },
+  {
+   "word": "się,",
+   "start": 757.64,
+   "end": 757.88
+  },
+  {
+   "word": "z",
+   "start": 758.1,
+   "end": 758.46
+  },
+  {
+   "word": "historią",
+   "start": 758.46,
+   "end": 758.94
+  },
+  {
+   "word": "tego,",
+   "start": 758.94,
+   "end": 759.16
+  },
+  {
+   "word": "jak",
+   "start": 759.28,
+   "end": 759.34
+  },
+  {
+   "word": "to",
+   "start": 759.34,
+   "end": 759.44
+  },
+  {
+   "word": "jest",
+   "start": 759.44,
+   "end": 759.52
+  },
+  {
+   "word": "zapisywane",
+   "start": 759.52,
+   "end": 760.14
+  },
+  {
+   "word": "i",
+   "start": 760.14,
+   "end": 760.82
+  },
+  {
+   "word": "łącząc",
+   "start": 760.82,
+   "end": 761.74
+  },
+  {
+   "word": "to",
+   "start": 761.74,
+   "end": 761.86
+  },
+  {
+   "word": "właśnie",
+   "start": 761.86,
+   "end": 762.14
+  },
+  {
+   "word": "w",
+   "start": 762.14,
+   "end": 762.24
+  },
+  {
+   "word": "taki",
+   "start": 762.24,
+   "end": 762.42
+  },
+  {
+   "word": "mózg.",
+   "start": 762.42,
+   "end": 762.78
+  },
+  {
+   "word": "Jak",
+   "start": 762.88,
+   "end": 762.88
+  },
+  {
+   "word": "sobie",
+   "start": 762.88,
+   "end": 763.02
+  },
+  {
+   "word": "właśnie",
+   "start": 763.02,
+   "end": 763.58
+  },
+  {
+   "word": "Obsidian",
+   "start": 763.58,
+   "end": 764.5
+  },
+  {
+   "word": "potrafi",
+   "start": 764.5,
+   "end": 765.04
+  },
+  {
+   "word": "łączyć",
+   "start": 765.04,
+   "end": 765.7
+  },
+  {
+   "word": "bardzo",
+   "start": 765.7,
+   "end": 765.96
+  },
+  {
+   "word": "dobrze,",
+   "start": 765.96,
+   "end": 766.3
+  },
+  {
+   "word": "jest",
+   "start": 766.54,
+   "end": 766.88
+  },
+  {
+   "word": "genialnym",
+   "start": 766.88,
+   "end": 767.4
+  },
+  {
+   "word": "narzędziem,",
+   "start": 767.4,
+   "end": 768.1
+  },
+  {
+   "word": "które",
+   "start": 768.22,
+   "end": 768.4
+  },
+  {
+   "word": "bardzo",
+   "start": 768.4,
+   "end": 769.16
+  },
+  {
+   "word": "dobrze",
+   "start": 769.16,
+   "end": 769.64
+  },
+  {
+   "word": "nadaje",
+   "start": 769.64,
+   "end": 770.02
+  },
+  {
+   "word": "się",
+   "start": 770.02,
+   "end": 770.18
+  },
+  {
+   "word": "na",
+   "start": 770.18,
+   "end": 770.46
+  },
+  {
+   "word": "mózg",
+   "start": 770.46,
+   "end": 771.34
+  },
+  {
+   "word": "firmowy,",
+   "start": 771.34,
+   "end": 771.86
+  },
+  {
+   "word": "na",
+   "start": 772.28,
+   "end": 772.46
+  },
+  {
+   "word": "mózg",
+   "start": 772.46,
+   "end": 772.88
+  },
+  {
+   "word": "nie",
+   "start": 772.88,
+   "end": 773.04
+  },
+  {
+   "word": "tylko",
+   "start": 773.04,
+   "end": 773.24
+  },
+  {
+   "word": "firmowy,",
+   "start": 773.24,
+   "end": 773.64
+  },
+  {
+   "word": "ale",
+   "start": 773.68,
+   "end": 773.8
+  },
+  {
+   "word": "też",
+   "start": 773.8,
+   "end": 773.94
+  },
+  {
+   "word": "nawet",
+   "start": 773.94,
+   "end": 774.22
+  },
+  {
+   "word": "pod",
+   "start": 774.22,
+   "end": 774.52
+  },
+  {
+   "word": "jakieś",
+   "start": 774.52,
+   "end": 775.18
+  },
+  {
+   "word": "mniejsze",
+   "start": 775.18,
+   "end": 775.5
+  },
+  {
+   "word": "projekty,",
+   "start": 775.5,
+   "end": 776.04
+  },
+  {
+   "word": "ale",
+   "start": 776.28,
+   "end": 776.7
+  },
+  {
+   "word": "ma",
+   "start": 776.7,
+   "end": 777.06
+  },
+  {
+   "word": "bardzo",
+   "start": 777.06,
+   "end": 777.86
+  },
+  {
+   "word": "dobry",
+   "start": 777.86,
+   "end": 778.2
+  },
+  {
+   "word": "kontekst,",
+   "start": 778.2,
+   "end": 778.68
+  },
+  {
+   "word": "ma",
+   "start": 778.78,
+   "end": 778.96
+  },
+  {
+   "word": "masę",
+   "start": 778.96,
+   "end": 779.76
+  },
+  {
+   "word": "wiedzy",
+   "start": 779.76,
+   "end": 780.12
+  },
+  {
+   "word": "do",
+   "start": 780.12,
+   "end": 780.26
+  },
+  {
+   "word": "tego,",
+   "start": 780.26,
+   "end": 780.54
+  },
+  {
+   "word": "która",
+   "start": 780.54,
+   "end": 781.56
+  },
+  {
+   "word": "się",
+   "start": 781.56,
+   "end": 781.76
+  },
+  {
+   "word": "zapisuje",
+   "start": 781.76,
+   "end": 782.24
+  },
+  {
+   "word": "do",
+   "start": 782.24,
+   "end": 782.36
+  },
+  {
+   "word": "tego,",
+   "start": 782.36,
+   "end": 782.56
+  },
+  {
+   "word": "żeby",
+   "start": 782.68,
+   "end": 782.84
+  },
+  {
+   "word": "bardzo",
+   "start": 782.84,
+   "end": 783.82
+  },
+  {
+   "word": "trafnie",
+   "start": 783.82,
+   "end": 784.64
+  },
+  {
+   "word": "dawać",
+   "start": 784.64,
+   "end": 785.2
+  },
+  {
+   "word": "to,",
+   "start": 785.2,
+   "end": 785.88
+  },
+  {
+   "word": "jak",
+   "start": 786.12,
+   "end": 786.62
+  },
+  {
+   "word": "daną",
+   "start": 786.62,
+   "end": 787.36
+  },
+  {
+   "word": "decyzję",
+   "start": 787.36,
+   "end": 787.7
+  },
+  {
+   "word": "mamy",
+   "start": 787.7,
+   "end": 787.9
+  },
+  {
+   "word": "podjąć.",
+   "start": 787.9,
+   "end": 788.36
+  },
+  {
+   "word": "On",
+   "start": 788.48,
+   "end": 788.58
+  },
+  {
+   "word": "nie",
+   "start": 788.58,
+   "end": 788.7
+  },
+  {
+   "word": "wymyśla,",
+   "start": 788.7,
+   "end": 789.22
+  },
+  {
+   "word": "on",
+   "start": 789.4,
+   "end": 789.58
+  },
+  {
+   "word": "bierze",
+   "start": 789.58,
+   "end": 789.84
+  },
+  {
+   "word": "je",
+   "start": 789.84,
+   "end": 789.94
+  },
+  {
+   "word": "na",
+   "start": 789.94,
+   "end": 790.06
+  },
+  {
+   "word": "bieżąco,",
+   "start": 790.06,
+   "end": 790.56
+  },
+  {
+   "word": "on",
+   "start": 791.12,
+   "end": 791.24
+  },
+  {
+   "word": "ma",
+   "start": 791.24,
+   "end": 791.62
+  },
+  {
+   "word": "wszystkie",
+   "start": 791.62,
+   "end": 791.98
+  },
+  {
+   "word": "powiązania",
+   "start": 791.98,
+   "end": 792.54
+  },
+  {
+   "word": "między",
+   "start": 792.54,
+   "end": 792.78
+  },
+  {
+   "word": "sobą,",
+   "start": 792.78,
+   "end": 793.12
+  },
+  {
+   "word": "dzięki",
+   "start": 793.2,
+   "end": 793.34
+  },
+  {
+   "word": "temu",
+   "start": 793.34,
+   "end": 793.72
+  },
+  {
+   "word": "dostajemy",
+   "start": 793.72,
+   "end": 794.86
+  },
+  {
+   "word": "naprawdę",
+   "start": 794.86,
+   "end": 795.36
+  },
+  {
+   "word": "wysokiej",
+   "start": 795.36,
+   "end": 796.16
+  },
+  {
+   "word": "jakości",
+   "start": 796.16,
+   "end": 796.64
+  },
+  {
+   "word": "dane,",
+   "start": 796.64,
+   "end": 796.92
+  },
+  {
+   "word": "na",
+   "start": 797.22,
+   "end": 797.52
+  },
+  {
+   "word": "podstawie",
+   "start": 797.52,
+   "end": 797.86
+  },
+  {
+   "word": "których",
+   "start": 797.86,
+   "end": 798.04
+  },
+  {
+   "word": "możemy",
+   "start": 798.04,
+   "end": 798.46
+  },
+  {
+   "word": "podjąć",
+   "start": 798.46,
+   "end": 799.08
+  },
+  {
+   "word": "decyzję.",
+   "start": 799.08,
+   "end": 799.78
+  },
+  {
+   "word": "Więc",
+   "start": 799.88,
+   "end": 800.0
+  },
+  {
+   "word": "tak",
+   "start": 800.0,
+   "end": 800.64
+  },
+  {
+   "word": "to",
+   "start": 800.64,
+   "end": 800.84
+  },
+  {
+   "word": "pokrótce",
+   "start": 800.84,
+   "end": 801.44
+  },
+  {
+   "word": "o",
+   "start": 801.44,
+   "end": 801.58
+  },
+  {
+   "word": "agentach",
+   "start": 801.58,
+   "end": 802.0
+  },
+  {
+   "word": "AI.",
+   "start": 802.0,
+   "end": 802.28
+  },
+  {
+   "word": "Miało",
+   "start": 802.56,
+   "end": 802.94
+  },
+  {
+   "word": "być",
+   "start": 802.94,
+   "end": 803.1
+  },
+  {
+   "word": "krótko,",
+   "start": 803.1,
+   "end": 803.46
+  },
+  {
+   "word": "miało",
+   "start": 803.56,
+   "end": 803.74
+  },
+  {
+   "word": "być",
+   "start": 803.74,
+   "end": 803.92
+  },
+  {
+   "word": "szybko,",
+   "start": 803.92,
+   "end": 804.28
+  },
+  {
+   "word": "ale",
+   "start": 804.4,
+   "end": 804.54
+  },
+  {
+   "word": "jakby",
+   "start": 804.54,
+   "end": 804.84
+  },
+  {
+   "word": "bez",
+   "start": 804.84,
+   "end": 805.64
+  },
+  {
+   "word": "tego",
+   "start": 805.64,
+   "end": 805.9
+  },
+  {
+   "word": "kontekstu,",
+   "start": 805.9,
+   "end": 806.42
+  },
+  {
+   "word": "bez",
+   "start": 806.52,
+   "end": 806.62
+  },
+  {
+   "word": "tych",
+   "start": 806.62,
+   "end": 806.76
+  },
+  {
+   "word": "fundamentów",
+   "start": 806.76,
+   "end": 807.64
+  },
+  {
+   "word": "chciałem",
+   "start": 807.64,
+   "end": 808.16
+  },
+  {
+   "word": "Wam",
+   "start": 808.16,
+   "end": 808.28
+  },
+  {
+   "word": "tylko",
+   "start": 808.28,
+   "end": 808.46
+  },
+  {
+   "word": "pokazać,",
+   "start": 808.46,
+   "end": 809.02
+  },
+  {
+   "word": "że",
+   "start": 809.02,
+   "end": 809.28
+  },
+  {
+   "word": "zrobienie",
+   "start": 809.28,
+   "end": 810.86
+  },
+  {
+   "word": "dużego",
+   "start": 810.86,
+   "end": 811.92
+  },
+  {
+   "word": "kroku",
+   "start": 811.92,
+   "end": 812.42
+  },
+  {
+   "word": "dla",
+   "start": 812.42,
+   "end": 813.22
+  },
+  {
+   "word": "firmy",
+   "start": 813.22,
+   "end": 813.6
+  },
+  {
+   "word": "nie",
+   "start": 813.6,
+   "end": 814.26
+  },
+  {
+   "word": "jest",
+   "start": 814.26,
+   "end": 814.36
+  },
+  {
+   "word": "źliwe,",
+   "start": 814.36,
+   "end": 814.68
+  },
+  {
+   "word": "a",
+   "start": 814.76,
+   "end": 814.84
+  },
+  {
+   "word": "dużym",
+   "start": 814.84,
+   "end": 815.12
+  },
+  {
+   "word": "krokiem",
+   "start": 815.12,
+   "end": 815.4
+  },
+  {
+   "word": "oczywiście",
+   "start": 815.4,
+   "end": 815.76
+  },
+  {
+   "word": "w",
+   "start": 815.76,
+   "end": 815.94
+  },
+  {
+   "word": "tych",
+   "start": 815.94,
+   "end": 816.04
+  },
+  {
+   "word": "czasach,",
+   "start": 816.04,
+   "end": 816.46
+  },
+  {
+   "word": "gdzie",
+   "start": 816.68,
+   "end": 816.9
+  },
+  {
+   "word": "ciągle",
+   "start": 816.9,
+   "end": 817.8
+  },
+  {
+   "word": "dostajemy",
+   "start": 817.8,
+   "end": 818.14
+  },
+  {
+   "word": "komunikaty,",
+   "start": 818.14,
+   "end": 818.76
+  },
+  {
+   "word": "że",
+   "start": 818.82,
+   "end": 818.98
+  },
+  {
+   "word": "musisz",
+   "start": 818.98,
+   "end": 819.56
+  },
+  {
+   "word": "wdrożyć",
+   "start": 819.56,
+   "end": 819.92
+  },
+  {
+   "word": "AI,",
+   "start": 819.92,
+   "end": 820.2
+  },
+  {
+   "word": "musi",
+   "start": 820.44,
+   "end": 820.56
+  },
+  {
+   "word": "być",
+   "start": 820.56,
+   "end": 820.74
+  },
+  {
+   "word": "AI,",
+   "start": 820.74,
+   "end": 821.06
+  },
+  {
+   "word": "bo",
+   "start": 821.24,
+   "end": 821.34
+  },
+  {
+   "word": "cała",
+   "start": 821.34,
+   "end": 821.84
+  },
+  {
+   "word": "firma",
+   "start": 821.84,
+   "end": 822.08
+  },
+  {
+   "word": "Ci",
+   "start": 822.08,
+   "end": 822.2
+  },
+  {
+   "word": "ucieka,",
+   "start": 822.2,
+   "end": 822.58
+  },
+  {
+   "word": "musimy",
+   "start": 823.2,
+   "end": 823.72
+  },
+  {
+   "word": "być",
+   "start": 823.72,
+   "end": 823.98
+  },
+  {
+   "word": "świadomi",
+   "start": 823.98,
+   "end": 824.34
+  },
+  {
+   "word": "do",
+   "start": 824.34,
+   "end": 824.48
+  },
+  {
+   "word": "tego,",
+   "start": 824.48,
+   "end": 824.68
+  },
+  {
+   "word": "że",
+   "start": 824.86,
+   "end": 825.12
+  },
+  {
+   "word": "jeżeli",
+   "start": 825.12,
+   "end": 825.58
+  },
+  {
+   "word": "nie",
+   "start": 825.58,
+   "end": 825.76
+  },
+  {
+   "word": "mamy",
+   "start": 825.76,
+   "end": 825.96
+  },
+  {
+   "word": "tych",
+   "start": 825.96,
+   "end": 826.14
+  },
+  {
+   "word": "fundamentów,",
+   "start": 826.14,
+   "end": 826.74
+  },
+  {
+   "word": "jeżeli",
+   "start": 826.82,
+   "end": 826.92
+  },
+  {
+   "word": "nie",
+   "start": 826.92,
+   "end": 827.08
+  },
+  {
+   "word": "mamy",
+   "start": 827.08,
+   "end": 827.3
+  },
+  {
+   "word": "danych",
+   "start": 827.3,
+   "end": 828.1
+  },
+  {
+   "word": "w",
+   "start": 828.1,
+   "end": 828.46
+  },
+  {
+   "word": "jednym",
+   "start": 828.46,
+   "end": 828.68
+  },
+  {
+   "word": "miejscu,",
+   "start": 828.68,
+   "end": 829.08
+  },
+  {
+   "word": "w",
+   "start": 829.2,
+   "end": 829.22
+  },
+  {
+   "word": "jakimś",
+   "start": 829.22,
+   "end": 829.58
+  },
+  {
+   "word": "systemie,",
+   "start": 829.58,
+   "end": 830.08
+  },
+  {
+   "word": "który",
+   "start": 830.32,
+   "end": 830.6
+  },
+  {
+   "word": "też",
+   "start": 830.6,
+   "end": 830.76
+  },
+  {
+   "word": "jest",
+   "start": 830.76,
+   "end": 830.94
+  },
+  {
+   "word": "otwarty",
+   "start": 830.94,
+   "end": 831.5
+  },
+  {
+   "word": "na",
+   "start": 831.5,
+   "end": 831.6
+  },
+  {
+   "word": "integrację,",
+   "start": 831.6,
+   "end": 832.2
+  },
+  {
+   "word": "bo",
+   "start": 832.6,
+   "end": 832.9
+  },
+  {
+   "word": "nie",
+   "start": 832.9,
+   "end": 833.1
+  },
+  {
+   "word": "mówię",
+   "start": 833.1,
+   "end": 833.32
+  },
+  {
+   "word": "o",
+   "start": 833.32,
+   "end": 833.42
+  },
+  {
+   "word": "systemach,",
+   "start": 833.42,
+   "end": 833.96
+  },
+  {
+   "word": "które",
+   "start": 833.96,
+   "end": 834.26
+  },
+  {
+   "word": "na",
+   "start": 834.26,
+   "end": 834.42
+  },
+  {
+   "word": "przykład",
+   "start": 834.42,
+   "end": 834.58
+  },
+  {
+   "word": "są",
+   "start": 834.58,
+   "end": 834.9
+  },
+  {
+   "word": "jak",
+   "start": 834.9,
+   "end": 835.4
+  },
+  {
+   "word": "subiekt,",
+   "start": 835.4,
+   "end": 835.92
+  },
+  {
+   "word": "albo",
+   "start": 835.98,
+   "end": 836.4
+  },
+  {
+   "word": "systemy",
+   "start": 836.4,
+   "end": 837.98
+  },
+  {
+   "word": "bardzo",
+   "start": 837.98,
+   "end": 838.44
+  },
+  {
+   "word": "zamknięte,",
+   "start": 838.44,
+   "end": 839.02
+  },
+  {
+   "word": "które",
+   "start": 839.2,
+   "end": 839.42
+  },
+  {
+   "word": "nie",
+   "start": 839.42,
+   "end": 839.66
+  },
+  {
+   "word": "są",
+   "start": 839.66,
+   "end": 839.86
+  },
+  {
+   "word": "otwarte",
+   "start": 839.86,
+   "end": 840.26
+  },
+  {
+   "word": "na",
+   "start": 840.26,
+   "end": 840.38
+  },
+  {
+   "word": "integrację,",
+   "start": 840.38,
+   "end": 840.94
+  },
+  {
+   "word": "albo",
+   "start": 841.06,
+   "end": 841.24
+  },
+  {
+   "word": "bardzo",
+   "start": 841.24,
+   "end": 841.58
+  },
+  {
+   "word": "ograniczone,",
+   "start": 841.58,
+   "end": 842.14
+  },
+  {
+   "word": "to",
+   "start": 842.36,
+   "end": 842.76
+  },
+  {
+   "word": "powoduje,",
+   "start": 842.76,
+   "end": 843.32
+  },
+  {
+   "word": "że",
+   "start": 843.5,
+   "end": 843.8
+  },
+  {
+   "word": "nie",
+   "start": 843.8,
+   "end": 844.6
+  },
+  {
+   "word": "możemy",
+   "start": 844.6,
+   "end": 845.02
+  },
+  {
+   "word": "się",
+   "start": 845.02,
+   "end": 845.36
+  },
+  {
+   "word": "podłączyć",
+   "start": 845.36,
+   "end": 846.32
+  },
+  {
+   "word": "z",
+   "start": 846.32,
+   "end": 846.42
+  },
+  {
+   "word": "różnych",
+   "start": 846.42,
+   "end": 846.62
+  },
+  {
+   "word": "stron",
+   "start": 846.62,
+   "end": 846.84
+  },
+  {
+   "word": "do",
+   "start": 846.84,
+   "end": 846.96
+  },
+  {
+   "word": "tych",
+   "start": 846.96,
+   "end": 847.08
+  },
+  {
+   "word": "systemów,",
+   "start": 847.08,
+   "end": 847.52
+  },
+  {
+   "word": "nie",
+   "start": 847.6,
+   "end": 847.68
+  },
+  {
+   "word": "możemy",
+   "start": 847.68,
+   "end": 848.02
+  },
+  {
+   "word": "ich",
+   "start": 848.02,
+   "end": 848.8
+  },
+  {
+   "word": "automatyzować,",
+   "start": 848.8,
+   "end": 849.64
+  },
+  {
+   "word": "nie",
+   "start": 849.92,
+   "end": 850.16
+  },
+  {
+   "word": "możemy",
+   "start": 850.16,
+   "end": 850.54
+  },
+  {
+   "word": "wdrożyć",
+   "start": 850.54,
+   "end": 850.96
+  },
+  {
+   "word": "do",
+   "start": 850.96,
+   "end": 851.08
+  },
+  {
+   "word": "nich",
+   "start": 851.08,
+   "end": 851.28
+  },
+  {
+   "word": "AI",
+   "start": 851.28,
+   "end": 851.6
+  },
+  {
+   "word": "i",
+   "start": 851.6,
+   "end": 851.84
+  },
+  {
+   "word": "tego",
+   "start": 851.84,
+   "end": 851.92
+  },
+  {
+   "word": "wszystkiego,",
+   "start": 851.92,
+   "end": 852.38
+  },
+  {
+   "word": "więc",
+   "start": 852.48,
+   "end": 852.64
+  },
+  {
+   "word": "tutaj",
+   "start": 852.64,
+   "end": 853.5
+  },
+  {
+   "word": "dochodzimy",
+   "start": 853.5,
+   "end": 854.26
+  },
+  {
+   "word": "do",
+   "start": 854.26,
+   "end": 854.38
+  },
+  {
+   "word": "takiego",
+   "start": 854.38,
+   "end": 854.66
+  },
+  {
+   "word": "momentu,",
+   "start": 854.66,
+   "end": 855.22
+  },
+  {
+   "word": "że",
+   "start": 855.3,
+   "end": 855.48
+  },
+  {
+   "word": "trzeba",
+   "start": 855.48,
+   "end": 856.64
+  },
+  {
+   "word": "dobre",
+   "start": 856.64,
+   "end": 857.5
+  },
+  {
+   "word": "fundamenty",
+   "start": 857.5,
+   "end": 858.12
+  },
+  {
+   "word": "pod",
+   "start": 858.12,
+   "end": 858.3
+  },
+  {
+   "word": "to",
+   "start": 858.3,
+   "end": 858.44
+  },
+  {
+   "word": "wszystko",
+   "start": 858.44,
+   "end": 858.74
+  },
+  {
+   "word": "wylać",
+   "start": 858.74,
+   "end": 859.16
+  },
+  {
+   "word": "i",
+   "start": 859.16,
+   "end": 860.0
+  },
+  {
+   "word": "dzięki",
+   "start": 860.0,
+   "end": 860.38
+  },
+  {
+   "word": "temu",
+   "start": 860.38,
+   "end": 860.66
+  },
+  {
+   "word": "możemy",
+   "start": 860.66,
+   "end": 861.12
+  },
+  {
+   "word": "dostać",
+   "start": 861.12,
+   "end": 861.7
+  },
+  {
+   "word": "po",
+   "start": 861.7,
+   "end": 862.46
+  },
+  {
+   "word": "kilku",
+   "start": 862.46,
+   "end": 862.76
+  },
+  {
+   "word": "miesiącach",
+   "start": 862.76,
+   "end": 863.07
+  },
+  {
+   "word": "no",
+   "start": 863.07,
+   "end": 863.81
+  },
+  {
+   "word": "wydaje",
+   "start": 863.81,
+   "end": 864.11
+  },
+  {
+   "word": "mi",
+   "start": 864.11,
+   "end": 864.25
+  },
+  {
+   "word": "się",
+   "start": 864.25,
+   "end": 864.35
+  },
+  {
+   "word": "po",
+   "start": 864.35,
+   "end": 864.51
+  },
+  {
+   "word": "trzech",
+   "start": 864.51,
+   "end": 864.75
+  },
+  {
+   "word": "miesiącach",
+   "start": 864.75,
+   "end": 865.15
+  },
+  {
+   "word": "pracy,",
+   "start": 865.15,
+   "end": 865.47
+  },
+  {
+   "word": "wszystko",
+   "start": 865.57,
+   "end": 865.87
+  },
+  {
+   "word": "zależy",
+   "start": 865.87,
+   "end": 866.07
+  },
+  {
+   "word": "od",
+   "start": 866.07,
+   "end": 866.23
+  },
+  {
+   "word": "złożoności",
+   "start": 866.23,
+   "end": 866.79
+  },
+  {
+   "word": "danego",
+   "start": 866.79,
+   "end": 867.13
+  },
+  {
+   "word": "problemu,",
+   "start": 867.13,
+   "end": 867.67
+  },
+  {
+   "word": "które",
+   "start": 867.87,
+   "end": 868.31
+  },
+  {
+   "word": "daje",
+   "start": 868.31,
+   "end": 869.85
+  },
+  {
+   "word": "dużą",
+   "start": 869.85,
+   "end": 870.15
+  },
+  {
+   "word": "ulgę,",
+   "start": 870.15,
+   "end": 870.59
+  },
+  {
+   "word": "bo",
+   "start": 870.73,
+   "end": 871.23
+  },
+  {
+   "word": "z",
+   "start": 871.23,
+   "end": 871.99
+  },
+  {
+   "word": "ostatniej",
+   "start": 871.99,
+   "end": 872.29
+  },
+  {
+   "word": "rozmowy,",
+   "start": 872.29,
+   "end": 872.63
+  },
+  {
+   "word": "którą",
+   "start": 872.65,
+   "end": 872.83
+  },
+  {
+   "word": "nawet",
+   "start": 872.83,
+   "end": 873.01
+  },
+  {
+   "word": "mieliśmy",
+   "start": 873.01,
+   "end": 873.39
+  },
+  {
+   "word": "dzisiaj,",
+   "start": 873.39,
+   "end": 874.01
+  },
+  {
+   "word": "właściciel",
+   "start": 874.23,
+   "end": 875.01
+  },
+  {
+   "word": "i",
+   "start": 875.01,
+   "end": 875.27
+  },
+  {
+   "word": "osoby",
+   "start": 875.27,
+   "end": 875.59
+  },
+  {
+   "word": "zarządzające",
+   "start": 875.59,
+   "end": 876.51
+  },
+  {
+   "word": "tutaj",
+   "start": 876.51,
+   "end": 877.37
+  },
+  {
+   "word": "dyrektorzy",
+   "start": 877.37,
+   "end": 878.19
+  },
+  {
+   "word": "mają",
+   "start": 878.19,
+   "end": 879.03
+  },
+  {
+   "word": "ogromną",
+   "start": 879.03,
+   "end": 879.81
+  },
+  {
+   "word": "ulgę",
+   "start": 879.81,
+   "end": 880.39
+  },
+  {
+   "word": "i",
+   "start": 880.39,
+   "end": 881.05
+  },
+  {
+   "word": "chęć",
+   "start": 881.05,
+   "end": 881.99
+  },
+  {
+   "word": "korzystania",
+   "start": 881.99,
+   "end": 882.51
+  },
+  {
+   "word": "z",
+   "start": 882.51,
+   "end": 882.63
+  },
+  {
+   "word": "tych",
+   "start": 882.63,
+   "end": 882.73
+  },
+  {
+   "word": "rozwiązań,",
+   "start": 882.73,
+   "end": 883.27
+  },
+  {
+   "word": "a",
+   "start": 883.43,
+   "end": 883.77
+  },
+  {
+   "word": "to",
+   "start": 883.77,
+   "end": 883.87
+  },
+  {
+   "word": "dlatego,",
+   "start": 883.87,
+   "end": 884.19
+  },
+  {
+   "word": "że",
+   "start": 884.35,
+   "end": 884.51
+  },
+  {
+   "word": "tu",
+   "start": 884.51,
+   "end": 884.85
+  },
+  {
+   "word": "realnie",
+   "start": 884.85,
+   "end": 885.49
+  },
+  {
+   "word": "wpłynęły",
+   "start": 885.49,
+   "end": 885.91
+  },
+  {
+   "word": "na",
+   "start": 885.91,
+   "end": 886.01
+  },
+  {
+   "word": "ich",
+   "start": 886.01,
+   "end": 886.11
+  },
+  {
+   "word": "pracę.",
+   "start": 886.11,
+   "end": 886.47
+  },
+  {
+   "word": "I",
+   "start": 886.71,
+   "end": 886.89
+  },
+  {
+   "word": "oczywiście",
+   "start": 886.89,
+   "end": 887.19
+  },
+  {
+   "word": "trzeba",
+   "start": 887.19,
+   "end": 887.59
+  },
+  {
+   "word": "pamiętać,",
+   "start": 887.59,
+   "end": 888.07
+  },
+  {
+   "word": "żeby",
+   "start": 888.13,
+   "end": 888.23
+  },
+  {
+   "word": "z",
+   "start": 888.23,
+   "end": 888.35
+  },
+  {
+   "word": "tych",
+   "start": 888.35,
+   "end": 888.47
+  },
+  {
+   "word": "rozwiązań",
+   "start": 888.47,
+   "end": 888.91
+  },
+  {
+   "word": "też",
+   "start": 888.91,
+   "end": 889.17
+  },
+  {
+   "word": "korzystać,",
+   "start": 889.17,
+   "end": 890.27
+  },
+  {
+   "word": "bo",
+   "start": 890.33,
+   "end": 890.43
+  },
+  {
+   "word": "to",
+   "start": 890.43,
+   "end": 890.55
+  },
+  {
+   "word": "też",
+   "start": 890.55,
+   "end": 890.71
+  },
+  {
+   "word": "jest",
+   "start": 890.71,
+   "end": 890.83
+  },
+  {
+   "word": "tak,",
+   "start": 890.83,
+   "end": 890.99
+  },
+  {
+   "word": "Tak",
+   "start": 890.99,
+   "end": 891.07
+  },
+  {
+   "word": "wiemy,",
+   "start": 891.07,
+   "end": 891.29
+  },
+  {
+   "word": "możesz",
+   "start": 891.79,
+   "end": 892.11
+  },
+  {
+   "word": "mieć",
+   "start": 892.11,
+   "end": 892.31
+  },
+  {
+   "word": "narzędzia,",
+   "start": 892.31,
+   "end": 892.77
+  },
+  {
+   "word": "ale",
+   "start": 892.85,
+   "end": 892.93
+  },
+  {
+   "word": "te",
+   "start": 892.93,
+   "end": 893.07
+  },
+  {
+   "word": "narzędzie",
+   "start": 893.07,
+   "end": 893.55
+  },
+  {
+   "word": "odłożysz",
+   "start": 893.55,
+   "end": 894.87
+  },
+  {
+   "word": "na",
+   "start": 894.87,
+   "end": 895.01
+  },
+  {
+   "word": "bok",
+   "start": 895.01,
+   "end": 895.19
+  },
+  {
+   "word": "i",
+   "start": 895.19,
+   "end": 895.47
+  },
+  {
+   "word": "nie",
+   "start": 895.47,
+   "end": 895.85
+  },
+  {
+   "word": "zapomnisz",
+   "start": 895.85,
+   "end": 896.57
+  },
+  {
+   "word": "o",
+   "start": 896.57,
+   "end": 896.71
+  },
+  {
+   "word": "nim,",
+   "start": 896.71,
+   "end": 896.83
+  },
+  {
+   "word": "nie?",
+   "start": 896.97,
+   "end": 897.05
+  },
+  {
+   "word": "Ale",
+   "start": 897.47,
+   "end": 897.91
+  },
+  {
+   "word": "musisz",
+   "start": 897.91,
+   "end": 898.53
+  },
+  {
+   "word": "oczywiście",
+   "start": 898.53,
+   "end": 899.07
+  },
+  {
+   "word": "mieć",
+   "start": 899.07,
+   "end": 899.37
+  },
+  {
+   "word": "też",
+   "start": 899.37,
+   "end": 899.53
+  },
+  {
+   "word": "nawyk",
+   "start": 899.53,
+   "end": 899.83
+  },
+  {
+   "word": "tego,",
+   "start": 899.83,
+   "end": 900.03
+  },
+  {
+   "word": "żeby",
+   "start": 900.17,
+   "end": 900.33
+  },
+  {
+   "word": "wyrobić",
+   "start": 900.33,
+   "end": 901.01
+  },
+  {
+   "word": "sobie",
+   "start": 901.01,
+   "end": 901.19
+  },
+  {
+   "word": "to,",
+   "start": 901.19,
+   "end": 901.43
+  },
+  {
+   "word": "żeby,",
+   "start": 901.65,
+   "end": 901.91
+  },
+  {
+   "word": "nie",
+   "start": 902.07,
+   "end": 902.69
+  },
+  {
+   "word": "wiem,",
+   "start": 902.69,
+   "end": 902.81
+  },
+  {
+   "word": "nie",
+   "start": 902.91,
+   "end": 903.09
+  },
+  {
+   "word": "uruchamiać",
+   "start": 903.09,
+   "end": 903.63
+  },
+  {
+   "word": "czata",
+   "start": 903.63,
+   "end": 903.81
+  },
+  {
+   "word": "GPT,",
+   "start": 903.81,
+   "end": 904.27
+  },
+  {
+   "word": "nie",
+   "start": 904.55,
+   "end": 904.65
+  },
+  {
+   "word": "wrzucać",
+   "start": 904.65,
+   "end": 904.91
+  },
+  {
+   "word": "tam",
+   "start": 904.91,
+   "end": 904.99
+  },
+  {
+   "word": "informacji,",
+   "start": 904.99,
+   "end": 905.43
+  },
+  {
+   "word": "tylko",
+   "start": 905.55,
+   "end": 905.63
+  },
+  {
+   "word": "korzystać",
+   "start": 905.63,
+   "end": 905.95
+  },
+  {
+   "word": "z",
+   "start": 905.95,
+   "end": 906.07
+  },
+  {
+   "word": "tego",
+   "start": 906.07,
+   "end": 906.19
+  },
+  {
+   "word": "agenta,",
+   "start": 906.19,
+   "end": 906.53
+  },
+  {
+   "word": "który",
+   "start": 906.65,
+   "end": 906.75
+  },
+  {
+   "word": "został",
+   "start": 906.75,
+   "end": 906.99
+  },
+  {
+   "word": "przygotowany",
+   "start": 906.99,
+   "end": 907.51
+  },
+  {
+   "word": "typowo",
+   "start": 907.51,
+   "end": 907.91
+  },
+  {
+   "word": "pod",
+   "start": 907.91,
+   "end": 908.11
+  },
+  {
+   "word": "naszą",
+   "start": 908.11,
+   "end": 908.37
+  },
+  {
+   "word": "firmę.",
+   "start": 908.37,
+   "end": 908.75
+  },
+  {
+   "word": "No",
+   "start": 909.25,
+   "end": 909.69
+  },
+  {
+   "word": "bo",
+   "start": 909.69,
+   "end": 909.81
+  },
+  {
+   "word": "znowu,",
+   "start": 909.81,
+   "end": 910.03
+  },
+  {
+   "word": "jeżeli",
+   "start": 910.07,
+   "end": 910.19
+  },
+  {
+   "word": "będziemy",
+   "start": 910.19,
+   "end": 910.51
+  },
+  {
+   "word": "wrzucać",
+   "start": 910.51,
+   "end": 910.91
+  },
+  {
+   "word": "dane",
+   "start": 910.91,
+   "end": 911.09
+  },
+  {
+   "word": "do",
+   "start": 911.09,
+   "end": 911.23
+  },
+  {
+   "word": "czata",
+   "start": 911.23,
+   "end": 911.45
+  },
+  {
+   "word": "GPT,",
+   "start": 911.45,
+   "end": 911.85
+  },
+  {
+   "word": "no",
+   "start": 911.95,
+   "end": 912.01
+  },
+  {
+   "word": "to",
+   "start": 912.01,
+   "end": 912.13
+  },
+  {
+   "word": "ten",
+   "start": 912.13,
+   "end": 912.29
+  },
+  {
+   "word": "nasz",
+   "start": 912.29,
+   "end": 912.61
+  },
+  {
+   "word": "agent",
+   "start": 912.61,
+   "end": 912.81
+  },
+  {
+   "word": "główny",
+   "start": 912.81,
+   "end": 913.19
+  },
+  {
+   "word": "będzie",
+   "start": 913.19,
+   "end": 913.45
+  },
+  {
+   "word": "tracił",
+   "start": 913.45,
+   "end": 913.85
+  },
+  {
+   "word": "ten",
+   "start": 913.85,
+   "end": 913.97
+  },
+  {
+   "word": "kontekst,",
+   "start": 913.97,
+   "end": 914.35
+  },
+  {
+   "word": "Więc",
+   "start": 914.35,
+   "end": 914.53
+  },
+  {
+   "word": "tutaj",
+   "start": 914.53,
+   "end": 915.15
+  },
+  {
+   "word": "trzeba",
+   "start": 915.15,
+   "end": 915.39
+  },
+  {
+   "word": "też",
+   "start": 915.39,
+   "end": 915.63
+  },
+  {
+   "word": "się",
+   "start": 915.63,
+   "end": 915.85
+  },
+  {
+   "word": "przestawić",
+   "start": 915.85,
+   "end": 916.39
+  },
+  {
+   "word": "i",
+   "start": 916.39,
+   "end": 916.57
+  },
+  {
+   "word": "nigdy",
+   "start": 916.57,
+   "end": 917.05
+  },
+  {
+   "word": "przesiadka",
+   "start": 917.05,
+   "end": 917.99
+  },
+  {
+   "word": "z",
+   "start": 917.99,
+   "end": 918.19
+  },
+  {
+   "word": "jednego",
+   "start": 918.19,
+   "end": 918.53
+  },
+  {
+   "word": "narzędzia",
+   "start": 918.53,
+   "end": 918.93
+  },
+  {
+   "word": "do",
+   "start": 918.93,
+   "end": 919.05
+  },
+  {
+   "word": "drugiego",
+   "start": 919.05,
+   "end": 919.47
+  },
+  {
+   "word": "albo",
+   "start": 919.47,
+   "end": 919.69
+  },
+  {
+   "word": "z",
+   "start": 919.69,
+   "end": 919.85
+  },
+  {
+   "word": "jednego",
+   "start": 919.85,
+   "end": 920.07
+  },
+  {
+   "word": "systemu",
+   "start": 920.07,
+   "end": 920.49
+  },
+  {
+   "word": "do",
+   "start": 920.49,
+   "end": 920.63
+  },
+  {
+   "word": "drugiego",
+   "start": 920.63,
+   "end": 920.97
+  },
+  {
+   "word": "nie",
+   "start": 920.97,
+   "end": 921.25
+  },
+  {
+   "word": "jest",
+   "start": 921.25,
+   "end": 921.41
+  },
+  {
+   "word": "prosta",
+   "start": 921.41,
+   "end": 921.77
+  },
+  {
+   "word": "i",
+   "start": 921.77,
+   "end": 922.31
+  },
+  {
+   "word": "często",
+   "start": 922.31,
+   "end": 922.77
+  },
+  {
+   "word": "nie",
+   "start": 922.77,
+   "end": 922.99
+  },
+  {
+   "word": "jest",
+   "start": 922.99,
+   "end": 923.17
+  },
+  {
+   "word": "to",
+   "start": 923.17,
+   "end": 923.39
+  },
+  {
+   "word": "najłatwiejsze",
+   "start": 923.39,
+   "end": 925.13
+  },
+  {
+   "word": "zadanie,",
+   "start": 925.13,
+   "end": 925.51
+  },
+  {
+   "word": "ale",
+   "start": 925.81,
+   "end": 925.97
+  },
+  {
+   "word": "jest",
+   "start": 925.97,
+   "end": 926.17
+  },
+  {
+   "word": "to",
+   "start": 926.17,
+   "end": 926.31
+  },
+  {
+   "word": "realne.",
+   "start": 926.31,
+   "end": 926.69
+  },
+  {
+   "word": "My",
+   "start": 926.87,
+   "end": 926.99
+  },
+  {
+   "word": "też",
+   "start": 926.99,
+   "end": 927.39
+  },
+  {
+   "word": "podchodzimy",
+   "start": 927.39,
+   "end": 928.39
+  },
+  {
+   "word": "tutaj",
+   "start": 928.39,
+   "end": 928.59
+  },
+  {
+   "word": "w",
+   "start": 928.59,
+   "end": 928.71
+  },
+  {
+   "word": "tym",
+   "start": 928.71,
+   "end": 928.81
+  },
+  {
+   "word": "wszystkim",
+   "start": 928.81,
+   "end": 929.17
+  },
+  {
+   "word": "Flowbiz",
+   "start": 929.17,
+   "end": 929.75
+  },
+  {
+   "word": "do",
+   "start": 929.75,
+   "end": 929.89
+  },
+  {
+   "word": "tego,",
+   "start": 929.89,
+   "end": 930.09
+  },
+  {
+   "word": "żeby",
+   "start": 930.23,
+   "end": 930.43
+  },
+  {
+   "word": "najpierw",
+   "start": 930.43,
+   "end": 931.25
+  },
+  {
+   "word": "stawiamy",
+   "start": 931.25,
+   "end": 931.55
+  },
+  {
+   "word": "na",
+   "start": 931.55,
+   "end": 931.63
+  },
+  {
+   "word": "konsultacje,",
+   "start": 931.63,
+   "end": 932.25
+  },
+  {
+   "word": "najpierw",
+   "start": 932.41,
+   "end": 932.69
+  },
+  {
+   "word": "stawiamy",
+   "start": 932.69,
+   "end": 933.03
+  },
+  {
+   "word": "na",
+   "start": 933.03,
+   "end": 933.13
+  },
+  {
+   "word": "doradztwo,",
+   "start": 933.13,
+   "end": 933.83
+  },
+  {
+   "word": "a",
+   "start": 934.03,
+   "end": 934.31
+  },
+  {
+   "word": "to",
+   "start": 934.31,
+   "end": 934.37
+  },
+  {
+   "word": "dlatego,",
+   "start": 934.37,
+   "end": 934.67
+  },
+  {
+   "word": "że",
+   "start": 934.89,
+   "end": 935.09
+  },
+  {
+   "word": "duża",
+   "start": 935.09,
+   "end": 935.83
+  },
+  {
+   "word": "część",
+   "start": 935.83,
+   "end": 936.01
+  },
+  {
+   "word": "systemów,",
+   "start": 936.01,
+   "end": 936.63
+  },
+  {
+   "word": "duża",
+   "start": 937.23,
+   "end": 937.43
+  },
+  {
+   "word": "część",
+   "start": 937.43,
+   "end": 937.71
+  },
+  {
+   "word": "technicznej",
+   "start": 937.71,
+   "end": 938.29
+  },
+  {
+   "word": "rzeczy",
+   "start": 938.29,
+   "end": 938.47
+  },
+  {
+   "word": "już",
+   "start": 938.47,
+   "end": 939.37
+  },
+  {
+   "word": "daje",
+   "start": 939.37,
+   "end": 940.23
+  },
+  {
+   "word": "nieograniczone",
+   "start": 940.23,
+   "end": 940.79
+  },
+  {
+   "word": "możliwości,",
+   "start": 940.79,
+   "end": 941.41
+  },
+  {
+   "word": "A",
+   "start": 941.41,
+   "end": 942.19
+  },
+  {
+   "word": "pomoc",
+   "start": 942.19,
+   "end": 942.69
+  },
+  {
+   "word": "AI",
+   "start": 942.69,
+   "end": 943.01
+  },
+  {
+   "word": "w",
+   "start": 943.01,
+   "end": 943.45
+  },
+  {
+   "word": "tworzeniu",
+   "start": 943.45,
+   "end": 944.35
+  },
+  {
+   "word": "oprogramowania",
+   "start": 944.35,
+   "end": 945.21
+  },
+  {
+   "word": "daje",
+   "start": 945.21,
+   "end": 946.53
+  },
+  {
+   "word": "ogromne",
+   "start": 946.53,
+   "end": 947.85
+  },
+  {
+   "word": "korzyści,",
+   "start": 947.85,
+   "end": 948.29
+  },
+  {
+   "word": "dlatego",
+   "start": 948.29,
+   "end": 948.55
+  },
+  {
+   "word": "żeby",
+   "start": 948.55,
+   "end": 948.89
+  },
+  {
+   "word": "skupić",
+   "start": 948.89,
+   "end": 949.35
+  },
+  {
+   "word": "się",
+   "start": 949.35,
+   "end": 949.51
+  },
+  {
+   "word": "na",
+   "start": 949.51,
+   "end": 949.71
+  },
+  {
+   "word": "tym",
+   "start": 949.71,
+   "end": 949.89
+  },
+  {
+   "word": "na",
+   "start": 949.89,
+   "end": 950.43
+  },
+  {
+   "word": "ludziach,",
+   "start": 950.43,
+   "end": 950.89
+  },
+  {
+   "word": "na",
+   "start": 951.33,
+   "end": 951.43
+  },
+  {
+   "word": "tym,",
+   "start": 951.43,
+   "end": 951.85
+  },
+  {
+   "word": "żeby",
+   "start": 951.85,
+   "end": 952.19
+  },
+  {
+   "word": "razem",
+   "start": 952.19,
+   "end": 952.73
+  },
+  {
+   "word": "szkolić,",
+   "start": 952.73,
+   "end": 953.77
+  },
+  {
+   "word": "żeby",
+   "start": 953.91,
+   "end": 954.01
+  },
+  {
+   "word": "doradzać,",
+   "start": 954.01,
+   "end": 954.51
+  },
+  {
+   "word": "konsultować",
+   "start": 954.61,
+   "end": 955.25
+  },
+  {
+   "word": "dane",
+   "start": 955.25,
+   "end": 955.45
+  },
+  {
+   "word": "rozwiązania",
+   "start": 955.45,
+   "end": 956.07
+  },
+  {
+   "word": "i",
+   "start": 956.07,
+   "end": 956.87
+  },
+  {
+   "word": "skupić",
+   "start": 956.87,
+   "end": 957.63
+  },
+  {
+   "word": "się",
+   "start": 957.63,
+   "end": 957.79
+  },
+  {
+   "word": "na",
+   "start": 957.79,
+   "end": 957.95
+  },
+  {
+   "word": "tym",
+   "start": 957.95,
+   "end": 958.13
+  },
+  {
+   "word": "w",
+   "start": 958.13,
+   "end": 958.27
+  },
+  {
+   "word": "dużej",
+   "start": 958.27,
+   "end": 958.47
+  },
+  {
+   "word": "mierze,",
+   "start": 958.47,
+   "end": 958.85
+  },
+  {
+   "word": "bo",
+   "start": 959.15,
+   "end": 959.59
+  },
+  {
+   "word": "samo",
+   "start": 959.59,
+   "end": 960.09
+  },
+  {
+   "word": "rozwiązanie",
+   "start": 960.09,
+   "end": 960.63
+  },
+  {
+   "word": "techniczne,",
+   "start": 960.63,
+   "end": 961.29
+  },
+  {
+   "word": "często",
+   "start": 961.57,
+   "end": 961.77
+  },
+  {
+   "word": "jak",
+   "start": 961.77,
+   "end": 961.93
+  },
+  {
+   "word": "widzimy",
+   "start": 961.93,
+   "end": 962.21
+  },
+  {
+   "word": "po",
+   "start": 962.21,
+   "end": 962.39
+  },
+  {
+   "word": "tych",
+   "start": 962.39,
+   "end": 962.55
+  },
+  {
+   "word": "różnych",
+   "start": 962.55,
+   "end": 962.83
+  },
+  {
+   "word": "wdrożeniach",
+   "start": 962.83,
+   "end": 963.25
+  },
+  {
+   "word": "nieudanych,",
+   "start": 963.25,
+   "end": 963.75
+  },
+  {
+   "word": "to",
+   "start": 963.83,
+   "end": 963.95
+  },
+  {
+   "word": "samo",
+   "start": 963.95,
+   "end": 964.21
+  },
+  {
+   "word": "narzędzie",
+   "start": 964.21,
+   "end": 964.61
+  },
+  {
+   "word": "nie",
+   "start": 964.61,
+   "end": 964.73
+  },
+  {
+   "word": "rozwiązuje",
+   "start": 964.73,
+   "end": 965.13
+  },
+  {
+   "word": "problemu.",
+   "start": 965.13,
+   "end": 965.57
+  },
+  {
+   "word": "Posiadanie",
+   "start": 965.71,
+   "end": 966.13
+  },
+  {
+   "word": "narzędzia",
+   "start": 966.13,
+   "end": 966.65
+  },
+  {
+   "word": "nie",
+   "start": 966.65,
+   "end": 967.35
+  },
+  {
+   "word": "oznacza,",
+   "start": 967.35,
+   "end": 967.79
+  },
+  {
+   "word": "że",
+   "start": 967.83,
+   "end": 967.93
+  },
+  {
+   "word": "będziemy",
+   "start": 967.93,
+   "end": 968.17
+  },
+  {
+   "word": "z",
+   "start": 968.17,
+   "end": 968.31
+  },
+  {
+   "word": "niego",
+   "start": 968.31,
+   "end": 968.43
+  },
+  {
+   "word": "korzystać,",
+   "start": 968.43,
+   "end": 968.99
+  },
+  {
+   "word": "Więc",
+   "start": 968.99,
+   "end": 969.65
+  },
+  {
+   "word": "my",
+   "start": 969.65,
+   "end": 970.05
+  },
+  {
+   "word": "tutaj",
+   "start": 970.05,
+   "end": 970.25
+  },
+  {
+   "word": "mocno",
+   "start": 970.25,
+   "end": 970.57
+  },
+  {
+   "word": "na",
+   "start": 970.57,
+   "end": 970.65
+  },
+  {
+   "word": "to",
+   "start": 970.65,
+   "end": 970.73
+  },
+  {
+   "word": "stawiamy,",
+   "start": 970.73,
+   "end": 971.29
+  },
+  {
+   "word": "żeby",
+   "start": 971.29,
+   "end": 971.63
+  },
+  {
+   "word": "było",
+   "start": 971.63,
+   "end": 971.97
+  },
+  {
+   "word": "rozwiązanie",
+   "start": 971.97,
+   "end": 972.41
+  },
+  {
+   "word": "to",
+   "start": 972.41,
+   "end": 972.53
+  },
+  {
+   "word": "naszyte",
+   "start": 972.53,
+   "end": 972.95
+  },
+  {
+   "word": "na",
+   "start": 972.95,
+   "end": 973.07
+  },
+  {
+   "word": "miarę,",
+   "start": 973.07,
+   "end": 973.39
+  },
+  {
+   "word": "żeby",
+   "start": 973.47,
+   "end": 973.67
+  },
+  {
+   "word": "to",
+   "start": 973.67,
+   "end": 974.25
+  },
+  {
+   "word": "było",
+   "start": 974.25,
+   "end": 974.43
+  },
+  {
+   "word": "rozwiązanie,",
+   "start": 974.43,
+   "end": 974.89
+  },
+  {
+   "word": "które",
+   "start": 974.97,
+   "end": 975.13
+  },
+  {
+   "word": "będzie",
+   "start": 975.13,
+   "end": 975.47
+  },
+  {
+   "word": "efektywne",
+   "start": 975.47,
+   "end": 976.13
+  },
+  {
+   "word": "i",
+   "start": 976.13,
+   "end": 976.31
+  },
+  {
+   "word": "które",
+   "start": 976.31,
+   "end": 976.45
+  },
+  {
+   "word": "będzie",
+   "start": 976.45,
+   "end": 976.63
+  },
+  {
+   "word": "łatwe",
+   "start": 976.63,
+   "end": 977.01
+  },
+  {
+   "word": "do",
+   "start": 977.01,
+   "end": 977.15
+  },
+  {
+   "word": "wdrożenia,",
+   "start": 977.15,
+   "end": 977.69
+  },
+  {
+   "word": "które",
+   "start": 978.11,
+   "end": 978.25
+  },
+  {
+   "word": "nie",
+   "start": 978.25,
+   "end": 978.37
+  },
+  {
+   "word": "będzie",
+   "start": 978.37,
+   "end": 978.65
+  },
+  {
+   "word": "rozwiązaniem,",
+   "start": 978.65,
+   "end": 979.29
+  },
+  {
+   "word": "które",
+   "start": 979.37,
+   "end": 979.55
+  },
+  {
+   "word": "powoduje",
+   "start": 979.55,
+   "end": 980.67
+  },
+  {
+   "word": "ścisk",
+   "start": 980.67,
+   "end": 981.03
+  },
+  {
+   "word": "żołądka,",
+   "start": 981.03,
+   "end": 981.53
+  },
+  {
+   "word": "niechęć",
+   "start": 981.65,
+   "end": 982.13
+  },
+  {
+   "word": "pracowników.",
+   "start": 982.13,
+   "end": 982.93
+  },
+  {
+   "word": "jeśli",
+   "start": 982.93,
+   "end": 983.81
+  },
+  {
+   "word": "chcesz",
+   "start": 983.81,
+   "end": 984.17
+  },
+  {
+   "word": "żebym",
+   "start": 984.17,
+   "end": 984.53
+  },
+  {
+   "word": "przeszedł",
+   "start": 984.53,
+   "end": 985.53
+  },
+  {
+   "word": "z",
+   "start": 985.53,
+   "end": 985.67
+  },
+  {
+   "word": "Tobą",
+   "start": 985.67,
+   "end": 985.95
+  },
+  {
+   "word": "przez",
+   "start": 985.95,
+   "end": 986.29
+  },
+  {
+   "word": "Twój",
+   "start": 986.29,
+   "end": 987.05
+  },
+  {
+   "word": "proces",
+   "start": 987.05,
+   "end": 987.41
+  },
+  {
+   "word": "biznesowy",
+   "start": 987.41,
+   "end": 988.25
+  },
+  {
+   "word": "i",
+   "start": 988.25,
+   "end": 988.87
+  },
+  {
+   "word": "problemy",
+   "start": 988.87,
+   "end": 989.37
+  },
+  {
+   "word": "jakie",
+   "start": 989.37,
+   "end": 989.57
+  },
+  {
+   "word": "Ty",
+   "start": 989.57,
+   "end": 989.81
+  },
+  {
+   "word": "się",
+   "start": 989.81,
+   "end": 990.01
+  },
+  {
+   "word": "mierzysz",
+   "start": 990.01,
+   "end": 990.43
+  },
+  {
+   "word": "masz",
+   "start": 990.43,
+   "end": 991.11
+  },
+  {
+   "word": "link",
+   "start": 991.11,
+   "end": 991.29
+  },
+  {
+   "word": "w",
+   "start": 991.29,
+   "end": 991.43
+  },
+  {
+   "word": "opisie",
+   "start": 991.43,
+   "end": 992.09
+  },
+  {
+   "word": "a",
+   "start": 992.09,
+   "end": 992.53
+  },
+  {
+   "word": "jeśli",
+   "start": 992.53,
+   "end": 992.71
+  },
+  {
+   "word": "masz",
+   "start": 992.71,
+   "end": 992.93
+  },
+  {
+   "word": "pytania",
+   "start": 992.93,
+   "end": 993.25
+  },
+  {
+   "word": "do",
+   "start": 993.25,
+   "end": 993.39
+  },
+  {
+   "word": "tego",
+   "start": 993.39,
+   "end": 993.59
+  },
+  {
+   "word": "odcinka",
+   "start": 993.59,
+   "end": 994.11
+  },
+  {
+   "word": "zostaw",
+   "start": 994.11,
+   "end": 994.81
+  },
+  {
+   "word": "je",
+   "start": 994.81,
+   "end": 994.89
+  },
+  {
+   "word": "w",
+   "start": 994.89,
+   "end": 994.97
+  },
+  {
+   "word": "komentarzu",
+   "start": 994.97,
+   "end": 995.59
+  },
+  {
+   "word": "odpowiem",
+   "start": 995.59,
+   "end": 996.35
+  },
+  {
+   "word": "na",
+   "start": 996.35,
+   "end": 996.49
+  },
+  {
+   "word": "wszystkie",
+   "start": 996.49,
+   "end": 996.97
+  },
+  {
+   "word": "póki",
+   "start": 996.97,
+   "end": 997.79
+  },
+  {
+   "word": "jest",
+   "start": 997.79,
+   "end": 998.27
+  },
+  {
+   "word": "ich",
+   "start": 998.27,
+   "end": 998.51
+  },
+  {
+   "word": "mało",
+   "start": 998.51,
+   "end": 999.11
+  },
+  {
+   "word": "no",
+   "start": 999.11,
+   "end": 999.53
+  },
+  {
+   "word": "dobra,",
+   "start": 999.53,
+   "end": 999.91
+  },
+  {
+   "word": "dziękuję",
+   "start": 1000.15,
+   "end": 1000.87
+  },
+  {
+   "word": "Wam",
+   "start": 1000.87,
+   "end": 1001.07
+  },
+  {
+   "word": "na",
+   "start": 1001.07,
+   "end": 1001.21
+  },
+  {
+   "word": "dzisiaj",
+   "start": 1001.21,
+   "end": 1001.49
+  },
+  {
+   "word": "i",
+   "start": 1001.49,
+   "end": 1001.85
+  },
+  {
+   "word": "do",
+   "start": 1001.85,
+   "end": 1002.27
+  },
+  {
+   "word": "usłyszenia",
+   "start": 1002.27,
+   "end": 1002.77
+  }
+ ],
+ "hints": [
+  {
+   "czas_master": 6.6,
+   "czas_rolka": 6.29,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "do 0.90 s, przerwa 6.84 s",
+   "połówki": [
+    "Ejajjaj.",
+    "do zażądania."
+   ]
+  },
+  {
+   "czas_master": 8.96,
+   "czas_rolka": 8.53,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "firmą. 0.88 s, przerwa 9.42 s",
+   "połówki": [
+    "jego filmy.",
+    "Wyrmą."
+   ]
+  },
+  {
+   "czas_master": 15.64,
+   "czas_rolka": 14.9,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "wysyła 0.94 s, przerwa 15.70 s",
+   "połówki": [
+    "i",
+    "wysyłago..."
+   ]
+  },
+  {
+   "czas_master": 25.74,
+   "czas_rolka": 24.51,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "lokalnie, 1.30 s, przerwa 25.96 s",
+   "połówki": [
+    "z us.",
+    "lokalnie."
+   ]
+  },
+  {
+   "czas_master": 32.46,
+   "czas_rolka": 30.91,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "tych 0.82 s, przerwa 32.70 s",
+   "połówki": [
+    "Zygm...",
+    "tych narzędzi."
+   ]
+  },
+  {
+   "czas_master": 47.2,
+   "czas_rolka": 44.95,
+   "rodzaj": "dźwięk bez słowa",
+   "cytat": "320 ms mowy w luce 47.20–47.64 s",
+   "połówki": [
+    "frustrujące zdaje.",
+    "i sobie stegur..."
+   ]
+  },
+  {
+   "czas_master": 49.16,
+   "czas_rolka": 46.82,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "i 0.94 s, przerwa 49.50 s",
+   "połówki": [
+    "Wydaje mi się, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to",
+    "I..."
+   ]
+  },
+  {
+   "czas_master": 50.1,
+   "czas_rolka": 47.71,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "powodował, 1.54 s, przerwa 50.24 s",
+   "połówki": [
+    "I...",
+    "I powodowało..."
+   ]
+  },
+  {
+   "czas_master": 68.78,
+   "czas_rolka": 65.5,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "języku 1.20 s, przerwa 68.90 s",
+   "połówki": [
+    "Zobaczcie.",
+    "języku pod..."
+   ]
+  },
+  {
+   "czas_master": 76.38,
+   "czas_rolka": 72.74,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "milion 1.74 s, przerwa 76.52 s",
+   "połówki": [
+    "z meczu.",
+    "Mili..."
+   ]
+  },
+  {
+   "czas_master": 80.9,
+   "czas_rolka": 77.05,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "duże 0.98 s, przerwa 81.16 s",
+   "połówki": [
+    "albo...",
+    "duża, duża."
+   ]
+  },
+  {
+   "czas_master": 88.84,
+   "czas_rolka": 84.61,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "kilkanaście 1.74 s, przerwa 89.92 s",
+   "połówki": [
+    "ale...",
+    "kilka"
+   ]
+  },
+  {
+   "czas_master": 103.66,
+   "czas_rolka": 98.72,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "zaczęliśmy 1.30 s, przerwa 103.72 s",
+   "połówki": [
+    "i traf",
+    "I zaczęliśmy..."
+   ]
+  },
+  {
+   "czas_master": 109.42,
+   "czas_rolka": 104.21,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "dla 0.82 s, przerwa 109.66 s",
+   "połówki": [
+    "AI",
+    "Dlatego właśnie..."
+   ]
+  },
+  {
+   "czas_master": 113.96,
+   "czas_rolka": 108.53,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "złożony, 1.36 s, przerwa 114.18 s",
+   "połówki": [
+    "Zdjęcia i...",
+    "złożony."
+   ]
+  },
+  {
+   "czas_master": 117.58,
+   "czas_rolka": 111.98,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "okazało 1.12 s, przerwa 117.70 s",
+   "połówki": [
+    "firmy",
+    "Okazało się, że"
+   ]
+  },
+  {
+   "czas_master": 119.28,
+   "czas_rolka": 113.6,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "dane 0.84 s, przerwa 119.42 s",
+   "połówki": [
+    "że...",
+    "Dane..."
+   ]
+  },
+  {
+   "czas_master": 129.6,
+   "czas_rolka": 123.43,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "mogliśmy 1.50 s, przerwa 129.90 s",
+   "połówki": [
+    "Oczywiście.",
+    "mogliśmy"
+   ]
+  },
+  {
+   "czas_master": 134.36,
+   "czas_rolka": 127.96,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "prompt, 1.12 s, przerwa 134.90 s",
+   "połówki": [
+    "Dzięki za oglądanie!",
+    "prompt, który"
+   ]
+  },
+  {
+   "czas_master": 155.62,
+   "czas_rolka": 148.21,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "AI 0.90 s, przerwa 155.72 s",
+   "połówki": [
+    "Ciri",
+    "A ja muszy."
+   ]
+  },
+  {
+   "czas_master": 177.38,
+   "czas_rolka": 168.93,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "tworzymy 1.12 s, przerwa 177.58 s",
+   "połówki": [
+    "OK.",
+    "tworzymy..."
+   ]
+  },
+  {
+   "czas_master": 182.64,
+   "czas_rolka": 173.94,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "dostęp 1.02 s, przerwa 182.92 s",
+   "połówki": [
+    "Daliśmy...",
+    "da dostęp do dysku."
+   ]
+  },
+  {
+   "czas_master": 192.7,
+   "czas_rolka": 183.52,
+   "rodzaj": "dźwięk bez słowa",
+   "cytat": "160 ms mowy w luce 192.70–193.04 s",
+   "połówki": [
+    "Pozdrawiamy",
+    "do rówki."
+   ]
+  },
+  {
+   "czas_master": 193.72,
+   "czas_rolka": 184.5,
+   "rodzaj": "dźwięk bez słowa",
+   "cytat": "280 ms mowy w luce 193.72–194.26 s",
+   "połówki": [
+    "Dłogodniewicza.",
+    "move."
+   ]
+  },
+  {
+   "czas_master": 196.4,
+   "czas_rolka": 187.05,
+   "rodzaj": "dźwięk bez słowa",
+   "cytat": "300 ms mowy w luce 196.40–197.20 s",
+   "połówki": [
+    "Obydził się w tym, że nie ma żadnych wątpienia.",
+    "ofert wycisk."
+   ]
+  },
+  {
+   "czas_master": 199.82,
+   "czas_rolka": 190.3,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "miszmasz, 1.12 s, przerwa 199.88 s",
+   "połówki": [
+    "Mieszczone...",
+    "Mishmash, jeżeli..."
+   ]
+  },
+  {
+   "czas_master": 208.42,
+   "czas_rolka": 198.5,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "imponujący, 1.36 s, przerwa 208.60 s",
+   "połówki": [
+    "tyle",
+    "imponujący."
+   ]
+  },
+  {
+   "czas_master": 209.78,
+   "czas_rolka": 199.79,
+   "rodzaj": "dźwięk bez słowa",
+   "cytat": "140 ms mowy w luce 209.78–210.04 s",
+   "połówki": [
+    "Zobaczmy.",
+    "że nagle"
+   ]
+  },
+  {
+   "czas_master": 211.08,
+   "czas_rolka": 201.03,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "pytania 1.24 s, przerwa 211.26 s",
+   "połówki": [
+    "Tak, tak.",
+    "Pytania."
+   ]
+  },
+  {
+   "czas_master": 212.32,
+   "czas_rolka": 202.21,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "właściciela 1.50 s, przerwa 212.48 s",
+   "połówki": [
+    "Janja!",
+    "właściciela."
+   ]
+  },
+  {
+   "czas_master": 223.74,
+   "czas_rolka": 213.09,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "ja 0.82 s, przerwa 223.88 s",
+   "połówki": [
+    "że",
+    "Ja chcę wiedzieć..."
+   ]
+  },
+  {
+   "czas_master": 228.1,
+   "czas_rolka": 217.24,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "tego, 0.84 s, przerwa 228.18 s",
+   "połówki": [
+    "Brief.",
+    "tego w coś."
+   ]
+  },
+  {
+   "czas_master": 245.5,
+   "czas_rolka": 233.81,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "Nagle 0.84 s, przerwa 245.78 s",
+   "połówki": [
+    "Na",
+    "nagleczy..."
+   ]
+  },
+  {
+   "czas_master": 248.46,
+   "czas_rolka": 236.63,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "dane, 1.12 s, przerwa 249.14 s",
+   "połówki": [
+    "wszystkie...",
+    "danę"
+   ]
+  },
+  {
+   "czas_master": 252.58,
+   "czas_rolka": 240.55,
+   "rodzaj": "dźwięk bez słowa",
+   "cytat": "280 ms mowy w luce 252.58–253.14 s",
+   "połówki": [
+    "produkty.",
+    "Nego systemu..."
+   ]
+  },
+  {
+   "czas_master": 256.68,
+   "czas_rolka": 244.46,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "zamówienia 1.44 s, przerwa 256.82 s",
+   "połówki": [
+    "...",
+    "zamówienia."
+   ]
+  },
+  {
+   "czas_master": 279.64,
+   "czas_rolka": 266.32,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "kupując 1.60 s, przerwa 280.74 s",
+   "połówki": [
+    "to",
+    "kupu"
+   ]
+  },
+  {
+   "czas_master": 296.86,
+   "czas_rolka": 282.72,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "jakaś 0.86 s, przerwa 297.00 s",
+   "połówki": [
+    "nagłek jak...",
+    "Kiszy."
+   ]
+  },
+  {
+   "czas_master": 301.6,
+   "czas_rolka": 287.24,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "kurde, 0.92 s, przerwa 301.68 s",
+   "połówki": [
+    "Ale...",
+    "Kurden..."
+   ]
+  },
+  {
+   "czas_master": 302.52,
+   "czas_rolka": 288.11,
+   "rodzaj": "dźwięk bez słowa",
+   "cytat": "200 ms mowy w luce 302.52–302.82 s",
+   "połówki": [
+    "...",
+    "Czyli tylko..."
+   ]
+  },
+  {
+   "czas_master": 309.22,
+   "czas_rolka": 294.5,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "jest 0.84 s, przerwa 309.68 s",
+   "połówki": [
+    "że...",
+    "Jest dużo nie..."
+   ]
+  },
+  {
+   "czas_master": 316.88,
+   "czas_rolka": 301.79,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "nie 0.90 s, przerwa 316.98 s",
+   "połówki": [
+    "my",
+    "nie udaje się..."
+   ]
+  },
+  {
+   "czas_master": 336.06,
+   "czas_rolka": 320.06,
+   "rodzaj": "dźwięk bez słowa",
+   "cytat": "300 ms mowy w luce 336.06–336.94 s",
+   "połówki": [
+    "w tej...",
+    "niestandardowej."
+   ]
+  },
+  {
+   "czas_master": 344.1,
+   "czas_rolka": 327.71,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "bardzo 0.96 s, przerwa 344.38 s",
+   "połówki": [
+    "IT",
+    "Bardzo mocno..."
+   ]
+  },
+  {
+   "czas_master": 354.74,
+   "czas_rolka": 337.85,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "pewien 1.22 s, przerwa 354.90 s",
+   "połówki": [
+    "miał",
+    "pewien plak..."
+   ]
+  },
+  {
+   "czas_master": 372.5,
+   "czas_rolka": 354.76,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "widoki, 0.92 s, przerwa 372.62 s",
+   "połówki": [
+    "Wiem.",
+    "widoki, które udowodzą."
+   ]
+  },
+  {
+   "czas_master": 384.14,
+   "czas_rolka": 365.85,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "nauka 0.92 s, przerwa 384.34 s",
+   "połówki": [
+    "Ale na...",
+    "nauka i wdrożenie."
+   ]
+  },
+  {
+   "czas_master": 400.52,
+   "czas_rolka": 381.45,
+   "rodzaj": "dźwięk bez słowa",
+   "cytat": "180 ms mowy w luce 400.52–401.52 s",
+   "połówki": [
+    "poprawki.",
+    "KONIEC"
+   ]
+  },
+  {
+   "czas_master": 405.16,
+   "czas_rolka": 385.87,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "dawało 1.04 s, przerwa 405.30 s",
+   "połówki": [
+    "to le...",
+    "Dawało..."
+   ]
+  },
+  {
+   "czas_master": 411.58,
+   "czas_rolka": 391.98,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "moduł, 1.40 s, przerwa 411.68 s",
+   "połówki": [
+    "...",
+    "Modo."
+   ]
+  },
+  {
+   "czas_master": 415.04,
+   "czas_rolka": 395.28,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "dla 1.06 s, przerwa 415.18 s",
+   "połówki": [
+    "tutaj",
+    "Dla denne godzinie."
+   ]
+  },
+  {
+   "czas_master": 416.58,
+   "czas_rolka": 396.74,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "kierownika 1.50 s, przerwa 417.36 s",
+   "połówki": [
+    "Dlatego...",
+    "Kierownik..."
+   ]
+  },
+  {
+   "czas_master": 418.62,
+   "czas_rolka": 398.69,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "konkretny 1.18 s, przerwa 418.78 s",
+   "połówki": [
+    "zi...",
+    "Konkretna..."
+   ]
+  },
+  {
+   "czas_master": 419.8,
+   "czas_rolka": 399.81,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "proces, 0.96 s, przerwa 419.90 s",
+   "połówki": [
+    "na...",
+    "proces."
+   ]
+  },
+  {
+   "czas_master": 429.56,
+   "czas_rolka": 409.1,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "i 0.96 s, przerwa 429.66 s",
+   "połówki": [
+    "Ja.",
+    "i..."
+   ]
+  },
+  {
+   "czas_master": 446.78,
+   "czas_rolka": 425.5,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "Więc 0.90 s, przerwa 446.90 s",
+   "połówki": [
+    "Dzień dobry.",
+    "Więc..."
+   ]
+  },
+  {
+   "czas_master": 484.14,
+   "czas_rolka": 461.09,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "danego 1.22 s, przerwa 484.38 s",
+   "połówki": [
+    "tego...",
+    "danego zamówienia."
+   ]
+  },
+  {
+   "czas_master": 486.1,
+   "czas_rolka": 462.95,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "jak 1.06 s, przerwa 486.22 s",
+   "połówki": [
+    "czyli ja",
+    "jak wygląda..."
+   ]
+  },
+  {
+   "czas_master": 494.48,
+   "czas_rolka": 470.93,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "oferty 1.08 s, przerwa 494.64 s",
+   "połówki": [
+    "Niech to nie ma.",
+    "ferty"
+   ]
+  },
+  {
+   "czas_master": 495.56,
+   "czas_rolka": 471.96,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "z 0.90 s, przerwa 495.72 s",
+   "połówki": [
+    "ty",
+    "Z samym"
+   ]
+  },
+  {
+   "czas_master": 501.82,
+   "czas_rolka": 477.92,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "sam 0.96 s, przerwa 502.32 s",
+   "połówki": [
+    "Dziękuję.",
+    "Sam właściwie w ogóle..."
+   ]
+  },
+  {
+   "czas_master": 512.54,
+   "czas_rolka": 488.13,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "ten 1.32 s, przerwa 512.70 s",
+   "połówki": [
+    "To, su",
+    "Zajnę..."
+   ]
+  },
+  {
+   "czas_master": 517.1,
+   "czas_rolka": 492.48,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "właściciel 1.44 s, przerwa 517.26 s",
+   "połówki": [
+    "to już...",
+    "właściciel"
+   ]
+  },
+  {
+   "czas_master": 519.34,
+   "czas_rolka": 494.61,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "utwórz 1.04 s, przerwa 519.50 s",
+   "połówki": [
+    "To ja...",
+    "Utwórz mi za mój kanał."
+   ]
+  },
+  {
+   "czas_master": 525.7,
+   "czas_rolka": 500.67,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "w 1.28 s, przerwa 525.88 s",
+   "połówki": [
+    "bo...",
+    "Nie..."
+   ]
+  },
+  {
+   "czas_master": 539.96,
+   "czas_rolka": 514.25,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "w 1.00 s, przerwa 540.16 s",
+   "połówki": [
+    "Kania.",
+    "w menu"
+   ]
+  },
+  {
+   "czas_master": 554.56,
+   "czas_rolka": 528.15,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "i 0.98 s, przerwa 554.80 s",
+   "połówki": [
+    "Sydyan.",
+    "i narzędzia."
+   ]
+  },
+  {
+   "czas_master": 559.02,
+   "czas_rolka": 532.4,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "kodeksem, 1.16 s, przerwa 559.18 s",
+   "połówki": [
+    "Z",
+    "kodeksem, czy..."
+   ]
+  },
+  {
+   "czas_master": 572.52,
+   "czas_rolka": 545.26,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "naprawdę 1.40 s, przerwa 572.72 s",
+   "połówki": [
+    "Dziękuje za oglądanie.",
+    "naprawdę"
+   ]
+  },
+  {
+   "czas_master": 581.34,
+   "czas_rolka": 553.66,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "są 1.14 s, przerwa 581.74 s",
+   "połówki": [
+    "jakie...",
+    "Som..."
+   ]
+  },
+  {
+   "czas_master": 596.92,
+   "czas_rolka": 568.5,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "i 0.84 s, przerwa 597.06 s",
+   "połówki": [
+    "się",
+    "i buduje skier."
+   ]
+  },
+  {
+   "czas_master": 602.88,
+   "czas_rolka": 574.17,
+   "rodzaj": "dźwięk bez słowa",
+   "cytat": "120 ms mowy w luce 602.88–603.14 s",
+   "połówki": [
+    "Takiej.",
+    "że on straci..."
+   ]
+  },
+  {
+   "czas_master": 613.24,
+   "czas_rolka": 584.04,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "i 0.94 s, przerwa 613.38 s",
+   "połówki": [
+    "miadę.",
+    "i"
+   ]
+  },
+  {
+   "czas_master": 625.5,
+   "czas_rolka": 595.71,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "system 1.24 s, przerwa 625.62 s",
+   "połówki": [
+    "to muszę.",
+    "system techniczny."
+   ]
+  },
+  {
+   "czas_master": 632.78,
+   "czas_rolka": 602.65,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "technicznie 1.58 s, przerwa 633.40 s",
+   "połówki": [
+    "No dlatego...",
+    "technicznie."
+   ]
+  },
+  {
+   "czas_master": 650.26,
+   "czas_rolka": 619.3,
+   "rodzaj": "dźwięk bez słowa",
+   "cytat": "240 ms mowy w luce 650.26–650.60 s",
+   "połówki": [
+    "Kawsze możesz...",
+    "do tych wszystkich..."
+   ]
+  },
+  {
+   "czas_master": 661.22,
+   "czas_rolka": 629.73,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "nie 0.88 s, przerwa 661.64 s",
+   "połówki": [
+    "gdzie...",
+    "Nie wiemy co ten."
+   ]
+  },
+  {
+   "czas_master": 670.8,
+   "czas_rolka": 638.86,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "profil 1.04 s, przerwa 671.28 s",
+   "połówki": [
+    "ten...",
+    "profil."
+   ]
+  },
+  {
+   "czas_master": 682.12,
+   "czas_rolka": 649.64,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "łącząc 0.92 s, przerwa 682.24 s",
+   "połówki": [
+    "i...",
+    "Kącząc to właśnie w tym odcinku."
+   ]
+  },
+  {
+   "czas_master": 691.78,
+   "czas_rolka": 658.84,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "mózg 0.88 s, przerwa 691.92 s",
+   "połówki": [
+    "na",
+    "mózg firmowy."
+   ]
+  },
+  {
+   "czas_master": 702.08,
+   "czas_rolka": 668.65,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "która 0.82 s, przerwa 702.62 s",
+   "połówki": [
+    "Zobaczcie.",
+    "która się zapisuje."
+   ]
+  },
+  {
+   "czas_master": 704.14,
+   "czas_rolka": 670.61,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "bardzo 0.98 s, przerwa 704.24 s",
+   "połówki": [
+    "żeby...",
+    "Bardzo tragicznie."
+   ]
+  },
+  {
+   "czas_master": 730.7,
+   "czas_rolka": 695.9,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "zrobienie 1.48 s, przerwa 730.86 s",
+   "połówki": [
+    "że",
+    "Zrobienie..."
+   ]
+  },
+  {
+   "czas_master": 732.18,
+   "czas_rolka": 697.31,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "dużego 1.06 s, przerwa 732.48 s",
+   "połówki": [
+    "Zobaczcie.",
+    "dużego kroku."
+   ]
+  },
+  {
+   "czas_master": 738.22,
+   "czas_rolka": 703.07,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "ciągle 0.90 s, przerwa 738.64 s",
+   "połówki": [
+    "gdzie...",
+    "ciągle dostajmy komu"
+   ]
+  },
+  {
+   "czas_master": 757.7,
+   "czas_rolka": 721.62,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "systemy 1.60 s, przerwa 758.02 s",
+   "połówki": [
+    "albo...",
+    "System"
+   ]
+  },
+  {
+   "czas_master": 765.08,
+   "czas_rolka": 728.65,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "nie 0.82 s, przerwa 765.28 s",
+   "połówki": [
+    "że...",
+    "No nie możemy się..."
+   ]
+  },
+  {
+   "czas_master": 773.94,
+   "czas_rolka": 737.09,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "tutaj 0.84 s, przerwa 774.22 s",
+   "połówki": [
+    "więc no to...",
+    "Tutaj dochodzi..."
+   ]
+  },
+  {
+   "czas_master": 776.8,
+   "czas_rolka": 739.81,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "trzeba 1.14 s, przerwa 776.88 s",
+   "połówki": [
+    "że no to...",
+    "Czeba."
+   ]
+  },
+  {
+   "czas_master": 777.94,
+   "czas_rolka": 740.9,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "dobre 0.86 s, przerwa 778.10 s",
+   "połówki": [
+    "trzeba...",
+    "dobra fundamenta."
+   ]
+  },
+  {
+   "czas_master": 780.48,
+   "czas_rolka": 743.31,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "i 0.84 s, przerwa 780.80 s",
+   "połówki": [
+    "tak",
+    "i dzięki temu..."
+   ]
+  },
+  {
+   "czas_master": 789.62,
+   "czas_rolka": 752.02,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "daje 1.54 s, przerwa 789.84 s",
+   "połówki": [
+    "która...",
+    "Dajęć."
+   ]
+  },
+  {
+   "czas_master": 797.84,
+   "czas_rolka": 759.85,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "tutaj 0.86 s, przerwa 798.50 s",
+   "połówki": [
+    "Dziękuje za uwagę.",
+    "tutaj dyrektor."
+   ]
+  },
+  {
+   "czas_master": 799.48,
+   "czas_rolka": 761.41,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "mają 0.86 s, przerwa 799.56 s",
+   "połówki": [
+    "w porządku, że",
+    "mają ogromne"
+   ]
+  },
+  {
+   "czas_master": 802.36,
+   "czas_rolka": 764.15,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "chęć 0.94 s, przerwa 802.46 s",
+   "połówki": [
+    "i",
+    "Chęć korzystania."
+   ]
+  },
+  {
+   "czas_master": 814.84,
+   "czas_rolka": 776.04,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "odłożysz 1.34 s, przerwa 815.24 s",
+   "połówki": [
+    "Znaczyć.",
+    "odłożysz na..."
+   ]
+  },
+  {
+   "czas_master": 825.6,
+   "czas_rolka": 786.29,
+   "rodzaj": "dźwięk bez słowa",
+   "cytat": "160 ms mowy w luce 825.60–825.88 s",
+   "połówki": [
+    "nie wżesnać",
+    "tam informacji do..."
+   ]
+  },
+  {
+   "czas_master": 844.7,
+   "czas_rolka": 804.48,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "najłatwiejsze 1.74 s, przerwa 844.76 s",
+   "połówki": [
+    "to",
+    "Najważniejsze."
+   ]
+  },
+  {
+   "czas_master": 860.68,
+   "czas_rolka": 819.7,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "daje 0.86 s, przerwa 860.96 s",
+   "połówki": [
+    "Ushus.",
+    "daje nieograniczony..."
+   ]
+  },
+  {
+   "czas_master": 866.52,
+   "czas_rolka": 825.26,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "daje 1.32 s, przerwa 866.68 s",
+   "połówki": [
+    "Zdjęcia i montażu",
+    "daje"
+   ]
+  },
+  {
+   "czas_master": 867.84,
+   "czas_rolka": 826.51,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "ogromne 1.32 s, przerwa 867.92 s",
+   "połówki": [
+    "jest...",
+    "ogromne..."
+   ]
+  },
+  {
+   "czas_master": 874.04,
+   "czas_rolka": 832.42,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "szkolić, 1.02 s, przerwa 874.70 s",
+   "połówki": [
+    "Zobaczmy.",
+    "żeby do..."
+   ]
+  },
+  {
+   "czas_master": 890.56,
+   "czas_rolka": 848.15,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "my 0.80 s, przerwa 890.62 s",
+   "połówki": [
+    "Więc...",
+    "My tutaj mocno..."
+   ]
+  },
+  {
+   "czas_master": 900.86,
+   "czas_rolka": 857.96,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "powoduje 1.10 s, przerwa 900.92 s",
+   "połówki": [
+    "która",
+    "powoduje ścisku."
+   ]
+  },
+  {
+   "czas_master": 904.26,
+   "czas_rolka": 861.2,
+   "rodzaj": "dźwięk bez słowa",
+   "cytat": "260 ms mowy w luce 904.26–904.94 s",
+   "połówki": [
+    "kuf",
+    "To jest bardzo bra."
+   ]
+  },
+  {
+   "czas_master": 905.38,
+   "czas_rolka": 862.27,
+   "rodzaj": "dźwięk bez słowa",
+   "cytat": "220 ms mowy w luce 905.38–906.08 s",
+   "połówki": [
+    "Dobra.",
+    "Dziękuję Wam na..."
+   ]
+  }
+ ],
+ "override": {
+  "reason": "17.12 noc (monti) v17: B2 E 13:34 „źliwe” fałszywe — brak sklejki w „nie jest możliwe” (najbliższa 734,93 m przed „nie”, jak w v16), Whisper z kontekstem na v16 i v17 słyszy „możliwe”. B3 C 0:13 teaser „kierownika produkcji” = decyzja MK 14.12 (nowy teaser) → przełącznik dla MK. B3 D 9:26 „to, nie, to ten” niepotwierdzone: brak sklejki 511–519 m, Whisper (4 okna) słyszy „to ten asystent”, RMS cichy dźwięk 0,9 s → do odsłuchu MK. B3 plansza „Excel kierownika” 5:07 fałszywe — na ekranie lista „Kolejne rozwiązania”. Cięcia v17 (1:21, 2:04, 7:56, 14:36) sprawdzone Whisperem z kontekstem: czyste.",
+  "by": "monti",
+  "at": "2026-12-17T00:21:06"
+ }
+}

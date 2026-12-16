@@ -646,7 +646,21 @@ class Composition:
     def card_mockup(self, ev, start, end):
         """Makieta systemu na pełnym ekranie (tools/mockups.py), głos leci pod spodem."""
         from mockups import MOCKUPS
+        before = len(self.html)
         MOCKUPS[ev["name"]](self, ev, start, end)
+        # 15.12 (VacuActiv v16, standard rolek --anim): przybliżenie na element, o którym MK mówi — wjazd 0,4 s,
+        # trzymanie, wyjazd. `zooms`: [{at: "+s" od startu planszy albo kotwica, scale, origin: [x, y] px kadru 1920×1080,
+        # hold}]. Skaluje całą planszę (okienko z twarzą ma wyższy z-index, zostaje bez zmian).
+        sid = next((m.group(1) for h in self.html[before:] for m in [re.search(r'class="slate[^"]*" id="(\w+)"', h)] if m), None)
+        for z in ev.get("zooms", []) if sid else []:
+            at = z["at"]
+            t0 = start + float(at[1:]) if isinstance(at, str) and at.startswith("+") else self.clock.at(at, floor=start)
+            hold = z.get("hold", 2.5)
+            t0 = self.q(max(start + 0.7, min(t0, end - hold - 1.0)))
+            t1 = self.q(t0 + 0.4 + hold)
+            x, y = z["origin"]
+            self.js.append(f'tl.to("#{sid}",{{scale:{z.get("scale", 1.6)},transformOrigin:"{x}px {y}px",duration:0.4,ease:"power3.inOut"}},{t0});')
+            self.js.append(f'tl.to("#{sid}",{{scale:1,duration:0.4,ease:"power3.inOut"}},{t1});')
 
     def card_beat(self, ev, start, end):
         """Uderzenie na pełnym ekranie — efekty z systemu wstawek YouTube
@@ -1307,7 +1321,9 @@ class Composition:
         for t, kind in marks:
             # 08.12 (o14-b3): dwie sklejki 0,73 s od siebie — łączenie zabierało zmianę planu pierwszej i zostawał
             # widoczny skok głowy. Każda sklejka musi być zakryta, więc sklejka po sklejce łączy się dopiero < 0,6 s.
-            gap = 0.6 if kind == "cut" and bounds[-1][1] == "cut" else 0.9
+            # 14.12 (ep-vacuactiv): trzy pary sklejek 0,50–0,56 s od siebie (środek = potrzebne słowo) zostawały bez
+            # zmiany planu przy 0,6 — próg 0,45 (= qa_review.ZOOM_GAP); krótszy kawałek dostaje własny plan na mgnienie.
+            gap = 0.45 if kind == "cut" and bounds[-1][1] == "cut" else 0.9
             if t - bounds[-1][0] < gap:
                 if kind in ("cut", "hook"):        # sklejka i koniec hooka mają pierwszeństwo
                     bounds[-1] = (max(t, bounds[-1][0]), kind) if bounds[-1][1] != "start" else bounds[-1]

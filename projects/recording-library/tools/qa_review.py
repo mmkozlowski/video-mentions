@@ -37,7 +37,7 @@ ERRORS = QA / "cut-errors.jsonl"
 FINAL = PROJECT / "final" / "samples"
 STORYBOARDS = PROJECT / "packaging" / "storyboards"
 TEMPO = 1.05            # package.py: rolki przyspieszone 1,05×
-ZOOM_GAP = 0.6          # package.zooms(): sklejka bliżej niż 0,6 s od poprzedniej nie dostaje zmiany planu
+ZOOM_GAP = 0.45         # package.zooms(): sklejka bliżej niż 0,45 s od poprzedniej nie dostaje zmiany planu (14.12: było 0,6)
 CATEGORIES = {
     "A": "urwane słowo na końcu albo na cięciu",
     "B": "urwane słowo na początku albo start w środku słowa",

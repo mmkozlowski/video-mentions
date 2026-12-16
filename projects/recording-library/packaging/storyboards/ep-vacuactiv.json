@@ -54,7 +54,7 @@
    "Zamówienie z Telegrama w trzech kliknięciach"
   ],
   [
-   "Obsidian",
+   "wybranie na przykład",
    "Obsidian + Hermes + Codex"
   ],
   [
@@ -84,10 +84,29 @@
    "text": "Wysyłka *na cały świat"
   },
   {
+   "type": "slate",
+   "at": 28.0,
+   "until": "+3.6",
+   "kicker": "Rozdział 2",
+   "text": "ChatGPT zapomina i halucynuje",
+   "pip": false
+  },
+  {
    "type": "mockup",
    "name": "context",
    "at": "przestaje pamiętać",
-   "until": "+12"
+   "until": "+12",
+   "zooms": [
+    {
+     "at": "+7.6",
+     "scale": 1.5,
+     "origin": [
+      677,
+      884
+     ],
+     "hold": 2.6
+    }
+   ]
   },
   {
    "type": "beat",
@@ -126,8 +145,16 @@
    "title": "Więcej frustracji *niż pomocy"
   },
   {
+   "type": "slate",
+   "at": 107.32,
+   "until": "+3.6",
+   "kicker": "Rozdział 3",
+   "text": "Dane w głowach, na kartkach, w mailach",
+   "pip": false
+  },
+  {
    "type": "title",
-   "at": "agent AI dla",
+   "at": 110.97,
    "until": "+7",
    "zone": "lower",
    "kicker": "Pierwszy pomysł",
@@ -137,7 +164,18 @@
    "type": "mockup",
    "name": "sources",
    "at": "głowach",
-   "until": "+11"
+   "until": "+11",
+   "zooms": [
+    {
+     "at": "+2.6",
+     "scale": 1.45,
+     "origin": [
+      681,
+      700
+     ],
+     "hold": 3.2
+    }
+   ]
   },
   {
    "type": "quote",
@@ -146,19 +184,28 @@
    "text": "Porządnie znaczy: najpierw fundamenty"
   },
   {
+   "type": "slate",
+   "at": 178.385,
+   "until": "+3.6",
+   "kicker": "Rozdział 4",
+   "text": "Mózg firmy: 100–150 GB danych",
+   "pip": false
+  },
+  {
    "type": "broll",
-   "at": "mózg firmy",
+   "at": 181.685,
    "until": "+3.6",
    "src": "assets/broll/hf/video/h17-mozg-firmy.mp4",
    "title": "Mózg *firmy"
   },
   {
    "type": "beat",
-   "style": "burst",
+   "style": "count",
    "at": "150",
    "until": "+3.4",
    "label": "Dysk firmy",
-   "num": "150 GB",
+   "to": 150,
+   "suffix": " GB",
    "bottom": "manuale, procedury, filmy, oferty"
   },
   {
@@ -169,8 +216,16 @@
    "text": "Konkretna odpowiedź *na każde pytanie"
   },
   {
+   "type": "slate",
+   "at": 227.105,
+   "until": "+3.6",
+   "kicker": "Rozdział 5",
+   "text": "„Chcę codzienny brief”",
+   "pip": false
+  },
+  {
    "type": "broll",
-   "at": "codzienny brief",
+   "at": 229.915,
    "until": "+3.4",
    "src": "assets/broll/hf/video/h03-szef-raport-kawa.mp4",
    "center": true,
@@ -197,8 +252,16 @@
    ]
   },
   {
+   "type": "slate",
+   "at": 263.065,
+   "until": "+3.6",
+   "kicker": "Rozdział 6",
+   "text": "Open Mercato jako fundament",
+   "pip": false
+  },
+  {
    "type": "broll",
-   "at": "Open Mercato",
+   "at": 266.715,
    "until": "+10",
    "src": "build/klocki/system-moduly-przelot-16x9.mp4",
    "ai": false,
@@ -211,6 +274,14 @@
    "zone": "lower",
    "kicker": "Gotowy system dla produkcji",
    "text": "Ty dopasowujesz się *do niego"
+  },
+  {
+   "type": "slate",
+   "at": 281.045,
+   "until": "+3.6",
+   "kicker": "Rozdział 7",
+   "text": "Dlaczego gotowce się nie wdrażają",
+   "pip": false
   },
   {
    "type": "beat",
@@ -262,10 +333,29 @@
    "text": "Zaczynamy *od Excela kierownika"
   },
   {
+   "type": "slate",
+   "at": 353.825,
+   "until": "+3.6",
+   "kicker": "Rozdział 8",
+   "text": "Excel kierownika → widoki w systemie",
+   "pip": false
+  },
+  {
    "type": "mockup",
    "name": "production_plan",
    "at": "widoki",
-   "until": "+12"
+   "until": "+12",
+   "zooms": [
+    {
+     "at": "+2.8",
+     "scale": 2.0,
+     "origin": [
+      700,
+      640
+     ],
+     "hold": 4.0
+    }
+   ]
   },
   {
    "type": "beat",
@@ -320,11 +410,30 @@
    "text": "Wszystkie dane *w jednym miejscu"
   },
   {
+   "type": "slate",
+   "at": 472.78,
+   "until": "+3.6",
+   "kicker": "Rozdział 9",
+   "text": "Codzienny briefing przyjemnością",
+   "pip": false
+  },
+  {
    "type": "mockup",
    "name": "telegram",
    "mode": "brief",
-   "at": "przyjemnością",
-   "until": "+12"
+   "at": 476.43,
+   "until": "+12",
+   "zooms": [
+    {
+     "at": "+5.6",
+     "scale": 1.6,
+     "origin": [
+      649,
+      738
+     ],
+     "hold": 3.0
+    }
+   ]
   },
   {
    "type": "logos",
@@ -349,19 +458,46 @@
    "src": "assets/broll/hf/video/h04-prezes-lotnisko-gdansk.mp4"
   },
   {
+   "type": "slate",
+   "at": 519.05,
+   "until": "+3.6",
+   "kicker": "Rozdział 10",
+   "text": "Zamówienie z Telegrama w trzech kliknięciach",
+   "pip": false
+  },
+  {
    "type": "mockup",
    "name": "telegram",
    "mode": "order",
-   "at": "utwórz mi zamówienie",
-   "until": "+12"
+   "at": 522.68,
+   "until": "+12",
+   "zooms": [
+    {
+     "at": "+6.0",
+     "scale": 1.5,
+     "origin": [
+      677,
+      757
+     ],
+     "hold": 3.0
+    }
+   ]
   },
   {
    "type": "broll",
-   "at": "trzech kliknięcia",
+   "at": "masz gotowe nowe",
    "until": "+3.2",
    "src": "assets/broll/hf/video/h16-szef-auto-zamowienie.mp4",
    "center": true,
    "title": "Nowe zamówienie *w trzech kliknięciach"
+  },
+  {
+   "type": "slate",
+   "at": 549.0,
+   "until": "+3.6",
+   "kicker": "Rozdział 11",
+   "text": "Obsidian + Hermes + Codex",
+   "pip": false
   },
   {
    "type": "logos",
@@ -382,7 +518,7 @@
      "name": "Codex"
     }
    ],
-   "sub": "pamięć zapisywana na bieżąco"
+   "sub": "Obsidian: pamięć firmy w plikach · Hermes: agent AI · Codex (OpenAI): pisze kod"
   },
   {
    "type": "title",
@@ -405,7 +541,18 @@
    "type": "mockup",
    "name": "obsidian_graph",
    "at": "zapisywana",
-   "until": "+11"
+   "until": "+11",
+   "zooms": [
+    {
+     "at": "+3.0",
+     "scale": 1.7,
+     "origin": [
+      681,
+      588
+     ],
+     "hold": 3.0
+    }
+   ]
   },
   {
    "type": "list",
@@ -450,7 +597,7 @@
   },
   {
    "type": "title",
-   "at": "halucynować",
+   "at": "nadpisuje te dane",
    "until": "+9",
    "zone": "lower",
    "kicker": "Gdy okno się zapełni",
@@ -466,13 +613,25 @@
      "logo": "obsidian",
      "name": "Obsidian"
     }
-   ]
+   ],
+   "sub": "Na serwerze widzisz zwykłe pliki markdown"
   },
   {
    "type": "mockup",
    "name": "markdown_files",
    "at": "markdown",
-   "until": "+10"
+   "until": "+10",
+   "zooms": [
+    {
+     "at": "+2.5",
+     "scale": 1.8,
+     "origin": [
+      698,
+      543
+     ],
+     "hold": 3.5
+    }
+   ]
   },
   {
    "type": "title",
@@ -494,12 +653,20 @@
    "until": "+9",
    "zone": "lower",
    "kicker": "Puenta",
-   "text": "Duży krok dla firmy *jest możliwy"
+   "text": "Bez fundamentów duży krok *nie jest możliwy"
+  },
+  {
+   "type": "slate",
+   "at": 759.36,
+   "until": "+3.6",
+   "kicker": "Rozdział 12",
+   "text": "Fundamenty i systemy zamknięte",
+   "pip": false
   },
   {
    "type": "beat",
    "style": "slam",
-   "at": "zamknięte",
+   "at": 763.01,
    "until": "+3.6",
    "label": "Systemy zamknięte",
    "lines": [
@@ -510,11 +677,12 @@
   },
   {
    "type": "beat",
-   "style": "burst",
+   "style": "count",
    "at": "trzech miesiącach",
    "until": "+3.4",
    "label": "Do realnej ulgi",
-   "num": "3 MIESIĄCE",
+   "to": 3,
+   "suffix": " mies.",
    "bottom": "zależnie od złożoności",
    "pip": true
   },
@@ -527,6 +695,18 @@
    "text": "Właściciel i dyrektorzy: *ulga"
   },
   {
+   "type": "beat",
+   "style": "slam",
+   "at": "odłożysz",
+   "until": "+3.4",
+   "label": "Warunek",
+   "lines": [
+    "NARZĘDZIE",
+    "bez",
+    "NAWYKU LEŻY."
+   ]
+  },
+  {
    "type": "title",
    "at": "nawyk",
    "until": "+9",
@@ -535,8 +715,28 @@
    "sub": "agent firmy zamiast wrzucania do czatu"
   },
   {
+   "type": "beat",
+   "style": "strike",
+   "at": "przesiadka",
+   "until": "+3.4",
+   "label": "Zmiana narzędzia",
+   "main": "PRZESIADKA",
+   "sub": [
+    "Nie jest prosta.",
+    "Ale jest realna."
+   ]
+  },
+  {
+   "type": "slate",
+   "at": 852.57,
+   "until": "+3.6",
+   "kicker": "Rozdział 13",
+   "text": "Najpierw konsultacje, ludzie, nawyk",
+   "pip": false
+  },
+  {
    "type": "broll",
-   "at": "konsultacje",
+   "at": 855.42,
    "until": "+3.6",
    "src": "assets/broll/hf/video/h12-konsultacja-na-hali.mp4",
    "kicker": "flowbiz",
@@ -572,5 +772,6 @@
   }
  ],
  "music_db": -6.0,
-  "music_bed": false
+ "music_bed": false,
+ "enters": "auto"
 }

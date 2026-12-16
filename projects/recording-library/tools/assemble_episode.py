@@ -77,11 +77,11 @@ TEASERS = {
                  (152.46, 156.99),  # „zajmowało jedno zamówienie około 10 minut do 15,”
                  (347.24, 351.33),  # „kilkanaście produktów potrafiło być wprowadzanych na przykład cały …”
                  (226.47, 235.48)],  # „Wyobraź sobie, że ściąga ktoś z ciebie 100 godzin miesięcznie ręczn…”
-    "ep-vacuactiv": [(130.22, 135.33),  # 23.11: −1,18 s (bez „z Podsłupska”), ostatni −6,75 s (+ falstart kierownika)
-                    # „dane są w głowach, na kartkach, na mailach”
-                   (205.29, 209.48),  # „było między 100 a 150 giga różnych danych.”
-                   (347.03, 355.04),  # „Duże systemy wdrażają, wdraża się kilka miesięcy i te wdrożenia też…”
-                   (421.44, 429.10)],  # „nauka i wdrożenie tego u tego kierownika produkcji naprawdę, uwierz…”
+    "ep-vacuactiv": [(119.33, 124.31),  # „Dane są w głowach, na kartkach, na mailach.” — 14.12 MK: nowy teaser, czasy mastera v15
+                     (576.06, 584.12),  # „I dostajesz project managera, który przypomina Ci o ważnych sprawach… opóźnienia na produkcji.”
+                     (383.845, 390.345)],  # „Ale nauka i wdrożenie tego kierownika produkcji naprawdę, uwierzcie mi, że zajęła godzinę.”
+                     # 14.12 MK „dziwne przyspieszenia i ucina »zajęła godzi…«”: stary fragment 2 („Duże systemy…”) miał 3 sklejki
+                     # w 4,4 s, koniec 3. fragmentu był 0,19 s przed końcem „godzinę”. Fragmenty teasera: bez sklejek, koniec w ciszy.
     "ep-module": [(52.43, 55.73),  # „Odpalają agenta, proszą o system, dostają system.”
                 (181.56, 188.59),  # „Tej jednej kartki dotyka kilka, czasem kilkadziesiąt osób w zależno…”
                 (409.28, 414.56),  # „Zaczynasz od kart technicznych, a po miesiącu budujesz wielkiego ER…”
@@ -171,7 +171,8 @@ PLAN = {
                  ("END", "ins-a4"), ("END", "ins-outro"), ("END", "ins-yt-sub"), ("END", "ins-bye")],
     "ep-marpasz": [("START", STING), ("START", "ins-intro"), ("START", "ins-back"), ("Katalog AI: faktura → produkty → opisy", "ins-mid"), ("END", "ins-outro")],
     "ep-vacuactiv": [("START", STING), ("START", "ins-intro"), ("START", "ins-back"), ("Obsidian + Hermes + Codex", "ins-mid"),
-                     ("before:No dobra", "gag-przymiotnik"), ("before:No dobra", "ins-outro")],
+                     # MK 13.12: gag „przymiotnik” (18:18, 3 s) usunięty
+                     ("before:No dobra", "ins-outro")],
     "ep-module": [("START", STING), ("START", "ins-intro"), ("START", "ins-back"), ("Słownik pojęć", "ins-mid-long"), ("END", "ins-outro")],
 }
 
@@ -213,7 +214,10 @@ def cut_after_sentence(words, t, back=12.0, ahead=8.0):
             if best is None or abs(gap[0] - t) < abs(best[0] - t):
                 best = gap
     if best is None:
-        return t
+        # 15.12 (VacuActiv v16): Whisper zapisał „ofertę,” z przecinkiem — bez końca zdania cięcie szło w początek
+        # słowa z kotwicy (550,86), a mowa rusza 0,13 s wcześniej: wstawka zjadła „Wy-” z „Wybranie” (B2 E).
+        # Bez końca zdania → środek najbliższej przerwy między słowami.
+        return word_gap_near(words, t)
     return round((best[0] + best[1]) / 2 if best[1] - best[0] < 1.2 else best[0] + 0.35, 3)
 
 

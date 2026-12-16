@@ -101,6 +101,7 @@ PLANS = {
         # wyjątki splice_guard (--check) po odsłuchu: (czas sklejki w źródle, co słychać naprawdę)
         guard_ok=[
             (695.50, "Whisper na 2 s: „Chagipity” = „ChatGPT”, słowo całe; sklejka w B2/B3 v9–v15 bez uwag"),
+            (29.55, "16.12 v17: Whisper na sklejce z kontekstem 2,6 s słyszy „ale do rzeczy. Jaki był problem?” (do 2,30–2,72, rzeczy 2,72–3,02); na 2-s wycinku guard gubi krótkie „do rzeczy”"),
             (68.50, "„jest” to Whisper na wyciętym „yyy” (RMS: mowa 67,63–68,14 w wycięciu); zostaje „mają | ograniczony kontekst” (mowa od 68,53), całe"),
         ],
         cuts=[
@@ -119,6 +120,12 @@ PLANS = {
             (555.10, 559.32, "zdanie urwane „Dostaje też możliwość tworzenia w ogóle dla…” (decyzja 1)"),
             (576.58, 577.36, "„chce,” — zostaje „właściciel wpisuje: utwórz mi zamówienie” (decyzja 3, „SES”)"),
             (607.02, 611.88, "! „w tym wszystkim, to też powoduje, że” — zostaje „…nową ofertę.” + wstawka + „Wybranie na przykład…” (14.12 r10: cięcie z r7 wypadało w subtract)"),
+            # 16.12 noc, v17 (monti, premiera 17.12): B2/B3 na v16 — wypełniacze potwierdzone na masterze v16 (Whisper na
+            # wycinku + RMS co 20 ms), czas v1 ZMIERZONY na źródle (mapa-v16 bywa przesunięta o ~0,2–0,35 s — dryf renderu); krawędzie bez przyciągania.
+            (29.08, 29.55, "! „eee,” w „ale, eee, do rzeczy” (YT 1:21, B3 D) — lewa krawędź w ciszy −60 dB, prawa na początku zwarcia „d” (−37 dB); 29,59 splice_guard nie słyszał „rzeczy”"),
+            (72.63, 73.47, "! „eee,” w „mniej więcej, eee, języku” (YT 2:04, B3 D) — obie krawędzie w ciszy (−60/−81 dB)"),
+            (461.99, 462.31, "! „yyy” w „do tego, yyy, żeby” (YT 7:56, B3 D) — zmierzone na v1: lewa w dołku −51 dB po „tego”, prawa −36 dB przed „ż” (462,36); „wdrożnienie” obok to przejęzyczenie MK, nie sklejka"),
+            (891.85, 892.61, "! „iii” w „dzisiaj, iii, właściciel” (YT 14:36, B2 D) — zmierzone na v1: lewa w ciszy −62 dB, prawa w dołku −36 dB przed „w” (892,62–892,70)"),
         ],
         # 14.12, runda 2 — B2/B3 na v2 + przegląd mastera v2 oknami 10 s z podpowiedzią wypełniaczy (zwykły Whisper
         # wygładza powtórki). Czas mastera v2; przeliczany na v1 przez mapa-v2.json. Pominięte (brak dołka RMS,
