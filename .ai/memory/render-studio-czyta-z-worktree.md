@@ -26,3 +26,5 @@ gotowego pliku w miejscu poprawki, zanim uznasz render za udany.
 Powiązane: [[montaz-pulapki-synchronizacji]], ADR `projects/recording-library/ai/decisions/2026-11-02-poprawki-studia-02-11.md`.
 
 > **03.12.2026 — nieaktualne:** od 21.11 Studio czyta ze wspólnego folderu `~/Media/flowbiz-wideo`, nie z worktree — patrz [[studio-czyta-spis-po-eksporcie]] i [[eksport-studia-z-sumy-wejsc]]. Zostaje jako historia.
+
+> **16.12.2026:** `build/library` i `build/work` są wspólne (symlinki do `~/Media/flowbiz-wideo/projects/<p>/build`, `tools/media_link.py`), więc symlinki ręcznie do cudzego worktree są zbędne — [[media-jedna-kopia-retencja]].
