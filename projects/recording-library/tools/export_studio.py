@@ -32,6 +32,7 @@ import subprocess
 from pathlib import Path
 
 from assemble_short import PLAN as SHORTS_WITH_DUBS
+from media_retention import KEEP_VERSIONS, prune_versions
 from sources import DATA, PROJECT
 
 REPO = PROJECT.parent.parent
@@ -45,6 +46,7 @@ SAMPLES = OUT / "final" / "samples"
 VERSIONS = OUT / "versions"
 MANIFEST = OUT / "exports" / "studio-manifest.json"
 INDEX = SHARED / "studio-index.json"
+COVER_SUFFIX = "__cover.jpg"
 
 
 def git_origin():
@@ -66,6 +68,10 @@ def publish(video, origin):
         archive = VERSIONS / video.stem / f"{stamp}{video.suffix}"
         archive.parent.mkdir(parents=True, exist_ok=True)
         os.replace(target, archive)
+        # 16.12 (MK: „nie ma sensu trzymania kopii, które są już trzy wersje dalej”): archiwum przycinane przy każdej
+        # publikacji, a nie dopiero przy sprzątaniu — odcinki trzymały po 17 wersji (5 GB na film)
+        for old, _, _ in prune_versions(archive.parent, KEEP_VERSIONS):
+            old.unlink()
     target.parent.mkdir(parents=True, exist_ok=True)
     tmp = target.with_suffix(".tmp" + target.suffix)
     if subprocess.run(["cp", "-c", "-p", str(video), str(tmp)], capture_output=True).returncode != 0:
@@ -183,8 +189,13 @@ def merge_cards(existing, fresh, prune=False, drop=frozenset(), drop_variants=fr
 
     `drop` = karty odrzucone/usunięte w całości; `drop_variants` = pojedyncze warianty oznaczone „odrzucony”. Te dwa
     poziomy trzeba trzymać osobno: wariant bazowy ma id karty, a jego odrzucenie nie usuwa pozostałych wariantów."""
+    def combine_format(old, new):
+        # okładka podpięta w Studiu (`*__cover.jpg`) przeżywa eksport — wcześniej każdy eksport wracał do klatki z filmu
+        cover = old.get("thumb") or ""
+        return dict(new, thumb=cover) if cover.endswith(COVER_SUFFIX) and not (new.get("thumb") or "").endswith(COVER_SUFFIX) else new
+
     def combine_variant(old, new):
-        return dict(new, formats=merge_by_key(old.get("formats") or [], new["formats"], "format", prune))
+        return dict(new, formats=merge_by_key(old.get("formats") or [], new["formats"], "format", prune, combine=combine_format))
 
     def combine_card(old, new):
         variants = merge_by_key(old.get("variants") or [], new["variants"], "id", prune, drop, combine_variant)
