@@ -13,6 +13,9 @@ REF_W = 1080
 
 def run(spec, src_dir, out_dir):
     im = Image.open(src_dir / spec["src"]).convert("RGB")
+    if im.height / im.width > 1.5:              # źródło Higgsfield 1520×2688 ≠ 9:16 → przytnij boki, nie rozciągaj
+        w = round(im.height * 9 / 16); x = (im.width - w) // 2
+        im = im.crop((x, 0, x + w, im.height))
     W, H = im.size; s = W / REF_W
     x0, x1 = 130 * s, 950 * s
     bottom = spec.get("bottom", 1640 if H / W > 1.5 else 1250) * s * (1 if H / W > 1.5 else 1)
@@ -91,6 +94,7 @@ def run(spec, src_dir, out_dir):
     last = rows[-1][0]; lb = d.textbbox((last[0], last[1]), "Ą", font=f)
     out = out_dir / spec["out"]
     im.save(out.with_suffix(".png"))
+    # 9:16 → dokładnie 1080×1920 (cto 16.12: było 1080×1910)
     ref = im.resize((REF_W, round(H * REF_W / W)), Image.LANCZOS); ref.save(out.with_suffix(".jpg"), quality=90)
     text_bottom = max(d.textbbox((x, y), t, font=f)[3] for x, y, t, c in rows[-1]) / s
     return {"out": out.name, "font_px_1080": round(size / s), "text_right_1080": round(right / s), "text_bottom_1080": round(text_bottom),

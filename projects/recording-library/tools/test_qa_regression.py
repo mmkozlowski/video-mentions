@@ -47,3 +47,16 @@ class RepositoryState(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class FixtureSourcesOutsideScratch(unittest.TestCase):
+    """B4 (16.12): przypadek r2711 wskazywał proxy w `27-11/_robocze/proxy/`, a `_robocze/` sprząta się z założenia —
+    po porządkach regresja padała na brak pliku. Źródła fixture'ów trzymamy w qa-regression/ wspólnego folderu."""
+
+    def test_no_fixture_points_into_robocze(self):
+        bad = []
+        for f in sorted(Path(qa_regression.REG).glob("*.json")):
+            text = f.read_text()
+            if "/_robocze/" in text:
+                bad.append(f.name)
+        self.assertEqual(bad, [], f"fixture'y regresji wskazują do _robocze/: {bad}")
