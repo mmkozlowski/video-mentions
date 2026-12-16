@@ -1,0 +1,329 @@
+[
+ {
+  "src": "ad-11-11-stron.png",
+  "out": "ad-11-r1",
+  "branch": "PRODUKCJA",
+  "old_top": 0.59,
+  "min_top": 0.5,
+  "lines": [
+   [
+    [
+     "11 STRON ZAMÓWIENIA",
+     "w"
+    ]
+   ],
+   [
+    [
+     "PRZEPISUJESZ",
+     "w"
+    ]
+   ],
+   [
+    [
+     "RĘCZNIE?",
+     "m"
+    ]
+   ]
+  ]
+ },
+ {
+  "src": "ad-14-hala-bez-ludzi.png",
+  "out": "ad-14-r4",
+  "branch": "PRODUKCJA",
+  "old_top": 0.753,
+  "min_top": 0.655,
+  "lines": [
+   [
+    [
+     "SYSTEM MÓWI JEDNO,",
+     "w"
+    ]
+   ],
+   [
+    [
+     "A ",
+     "w"
+    ],
+    [
+     "HALA",
+     "m"
+    ],
+    [
+     " ROBI DRUGIE?",
+     "w"
+    ]
+   ]
+  ]
+ },
+ {
+  "src": "ad-33-programista.png",
+  "out": "ad-33-g1",
+  "old_top": 0.62,
+  "min_top": 0.5,
+  "lines": [
+   [
+    [
+     "SYSTEM W ",
+     "w"
+    ],
+    [
+     "3 DNI",
+     "m"
+    ]
+   ],
+   [
+    [
+     "CZY W ",
+     "w"
+    ],
+    [
+     "3 MIESIĄCE",
+     "m"
+    ],
+    [
+     "?",
+     "w"
+    ]
+   ]
+  ]
+ },
+ {
+  "src": "ch-doram-6-kody.png",
+  "out": "ch-doram-6-kody-15-minut",
+  "branch": "PRODUKCJA",
+  "old_top": 0.63,
+  "min_top": 0.585,
+  "lines": [
+   [
+    [
+     "KODY KRESKOWE:",
+     "w"
+    ]
+   ],
+   [
+    [
+     "KILKA DNI CZY",
+     "w"
+    ]
+   ],
+   [
+    [
+     "15 MINUT?",
+     "m"
+    ]
+   ]
+  ]
+ },
+ {
+  "src": "ch-marpasz-2-100-godzin.png",
+  "out": "ch-marpasz-2-100-godzin",
+  "branch": "E-COMMERCE",
+  "old_top": 0.62,
+  "min_top": 0.55,
+  "lines": [
+   [
+    [
+     "100 GODZIN",
+     "m"
+    ]
+   ],
+   [
+    [
+     "MIESIĘCZNIE",
+     "w"
+    ]
+   ],
+   [
+    [
+     "NA ETYKIETY?",
+     "w"
+    ]
+   ]
+  ]
+ },
+ {
+  "src": "ch-offers-1-oferta.png",
+  "out": "ch-offers-1-oferta-5-minut--9x16",
+  "branch": "HANDEL B2B",
+  "old_top": 0.745,
+  "min_top": 0.665,
+  "lines": [
+   [
+    [
+     "OFERTA Z MAILA",
+     "w"
+    ]
+   ],
+   [
+    [
+     "W ",
+     "w"
+    ],
+    [
+     "5 MINUT?",
+     "m"
+    ]
+   ]
+  ]
+ },
+ {
+  "src": "ch-om-5-erp-lat-90.png",
+  "out": "ch-om-5-erp-lat-90",
+  "branch": "PRODUKCJA",
+  "old_top": 0.59,
+  "min_top": 0.55,
+  "lines": [
+   [
+    [
+     "PŁACISZ ZA",
+     "w"
+    ]
+   ],
+   [
+    [
+     "KAŻDE NOWE POLE",
+     "m"
+    ]
+   ],
+   [
+    [
+     "W ERP?",
+     "w"
+    ]
+   ]
+  ]
+ },
+ {
+  "src": "ch-rezon-r1-ustka.png",
+  "out": "ch-rezon-r1-ustka-rowy",
+  "branch": "HURTOWNIA",
+  "old_top": 0.64,
+  "min_top": 0.6,
+  "lines": [
+   [
+    [
+     "TYSIĄCE SZTUK,",
+     "w"
+    ]
+   ],
+   [
+    [
+     "KTÓRE SIĘ",
+     "w"
+    ]
+   ],
+   [
+    [
+     "NIE SPRZEDAŁY?",
+     "m"
+    ]
+   ]
+  ]
+ },
+ {
+  "src": "ch-vacu-1-chatgpt.png",
+  "out": "ch-vacu-1-chatgpt-zapomina",
+  "old_top": 0.607,
+  "min_top": 0.52,
+  "lines": [
+   [
+    [
+     "CZAT AI",
+     "w"
+    ]
+   ],
+   [
+    [
+     "ZAPOMINA",
+     "m"
+    ]
+   ],
+   [
+    [
+     "TWOJE WYTYCZNE?",
+     "w"
+    ]
+   ]
+  ]
+ },
+ {
+  "src": "ch-vibe-5-gliniane-nogi.png",
+  "out": "ch-vibe-5-gliniane-nogi",
+  "branch": "PRODUKCJA",
+  "old_top": 0.628,
+  "min_top": 0.59,
+  "lines": [
+   [
+    [
+     "TWÓJ SYSTEM STOI",
+     "w"
+    ]
+   ],
+   [
+    [
+     "NA ",
+     "w"
+    ],
+    [
+     "GLINIANYCH",
+     "m"
+    ]
+   ],
+   [
+    [
+     "NOGACH?",
+     "m"
+    ]
+   ]
+  ]
+ },
+ {
+  "src": "o14-b1-poduszka.png",
+  "out": "o14-b1",
+  "branch": "PRODUKCJA",
+  "old_top": 0.653,
+  "min_top": 0.6,
+  "lines": [
+   [
+    [
+     "TA SAMA PODUSZKA,",
+     "w"
+    ]
+   ],
+   [
+    [
+     "A ",
+     "w"
+    ],
+    [
+     "CENA INNA?",
+     "m"
+    ]
+   ]
+  ]
+ },
+ {
+  "src": "o14-b3-ile-pol.png",
+  "out": "o14-b3",
+  "branch": "PRODUKCJA",
+  "old_top": 0.7,
+  "min_top": 0.695,
+  "pill": "KARTOTEKA MATERIAŁU W ERP",
+  "lines": [
+   [
+    [
+     "15 PÓL",
+     "s"
+    ],
+    [
+     " CZY ",
+     "w"
+    ],
+    [
+     "3?",
+     "m"
+    ]
+   ]
+  ]
+ }
+]
