@@ -22,6 +22,7 @@ import sys
 from pathlib import Path
 
 import export_studio as E
+from media_retention import rule_versions
 
 STUDIO_DECISIONS = Path(os.path.expanduser(os.environ.get("STUDIO_DECISIONS", "~/Repo/flowbiz-ads-studio-cmo/data/videos")))
 SOURCE_ID = "video-mentions"
@@ -45,9 +46,10 @@ def main(apply):
         if section == "odrzucone":
             rejected.append(video["id"])
             to_delete += [E.OUT / video["file"], E.OUT / video.get("thumb", "")] + versions
-        else:
-            to_delete += versions[KEEP:]
-    to_delete = [p for p in to_delete if p.exists() and p.is_file()]
+    # 16.12: archiwum wszystkich katalogów versions/, nie tylko filmów ze spisu v1 — odcinki 16:9 nie są w v1
+    # i trzymały po 17 wersji (5 GB na film); wspólna reguła z media_retention.py
+    to_delete += [p for p, _, _ in rule_versions(E.OUT, KEEP)]
+    to_delete = [p for p in dict.fromkeys(to_delete) if p.exists() and p.is_file()]
     print(f"odrzucone w Studiu: {len(rejected)} → {', '.join(rejected) or '—'}")
     print(f"plików do usunięcia: {len(to_delete)} ({size(to_delete):.0f} MB), archiwum: zostaje {KEEP} najnowszych wersji")
     if not apply:
