@@ -77,9 +77,9 @@ TEASERS = {
                  (152.46, 156.99),  # „zajmowało jedno zamówienie około 10 minut do 15,”
                  (347.24, 351.33),  # „kilkanaście produktów potrafiło być wprowadzanych na przykład cały …”
                  (226.47, 235.48)],  # „Wyobraź sobie, że ściąga ktoś z ciebie 100 godzin miesięcznie ręczn…”
-    "ep-vacuactiv": [(120.64, 125.62),  # „Dane są w głowach, na kartkach, na mailach.” — 14.12 MK: nowy teaser, czasy mastera v15
-                     (577.69, 585.75),  # „I dostajesz project managera, który przypomina Ci o ważnych sprawach… opóźnienia na produkcji.”
-                     (385.155, 391.655)],  # „Ale nauka i wdrożenie tego kierownika produkcji naprawdę, uwierzcie mi, że zajęła godzinę.”
+    "ep-vacuactiv": [(119.33, 124.31),  # „Dane są w głowach, na kartkach, na mailach.” — 14.12 MK: nowy teaser, czasy mastera v15
+                     (576.06, 584.12),  # „I dostajesz project managera, który przypomina Ci o ważnych sprawach… opóźnienia na produkcji.”
+                     (383.845, 390.345)],  # „Ale nauka i wdrożenie tego kierownika produkcji naprawdę, uwierzcie mi, że zajęła godzinę.”
                      # 14.12 MK „dziwne przyspieszenia i ucina »zajęła godzi…«”: stary fragment 2 („Duże systemy…”) miał 3 sklejki
                      # w 4,4 s, koniec 3. fragmentu był 0,19 s przed końcem „godzinę”. Fragmenty teasera: bez sklejek, koniec w ciszy.
     "ep-module": [(52.43, 55.73),  # „Odpalają agenta, proszą o system, dostają system.”
