@@ -990,5 +990,19 @@
   "tail_db": -79.8,
   "head": "Twój ERP...",
   "tail": "u ciebie firmy."
+ },
+ "ch-vacu-2-dane-w-glowach--pion": {
+  "label": "ch-vacu-2-dane-w-glowach--pion",
+  "file": "/Users/mac/orca/workspaces/video-mentions/rolki-anim-noc/projects/recording-library/build/library/ch-vacu-2-dane-w-glowach--pion/master.mp4",
+  "ok": true,
+  "fail": [],
+  "warn": [
+   "brak segments.json — cięcia w środku rolki niesprawdzone względem źródła (stary eksport)"
+  ],
+  "speech_db": -29.3,
+  "head_db": -45.6,
+  "tail_db": -180.0,
+  "head": "W momencie kiedy weszliśmy do tej firmy,",
+  "tail": "skąd te dane pobierać."
  }
 }

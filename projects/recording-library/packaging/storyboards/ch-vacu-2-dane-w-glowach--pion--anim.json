@@ -1,0 +1,127 @@
+{
+ "clip": "ch-vacu-2-dane-w-glowach--pion",
+ "formats": [
+  "reels"
+ ],
+ "_note": "17.12: pion 9:16 „Dane w głowach” z wersji anonimowej VacuActiv + animacje (wzór ch-vacu-1 --anim); whip na sklejkach mastera",
+ "motion": {
+  "label": "Animacje + dźwięki",
+  "sound_layers": [
+   {
+    "name": "intro",
+    "file": "assets/jingle/intro-4-uruchomienie-systemu.mp3",
+    "at": 0.0,
+    "peak": -16
+   },
+   {
+    "name": "jingiel",
+    "file": "assets/jingle/jingiel-koniec-startup.mp3",
+    "at": "end-3.5",
+    "peak": -12
+   }
+  ],
+  "elements": [
+   {
+    "type": "cover_image",
+    "img": "packaging/covers/v6/ch-vacu-2-dane-w-glowach--pion.png",
+    "hold": 0.8
+   },
+   {
+    "type": "whip",
+    "at": [
+     3.95,
+     7.71,
+     10.05,
+     13.4
+    ],
+    "sfx": false
+   },
+   {
+    "type": "icon_pops",
+    "until": "okazało",
+    "items": [
+     {
+      "icon": "factory",
+      "label": "w firmie",
+      "at": "weszliśmy",
+      "x": 760,
+      "y": 420,
+      "rot": -8
+     }
+    ]
+   },
+   {
+    "type": "icon_pops",
+    "until": "niestety",
+    "items": [
+     {
+      "icon": "book",
+      "label": "na kartkach",
+      "at": "kartkach",
+      "x": 60,
+      "y": 420
+     },
+     {
+      "icon": "message",
+      "label": "na mailach",
+      "at": "mailach",
+      "x": 760,
+      "y": 420,
+      "rot": -8
+     }
+    ]
+   },
+   {
+    "type": "icon_pops",
+    "until": "trzeba",
+    "items": [
+     {
+      "icon": "question",
+      "label": "skąd dane?",
+      "at": "skąd",
+      "x": 60,
+      "y": 420
+     }
+    ]
+   },
+   {
+    "type": "icon_pops",
+    "until": "A",
+    "items": [
+     {
+      "icon": "sparkles",
+      "label": "porządnie",
+      "at": "porządnie",
+      "x": 760,
+      "y": 420,
+      "rot": -8
+     }
+    ]
+   },
+   {
+    "type": "icon_pops",
+    "until": "end-3.6",
+    "items": [
+     {
+      "icon": "database",
+      "label": "skąd pobierać",
+      "at": "pobierać#2",
+      "x": 60,
+      "y": 420
+     }
+    ]
+   },
+   {
+    "type": "sound",
+    "items": [
+     {
+      "at": "fundamenty",
+      "file": "uderzenie-4.mp3",
+      "peak": -20
+     }
+    ]
+   }
+  ]
+ },
+ "variant": "anim"
+}

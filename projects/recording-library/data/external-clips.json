@@ -690,6 +690,60 @@
   "tail_pad": 0.4
  },
  {
+  "id": "ch-vacu-2-dane-w-glowach--pion",
+  "kind": "chapter",
+  "source": "vacuactiv",
+  "n": null,
+  "code": null,
+  "block": null,
+  "parent": "ch-vacu-2-dane-w-glowach",
+  "client": null,
+  "title": "Dane w głowach, na kartkach, w mailach",
+  "brand": "flowbiz",
+  "hook_line": "No więc pierwsze tutaj hasło agent AI dla tego właściciela. Jednak problem się stał",
+  "transcript": "No więc pierwsze tutaj hasło agent AI dla tego właściciela. Jednak problem się stał o wiele bardziej złożony, bo w momencie kiedy weszliśmy do tej firmy okazało się, że dane są w głowach, na kartkach, na mailach i niestety agent AI nie ma skąd tych danych pobierać. I oczywiście mogliśmy częściowo ten problem rozwiązać i tylko po ten jeden problem, po ten jeden prompt, który na przykład dany właściciel powtarzał, ale wiedzieliśmy razem tutaj z Marcinem, którym tutaj tworzymy ten projekt, że to nie da takiego przełożenia i takiej siły we wdrożeniu i trzeba to zrobić po prostu całościowo i porządnie. A porządnie to oznacza tyle, że trzeba zbudować fundamenty. Fundamenty pod AI, czyli AI musi mieć skąd te dane pobierać, musi mieć możliwość tych danych po prostu, żeby one były w jakimś konkretnym miejscu, cyfrowym miejscu, a nie w głowach, no bo tam nam AI jeszcze, na razie jeszcze, nie zajrzy, kto wie jak to dalej, w jakim kierunku to dalej pójdzie.",
+  "scores": {
+   "hook": 4,
+   "delivery": 3,
+   "total": 11
+  },
+  "priority": "B",
+  "cta": null,
+  "uses": [
+   "reels-organic",
+   "needs-cutdown"
+  ],
+  "notes": "",
+  "ranges": [
+   [
+    140.51,
+    144.46
+   ],
+   [
+    144.96,
+    148.72
+   ],
+   [
+    149.32,
+    151.66
+   ],
+   [
+    152.34,
+    155.69
+   ],
+   [
+    180.6,
+    192.04
+   ]
+  ],
+  "duration": 25.24,
+  "splices": 4,
+  "start": 140.51,
+  "end": 192.04,
+  "origin": "tools/library_trim.py z mastera ch-vacu-2-dane-w-glowach (surówki brak na dysku), oś mastera [(8.95, 22.35), (44.92, 56.36)]",
+  "tail_pad": 0.4
+ },
+ {
   "id": "o14-b1",
   "kind": "chapter",
   "source": "o14",

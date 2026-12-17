@@ -1,7 +1,7 @@
 {
  "id": "ch-vacu-1-chatgpt-zapomina--pion",
  "file": "final/samples/ch-vacu-1-chatgpt-zapomina--pion--anim__reels-F.mp4",
- "checked_at": "2026-12-16T19:12:53",
+ "checked_at": "2026-12-17T08:27:42",
  "ok": false,
  "items": {
   "A": {
@@ -20,25 +20,25 @@
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Sklejki dają domknięte zdania. „Ten czat…” po 10,65 i 13,43 płynnie kontynuuje poprzednie zdanie, bez słowa-poprawki."
+   "note": "Brak zdania wyrwanego z kontekstu ani samotnej poprawki."
   },
   "D": {
    "ok": true,
    "time": null,
-   "quote": "tych / języku",
-   "note": "Oba tropy to szum detektora. Transkrypt z podpowiedzią wypełniaczy nie pokazuje yyy/eee, a „tych” (0,8 s) i „języku” (1,2 s) są poniżej progu 1,2 s albo na jego granicy bez dowodu zająknięcia. Powtórzenie „ten czat zaczyna…” jest retoryczne, więc nie jest błędem."
+   "quote": "",
+   "note": "Brak wypełniaczy i urwanych słów. Trop 'języku po...' (28.4 s) nie ma dowodu: w drugiej transkrypcji jest czyste 'języku potocznym'. Trop 'tych' (4.1 s) to szum. Powtórzenia 'ten czat zaczyna...' to celowy zabieg retoryczny."
   },
   "E": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Hook „Jaki był problem?” jest domknięty i spłacony w dalszej części. Nie widać zbitek po sklejkach."
+   "note": "Hook 'Jaki był problem?' jest domknięty, a wszystkie sklejki dają zrozumiałe zdania."
   },
   "F": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Pojęcie „kontekst” jest wyjaśnione w mowie („pamięć, która się kończy”) i na planszy. „Halucynować” opisuje kontekst („przestaje rozumieć”)."
+   "note": "Kontekst jest wyjaśniony w mowie ('pamięć, która się kończy') i na planszy. Halucynacje są powszechnie znanym pojęciem."
   },
   "G": {
    "ok": false,
@@ -653,8 +653,8 @@
   }
  ],
  "override": {
-  "reason": "G 19,5 s: sklejkę 20,48 mastera przykrywa whip warstwy --anim; 16.12 zmieniona tylko klatka 0 (okładka v6), dźwięk identyczny z 14.12 (korelacja 1,0000); rolka czeka na zgodę klienta",
+  "reason": "G 19,5 s: sklejkę 20,48 mastera przykrywa whip warstwy --anim (at 19.5); 17.12 zmieniony tylko kicker okładki/haka na 'firma produkcyjna' (anonimizacja), cięcia bez zmian",
   "by": "monti",
-  "at": "2026-12-16T19:21:57"
+  "at": "2026-12-17T08:27:52"
  }
 }
