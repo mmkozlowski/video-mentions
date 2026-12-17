@@ -1,0 +1,128 @@
+{
+ "clip": "ch-offers-1-oferta-5-minut",
+ "formats": [
+  "feed"
+ ],
+ "_note": "MK 14.12: animacje na zajawkę 4:5 (wersja 3 od „Przejścia i efekty”, z dogrywkami); 4:5 = Ty u góry do y 810, panel niżej, napisy ~y 660–720 | 14.12 noc: baza od nowa z „zbiera” (cięcie 13,60), whip na sklejkach mastera 10,94/24,65/38,96/42,50 (oś rolki = master/1,05 + 3,96)",
+ "motion": {
+  "label": "Animacje + dźwięki (zajawka 4:5)",
+  "format": "feed",
+  "base": "ch-offers-1-oferta-5-minut--zajawka__feed-F--with-dubs.mp4",
+  "sound_layers": [
+   {
+    "name": "intro",
+    "file": "assets/jingle/intro-4-uruchomienie-systemu.mp3",
+    "at": 0.0,
+    "peak": -16
+   },
+   {
+    "name": "jingiel",
+    "file": "assets/jingle/jingiel-koniec-startup.mp3",
+    "at": "end-3.0",
+    "peak": -12
+   }
+  ],
+  "elements": [
+   {
+    "type": "cover_image",
+    "img": "packaging/covers/v6/ch-offers-1-oferta-5-minut--4x5.png",
+    "hold": 0.8
+   },
+   {
+    "type": "icon_pops",
+    "until": "wdrożyliśmy",
+    "items": [
+     {
+      "icon": "factory",
+      "label": "maszyny sportowe",
+      "at": "maszyn",
+      "x": 770,
+      "y": 170,
+      "rot": -8
+     }
+    ]
+   },
+   {
+    "type": "icon_pops",
+    "until": "zmianę",
+    "items": [
+     {
+      "icon": "message",
+      "label": "akceptuj",
+      "at": "zaakceptować",
+      "x": 790,
+      "y": 170,
+      "rot": -8
+     },
+     {
+      "icon": "refresh",
+      "label": "korekta",
+      "at": "korektę",
+      "x": 60,
+      "y": 170
+     }
+    ]
+   },
+   {
+    "type": "icon_pops",
+    "until": "czemu",
+    "items": [
+     {
+      "icon": "clock",
+      "label": "kilkanaście godzin",
+      "at": "kilkanaście",
+      "x": 60,
+      "y": 170
+     }
+    ]
+   },
+   {
+    "type": "whip",
+    "at": [
+     14.38,
+     27.43,
+     41.07,
+     44.44
+    ],
+    "sfx": false
+   },
+   {
+    "type": "icon_pops",
+    "until": "pójdzie",
+    "items": [
+     {
+      "icon": "calendar",
+      "label": "pon. rano",
+      "at": "poniedziałek",
+      "x": 60,
+      "y": 170
+     },
+     {
+      "icon": "calendar",
+      "label": "wt. wieczór",
+      "at": "wtorek",
+      "x": 790,
+      "y": 170,
+      "rot": -8
+     }
+    ]
+   },
+   {
+    "type": "sound",
+    "items": [
+     {
+      "at": "5",
+      "file": "sukces-2.mp3",
+      "peak": -19
+     },
+     {
+      "at": "powiadomienia",
+      "file": "powiadomienie-3.mp3",
+      "peak": -20
+     }
+    ]
+   }
+  ]
+ },
+ "variant": "anim"
+}

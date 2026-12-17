@@ -1,0 +1,104 @@
+{
+ "id": "ch-offers-1-oferta-5-minut",
+ "file": "final/samples/ch-offers-1-oferta-5-minut--anim__feed-F.mp4",
+ "model": "opus",
+ "checked_at": "2026-12-16T19:27:35",
+ "ok": true,
+ "items": {
+  "A": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Na żadnym cięciu nie słychać urwanego słowa. Kontekst przy cięciach 3 i 9 kończy się w połowie słowa („inny kod.”, „w pod...”), ale to tylko koniec 2-sekundowego okna transkrypcji — w transkrypcji całości są pełne słowa „komunikator” i „poniedziałek”."
+  },
+  "B": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Rolka zaczyna się od pełnego „Zobacz”. Kontekst przy cięciu 8 zaczyna się od „Mieliśmy”, ale to początek okna: w całości jest „odkopaliśmy”."
+  },
+  "C": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "D": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "„Który... po prostu” (ok. 11,8–12,5 s) to tylko pauza w zdaniu, bez yyy i eee. Słowa oznaczone jako rozciągnięte („AI”, „szkic”, „godzin”) mają poprawne końcówki, a zapis ze słuchu nie pokazuje przy nich wypełniaczy."
+  },
+  "E": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Zdanie „zanim się do niej zabraliśmy, zanim odkopaliśmy…, powoduje, że…” jest niezgrabne, ale to naturalna mowa i sens jest jasny. Dopisek „Dzięki za oglądanie” w kontekście cięcia 4 i na końcu rolki to najpewniej halucynacja Whispera: zapis ze słuchu go nie ma."
+  },
+  "F": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Telegram jest wyjaśniony w mowie („albo na inny komunikator”), a „przed” i „po” wyjaśniają plansze."
+  },
+  "G": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "uwaga w „uwagi” (G blokuje B2)"
+  },
+  "H": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Na planszach nie ma cen, licencji ani znaczników roboczych. „5% rabatu” i „12 ławek, Hamburg” to przykład z treści, nie fakt o produkcie."
+  },
+  "I": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "J": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "K": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "L": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "M": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "N": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  }
+ },
+ "notatka_mk": "Rolka OK do publikacji. Drobiazg na przyszłość: przy cięciach 10,4 s i 18,2 s ten sam kadr bez zoom-cutu, głowa lekko skacze. Warto dać 1,1× albo zmienić planszę.",
+ "uwagi": [
+  {
+   "G": {
+    "ok": false,
+    "quote": "Wdrożyliśmy asystenta AI, który | …czyta mail",
+    "time": 10.42,
+    "note": "Uwaga, nie blokuje. Na cięciach 1 (10,42 s) i 2 (18,17 s) kadr przed i po jest ten sam, bez zbliżenia. Plansza na dole się nie zmienia, więc widać tylko lekki skok głowy i dłoni. Przy cięciu 4 zmienia się plansza „Jedna oferta”, więc ono jest przykryte."
+   }
+  }
+ ]
+}

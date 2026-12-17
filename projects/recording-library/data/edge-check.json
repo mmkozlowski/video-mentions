@@ -899,5 +899,22 @@
   "tail_db": -180.0,
   "head": "W momencie kiedy weszliśmy do tej firmy,",
   "tail": "skąd te dane pobierać."
+ },
+ "ch-offers-1-oferta-5-minut": {
+  "label": "ch-offers-1-oferta-5-minut",
+  "file": "/Users/mac/orca/workspaces/video-mentions/rolki-anim-noc/projects/recording-library/build/library/ch-offers-1-oferta-5-minut/master.mp4",
+  "ok": true,
+  "fail": [],
+  "warn": [
+   "sklejka 10.94 s: mowa przed cięciem (-24.1 dB) — odsłuchaj",
+   "sklejka 10.94 s: mowa po cięciem (-26.6 dB) — odsłuchaj",
+   "sklejka 38.96 s: mowa przed cięciem (-22.5 dB) — odsłuchaj",
+   "cięcie 2/10 (źródło 13.60 s, B): dźwięk słowa przed startem zakresu (-35 dB) — start w środku słowa → zweryfikowane: test sklejki 14.12: 8,50–10,94 + 13,60–16,50 → Whisper „czyta maile, zbiera z nich informacje” (bez „biera”); przed startem powtórzone „z,” (13,26–13,56), start na tarciu „z” 13,58–13,64 przed zwarciem „b”"
+  ],
+  "speech_db": -15.7,
+  "head_db": -74.5,
+  "tail_db": -180.0,
+  "head": "A jak to działa w praktyce?",
+  "tail": "o ile wszystko dobrze pójdzie."
  }
 }
