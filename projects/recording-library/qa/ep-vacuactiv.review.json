@@ -2,8 +2,8 @@
  "id": "ep-vacuactiv",
  "file": "final/samples/ep-vacuactiv__youtube-F--with-inserts.mp4",
  "model": "opus",
- "checked_at": "2026-12-17T00:19:45",
- "ok": false,
+ "checked_at": "2026-12-17T07:51:24",
+ "ok": true,
  "items": {
   "A": {
    "ok": true,
@@ -18,16 +18,16 @@
    "note": ""
   },
   "C": {
-   "ok": false,
-   "quote": "…i dostajesz project managera, który przypomina Ci o ważnych sprawach… Ale nauka i wdrożenie tego kierownika produkcji naprawdę, uwierzcie mi, że zajęła godzinę.",
-   "time": 13.2,
-   "note": "Hook: „tego kierownika produkcji” odnosi się do czegoś, czego widz jeszcze nie usłyszał. Zaraz po „project managerze” (AI) brzmi to tak, jakby kierownikiem produkcji był ten agent. Zdanie pochodzi z 437 s, gdzie ma kontekst (Excel kierownika), a w cold openie zostało wyrwane z niego."
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Do odsłuchu: cięcie 30 (4:47), w środku „produkty”. Zdanie brzmi „wrzucić wszystkie produkty jednego systemu”, bez „do”. Nie wiem, czy to moje przejęzyczenie, czy cięcie zjadło „do”."
   },
   "D": {
-   "ok": false,
-   "quote": "To, nie, to ten asystent AI w połączeniu z mózgiem spowodował, że (mówi, że) właściciel wpisuje…",
-   "time": 566.75,
-   "note": "Przy cięciu 60 słychać falstart „to, nie, to ten”: Whisper rozciągnął „ten” do 1,3 s (565,7–567,0) i wchłonął w nie poprawkę. Zaraz potem „że właściciel” rozciągnięte do 1,5 s (570,2–571,7), a zapis ze słuchu ma tam „Mówi, że właściciel”, czyli prawdopodobnie druga wtrącona fraza. Odsłuchać 565,4–571,7."
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Do odsłuchu: rozciągnięte „właściciel” 9:11,8–9:13,2 (w zapisie ze słuchu przed nim „M.”) i „z… nich” 3:58,8–3:59,7. Zapis może dopisywać wypełniacz na granicy okna, więc to nie jest dowód."
   },
   "E": {
    "ok": true,
@@ -39,19 +39,19 @@
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Na granicy: „Hermes” (634–636 s) pada bez słowa wyjaśnienia, czym jest. Plansza „Obsidian + Hermes + Codex” tylko go wymienia. Nie blokuję."
+   "note": ""
   },
   "G": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Cięcie 60 (566,75): klatki przed i po prawie identyczne (plan ogólny, ta sama poza), więc widać lekki skok głowy. Sklejki 31/32 (0,49 s od siebie) przykrywa plansza „Nasze założenie”, sklejki 6/7 plansza rozdziału 2. Przy okazji: plansza „Zaczynamy od Excela kierownika” stoi przy 307 s, kiedy mowa jest o wrzucaniu produktów do jednego systemu. O założeniu z Excelem mowa dopiero ok. 405 s. Warto sprawdzić czas planszy."
+   "note": "uwaga w „uwagi” (G blokuje B2)"
   },
   "H": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Brak cen i licencji na planszach. „Milion tokenów” i „100–150 GB” to fakty z opowieści, nie z cennika."
+   "note": ""
   },
   "I": {
    "ok": true,
@@ -90,6 +90,15 @@
    "note": ""
   }
  },
- "notatka_mk": "Hook: „wdrożenie tego kierownika produkcji” pada zaraz po „project managerze” AI, więc widz nie wie, o kogo chodzi. Albo wytnij to zdanie z cold openu, albo dołóż przed nim kontekst z Excelem kierownika. Około 565–571 s jest falstart „to, nie, to ten asystent… mówi, że właściciel”: wyczyść do „to ten asystent AI w połączeniu z mózgiem spowodował, że właściciel wpisuje”. Sprawdź też, czy plansza „Zaczynamy od Excela kierownika” nie wisi o ~100 s za wcześnie (307 s zamiast ~405 s).",
- "uwagi": []
+ "notatka_mk": "Plansze wyprzedzają mowę. Przy 2:37, kiedy mówię „dane są w głowach, na kartkach”, wchodzi już „Rozdział 4 · Mózg firmy: 100–150 GB”, a o 100–150 GB mówię dopiero przy 3:43. Przy 3:35, kiedy mówię o mózgu firmy, stoi lista „Kolejne rozwiązania dla produkcji” z trzema punktami naraz, choć mówię o nich dopiero od 4:32. Przesuń plansze pod mowę i przykryj zoom-cutem gołe sklejki przy 4:44–4:50 (dwa skoki w pół sekundy przy 4:49,6 i 4:50,1).",
+ "uwagi": [
+  {
+   "G": {
+    "ok": false,
+    "quote": "…wrzucić wszystkie produkty | jednego systemu, całą | tablicę",
+    "time": 287.35,
+    "note": "Gołe cięcia na kamerze: ta sama poza, głowa przeskakuje, nie ma zoom-cut ani przebitki. Dotyczy 29 (4:44,7), 30 (4:47,4), 31 i 32 (4:49,6 i 4:50,1, dwa skoki w 0,5 s) oraz 1 (0:09,5, przykryty tylko paskiem na dole)."
+   }
+  }
+ ]
 }
