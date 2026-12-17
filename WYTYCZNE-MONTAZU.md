@@ -222,6 +222,13 @@ mu zabrano („mylący przeskok”).
   (punch-in). Wtedy skok wygląda jak praca kamery, nie jak dziura.
 - **Gdy przeskok jest duży** (zmiana tematu, inna pozycja ciała) — **przejście**: krótki
   błysk, wstawka graficzna albo przebitka na czas sklejki.
+- **Błysk tylko przy ewidentnym cięciu, nie co chwilę** (✅ 17.12, MK: „mogą być, ale tylko przy ewidentnym
+  cięciu, a nie co chwilę”; wcześniej o ch-vacu-2: „nie za dużo leci tych efektów, takiego refleksu… on co chwilę
+  przeskakuje, to denerwuje”). Biały błysk, belka `swipe` i pas światła `whip` wolno dać tylko na wyraźnym cięciu:
+  wejście albo wyjście planszy, b-roll na pełny ekran, skok sceny. Zwykłą sklejkę maskuje zmiana planu (zoom-cut),
+  a nie błysk. `package.flash_times` pilnuje tego sam: odstęp ≥ 8 s, najwyżej 3 w rolce, licząc razem z błyskami
+  bazy pod `--anim` (`flashes.json`). W odcinku 16:9 obowiązuje tylko odstęp. Storyboard `"flash": false` daje
+  rolkę bez błysków (ch-vacu-1/2), a `"flash": true` przywraca stare zachowanie bez odstępu i limitu, tylko jawnie.
 - **Widoczne cięcie → zoom-cut albo przebitka** (✅ 08.12, MK). Najpierw zoom-cut (zmiana planu na cięciu). Gdy skok
   jest mocny albo kilka cięć leży blisko siebie (< 0,6 s) — **przebitka graficzna 1–2 s**, głos leci dalej: ciemna
   plansza marki z rysunkiem albo ikoną o tym, co Mateusz mówi (szablon `system-panel-dark-bg` z flowbiz-ads-studio),
@@ -622,7 +629,7 @@ Sklejkę testuj, transkrybując połączone audio.
 
 `package.py` `zooms()`: zmiana planu na każdej sklejce (`splices.json`) i co kilka zdań,
 między cięciami powolny dryf; w 16:9 baza +10% (bez brzegu monitora). Błysk (`flash`)
-przy wejściu planszy. Duży przeskok w odcinku → przebitka albo wstawka w storyboardzie
+przy wejściu planszy, z odstępem i limitem z `flash_times` (§3, MK 17.12). Duży przeskok w odcinku → przebitka albo wstawka w storyboardzie
 na czas sklejki.
 
 ## Kontrola

@@ -275,6 +275,31 @@ ENTER_LAYERED = ("swipe", "bars", "glitch")
 # z `"enters": "auto"` dostaje cykl z katalogu na planszach bez własnego `enter`. Bez pola — jak dotąd
 # (przenikanie + błysk), żeby gotowe odcinki renderowały się 1:1. `glitch` i `count` tylko jawnie.
 ENTER_CYCLE_EPISODE = ["swipe", "doors", "bars", "diagonal", "blur-zoom"]
+# 17.12 MK (item 59): „mogą być, ale tylko przy ewidentnym cięciu, a nie co chwilę”. Błysk = biały błysk planszy,
+# belka `swipe` i pas światła `whip` (motion_samples). Wolno go tylko na wyraźnym cięciu (wejście/wyjście planszy,
+# b-roll na pełny ekran, skok sceny), nie częściej niż co FLASH_MIN_GAP s i najwyżej FLASH_MAX_REEL razy w rolce
+# (odcinek 16:9: sam odstęp). Storyboard: `"flash": false` = bez błysków, `"flash": true` = bez odstępu i limitu.
+FLASH_MIN_GAP = 8.0
+FLASH_MAX_REEL = 3
+
+
+def flash_times(candidates, taken=(), mode=None, limit=FLASH_MAX_REEL, min_gap=FLASH_MIN_GAP):
+    """Które z kandydatów na błysk zostają: po kolei w czasie, z odstępem od już przyjętych (`taken`, np. błyski
+    bazy pod warstwą --anim) i limitem łącznym. `mode` = pole `"flash"` storyboardu."""
+    if mode is False:
+        return []
+    if mode is True:
+        return sorted(candidates)
+    kept, used = [], list(taken)
+    for t in sorted(candidates):
+        if limit is not None and len(used) >= limit:
+            break
+        if all(abs(t - u) >= min_gap for u in used):
+            kept.append(t)
+            used.append(t)
+    return kept
+
+
 # Tła 3D na plansze/łączniki (Higgsfield GPT Image, kolory forest; 1 kr za sztukę) — `"bg": "<nazwa>"`.
 BG3D = PROJECT / "assets" / "higgsfield"
 
@@ -362,6 +387,7 @@ class Composition:
         self.n = 0
         self.ai_shown = False
         self.next_enter, self.enter_n, self.next_bg, self.last_enter = None, 0, None, None
+        self.flashes, self.flash_skipped = [], []   # błyski przyjęte / odrzucone odstępem albo limitem (flash_times)
         self.panel_busy = []
         self.side_windows = []
         self.hook_end = 0.0
@@ -602,6 +628,8 @@ class Composition:
         if bg:
             self.js.append(f'tl.fromTo("#{sid} .slate-bg",{{scale:1.12,xPercent:-2}},{{scale:1,xPercent:2,duration:{round(end - start, 4)},ease:"none"}},{start});')
         enter = None if instant else self.take_enter()
+        if enter == "swipe" and not self.flash_ok(start):   # belka światła liczy się jak błysk — inaczej przenikanie
+            enter = self.last_enter = None
         if enter in ENTER_LAYERED:
             self.layered_enter(enter, sid, start)
         elif instant:
@@ -827,11 +855,19 @@ class Composition:
         self.zone_history.append(zone)
         return zone
 
+    def flash_ok(self, at):
+        """Czy w tej chwili wolno błysnąć (flash_times: odstęp, limit, pole `"flash"`); przyjęty trafia do self.flashes."""
+        limit = None if self.fmt == "youtube" else FLASH_MAX_REEL
+        if flash_times([at], self.flashes, self.board.get("flash"), limit):
+            self.flashes.append(round(at, 3))
+            return True
+        self.flash_skipped.append(round(at, 3))
+        return False
+
     def flash(self, at):
-        """Przejście przez błysk bieli (0,2 s) — jak w montażu wstawek YouTube.
-        17.12 (MK o ch-vacu-2: „nie za dużo tych efektów, refleksu… co chwilę przeskakuje, to denerwuje”):
-        `"flash": false` w storyboardzie wyłącza błysk w tej rolce; domyślnie bez zmian."""
-        if self.board.get("flash") is False:
+        """Przejście przez błysk bieli (0,2 s) — jak w montażu wstawek YouTube; tylko gdy flash_ok (MK 17.12:
+        „nie za dużo tych efektów, refleksu… co chwilę przeskakuje, to denerwuje”, potem: „tylko przy ewidentnym cięciu”)."""
+        if not self.flash_ok(at):
             return
         fid = self.uid("f")
         self.html.append(f'<div class="flash clip" id="{fid}" data-start="{self.q(max(0, at - 0.1))}" data-duration="0.3" data-track-index="9"></div>')
@@ -1850,6 +1886,10 @@ def stage(comp, folder):
         shutil.copy(font, folder / "fonts" / font.name)
     shutil.copy(BRAND / "logos" / "flowbiz-ai.png", folder / "media" / "flowbiz-ai.png")
     (folder / "index.html").write_text(comp.build())
+    # błyski bazy — warstwa --anim (motion_samples.whip) liczy swoje do tego samego odstępu i limitu
+    (folder / "flashes.json").write_text(json.dumps(comp.flashes))
+    if comp.flashes or comp.flash_skipped:
+        print(f"   błyski: {len(comp.flashes)} {comp.flashes}" + (f", pominięte (odstęp/limit): {comp.flash_skipped}" if comp.flash_skipped else ""), flush=True)
     for name, src in comp.media.items():
         reject_hdr(src)
         link = folder / "media" / name
@@ -2075,7 +2115,7 @@ def main():
         # 13.12 (MK o próbkach: „animacje + dźwięki — rewelacyjnie”): wariant <klip>--anim = gotowa rolka ze Studia
         # + warstwa ruchu i efektów (motion_samples.render_full). Głos i cięcia 1:1 z oryginału.
         import motion_samples
-        spec = dict(board["motion"], clip=clip["id"], variant=a.clip)
+        spec = dict(board["motion"], clip=clip["id"], variant=a.clip, flash=board.get("flash"))
         if a.render or a.snapshot is not None or a.finalize_only:
             motion_samples.render_full(spec, snapshot=a.snapshot if a.snapshot is not None else None,
                                        reuse=a.finalize_only)

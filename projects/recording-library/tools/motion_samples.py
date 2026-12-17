@@ -28,7 +28,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from package import BRAND, GSAP, PALETTES, SFX_DIR, add_sfx, hf  # noqa: E402
+from package import BRAND, FLASH_MAX_REEL, FLASH_MIN_GAP, GSAP, PALETTES, SFX_DIR, add_sfx, flash_times, hf  # noqa: E402
 from sources import BUILD, LIBRARY, PROJECT  # noqa: E402
 
 FINALS = Path.home() / "Media/flowbiz-wideo/projects/recording-library/final/samples"
@@ -111,6 +111,9 @@ class Sample:
         self.html, self.js, self.media, self.n = [], [], {}, 0
         self.beats = []   # chwile zmiany obrazu bez dźwięku (punch) — do kontroli rytmu
         self.sfx = []   # (s osi próbki, plik w assets/sfx, szczyt dBFS) — moment = klatka, w której element się pojawia
+        # błyski bazy (package.py stage → flashes.json), żeby whip liczył się do tego samego odstępu i limitu
+        flashes = BUILD / "packaging" / spec.get("clip", "") / f"{spec.get('format', 'reels')}-F" / "flashes.json"
+        self.base_flashes = json.load(open(flashes)) if flashes.exists() else []
 
     def cue(self, t, name, peak):
         """Efekt pod ruch (MK 13.12: „zsynchronizowany z klatką, w której coś się pojawia”). Głos ~−2…−6 dBFS,
@@ -283,9 +286,16 @@ class Sample:
                        f'tl.to("#{wid}",{{opacity:0,y:80,duration:.3,ease:"power2.in"}},{out - .3});')
 
     def whip(self, el):
-        """Przejście na cięciu w gotowym pliku: pas światła w kolorze akcentu przecina kadr po skosie (0,4 s)."""
-        for at in el["at"]:
-            t, wid = self.clock.at(at), self.uid("wh")
+        """Przejście na cięciu w gotowym pliku: pas światła w kolorze akcentu przecina kadr po skosie (0,4 s).
+        17.12 MK: „tylko przy ewidentnym cięciu, a nie co chwilę” — package.flash_times: odstęp od błysków bazy
+        (flashes.json z renderu bazy) i od siebie, łączny limit na rolkę; `"flash"` storyboardu jak w package.py."""
+        wanted = [self.clock.at(at) for at in el["at"]]
+        kept = flash_times(wanted, self.base_flashes, self.spec.get("flash"))
+        if len(kept) < len(wanted):
+            print(f"   whip: {len(kept)}/{len(wanted)} (odstęp {FLASH_MIN_GAP:.0f} s, limit {FLASH_MAX_REEL} z błyskami bazy {self.base_flashes})")
+        self.base_flashes = [*self.base_flashes, *kept]
+        for t in kept:
+            wid = self.uid("wh")
             self.html.append(f'<div class="whip" id="{wid}"></div>')
             if el.get("sfx", True):   # broll w gotowym pliku ma już swój szum — bez dubla
                 self.cue(t - .15, "whoosh-2.mp3", -19)
