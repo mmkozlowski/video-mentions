@@ -34,3 +34,20 @@ Powiązane: [[2026-12-10-bramka-miniatur-thumb-check]], plan wyzwalacza dla rdze
 ## Aktualizacja 16.12 wieczór: prawa kolumna w A7 (decyzja cmo)
 
 Hasło okładki rolki kończy się najdalej na x ≤ 950 px na kadrze 1080×1920, więc prawe 130 px zostają wolne. Ta granica nie ma tolerancji, a od następnego przebiegu liczy się jako A7. Pierwszy przebieg 16.12 przepuścił wzór v5 (x ≈ 1040) z uwagą, bo dotyczył wszystkich 12 okładek. Produkcja poprawia wzór i przerabia wszystkie 12.
+
+## Aktualizacja 17.12: A6 rozstrzyga hasło w transkrypcie, nie data (zgoda #20)
+
+**Problem.** 17.12 A6 dał ✗ dla ch-vacu-1 i ch-vacu-2: okładki v6 były starsze od nowego renderu `--anim`, choć cięcie
+się nie zmieniło i hasło dalej padało w nagraniu. Sama data mówi tylko, że plik powstał później, a nie, że okładka kłamie.
+
+**Decyzja.** `a6_check` sprawdza, czy hasło okładki pada **jako fraza** w transkrypcie bieżącego pliku rolki (tym samym,
+którego używa A3): bez znaczenia wielkość liter, interpunkcja, polskie znaki i odmiana, liczby także słownie, do 3 wtrąconych
+słów między słowami hasła, a przy ≥ 4 słowach treści jedno może się nie znaleźć (Whisper pisze „chat” za „czat”).
+Rozrzucone po nagraniu słowa nie są frazą — to łapie A3, nie A6. Starsza data zostaje w opisie jako ostrzeżenie
+(`evidence.date_warning`). Brak transkryptu albo hasła → dawne porównanie dat z notką. Kod: video-mentions `6f81885`.
+
+**Wynik na przypadkach z 17.12** (te same pliki i transkrypty co raporty 08:31/08:42, bez `--save`, statusy w Studiu bez zmian):
+ch-vacu-1 ✓ („przestaje pamiętać moje wytyczne”, bez: czat), ch-vacu-2 ✓ („dane są w głowach na kartkach na mailach”).
+
+W tym samym commicie składacz miniatur przeszedł do repo: `tools/thumbnail_compose.py` (dawny `compose_v3.py`), z łamaniem
+hasła w 2 linie, gdy jedna oblewa M4. Pamięć: [[skladacz-miniatur-w-repo]].

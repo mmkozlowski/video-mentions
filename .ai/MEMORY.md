@@ -102,5 +102,6 @@ jednego klienta/produktu leżą w `projects/<nazwa>/ai/`, nie tutaj.
 - [Whisper skleja zająknięcia](memory/whisper-skleja-zajakniecia.md) — powtórki i falstarty znikają w jednym długim słowie; łap po długości i wycinku
 - [Wypełniacz rozstrzyga analiza głosu](memory/wypelniacz-rozstrzyga-analiza-glosu.md) — „yyy” z podpowiedzią Whispera sprawdzaj f0/ZCR i testem wycięcia; prawdziwe w zatwierdzonej rolce = wyjątek D, nie zmiana progu
 - [Bramka miniatur thumb_check](memory/bramka-miniatur-thumb-check.md) — <nazwa>.check.json z PASS (python3.13) albo miniatura nie idzie dalej; podglad.html tylko z thumb_preview.py; M4/M6 okiem
+- [Składacz miniatur w repo](memory/skladacz-miniatur-w-repo.md) — tools/thumbnail_compose.py (2 linie przy M4); compose_v3.py w _miniatury to wrapper na ~/Repo/video-mentions — po zmianie pull w głównym folderze
 - [Wariant --anim dziedziczy bramki oryginału](memory/anim-dziedziczy-bramki-oryginalu.md) — rolki sprzed 08.12 bez B2/B3; najpierw poprawka cięć, potem animacje
 - [HyperFrames pomija symlinkowane media](memory/hyperframes-symlinki-poza-projektem.md) — render z .claude/worktrees bez głosu; renderuj z ~/orca/workspaces
