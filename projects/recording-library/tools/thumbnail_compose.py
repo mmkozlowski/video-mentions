@@ -35,7 +35,7 @@ M4_MIN_SHARE = 0.12
 LINE_SPACING = 1.02
 BOTTOM_MARGIN = 46
 MIN_SIZE = 40
-LOGOS = {"Open Mercato": "open-mercato.png", "Excel": "excel.png", "Telegram": "telegram.png", "Claude Code": "claude.png", "Codex": "codex.png", "Obsidian": "obsidian.png", "Hostinger": "hostinger.png"}
+LOGOS = {"Open Mercato": "open-mercato.png", "Excel": "excel.png", "Telegram": "telegram.png", "Claude Code": "claude.png", "Codex": "codex.png", "ChatGPT": "codex.png", "Obsidian": "obsidian.png", "Hostinger": "hostinger.png"}
 
 
 def add_badges(canvas, names, x=32, y=30, bh=62):
