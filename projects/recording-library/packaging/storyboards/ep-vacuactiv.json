@@ -5,7 +5,7 @@
   "youtube"
  ],
  "topic": {
-  "kicker": "Case study · producent sprzętu sportowego",
+  "kicker": "Case study · firma produkcyjna",
   "text": "Agent AI dla *właściciela firmy",
   "sub": "fundamenty, mózg firmy, codzienny brief"
  },
@@ -68,24 +68,8 @@
  ],
  "events": [
   {
-   "type": "broll",
-   "at": "produkuje",
-   "until": "+3.6",
-   "src": "assets/broll/hf/video/h15-kierownik-produkcji-tablet.mp4",
-   "kicker": "Case study",
-   "title": "Producent *sprzętu sportowego"
-  },
-  {
-   "type": "title",
-   "at": "dumny",
-   "until": "+8",
-   "zone": "lower",
-   "kicker": "Produkcja lokalna",
-   "text": "Wysyłka *na cały świat"
-  },
-  {
    "type": "slate",
-   "at": 28.0,
+   "at": 9.96,
    "until": "+3.6",
    "kicker": "Rozdział 2",
    "text": "ChatGPT zapomina i halucynuje",
@@ -146,7 +130,7 @@
   },
   {
    "type": "slate",
-   "at": 107.32,
+   "at": 88.93,
    "until": "+3.6",
    "kicker": "Rozdział 3",
    "text": "Dane w głowach, na kartkach, w mailach",
@@ -154,7 +138,7 @@
   },
   {
    "type": "title",
-   "at": 110.97,
+   "at": 92.58,
    "until": "+7",
    "zone": "lower",
    "kicker": "Pierwszy pomysł",
@@ -185,7 +169,7 @@
   },
   {
    "type": "slate",
-   "at": 178.385,
+   "at": 159.995,
    "until": "+3.6",
    "kicker": "Rozdział 4",
    "text": "Mózg firmy: 100–150 GB danych",
@@ -193,7 +177,7 @@
   },
   {
    "type": "broll",
-   "at": 181.685,
+   "at": 163.295,
    "until": "+3.6",
    "src": "assets/broll/hf/video/h17-mozg-firmy.mp4",
    "title": "Mózg *firmy"
@@ -217,7 +201,7 @@
   },
   {
    "type": "slate",
-   "at": 227.105,
+   "at": 208.715,
    "until": "+3.6",
    "kicker": "Rozdział 5",
    "text": "„Chcę codzienny brief”",
@@ -225,7 +209,7 @@
   },
   {
    "type": "broll",
-   "at": 229.915,
+   "at": 211.525,
    "until": "+3.4",
    "src": "assets/broll/hf/video/h03-szef-raport-kawa.mp4",
    "center": true,
@@ -253,7 +237,7 @@
   },
   {
    "type": "slate",
-   "at": 263.065,
+   "at": 244.675,
    "until": "+3.6",
    "kicker": "Rozdział 6",
    "text": "Open Mercato jako fundament",
@@ -261,7 +245,7 @@
   },
   {
    "type": "broll",
-   "at": 266.715,
+   "at": 248.325,
    "until": "+10",
    "src": "build/klocki/system-moduly-przelot-16x9.mp4",
    "ai": false,
@@ -277,7 +261,7 @@
   },
   {
    "type": "slate",
-   "at": 281.045,
+   "at": 262.655,
    "until": "+3.6",
    "kicker": "Rozdział 7",
    "text": "Dlaczego gotowce się nie wdrażają",
@@ -334,7 +318,7 @@
   },
   {
    "type": "slate",
-   "at": 353.825,
+   "at": 335.435,
    "until": "+3.6",
    "kicker": "Rozdział 8",
    "text": "Excel kierownika → widoki w systemie",
@@ -355,7 +339,75 @@
      ],
      "hold": 4.0
     }
-   ]
+   ],
+   "rows": [
+    [
+     "Klient A",
+     "412/10",
+     "14.07",
+     "Wyrób A",
+     "2",
+     4,
+     5,
+     "Montaż",
+     "mid",
+     false
+    ],
+    [
+     "Klient B",
+     "418/10",
+     "10.07",
+     "Wyrób B",
+     "1",
+     5,
+     5,
+     "Gotowe",
+     "ok",
+     false
+    ],
+    [
+     "Klient C",
+     "367/08",
+     "03.07",
+     "Wyrób A",
+     "3",
+     2,
+     5,
+     "Lakierowanie",
+     "mid",
+     true
+    ],
+    [
+     "Klient D",
+     "421/10",
+     "21.07",
+     "Wyrób C",
+     "1",
+     1,
+     5,
+     "Cięcie",
+     "new",
+     false
+    ],
+    [
+     "Klient E",
+     "425/10",
+     "24.07",
+     "Wyrób B",
+     "2",
+     0,
+     5,
+     "Czeka na materiał",
+     "no",
+     false
+    ]
+   ],
+   "rename": {
+    "Kraj": "Termin",
+    "Bieżnia próżniowa": "Wyrób A",
+    "Laminaty": "Lakiernia",
+    "Laminat": "Lakierowanie"
+   }
   },
   {
    "type": "beat",
@@ -411,7 +463,7 @@
   },
   {
    "type": "slate",
-   "at": 472.78,
+   "at": 454.39,
    "until": "+3.6",
    "kicker": "Rozdział 9",
    "text": "Codzienny briefing przyjemnością",
@@ -421,7 +473,7 @@
    "type": "mockup",
    "name": "telegram",
    "mode": "brief",
-   "at": 476.43,
+   "at": 458.04,
    "until": "+12",
    "zooms": [
     {
@@ -432,6 +484,35 @@
       738
      ],
      "hold": 3.0
+    }
+   ],
+   "messages": [
+    {
+     "who": "bot",
+     "text": "<b>Raport poranny · 7:00</b>"
+    },
+    {
+     "who": "bot",
+     "text": "🏭 Produkcja: <b>14 zleceń</b> w toku, 3 na etapie montażu"
+    },
+    {
+     "who": "bot",
+     "text": "⚠️ Opóźnione: <b>2 zlecenia</b> · brak materiału"
+    },
+    {
+     "who": "bot",
+     "text": "📦 Dziś wysyłka: <b>6 zamówień</b>"
+    },
+    {
+     "who": "bot",
+     "text": "⭐ Kluczowi klienci: wszystkie zamówienia w terminie"
+    },
+    {
+     "who": "buttons",
+     "buttons": [
+      "Szczegóły",
+      "Opóźnienia"
+     ]
     }
    ]
   },
@@ -459,7 +540,7 @@
   },
   {
    "type": "slate",
-   "at": 519.05,
+   "at": 500.66,
    "until": "+3.6",
    "kicker": "Rozdział 10",
    "text": "Zamówienie z Telegrama w trzech kliknięciach",
@@ -469,7 +550,7 @@
    "type": "mockup",
    "name": "telegram",
    "mode": "order",
-   "at": 522.68,
+   "at": 504.29,
    "until": "+12",
    "zooms": [
     {
@@ -480,6 +561,38 @@
       757
      ],
      "hold": 3.0
+    }
+   ],
+   "messages": [
+    {
+     "who": "me",
+     "text": "Utwórz zamówienie dla stałego klienta"
+    },
+    {
+     "who": "bot",
+     "text": "Ostatnie zamówienie tego klienta: <b>12 pozycji</b>, 3 tygodnie temu."
+    },
+    {
+     "who": "buttons",
+     "buttons": [
+      "Zduplikuj",
+      "Nowe zamówienie"
+     ]
+    },
+    {
+     "who": "me",
+     "text": "Zduplikuj"
+    },
+    {
+     "who": "bot",
+     "text": "✅ <b>Zamówienie utworzone.</b> Wysłać ofertę do klienta?"
+    },
+    {
+     "who": "buttons",
+     "buttons": [
+      "Wyślij ofertę",
+      "Popraw"
+     ]
     }
    ]
   },
@@ -493,7 +606,7 @@
   },
   {
    "type": "slate",
-   "at": 549.0,
+   "at": 530.61,
    "until": "+3.6",
    "kicker": "Rozdział 11",
    "text": "Obsidian + Hermes + Codex",
@@ -552,7 +665,12 @@
      ],
      "hold": 3.0
     }
-   ]
+   ],
+   "rename": {
+    "Bieżnia próżniowa": "Wyrób A",
+    "Wysyłka eksportowa": "Wysyłka",
+    "Laminat — dostawca": "Dostawca materiału"
+   }
   },
   {
    "type": "list",
@@ -631,7 +749,11 @@
      ],
      "hold": 3.5
     }
-   ]
+   ],
+   "rename": {
+    "Bieżnia próżniowa": "Wyrób A",
+    "Wysyłka eksportowa": "Wysyłka"
+   }
   },
   {
    "type": "title",
@@ -657,7 +779,7 @@
   },
   {
    "type": "slate",
-   "at": 759.36,
+   "at": 740.97,
    "until": "+3.6",
    "kicker": "Rozdział 12",
    "text": "Fundamenty i systemy zamknięte",
@@ -666,7 +788,7 @@
   {
    "type": "beat",
    "style": "slam",
-   "at": 763.01,
+   "at": 744.62,
    "until": "+3.6",
    "label": "Systemy zamknięte",
    "lines": [
@@ -692,7 +814,7 @@
    "until": "+9",
    "zone": "lower",
    "kicker": "Po wdrożeniu",
-   "text": "Właściciel i dyrektorzy: *ulga"
+   "text": "*Ulga"
   },
   {
    "type": "beat",
@@ -728,7 +850,7 @@
   },
   {
    "type": "slate",
-   "at": 852.57,
+   "at": 834.18,
    "until": "+3.6",
    "kicker": "Rozdział 13",
    "text": "Najpierw konsultacje, ludzie, nawyk",
@@ -736,7 +858,7 @@
   },
   {
    "type": "broll",
-   "at": 855.42,
+   "at": 837.03,
    "until": "+3.6",
    "src": "assets/broll/hf/video/h12-konsultacja-na-hali.mp4",
    "kicker": "flowbiz",

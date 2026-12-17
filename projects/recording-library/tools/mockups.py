@@ -1599,15 +1599,24 @@ PP_CSS = """
 """
 
 
+def rename_visible_text(markup, ev):
+    """Podmiana nazw w makiecie z poziomu storyboardu (`"rename": {"stara": "nowa"}`), bez zmiany stałych —
+    makiety są wspólne dla kilku odcinków (17.12, anonimowa wersja ep-vacuactiv). Działa na tekście po esc()."""
+    for old, new in (ev.get("rename") or {}).items():
+        markup = markup.replace(esc(old), esc(new))
+    return markup
+
+
 def production_plan(comp, ev, start, end):
     from package import logo
+    plan_rows = [tuple(row) for row in ev.get("rows", PLAN_ROWS)]   # 17.12: wiersze ze storyboardu (anonimizacja)
     xl_head = ["Klient", "Nr zam.", "Kraj", "Urządzenie", "Szt.", "Etap"]
     xl_rows = "".join("<tr>" + "".join(f'<td{" class=r" if (c == 5 and r[8] == "no") else " class=y" if (c == 5 and r[9]) else ""}>{esc(v)}</td>'
-                                       for c, v in enumerate([r[0], r[1], r[2], r[3], r[4], r[7]])) + "</tr>" for r in PLAN_ROWS)
+                                       for c, v in enumerate([r[0], r[1], r[2], r[3], r[4], r[7]])) + "</tr>" for r in plan_rows)
     xl = (f'<div class="ppx-xl"><div class="ppx-xl-bar">plan_produkcji_tydzien_27.xlsx</div><div class="ppx-xl-title">PLAN PRODUKCYJNY · TYDZIEŃ 27</div>'
           f'<table><tr>{"".join(f"<th>{h}</th>" for h in xl_head)}</tr>{xl_rows}</table></div>')
     rows = '<div class="ppx-r hd"><span>Klient</span><span>Nr zam.</span><span>Kraj</span><span>Urządzenie</span><span>Szt.</span><span>Postęp</span><span>Etap</span></div>'
-    for i, (cl, nr, kr, dev, qty, done, of, stage, cls, moved) in enumerate(PLAN_ROWS):
+    for i, (cl, nr, kr, dev, qty, done, of, stage, cls, moved) in enumerate(plan_rows):
         mv = '<span class="ppx-moved">↻ przeniesione z tyg. 26</span>' if moved else ""
         rows += (f'<div class="ppx-r{" sel" if moved else ""}" data-i="{i}"><span><b style="font-weight:600">{esc(cl)}</b>{mv}</span><span>{nr}</span><span>{kr}</span>'
                  f'<span>{esc(dev)}</span><span>{qty}</span><span class="ppx-pr"><span class="ppx-bar"><i style="width:{done / of * 100:.0f}%"></i></span>{done}/{of}</span>'
@@ -1623,7 +1632,7 @@ def production_plan(comp, ev, start, end):
           f'<div class="ppx-t">{rows}</div>'
           f'<div class="ppx-drawer"><h4>Zlecenie 367/08</h4><div class="sub">Bieżnia próżniowa · 3 szt. · historia etapów</div>{hist}'
           f'<div class="ppx-mv">↻ Przeniesione z tygodnia 26 na 27 — zapisane w historii planu</div></div></div></div>')
-    sid = own_slate(comp, start, end, "ppx", PP_CSS, f'<div class="ppx-stage">{xl}{om}</div>', pip=ev.get("pip", True))
+    sid = own_slate(comp, start, end, "ppx", PP_CSS, rename_visible_text(f'<div class="ppx-stage">{xl}{om}</div>', ev), pip=ev.get("pip", True))
     q, S, span = comp.q, f"#{sid}", end - start
     swap = when(comp, ev, "system", start, start + span * 0.3)
     drawer = when(comp, ev, "history", start, start + span * 0.65)
@@ -1670,6 +1679,7 @@ def obsidian_graph(comp, ev, start, end):
                     for i, (n, x, y, r) in enumerate(GRAPH_NODES))
     inner = (f'<div class="ogx-win"><div class="ogx-bar"><i></i><i></i><i></i><span>Mózg firmy — widok grafu</span><b>{len(GRAPH_NODES)} notatek · {len(GRAPH_EDGES)} połączeń</b></div>'
              f'<div class="ogx-g"><svg viewBox="0 0 1200 700">{edges}</svg>{nodes}</div></div>')
+    inner = rename_visible_text(inner, ev)
     sid = own_slate(comp, start, end, "ogx", OG_CSS, inner, pip=ev.get("pip", True))
     q, S, span = comp.q, f"#{sid}", end - start
     hub = when(comp, ev, "hub", start, start + span * 0.62)
@@ -1730,6 +1740,7 @@ def markdown_files(comp, ev, start, end):
     inner = (f'<div class="mdx-win"><div class="mdx-bar"><i></i><i></i><i></i><span>Mózg firmy — Procedura pakowania.md</span></div>'
              f'<div class="mdx-cols"><div class="mdx-tree">{tree}</div><div class="mdx-ed">{lines}</div>'
              f'<div class="mdx-bl"><h5>Linki zwrotne</h5>{back}</div></div></div>')
+    inner = rename_visible_text(inner, ev)
     sid = own_slate(comp, start, end, "mdx", MD_CSS, inner, pip=ev.get("pip", True))
     q, S, span = comp.q, f"#{sid}", end - start
     open_at = when(comp, ev, "open", start, start + min(1.6, span * 0.2))
