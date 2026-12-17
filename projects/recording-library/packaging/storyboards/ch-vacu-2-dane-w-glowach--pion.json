@@ -1,0 +1,46 @@
+{
+ "clip": "ch-vacu-2-dane-w-glowach--pion",
+ "brand": "flowbiz",
+ "formats": [
+  "reels"
+ ],
+ "episode_title": "Agent AI dla właściciela firmy produkcyjnej",
+ "cover": {
+  "kicker": "Case study · firma produkcyjna",
+  "text": "Szef chciał agenta AI. *Najpierw były dane."
+ },
+ "hook": {
+  "text": "Dane są w *głowach.",
+  "until": "kartkach"
+ },
+ "topic": {
+  "kicker": "Case study · agent AI",
+  "text": "Najpierw *fundamenty",
+  "sub": "dane w jednym miejscu, potem agent"
+ },
+ "cta": {
+  "chip": "Case study · flowbiz.pl"
+ },
+ "events": [
+  {
+   "type": "beat",
+   "style": "slam",
+   "at": "fundamenty",
+   "until": "+2.6",
+   "label": "Fundamenty pod AI",
+   "lines": [
+    "NAJPIERW",
+    "dane,",
+    "POTEM AGENT."
+   ]
+  },
+  {
+   "type": "title",
+   "at": "czyli",
+   "until": "+4",
+   "kicker": "W odcinku",
+   "text": "Jak zbudowaliśmy *mózg firmy"
+  }
+ ],
+ "_note": "17.12 (MK: premiera wersji anonimowej): rolka z fragmentu „Dane w głowach” wycięta z mastera ch-vacu-2 (tools/library_trim.py, 8,95–22,35 + 44,92–56,36), bez branży i regionu; sklejka „…pobierać. | Trzeba to zrobić…”; koniec na „AI musi mieć skąd te dane pobierać” (cięcie w ciszy 56,32–56,42 mastera, B2 17.12: dalszy fragment „możliwość tych danych po… prostu” niegramatyczny); start od „W momencie, kiedy weszliśmy do tej firmy…” (B3 17.12: „No więc… dla tego właściciela” bez kontekstu)"
+}

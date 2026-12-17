@@ -358,6 +358,14 @@ Wszystkie układy z klatkami i podpowiedzią, kiedy którego użyć: [`KATALOG-U
   - kontrola M w `qa_review.py`: nagranie ekranu jako `broll` + `full` = FAIL; w każdym oknie `split` ekran ma treść,
     a w dolnej części jest twarz.
 - **Standard każdej rolki (✅ 01.12 wieczór, „to są standardowe wytyczne do wszystkich rolek”):**
+  - **Okładka rolki = pytanie z kontekstem rolki na pełnym kadrze (✅ 14.12, MK: „o to chodziło!”, „super klimat”;
+    zastępuje pół na pół z 10.12 i wycinane głowy v4).** Klatka 0: prawdziwa klatka MK z gestem w całości (twarz,
+    ubranie, pokój bez zmian), dół ~40% ciemnozielony (#071B15), duże pytanie 4–7 słów osadzone w temacie TEJ rolki
+    („PŁACISZ ZA KAŻDE NOWE POLE W ERP?”, nie ogólne „ile pól potrzebujesz?”), jedno słowo miętowe, a w kadrze
+    element systemu/rzeczy z rolki (formularz, etykiety, mail→oferta), który daje kontekst. Robione w Higgsfield
+    (GPT Image 2.6, 9:16, high, 2k, klatka jako `image_references`, ~2 kredyty), pliki `packaging/covers/v5/<id>.png`,
+    element `cover_image` w storyboardzie `--anim`; 4:5 = cała okładka na rozmytym tle. Po generacji: twarz vs klatka
+    i polskie znaki w powiększeniu. Kontrola N w `qa_review.py` uznaje covers/v5.
   - **Okładka rolki z ekranem systemu = pół na pół (✅ 10.12, MK: „okładki dawaj takie, żeby było pół na pół, żeby
     było widać system, a nie tylko moją twarz”).** Klatka 0 (= okładka): u góry ostry, czytelny ekran systemu
     z kluczowego momentu rolki (wynik, panel, nowa zakładka — kadr w `packaging/covers/<id>-screen.png`, wycięty

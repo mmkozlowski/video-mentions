@@ -1780,5 +1780,137 @@
    "reels-organic"
   ],
   "origin": "Youtube Projects/27-11 (render_pion.py CUTS)"
+ },
+ {
+  "id": "ch-vacu-1-chatgpt-zapomina--pion",
+  "kind": "chapter",
+  "source": "vacuactiv",
+  "n": null,
+  "code": null,
+  "block": null,
+  "parent": "ch-vacu-1-chatgpt-zapomina",
+  "client": null,
+  "title": "ChatGPT przestaje pamiętać Twoje wytyczne",
+  "brand": "flowbiz",
+  "hook_line": "Jaki był problem? Problem był taki, że właściciel tutaj korzystając z tych narzędzi najbardziej",
+  "transcript": "Jaki był problem? Problem był taki, że właściciel tutaj korzystając z tych narzędzi najbardziej popularnych jak ChatGPT po prostu miał dosyć dużo frustracji do tego, że ten Chat w pewnym momencie przestaje pamiętać moje wcześniej się wytyczne. Ten Chat przestaje rozumieć i zaczyna haucynować i to jest bardzo frustrujące, zdaję sobie z tego sprawę i powodował, że często to AI było naszym wrogiem, a nie sprzymierzęcym w tym wszystkim i żeby nam pomagało w pracy, a nie utrudniało. I niestety to jest ten syndrom tego, że te narzędzia mają po prostu ograniczony kontekst. Kontekst to możemy powiedzieć w takim mniej więcej języku potocznym, że to jest po prostu pamięć, która po prostu się kończy. I przypuśćmy narzędzia, część narzędzi, duża część narzędzi ma to powiedzmy milion kontekstu samego w sobie albo duże liczby, które wydają się wręcz nieosiągalne, żeby to wypełnić to wszystko. Jednak siedząc nad danym czatem powiedzmy kilkanaście miesięcy, ten czat zaczyna nam się zacinać, ten czat zaczyna nam halucynować, ten czat zaczyna wymyślać i powoduje jeszcze większą frustrację.",
+  "scores": {
+   "hook": 5,
+   "delivery": 3,
+   "total": 13
+  },
+  "priority": "A",
+  "cta": null,
+  "uses": [
+   "reels-organic",
+   "needs-cutdown"
+  ],
+  "notes": "",
+  "ranges": [
+   [
+    38.62,
+    49.8
+   ],
+   [
+    50.12,
+    50.86
+   ],
+   [
+    51.34,
+    53.52
+   ],
+   [
+    53.9,
+    59.78
+   ],
+   [
+    72.6,
+    73.1
+   ],
+   [
+    73.6,
+    79.1
+   ],
+   [
+    80.64,
+    84.76
+   ],
+   [
+    85.54,
+    90.14
+   ],
+   [
+    110.66,
+    112.32
+   ],
+   [
+    113.94,
+    120.06
+   ],
+   [
+    120.98,
+    124.66
+   ]
+  ],
+  "duration": 46.6,
+  "splices": 10,
+  "start": 38.62,
+  "end": 124.66,
+  "origin": "tools/library_trim.py z mastera ch-vacu-1-chatgpt-zapomina (surówki brak na dysku), oś mastera [(0.22, 14.32), (14.7, 20.58), (33.4, 39.4), (40.5, 44.62), (45.4, 50.0), (69.6, 71.26), (72.88, 79.0), (79.6, 83.32)]",
+  "tail_pad": 0.4
+ },
+ {
+  "id": "ch-vacu-2-dane-w-glowach--pion",
+  "kind": "chapter",
+  "source": "vacuactiv",
+  "n": null,
+  "code": null,
+  "block": null,
+  "parent": "ch-vacu-2-dane-w-glowach",
+  "client": null,
+  "title": "Dane w głowach, na kartkach, w mailach",
+  "brand": "flowbiz",
+  "hook_line": "No więc pierwsze tutaj hasło agent AI dla tego właściciela. Jednak problem się stał",
+  "transcript": "No więc pierwsze tutaj hasło agent AI dla tego właściciela. Jednak problem się stał o wiele bardziej złożony, bo w momencie kiedy weszliśmy do tej firmy okazało się, że dane są w głowach, na kartkach, na mailach i niestety agent AI nie ma skąd tych danych pobierać. I oczywiście mogliśmy częściowo ten problem rozwiązać i tylko po ten jeden problem, po ten jeden prompt, który na przykład dany właściciel powtarzał, ale wiedzieliśmy razem tutaj z Marcinem, którym tutaj tworzymy ten projekt, że to nie da takiego przełożenia i takiej siły we wdrożeniu i trzeba to zrobić po prostu całościowo i porządnie. A porządnie to oznacza tyle, że trzeba zbudować fundamenty. Fundamenty pod AI, czyli AI musi mieć skąd te dane pobierać, musi mieć możliwość tych danych po prostu, żeby one były w jakimś konkretnym miejscu, cyfrowym miejscu, a nie w głowach, no bo tam nam AI jeszcze, na razie jeszcze, nie zajrzy, kto wie jak to dalej, w jakim kierunku to dalej pójdzie.",
+  "scores": {
+   "hook": 4,
+   "delivery": 3,
+   "total": 11
+  },
+  "priority": "B",
+  "cta": null,
+  "uses": [
+   "reels-organic",
+   "needs-cutdown"
+  ],
+  "notes": "",
+  "ranges": [
+   [
+    140.51,
+    144.46
+   ],
+   [
+    144.96,
+    148.72
+   ],
+   [
+    149.32,
+    151.66
+   ],
+   [
+    152.34,
+    155.69
+   ],
+   [
+    180.6,
+    192.04
+   ]
+  ],
+  "duration": 25.24,
+  "splices": 4,
+  "start": 140.51,
+  "end": 192.04,
+  "origin": "tools/library_trim.py z mastera ch-vacu-2-dane-w-glowach (surówki brak na dysku), oś mastera [(8.95, 22.35), (44.92, 56.36)]",
+  "tail_pad": 0.4
  }
 ]

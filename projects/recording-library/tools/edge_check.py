@@ -183,6 +183,10 @@ def source_cuts(segments):
                             f"({'bez ciszy' if ms is None else f'{ms} ms'}, {at:.0f} dB) — urwane słowo")
         if prv and joined(prv, seg):
             continue
+        if a < 0.3:
+            # 13.12: zakres od początku pliku (master biblioteki jako źródło) — przed nim nie ma dźwięku do sprawdzenia,
+            # start rolki sprawdza i tak check() na masterze
+            continue
         w = env(path, a - 0.3, a + 0.05)
         at, ms = w[-6], tail_ms(w[:-5][::-1], quiet)
         prev = seg.get("prev_word_end")

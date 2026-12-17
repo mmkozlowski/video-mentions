@@ -1,0 +1,95 @@
+{
+ "id": "ch-vacu-1-chatgpt-zapomina--pion",
+ "file": "final/samples/ch-vacu-1-chatgpt-zapomina--pion--anim__reels-F.mp4",
+ "model": "opus",
+ "checked_at": "2026-12-17T08:29:17",
+ "ok": true,
+ "items": {
+  "A": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Zdanie kończy się całym słowem „frustrację.”; na cięciach nie słychać urwanych słów."
+  },
+  "B": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Rolka zaczyna się od pełnego „Jaki był problem?”, a po cięciach słowa startują od początku."
+  },
+  "C": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "D": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "„języku” jest rozciągnięte (1,2 s), a cięcie 7 wypada w nim (28,67). W zapisie ze słuchu nie ma tam „eee”, więc tego nie flaguję. „haucynować” przy 17 s to wymowa, nie zająknięcie."
+  },
+  "E": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "F": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Słowo „kontekst” jest wyjaśnione w mowie („pamięć, która się kończy”) i na planszy „PAMIĘĆ CZATU się KOŃCZY.”"
+  },
+  "G": {
+   "ok": true,
+   "quote": "",
+   "time": 40.46,
+   "note": "Uwaga: przy cięciach 7 (28,67) i 10 (40,46) ten sam plan i ta sama poza, zbliżenie ledwo widać. Pozostałe cięcia przykrywają przejście świetlne, plansza z czatem albo przebitka AI."
+  },
+  "H": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Na planszach są tylko przykłady („rabat max 8%”, „Rabat 15%? Oczywiście!”), nie ma cen ani faktów o produktach. Nie ma też znaczników roboczych."
+  },
+  "I": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "J": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "K": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "L": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "M": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "N": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  }
+ },
+ "notatka_mk": "",
+ "uwagi": []
+}

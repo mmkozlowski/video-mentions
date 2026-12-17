@@ -48,6 +48,9 @@ SOURCES = {
     "rezonm": YT_DIR / "27-11" / "_robocze" / "zrodla" / "ep-rezon-master-v1.mp4",
     # 16.12: master ep-8-wdrozen po wstawce zdania (master_insert.py) — źródło rundy cięć episode_recut (surówki brak)
     "8wins": LIBRARY / "ep-8-wdrozen" / "master-ins.mp4",
+    # ch-offers-1, ch-marpasz-2 (13–14.12): master biblioteki v1 jako źródło poprawek cięć, skrypt _robocze/master_recut.py
+    "offers1m": YT_DIR / "27-11",
+    "marpasz2m": YT_DIR / "27-11",  # ch-marpasz-2 (14.12), tak samo
 }
 
 # Kadr źródła: 1280×720, kamera statyczna, twarz w okolicy x≈700–720.
@@ -83,6 +86,8 @@ FACE_CENTER_X = {
     "vacum": 720,
     "8wins": 720,   # master z wstawką — kadr jak w sesji
     "rezonm": 720,   # master v1 bez kadrowania — twarz jak w sesji
+    "offers1m": 720,  # jak „session”
+    "marpasz2m": 720,  # jak „session”
 }
 
 

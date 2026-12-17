@@ -66,7 +66,8 @@ def kind_of(clip, board, fmt):
         return "zajawka"
     if fmt == "youtube":
         return "odcinek"
-    return "reklama" if board.get("variant") or fmt == "ad" else "rolka"
+    # wariant z warstwą ruchu (<klip>--anim, 13.12) to ta sama rolka, nie reklama do testu A/B
+    return "reklama" if (board.get("variant") and not board.get("motion")) or fmt == "ad" else "rolka"
 
 
 def length_score(kind, seconds):
@@ -94,6 +95,8 @@ def main():
     rows = []
     for path in sorted(PACK.glob("storyboards/*.json")):
         board = json.load(open(path))
+        if board.get("motion"):   # <klip>--anim: hook, plansze i CTA z bazowej rolki
+            board = {**json.load(open(PACK / "storyboards" / f"{board['clip']}.json")), **board}
         clip = clips[board["clip"]]
         name = output_name(clip, board)
         fmts = board.get("formats", ["reels", "ad", "youtube"])

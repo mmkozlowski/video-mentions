@@ -1,0 +1,100 @@
+{
+ "clip": "ch-vacu-1-chatgpt-zapomina--pion",
+ "formats": [
+  "reels"
+ ],
+ "_note": "MK 14.12: pion 9:16 z zajawki VacuActiv + animacje; CZEKA NA ZGODĘ KLIENTA; klient anonimowo; whip na sklejce 20,86 mastera (B2 G); 14.12: wycięte „yyy” 79,22–79,54 źródła (B3), whip też na 10,65/11,35 s (B3: skoki głowy); B3 14.12: wycięte przejęzyczenie „wcześniej się” (14,32–14,70 źródła) — whip 13,43 i 19,50 po przesunięciu osi",
+ "motion": {
+  "label": "Animacje + dźwięki",
+  "sound_layers": [
+   {
+    "name": "intro",
+    "file": "assets/jingle/intro-4-uruchomienie-systemu.mp3",
+    "at": 0.0,
+    "peak": -16
+   },
+   {
+    "name": "jingiel",
+    "file": "assets/jingle/jingiel-koniec-startup.mp3",
+    "at": "end-3.5",
+    "peak": -12
+   }
+  ],
+  "elements": [
+   {
+    "type": "cover_image",
+    "img": "packaging/covers/v6/ch-vacu-1-chatgpt-zapomina--pion.png",
+    "hold": 0.8
+   },
+   {
+    "type": "whip",
+    "at": [
+     10.65,
+     11.35,
+     13.43,
+     19.5
+    ],
+    "sfx": false
+   },
+   {
+    "type": "icon_pops",
+    "until": "i#3",
+    "items": [
+     {
+      "icon": "message",
+      "label": "zapomina wytyczne",
+      "at": "pamiętać",
+      "x": 760,
+      "y": 420,
+      "rot": -8
+     },
+     {
+      "icon": "question",
+      "label": "halucynuje",
+      "at": "haucynować",
+      "x": 60,
+      "y": 420
+     }
+    ]
+   },
+   {
+    "type": "icon_pops",
+    "until": "pamięć",
+    "items": [
+     {
+      "icon": "book",
+      "label": "ograniczony kontekst",
+      "at": "ograniczony",
+      "x": 760,
+      "y": 420,
+      "rot": -8
+     }
+    ]
+   },
+   {
+    "type": "icon_pops",
+    "until": "i#4",
+    "items": [
+     {
+      "icon": "calendar",
+      "label": "kilkanaście miesięcy",
+      "at": "kilkanaście",
+      "x": 60,
+      "y": 420
+     }
+    ]
+   },
+   {
+    "type": "sound",
+    "items": [
+     {
+      "at": "kończy",
+      "file": "uderzenie-4.mp3",
+      "peak": -20
+     }
+    ]
+   }
+  ]
+ },
+ "variant": "anim"
+}

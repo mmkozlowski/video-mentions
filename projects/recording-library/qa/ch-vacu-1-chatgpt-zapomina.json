@@ -1,0 +1,745 @@
+{
+ "id": "ch-vacu-1-chatgpt-zapomina",
+ "file": "final/samples/ch-vacu-1-chatgpt-zapomina--pion--anim__reels-F.mp4",
+ "checked_at": "2026-12-14T10:38:57",
+ "ok": false,
+ "items": {
+  "A": {
+   "ok": false,
+   "quote": "początek w środku dźwięku: -32.2 dB w pierwszych 20 ms (mowa -28.6 dB, brak ciszy < -43.6 i dołka — najcichsze dalej -52.0); koniec w mowie (urwane słowo): -26.9 dB w ostatnich 80 ms (mowa -28.6 dB, cisza < -45.0)",
+   "time": null,
+   "note": "edge_check"
+  },
+  "B": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "edge_check"
+  },
+  "C": {
+   "ok": true,
+   "time": null,
+   "quote": "",
+   "note": "Brak zdań wyrwanych z kontekstu ani samotnych słów-poprawek. Sklejki w 10,86, 11,56, 32,29 i 38,44 łączą zdania sensownie."
+  },
+  "D": {
+   "ok": true,
+   "time": null,
+   "quote": "",
+   "note": "Tropy z detektora to szum Whispera (Zygm, Dziękuję, Uff, pętle). Transkrypt z podpowiedzią wypełniaczy nie pokazuje yyy ani eee. Powtórki „ten czat zaczyna…” są retoryczne."
+  },
+  "E": {
+   "ok": true,
+   "time": null,
+   "quote": "",
+   "note": "Hook „Jaki był problem? Problem był taki, że…” jest domknięty i spłacony. Zakończenie jest pełne."
+  },
+  "F": {
+   "ok": true,
+   "time": null,
+   "quote": "",
+   "note": "„Kontekst” i „halucynować” są wyjaśnione w mowie („pamięć, która się kończy”, „zaczyna wymyślać”). Nie ma niewyjaśnionych pojęć ani wyliczanek."
+  },
+  "G": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "zoom-cut albo przebitka z rysunkiem (WYTYCZNE §2)"
+  },
+  "H": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "fakt na planszy → storyboard „facts” z datą weryfikacji ≤ 14 dni; zero znaczników roboczych (MK 09.12)"
+  },
+  "I": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "punkt listy pojawia się, gdy o nim mówię; reszta rozmyta (MK 09.12)"
+  },
+  "J": {
+   "ok": true,
+   "warn": [],
+   "quote": "",
+   "time": null,
+   "note": "ostrzeżenie — przybliżenie na element, o którym mówię (MK 09.12)"
+  },
+  "M": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "rolka z ekranem = ekran u góry, twarz na dole (MK 10.12, WYTYCZNE §7, KATALOG `split`)"
+  },
+  "N": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "okładka pół na pół: system u góry, twarz na dole (MK 10.12, WYTYCZNE §7, KATALOG `poster_split`)"
+  }
+ },
+ "transcript": [
+  {
+   "word": "Jaki",
+   "start": 0.0,
+   "end": 0.5
+  },
+  {
+   "word": "był",
+   "start": 0.5,
+   "end": 0.66
+  },
+  {
+   "word": "problem?",
+   "start": 0.66,
+   "end": 0.96
+  },
+  {
+   "word": "Problem",
+   "start": 1.08,
+   "end": 1.28
+  },
+  {
+   "word": "był",
+   "start": 1.28,
+   "end": 1.42
+  },
+  {
+   "word": "taki,",
+   "start": 1.42,
+   "end": 1.66
+  },
+  {
+   "word": "że",
+   "start": 1.78,
+   "end": 1.9
+  },
+  {
+   "word": "właściciel",
+   "start": 1.9,
+   "end": 2.88
+  },
+  {
+   "word": "tutaj",
+   "start": 2.88,
+   "end": 3.1
+  },
+  {
+   "word": "korzystając",
+   "start": 3.1,
+   "end": 3.84
+  },
+  {
+   "word": "z",
+   "start": 3.84,
+   "end": 4.1
+  },
+  {
+   "word": "tych",
+   "start": 4.1,
+   "end": 4.88
+  },
+  {
+   "word": "narzędzi",
+   "start": 4.88,
+   "end": 5.32
+  },
+  {
+   "word": "najbardziej",
+   "start": 5.32,
+   "end": 5.82
+  },
+  {
+   "word": "popularnych",
+   "start": 5.82,
+   "end": 6.44
+  },
+  {
+   "word": "jak",
+   "start": 6.44,
+   "end": 6.6
+  },
+  {
+   "word": "chat",
+   "start": 6.6,
+   "end": 6.78
+  },
+  {
+   "word": "GPT",
+   "start": 6.78,
+   "end": 7.24
+  },
+  {
+   "word": "po",
+   "start": 7.24,
+   "end": 7.74
+  },
+  {
+   "word": "prostu",
+   "start": 7.74,
+   "end": 7.96
+  },
+  {
+   "word": "miał",
+   "start": 7.96,
+   "end": 8.52
+  },
+  {
+   "word": "dosyć",
+   "start": 8.52,
+   "end": 8.92
+  },
+  {
+   "word": "dużo",
+   "start": 8.92,
+   "end": 9.16
+  },
+  {
+   "word": "frustracji",
+   "start": 9.16,
+   "end": 9.78
+  },
+  {
+   "word": "do",
+   "start": 9.78,
+   "end": 9.9
+  },
+  {
+   "word": "tego,",
+   "start": 9.9,
+   "end": 10.1
+  },
+  {
+   "word": "że",
+   "start": 10.28,
+   "end": 10.42
+  },
+  {
+   "word": "ten",
+   "start": 10.42,
+   "end": 10.94
+  },
+  {
+   "word": "czat",
+   "start": 10.94,
+   "end": 11.22
+  },
+  {
+   "word": "w",
+   "start": 11.22,
+   "end": 11.48
+  },
+  {
+   "word": "pewnym",
+   "start": 11.48,
+   "end": 11.76
+  },
+  {
+   "word": "momencie",
+   "start": 11.76,
+   "end": 12.02
+  },
+  {
+   "word": "przestaje",
+   "start": 12.02,
+   "end": 12.54
+  },
+  {
+   "word": "pamiętać",
+   "start": 12.54,
+   "end": 13.08
+  },
+  {
+   "word": "moje",
+   "start": 13.08,
+   "end": 13.34
+  },
+  {
+   "word": "wytyczne.",
+   "start": 13.34,
+   "end": 13.94
+  },
+  {
+   "word": "Ten",
+   "start": 14.04,
+   "end": 14.5
+  },
+  {
+   "word": "czat",
+   "start": 14.5,
+   "end": 14.84
+  },
+  {
+   "word": "przestaje",
+   "start": 14.84,
+   "end": 15.62
+  },
+  {
+   "word": "rozumieć",
+   "start": 15.62,
+   "end": 16.28
+  },
+  {
+   "word": "i",
+   "start": 16.28,
+   "end": 16.52
+  },
+  {
+   "word": "zaczyna",
+   "start": 16.52,
+   "end": 16.84
+  },
+  {
+   "word": "haucynować",
+   "start": 16.84,
+   "end": 17.52
+  },
+  {
+   "word": "i",
+   "start": 17.52,
+   "end": 17.74
+  },
+  {
+   "word": "to",
+   "start": 17.74,
+   "end": 17.84
+  },
+  {
+   "word": "jest",
+   "start": 17.84,
+   "end": 17.96
+  },
+  {
+   "word": "bardzo",
+   "start": 17.96,
+   "end": 18.3
+  },
+  {
+   "word": "frustrujące.",
+   "start": 18.3,
+   "end": 18.96
+  },
+  {
+   "word": "I",
+   "start": 19.26,
+   "end": 19.6
+  },
+  {
+   "word": "niestety",
+   "start": 19.6,
+   "end": 20.02
+  },
+  {
+   "word": "to",
+   "start": 20.02,
+   "end": 20.2
+  },
+  {
+   "word": "jest",
+   "start": 20.2,
+   "end": 20.38
+  },
+  {
+   "word": "ten",
+   "start": 20.38,
+   "end": 20.58
+  },
+  {
+   "word": "syndrom",
+   "start": 20.58,
+   "end": 20.96
+  },
+  {
+   "word": "tego,",
+   "start": 20.96,
+   "end": 21.18
+  },
+  {
+   "word": "że",
+   "start": 21.44,
+   "end": 21.64
+  },
+  {
+   "word": "te",
+   "start": 21.64,
+   "end": 22.26
+  },
+  {
+   "word": "narzędzia",
+   "start": 22.26,
+   "end": 22.8
+  },
+  {
+   "word": "mają",
+   "start": 22.8,
+   "end": 23.4
+  },
+  {
+   "word": "po",
+   "start": 23.4,
+   "end": 24.08
+  },
+  {
+   "word": "prostu",
+   "start": 24.08,
+   "end": 24.46
+  },
+  {
+   "word": "ograniczony",
+   "start": 24.46,
+   "end": 25.42
+  },
+  {
+   "word": "kontekst.",
+   "start": 25.42,
+   "end": 25.92
+  },
+  {
+   "word": "Kontekst",
+   "start": 25.92,
+   "end": 26.44
+  },
+  {
+   "word": "to",
+   "start": 26.44,
+   "end": 26.56
+  },
+  {
+   "word": "możemy",
+   "start": 26.56,
+   "end": 26.72
+  },
+  {
+   "word": "powiedzieć",
+   "start": 26.72,
+   "end": 27.14
+  },
+  {
+   "word": "w",
+   "start": 27.14,
+   "end": 27.32
+  },
+  {
+   "word": "takim",
+   "start": 27.32,
+   "end": 27.5
+  },
+  {
+   "word": "mniej",
+   "start": 27.5,
+   "end": 28.04
+  },
+  {
+   "word": "więcej",
+   "start": 28.04,
+   "end": 28.4
+  },
+  {
+   "word": "języku",
+   "start": 28.4,
+   "end": 29.6
+  },
+  {
+   "word": "potocznym,",
+   "start": 29.6,
+   "end": 30.12
+  },
+  {
+   "word": "że",
+   "start": 30.2,
+   "end": 30.28
+  },
+  {
+   "word": "to",
+   "start": 30.28,
+   "end": 30.46
+  },
+  {
+   "word": "jest",
+   "start": 30.46,
+   "end": 30.6
+  },
+  {
+   "word": "po",
+   "start": 30.6,
+   "end": 30.76
+  },
+  {
+   "word": "prostu",
+   "start": 30.76,
+   "end": 30.92
+  },
+  {
+   "word": "pamięć,",
+   "start": 30.92,
+   "end": 31.48
+  },
+  {
+   "word": "która",
+   "start": 31.58,
+   "end": 32.04
+  },
+  {
+   "word": "po",
+   "start": 32.04,
+   "end": 32.2
+  },
+  {
+   "word": "prostu",
+   "start": 32.2,
+   "end": 32.4
+  },
+  {
+   "word": "się",
+   "start": 32.4,
+   "end": 32.58
+  },
+  {
+   "word": "kończy.",
+   "start": 32.58,
+   "end": 33.02
+  },
+  {
+   "word": "Siedząc",
+   "start": 33.14,
+   "end": 33.54
+  },
+  {
+   "word": "nad",
+   "start": 33.54,
+   "end": 33.64
+  },
+  {
+   "word": "danym",
+   "start": 33.64,
+   "end": 33.96
+  },
+  {
+   "word": "czatem",
+   "start": 33.96,
+   "end": 34.28
+  },
+  {
+   "word": "kilkanaście",
+   "start": 34.28,
+   "end": 35.26
+  },
+  {
+   "word": "miesięcy,",
+   "start": 35.26,
+   "end": 35.94
+  },
+  {
+   "word": "ten",
+   "start": 36.16,
+   "end": 36.72
+  },
+  {
+   "word": "czat",
+   "start": 36.72,
+   "end": 36.94
+  },
+  {
+   "word": "zaczyna",
+   "start": 36.94,
+   "end": 37.32
+  },
+  {
+   "word": "nam",
+   "start": 37.32,
+   "end": 37.42
+  },
+  {
+   "word": "się",
+   "start": 37.42,
+   "end": 37.52
+  },
+  {
+   "word": "zacinać,",
+   "start": 37.52,
+   "end": 38.32
+  },
+  {
+   "word": "ten",
+   "start": 38.46,
+   "end": 38.56
+  },
+  {
+   "word": "czat",
+   "start": 38.56,
+   "end": 38.78
+  },
+  {
+   "word": "zaczyna",
+   "start": 38.78,
+   "end": 39.2
+  },
+  {
+   "word": "nam",
+   "start": 39.2,
+   "end": 39.5
+  },
+  {
+   "word": "chalucynować,",
+   "start": 39.5,
+   "end": 40.2
+  },
+  {
+   "word": "ten",
+   "start": 40.54,
+   "end": 40.68
+  },
+  {
+   "word": "czat",
+   "start": 40.68,
+   "end": 41.06
+  },
+  {
+   "word": "zaczyna",
+   "start": 41.06,
+   "end": 41.34
+  },
+  {
+   "word": "wymyślać",
+   "start": 41.34,
+   "end": 42.06
+  },
+  {
+   "word": "i",
+   "start": 42.06,
+   "end": 42.32
+  },
+  {
+   "word": "powoduje",
+   "start": 42.32,
+   "end": 42.94
+  },
+  {
+   "word": "jeszcze",
+   "start": 42.94,
+   "end": 43.18
+  },
+  {
+   "word": "większą",
+   "start": 43.18,
+   "end": 43.56
+  },
+  {
+   "word": "frustrację.",
+   "start": 43.56,
+   "end": 44.12
+  }
+ ],
+ "hints": [
+  {
+   "czas_master": 4.52,
+   "czas_rolka": 4.3,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "tych 0.82 s, przerwa 4.78 s",
+   "połówki": [
+    "Zygm...",
+    "tych narzędzi."
+   ]
+  },
+  {
+   "czas_master": 22.46,
+   "czas_rolka": 21.39,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "i 0.94 s, przerwa 22.80 s",
+   "połówki": [
+    "Zdjęcia i montaż",
+    "I..."
+   ]
+  },
+  {
+   "czas_master": 23.4,
+   "czas_rolka": 22.29,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "powodował, 1.54 s, przerwa 23.54 s",
+   "połówki": [
+    "Zobaczmy.",
+    "I powodowo..."
+   ]
+  },
+  {
+   "czas_master": 39.08,
+   "czas_rolka": 37.22,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "ograniczony 2.10 s, przerwa 39.34 s",
+   "połówki": [
+    "to",
+    "Eee..."
+   ]
+  },
+  {
+   "czas_master": 44.3,
+   "czas_rolka": 42.19,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "języku 2.06 s, przerwa 44.44 s",
+   "połówki": [
+    "Zobaczcie, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest to, że to jest",
+    "Uff..."
+   ]
+  },
+  {
+   "czas_master": 52.56,
+   "czas_rolka": 50.06,
+   "rodzaj": "dźwięk bez słowa",
+   "cytat": "120 ms mowy w luce 52.56–52.82 s",
+   "połówki": [
+    "będzie część naszego.",
+    "Dziękuję."
+   ]
+  },
+  {
+   "czas_master": 55.28,
+   "czas_rolka": 52.65,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "milion 1.72 s, przerwa 55.38 s",
+   "połówki": [
+    "zmiot.",
+    "Mielu..."
+   ]
+  },
+  {
+   "czas_master": 59.76,
+   "czas_rolka": 56.91,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "duże 1.02 s, przerwa 60.04 s",
+   "połówki": [
+    "Albo...",
+    "Duża, dużo."
+   ]
+  },
+  {
+   "czas_master": 62.84,
+   "czas_rolka": 59.85,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "nieosiągalne, 1.88 s, przerwa 63.24 s",
+   "połówki": [
+    "wręcznie",
+    "Nie, nie, nie oś..."
+   ]
+  },
+  {
+   "czas_master": 68.26,
+   "czas_rolka": 65.01,
+   "rodzaj": "zająknięcie w słowie (przerwa w środku)",
+   "cytat": "siedząc 1.82 s, przerwa 68.70 s",
+   "połówki": [
+    "Jednak...",
+    "I..."
+   ]
+  },
+  {
+   "czas_master": 71.78,
+   "czas_rolka": 68.36,
+   "rodzaj": "dźwięk bez słowa",
+   "cytat": "580 ms mowy w luce 71.78–72.82 s",
+   "połówki": [
+    "ale...",
+    "Kilka..."
+   ]
+  }
+ ]
+}
