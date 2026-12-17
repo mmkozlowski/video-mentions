@@ -2,20 +2,20 @@
  "id": "ch-vacu-1-chatgpt-zapomina--pion",
  "file": "final/samples/ch-vacu-1-chatgpt-zapomina--pion--anim__reels-F.mp4",
  "model": "opus",
- "checked_at": "2026-12-17T08:29:17",
+ "checked_at": "2026-12-17T12:37:51",
  "ok": true,
  "items": {
   "A": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Zdanie kończy się całym słowem „frustrację.”; na cięciach nie słychać urwanych słów."
+   "note": "Na wszystkich 10 cięciach słowa są całe. Na końcu rolki „…jeszcze większą frustrację.” jest domknięte."
   },
   "B": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Rolka zaczyna się od pełnego „Jaki był problem?”, a po cięciach słowa startują od początku."
+   "note": "Rolka zaczyna się od pełnego „Jaki był problem?”. Po żadnym cięciu nie zostaje końcówka poprzedniego słowa."
   },
   "C": {
    "ok": true,
@@ -25,33 +25,33 @@
   },
   "D": {
    "ok": true,
-   "quote": "",
-   "time": null,
-   "note": "„języku” jest rozciągnięte (1,2 s), a cięcie 7 wypada w nim (28,67). W zapisie ze słuchu nie ma tam „eee”, więc tego nie flaguję. „haucynować” przy 17 s to wymowa, nie zająknięcie."
+   "quote": "w takim mniej więcej języku potocznym",
+   "time": 28.67,
+   "note": "Whisper rozciąga „języku” do 1,2 s, a cięcie 7 wypada w środku tego słowa. Prawdopodobnie wycięto tu wypełniacz. W podglądzie z obu stron cięcia brzmi to płynnie („języku potocznym”), więc tylko do odsłuchu, bez flagi. „Haucynować” w 0:17 to moja wymowa, nie zająknięcie."
   },
   "E": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": ""
+   "note": "Hak to pytanie „Jaki był problem?” i od razu odpowiedź. Każde zdanie jest domknięte."
   },
   "F": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Słowo „kontekst” jest wyjaśnione w mowie („pamięć, która się kończy”) i na planszy „PAMIĘĆ CZATU się KOŃCZY.”"
+   "note": "„Kontekst” wyjaśniam w mowie („pamięć, która po prostu się kończy”) i jest plansza „ograniczony kontekst”."
   },
   "G": {
    "ok": true,
    "quote": "",
-   "time": 40.46,
-   "note": "Uwaga: przy cięciach 7 (28,67) i 10 (40,46) ten sam plan i ta sama poza, zbliżenie ledwo widać. Pozostałe cięcia przykrywają przejście świetlne, plansza z czatem albo przebitka AI."
+   "time": null,
+   "note": "Cięcia są przykryte: przy cięciu 1 zmienia się kadr, przy 4 i 5 jest animacja czatu, przy 9 przebitka. Przy cięciu 7 kadr zmienia się słabo, tylko jako uwaga. Cięcia 1 i 2 (10,65 i 11,35 s) oraz 4 i 5 (19,03 i 19,50 s) są blisko siebie, ale oba miejsca leżą pod zmianą kadru albo animacją."
   },
   "H": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Na planszach są tylko przykłady („rabat max 8%”, „Rabat 15%? Oczywiście!”), nie ma cen ani faktów o produktach. Nie ma też znaczników roboczych."
+   "note": "Na planszach nie ma cen, licencji ani znaczników roboczych. Liczby na makiecie czatu („rabat max 8%”) to przykład, a nie fakt o produkcie."
   },
   "I": {
    "ok": true,

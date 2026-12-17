@@ -3,7 +3,7 @@
  "formats": [
   "reels"
  ],
- "_note": "17.12: pion 9:16 „Dane w głowach” z wersji anonimowej VacuActiv + animacje (wzór ch-vacu-1 --anim); whip na sklejkach mastera",
+ "_note": "17.12: pion 9:16 „Dane w głowach” z wersji anonimowej VacuActiv + animacje (wzór ch-vacu-1 --anim); whip na sklejkach mastera; 17.12 MK (błysk co chwilę denerwuje): usunięty whip — sklejki maskuje sama zmiana planu z bazy --pion",
  "motion": {
   "label": "Animacje + dźwięki",
   "sound_layers": [
@@ -25,16 +25,6 @@
     "type": "cover_image",
     "img": "packaging/covers/v6/ch-vacu-2-dane-w-glowach--pion.png",
     "hold": 0.8
-   },
-   {
-    "type": "whip",
-    "at": [
-     3.95,
-     7.71,
-     10.05,
-     13.4
-    ],
-    "sfx": false
    },
    {
     "type": "icon_pops",

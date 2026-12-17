@@ -42,5 +42,7 @@
    "text": "Jak zbudowaliśmy *mózg firmy"
   }
  ],
- "_note": "17.12 (MK: premiera wersji anonimowej): rolka z fragmentu „Dane w głowach” wycięta z mastera ch-vacu-2 (tools/library_trim.py, 8,95–22,35 + 44,92–56,36), bez branży i regionu; sklejka „…pobierać. | Trzeba to zrobić…”; koniec na „AI musi mieć skąd te dane pobierać” (cięcie w ciszy 56,32–56,42 mastera, B2 17.12: dalszy fragment „możliwość tych danych po… prostu” niegramatyczny); start od „W momencie, kiedy weszliśmy do tej firmy…” (B3 17.12: „No więc… dla tego właściciela” bez kontekstu)"
+ "_note": "17.12 (MK: premiera wersji anonimowej): rolka z fragmentu „Dane w głowach” wycięta z mastera ch-vacu-2 (tools/library_trim.py, 8,95–22,35 + 44,92–56,36), bez branży i regionu; sklejka „…pobierać. | Trzeba to zrobić…”; koniec na „AI musi mieć skąd te dane pobierać” (cięcie w ciszy 56,32–56,42 mastera, B2 17.12: dalszy fragment „możliwość tych danych po… prostu” niegramatyczny); start od „W momencie, kiedy weszliśmy do tej firmy…” (B3 17.12: „No więc… dla tego właściciela” bez kontekstu); 17.12 MK: „nie za dużo tych efektów, refleksu (błysku), co chwilę przeskakuje” — \"flash\": false (plansza bez błysku bieli); \"hook_zoom\": 1.13 — sklejka 3,76 s w hooku bez whipa (B3 17.12: głowa przeskakuje) maskowana mocniejszą zmianą planu",
+ "flash": false,
+ "hook_zoom": 1.13
 }

@@ -828,7 +828,11 @@ class Composition:
         return zone
 
     def flash(self, at):
-        """Przejście przez błysk bieli (0,2 s) — jak w montażu wstawek YouTube."""
+        """Przejście przez błysk bieli (0,2 s) — jak w montażu wstawek YouTube.
+        17.12 (MK o ch-vacu-2: „nie za dużo tych efektów, refleksu… co chwilę przeskakuje, to denerwuje”):
+        `"flash": false` w storyboardzie wyłącza błysk w tej rolce; domyślnie bez zmian."""
+        if self.board.get("flash") is False:
+            return
         fid = self.uid("f")
         self.html.append(f'<div class="flash clip" id="{fid}" data-start="{self.q(max(0, at - 0.1))}" data-duration="0.3" data-track-index="9"></div>')
         self.js.append(f'tl.fromTo("#{fid}",{{opacity:0}},{{opacity:0.85,duration:0.1,ease:"power2.in",yoyo:true,repeat:1}},{self.q(max(0, at - 0.1))});')
@@ -1426,7 +1430,9 @@ class Composition:
             t0, t1 = self.q(t0), self.q(t1)
             in_hook = self.hook_end and t0 < self.hook_end - 0.2
             close = not close if kind != "start" else False
-            near = 1.06 if in_hook else 1.13
+            # 17.12 (ch-vacu-2 bez błysków): `"hook_zoom"` w storyboardzie — mocniejsza zmiana planu pod hookiem,
+            # gdy sklejka w hooku nie ma już przejścia, które ją zasłaniało
+            near = self.board.get("hook_zoom", 1.06) if in_hook else 1.13
             scale = round(base * (near if close else 1.0), 3)
             span = round(t1 - t0 - 0.04, 3)
             if span <= 0.1:
