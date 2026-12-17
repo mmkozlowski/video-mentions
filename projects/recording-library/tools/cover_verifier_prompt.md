@@ -49,7 +49,7 @@ Kod wyjścia: `0` automat ✓, `1` jest ✗, `2` złe wejście, `3` karta bez za
 
 Automat sprawdza:
 - **odcinek:** M1, M2 i M5 (raport thumb_check dla tego samego sha256, wycinek z `Mój ryj/wyciete-*`), M8 (rozmiar, waga, prawy dolny róg) i M9;
-- **rolka:** A6 (okładka nie starsza niż bieżąca wersja rolki) i A3;
+- **rolka:** A6 (hasło okładki pada jako fraza w transkrypcie bieżącego pliku rolki; starsza data okładki to tylko ostrzeżenie, bez transkryptu — porównanie dat) i A3;
 - **obie:** C2 w tekście („autonomiczny”, Make).
 
 Każdy punkt z `needs_visual` oceniasz sam.

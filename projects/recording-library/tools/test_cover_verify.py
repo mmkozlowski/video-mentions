@@ -160,6 +160,45 @@ class FreshnessTest(Fixture):
     def test_without_video_and_history_a6_is_left_open(self):
         self.assertIsNone(cv.a6_check(flat_thumb(self.root / "x__cover.jpg"))["ok"])
 
+    def older_cover(self):
+        cover, video = flat_thumb(self.root / "x__cover.jpg"), self.root / "x.mp4"
+        video.write_bytes(b"v")
+        os.utime(cover, (1_000_000, 1_000_000))
+        os.utime(video, (2_000_000, 2_000_000))
+        return cover, video
+
+    def test_older_cover_with_hook_in_new_transcript_passes_a6_with_date_warning(self):
+        cover, video = self.older_cover()
+        spoken = [(t, None) for t in cv.tokens("okazało się, że dane są w głowach, na kartkach, na mailach i niestety")]
+        result = cv.a6_check(cover, video, (), "DANE SĄ W GŁOWACH, NA KARTKACH NA MAILACH?", spoken)
+        self.assertTrue(result["ok"], result["detail"])
+        self.assertTrue(result["evidence"]["date_warning"])
+        self.assertIn("starsza", result["detail"])
+
+    def test_older_cover_with_hook_missing_from_new_transcript_fails_a6(self):
+        cover, video = self.older_cover()
+        spoken = [(t, None) for t in cv.tokens("agent AI musi mieć skąd te dane pobierać, fundamenty pod AI")]
+        result = cv.a6_check(cover, video, (), "DANE SĄ W GŁOWACH, NA KARTKACH NA MAILACH?", spoken)
+        self.assertFalse(result["ok"])
+
+    def test_hook_match_ignores_case_punctuation_diacritics_and_an_inserted_word(self):
+        cover, video = self.older_cover()
+        spoken = [(t, None) for t in cv.tokens("ten chat w pewnym momencie przestaje pamietac moje wytyczne")]
+        result = cv.a6_check(cover, video, (), "CZAT PRZESTAJE PAMIĘTAĆ WYTYCZNE?", spoken)
+        self.assertTrue(result["ok"], result["detail"])
+        self.assertEqual(result["evidence"]["missing"], ["czat"])
+
+    def test_scattered_hook_words_do_not_count_as_the_phrase(self):
+        cover, video = self.older_cover()
+        spoken = [(t, None) for t in cv.tokens("dane leżą gdzieś daleko, a potem długo, długo nic, w głowach pracowników")]
+        self.assertFalse(cv.a6_check(cover, video, (), "DANE W GŁOWACH", spoken)["ok"])
+
+    def test_without_transcript_a6_falls_back_to_dates_with_a_note(self):
+        cover, video = self.older_cover()
+        result = cv.a6_check(cover, video, (), "DANE W GŁOWACH", [])
+        self.assertFalse(result["ok"])
+        self.assertIn("brak transkryptu", result["detail"])
+
 
 def studio_cards(shared_project, vault):
     return {"cards": [

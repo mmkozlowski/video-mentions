@@ -20,7 +20,8 @@ Co sprawdza automat:
             ~/Youtube Projects/Mój ryj/wyciete-*/*-cut.png. Bez raportu: --cut uruchamia thumb_check (pisze raport obok
             okładki — tylko w worktree produkcji, nigdy w folderze Studia ani w głównym vaulcie).
   M8        1280×720, < 2 MB; prawy dolny róg (pasek czasu YT) mierzony gęstością krawędzi — zajęty = do oka, nie ✗.
-  A6        okładka rolki nowsza niż bieżący plik rolki w Studiu (mtime pliku i data ostatniej wersji).
+  A6        hasło okładki rolki pada (jako fraza) w transkrypcie bieżącego pliku; data okładki vs plik/ostatnia wersja
+            to tylko ostrzeżenie. Bez transkryptu albo hasła — dawne porównanie dat z notką.
   A3 / M9   każde słowo i liczba z okładki pada w transkrypcie (A3: całe nagranie po cięciu; M9: pierwsza minuta).
 Stan prób (licznik ✗ na okładkę): $STUDIO_SHARED/cover-verify/state.json, poza gitem i poza worktree.
 """
@@ -57,6 +58,8 @@ CORNER_BOX = (200, 80)
 CORNER_EDGE_MAX = 0.03     # udział pikseli z krawędzią; powyżej = coś tam jest → ocena okiem
 EDGE_GRADIENT = 40
 A6_TOLERANCE_S = 60
+A6_GAP_WORDS = 3          # wtrącone słowa między słowami hasła
+A6_MIN_WORDS_FOR_SLACK = 4  # od tylu słów treści jedno może się nie znaleźć (zapis Whispera)
 M9_SECONDS = 60
 WORDS_PER_SECOND = 2.5     # gdy transkrypt nie ma czasów: pierwsza minuta ≈ 150 słów
 FORBIDDEN = {r"\bautonomiczn": "C2: słowo „autonomiczny”", r"\bmake\b": "C2: promowanie Make"}
@@ -296,7 +299,47 @@ def m8_check(cover):
 
 # ---------- aktualność okładki rolki (A6) ----------
 
-def a6_check(cover, video=None, versions=()):
+def phrase_match(text, spoken):
+    """Czy hasło okładki pada w transkrypcie jako fraza: słowa po kolei, bez względu na wielkość liter, interpunkcję
+    i polskie znaki (fold), z odmianą (same_word) i liczbami słownie. Między kolejnymi słowami hasła wolno wtrącić
+    do A6_GAP_WORDS słów („przestaje pamiętać *moje* wytyczne”); przy ≥ 4 słowach treści jedno może się nie znaleźć
+    (Whisper pisze „chat” za „czat”). Zwraca (ok, found:[…], missing:[…], quote) — quote to fragment z najlepszym trafieniem."""
+    words = cover_words(text)
+    if not words:
+        return False, [], [], ""
+    allowed_missing = 1 if len(words) >= A6_MIN_WORDS_FOR_SLACK else 0
+
+    def matches(word, token):
+        if word[0].isdigit():
+            return token in number_forms(word)
+        return fold(word) == fold(token) or same_word(word, token)
+
+    best = None
+    for start, (token, _) in enumerate(spoken):
+        # okno zaczyna się na pierwszym albo (gdy wolno jednego pominąć) drugim słowie hasła
+        for first in range(min(allowed_missing + 1, len(words))):
+            if not matches(words[first], token):
+                continue
+            found, missing, position = [words[first]], words[:first], start
+            for word in words[first + 1:]:
+                hit = next((i for i in range(position + 1, min(len(spoken), position + 2 + A6_GAP_WORDS))
+                            if matches(word, spoken[i][0])), None)
+                if hit is None:
+                    missing.append(word)
+                else:
+                    found.append(word)
+                    position = hit
+            if best is None or len(missing) < len(best[1]):
+                best = (found, missing, " ".join(t for t, _ in spoken[start:position + 1]))
+            if not best[1]:
+                return True, best[0], [], best[2]
+    if best is None:
+        return False, [], words, ""
+    return len(best[1]) <= allowed_missing, best[0], best[1], best[2]
+
+
+def a6_dates(cover, video=None, versions=()):
+    """Porównanie dat: (okładka starsza?, opis) albo (None, powód), gdy nie ma z czym porównać."""
     cover_time = Path(cover).stat().st_mtime
     marks = []
     if video and Path(video).exists():
@@ -306,12 +349,34 @@ def a6_check(cover, video=None, versions=()):
             marks.append((f"wersja z {version['at']}", datetime.datetime.fromisoformat(version["at"]).timestamp()))
             break     # versions[0] = bieżąca (najnowsza) — export_studio wstawia na początek
     if not marks:
-        return check("A6", None, "brak pliku rolki i historii wersji — nie da się porównać")
+        return None, "brak pliku rolki i historii wersji — nie da się porównać"
     label, newest = max(marks, key=lambda mark: mark[1])
     stamp = lambda t: datetime.datetime.fromtimestamp(t).isoformat(timespec="minutes")
     if cover_time + A6_TOLERANCE_S < newest:
-        return check("A6", False, f"okładka z {stamp(cover_time)} starsza niż {label} ({stamp(newest)}) — hak/liczby mogły się zmienić po cięciu")
-    return check("A6", True, f"okładka z {stamp(cover_time)} ≥ {label} ({stamp(newest)})")
+        return True, f"okładka z {stamp(cover_time)} starsza niż {label} ({stamp(newest)})"
+    return False, f"okładka z {stamp(cover_time)} ≥ {label} ({stamp(newest)})"
+
+
+def a6_check(cover, video=None, versions=(), text="", spoken=()):
+    """A6: okładka pasuje do bieżącego pliku rolki. Rozstrzyga hasło w transkrypcie nowego pliku; data to tylko
+    ostrzeżenie (17.12: ch-vacu-1/2 dostały ✗ za starszą okładkę, choć hasło padało w nowym cięciu).
+    Bez hasła albo bez transkryptu — dawne porównanie dat z notką."""
+    older, dates = a6_dates(cover, video, versions)
+    if text.strip() and spoken:
+        ok, found, missing, fragment = phrase_match(text, spoken)
+        warning = f"; uwaga: {dates} — nie przesądza" if older else f"; {dates}"
+        if ok:
+            note = f" (bez: {', '.join(missing)})" if missing else ""
+            return check("A6", True, f"hasło pada w transkrypcie bieżącego pliku{note}: „{fragment}”{warning}",
+                         found=found, missing=missing, date_warning=bool(older))
+        return check("A6", False, f"hasła okładki nie ma w transkrypcie bieżącego pliku (brak: {', '.join(missing)}) — "
+                     f"okładka od innego cięcia{warning}", found=found, missing=missing, date_warning=bool(older))
+    note = "brak transkryptu" if text.strip() else "brak hasła okładki"
+    if older is None:
+        return check("A6", None, f"{dates}; {note}")
+    if older:
+        return check("A6", False, f"{dates} — hak/liczby mogły się zmienić po cięciu ({note}: tylko porównanie dat)")
+    return check("A6", True, f"{dates} ({note}: tylko porównanie dat)")
 
 
 # ---------- wejście: karta Studia albo plik ----------
@@ -420,7 +485,7 @@ def verify(target, cover_text=None, cover_spec=None, transcript=None, cut=None, 
         gate, _ = gate_checks(cover, cut, run_thumb_check)
         checks += gate + [m8_check(cover), words_check("M9", text, spoken, M9_SECONDS)]
     else:
-        checks += [a6_check(cover, target.get("video"), target.get("versions")), words_check("A3", text, spoken)]
+        checks += [a6_check(cover, target.get("video"), target.get("versions"), text, spoken), words_check("A3", text, spoken)]
     lowered = fold(text)
     for pattern, reason in FORBIDDEN.items():
         if re.search(pattern, lowered):
