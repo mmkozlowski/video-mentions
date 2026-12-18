@@ -64,6 +64,7 @@ jednego klienta/produktu leżą w `projects/<nazwa>/ai/`, nie tutaj.
 - [loudnorm po cichu dynamiczny](memory/loudnorm-po-cichu-dynamiczny.md) — linear=true przechodzi w dynamiczny z ogranicznikiem, gdy szczyty nie pozwalają; trzask na sylabach; sprawdzaj normalization_type
 - [ffmpeg: wspólne wejście zjada RAM](memory/ffmpeg-wspolne-wejscie-zjada-ram.md) — wiele trim z jednego wejścia + concat w innej kolejności = 35 GB i restart Maca; osobne wejścia -ss/-to, rendery po jednym, nice + taskpolicy
 - [Muzyka ciągła w sklejce](memory/muzyka-ciagla-w-sklejce.md) — sklejaj surowe rendery, podkład i efekty kładź raz na całość (assemble_short)
+- [Muzyka tylko z allowlisty](memory/muzyka-tylko-z-allowlisty.md) — Content ID: 10.11 The Mountain, 18.12 Jonas Blakewood ukryty jako „jingiel”; tylko MUSIC_ALLOWED (ElevenLabs, zapas: Biblioteka YouTube), sha256 sprawdza treść
 
 - [Kotwice sklejki odcinków](memory/kotwice-sklejki-odcinkow.md) — before: = ostatnie wystąpienie, first: = pierwsze, word: łapie przecinki; cache transkrypcji renderu musi być nowszy niż render
 - [virality_predictor w procesie shortów](memory/virality-predictor-w-procesie-shortow.md) — darmowy na planie plus (0 kredytów), max 16 s, 2 równolegle; grafiki/przebitki podbijają korę wzrokową, mikro-ruch w intro nie rejestruje się (próbkowanie ~1 fps); porównuj wersje, nie czytaj pojedynczej liczby

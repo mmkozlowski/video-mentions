@@ -28,7 +28,8 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from package import BRAND, FLASH_MAX_REEL, FLASH_MIN_GAP, GSAP, PALETTES, SFX_DIR, add_sfx, flash_times, hf  # noqa: E402
+from package import (BRAND, FLASH_MAX_REEL, FLASH_MIN_GAP, GSAP, PALETTES, SFX_DIR, add_sfx, flash_times, hf,  # noqa: E402
+                     require_licensed_music)
 from sources import BUILD, LIBRARY, PROJECT  # noqa: E402
 
 FINALS = Path.home() / "Media/flowbiz-wideo/projects/recording-library/final/samples"
@@ -751,7 +752,8 @@ def sound_plan(spec, sample):
     if spec.get("jingle"):
         layers.append(spec["jingle"])
     for layer in layers:
-        plan.append((sample.clock.at(layer["at"]), str(PROJECT / layer["file"]), layer.get("peak", -12)))
+        # jingiel/intro to muzyka → allowlista Content ID (18.12); efekty z elementów (assets/sfx) nie
+        plan.append((sample.clock.at(layer["at"]), str(require_licensed_music(PROJECT / layer["file"])), layer.get("peak", -12)))
     return plan
 
 
@@ -871,7 +873,7 @@ def main():
     plan = sorted(sample.sfx)
     if spec.get("jingle"):   # jingiel kanału na planszy końcowej (MK 13.12: „może jakiś jingiel jeszcze raz”)
         jingle = spec["jingle"]
-        plan.append((sample.clock.at(jingle["at"]), str(PROJECT / jingle["file"]), jingle.get("peak", -12)))
+        plan.append((sample.clock.at(jingle["at"]), str(require_licensed_music(PROJECT / jingle["file"])), jingle.get("peak", -12)))
     if plan:
         wav = add_sfx(before, plan, folder / "mix-sfx.wav")
         with_sfx = out / f"{name}__po-dzwiek.mp4"

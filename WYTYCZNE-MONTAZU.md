@@ -465,6 +465,15 @@ Wszystkie układy z klatkami i podpowiedzią, kiedy którego użyć: [`KATALOG-U
   (~15 dB pod głosem) „zagłuszała mówienie”. Utwory z folderu Mateusza `music/` (oznaczone „dobre”).
   Tylko z biblioteki z licencją do użytku komercyjnego bez roszczeń Content ID (YouTube
   Audio Library i podobne) — inaczej YouTube obcina zasięg albo zarabia na filmie ktoś inny.
+- **Muzyka tylko z allowlisty, nigdy Pixabay (✅ 18.12).** Dwa roszczenia Content ID na utwory z Pixabay:
+  10.11 „The Mountain” (We Are Era Music AB, ówczesne domyślne tło) i 18.12 odcinek VacuActiv, „Technology
+  Corporate Digital…” Jonasa Blakewooda, wpuszczony jako „jingiel” `jingle-odcinek-startup.mp3` (stopklatka
+  i przedstawienie, 0:19,5–0:45), choć nazwa sugerowała ElevenLabs. Odtąd każdy plik muzyki (tło, jingiel,
+  stopklatka, warstwy dźwięku rolek `--anim`) musi być w `MUSIC_ALLOWED` w `package.py` z pochodzeniem, datą
+  i sha256, inaczej render staje z błędem `STOP muzyka`. Domyślnie muzyka generowana (ElevenLabs), Biblioteka
+  audio YouTube tylko jako zapas. Pliki Pixabay usunięte; ich nazwy (the-mountain, verclub, jonasblakewood,
+  jingle-odcinek-startup, jingiel-koniec-startup, paulyudin, monume, alex-morgan, atlasaudio) są w `MUSIC_BLOCKED`.
+  ADR `.ai/decisions/2026-12-18-muzyka-allowlista-content-id.md`.
 - **Oprawa graficzna i marka → brandbook wideo w repo marki** (jedno źródło prawdy, 13.10):
   `flowbiz-automation-unlocked/docs/brand/wideo-i-reklamy.md` + tokeny `docs/brand/brand.json`.
   Tam: paleta „forest”, typografia, etykieta serii „AI w praktyce · w firmie”, okna systemu,
@@ -659,7 +668,7 @@ na czas sklejki.
   długość klipu i liczby ze storyboardu dzielone przez tempo, `+N` zostaje czasem ekranowym
 - muzyka (✅ 12.10): `package.py` `finalize()` → `mix_music()`: ścieżka −28 LUFS, wejście do 2,2 s, zejście 1 s
   do tła −10 dB, `sidechaincompress` (0,03 / 4:1) pod głosem, plansza końcowa −2 dB; utwory w
-  `projects/recording-library/assets/music/` (Pixabay), domyślny `the-mountain-technology-562622.mp3`,
+  `projects/recording-library/assets/music/` tylko z `MUSIC_ALLOWED` (✅ 18.12), domyślny `tlo.mp3` (ElevenLabs),
   storyboard nadpisuje polem `music` (plik albo `false`). Nakładanie bez renderu grafiki: `package.py <id> --finalize-only`
 
 ## Szczegóły i historia ustaleń

@@ -111,7 +111,9 @@ SKIP_GREETING = {"ep-8-wdrozen": 1.34,   # „Cześć!” 0,68–1,28 → „Zro
                  "ep-marpasz": 0.76}     # urywek przed „Bardzo dużo czytam” (0,82) — słychać jak „Dobra, kolejny dzień”
 STING = "jingle-sting"
 STING_LEN = 1.6
-STING_FILE = P.MUSIC_DIR / "jingle-odcinek-startup.mp3"   # MK 13.12: „Technology startup” (B) — jingiel odcinków i podcastu
+# 18.12: „Technology startup” (13.12) to był utwór z Pixabay (Jonas Blakewood) → roszczenie Content ID na VacuActiv.
+# Wraca jingiel ElevenLabs sprzed 13.12. Plik przechodzi przez P.require_licensed_music() w miejscu użycia.
+STING_FILE = P.MUSIC_DIR / "jingle-przedstawienie.mp3"
 STING_DB = -3.0
 FADE = 0.012
 ABBREVIATIONS = {"np.", "tzn.", "itp.", "itd.", "m.in.", "ok.", "tj.", "pt.", "ul.", "nr.", "tzw."}
@@ -480,7 +482,7 @@ def build(clip_id, dry=False):
     sting_input = None
     if any(seg[0] == "insert" and seg[1] == STING for seg in segments):
         sting_input = inputs.count("-i")
-        inputs += ["-i", str(STING_FILE)]
+        inputs += ["-i", str(P.require_licensed_music(STING_FILE))]
     cards = transition_card_times(clip_id)
     placed = set()
     for i, seg in enumerate(segments):
@@ -551,7 +553,7 @@ def build(clip_id, dry=False):
         label_input = inputs.count("-i")
         inputs += ["-loop", "1", "-t", f"{teaser_len:.3f}", "-i", str(TEASER_LABEL)]
         music_input = inputs.count("-i")
-        inputs += ["-i", str(TEASER_MUSIC)]
+        inputs += ["-i", str(P.require_licensed_music(TEASER_MUSIC))]
         graph += "".join(labels) + f"concat=n={len(segments)}:v=1:a=1[vc][ac];"
         graph += (f"[{music_input}:a]atrim={TEASER_MUSIC_START}:{TEASER_MUSIC_START + teaser_len:.3f},asetpts=PTS-STARTPTS,"
                   f"aresample=48000,aformat=sample_rates=48000:channel_layouts=stereo,volume={TEASER_MUSIC_GAIN_DB}dB,"

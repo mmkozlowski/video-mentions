@@ -3,6 +3,8 @@
 **Data:** 2026-12-13
 **Status:** ✅ narzędzie wdrożone (gałąź `mmkozlowski/rolki-animacje-partia-01`) · partia 01 wstrzymana na bramkach B2/B3 oryginałów
 
+> **18.12:** „Technology startup” (`jingle-odcinek-startup.mp3`, `jingiel-koniec-startup.mp3`) to utwór z Pixabay (Jonas Blakewood) — roszczenie Content ID na VacuActiv. Pliki usunięte, jingiel końca rolek = `jingiel-koniec-przedstawienie.mp3` (ElevenLabs). Zob. [2026-12-18-muzyka-allowlista-content-id](2026-12-18-muzyka-allowlista-content-id.md).
+
 ## Problem
 
 MK 13.12 o próbkach animacji (`tools/motion_samples.py`, gałąź `rolki-animacje-probki`): „Animacje + dźwięki — rewelacyjnie to wygląda!”. Zakres: wszystkie rolki i shorty 9:16 czekające na publikację, każda jako nowa wersja obok oryginału, z bramkami B0–B5. Próbki działały tylko na 10-sekundowym fragmencie, a `studio_publish` przypina bramki do id klipu i wpuszcza tylko warianty znane ze spisu.

@@ -1913,22 +1913,97 @@ def probe_duration(path, stream):
 
 
 # Muzyka (Mateusz 12.10: „brakuje muzyki na wejściu i cichego tła, żeby nie było pustej ciszy”).
-# Utwory wybrane przez niego w ~/Repo/video-mentions/music („dobre”), kopie w assets/music/ (Pixabay).
 # Poziomy względem mowy na −14 LUFS: wejście ~14 dB pod głosem, tło ~24 dB pod głosem i dodatkowo
 # ściszane pod słowami (sidechain), plansza końcowa znów głośniej. Storyboard może nadpisać:
 # "music": "plik.mp3" albo false; "musicOffset": 10 — start utworu (patrz music_plan); "musicGainDb": -3 — ściszenie całej ścieżki muzyki tylko w tym filmie
 # (Mateusz 02.11: „muzyka 3–4% ciszej” → kierunek, nie mnożnik: ok. −3 dB, patrz pamięć prosby-o-glosnosc).
 MUSIC_DIR = PROJECT / "assets" / "music"
-# 10.11: The Mountain (Pixabay) ma roszczenie Content ID — We Are Era Music AB, YouTube blokuje odcinki.
-# Zamiana na utwór z Biblioteki audio YouTube (bez Content ID; plik z tagiem kodera „Google”).
-MUSIC_DEFAULT = "simon-herody-way-back-home.mp3"
-MUSIC_OFFSET = {"the-mountain-technology-562622.mp3": 1.5, "verclub-technology-550887.mp3": 1.5,
-                "jonasblakewood-technology-startup-533868.mp3": 1.0,
-                "simon-herody-way-back-home.mp3": 17.0,
+ASSETS_DIR = PROJECT / "assets"
+
+# ── Content ID: muzyka WYŁĄCZNIE z allowlisty (18.12.2026) ──────────────────────────────────────────────────────
+# Dwa roszczenia Content ID na utwory z Pixabay: 10.11 „The Mountain” (We Are Era Music AB), 18.12 VacuActiv
+# „Technology Corporate Digital…” (Jonas Blakewood) — ten drugi wszedł jako „jingiel” jingle-odcinek-startup.mp3,
+# czyli ten sam utwór Pixabay pod nową nazwą. Dlatego allowlista trzyma też sha256 pliku: podmiana treści pod
+# dozwoloną nazwą też kończy render błędem. Każdy plik muzyki (domyślny, ze storyboardu, jingiel, warstwa dźwięku
+# rolki --anim, stopklatka i teaser odcinka) przechodzi przez require_licensed_music().
+# Domyślnie muzyka generowana (ElevenLabs, MK 18.12: „myślałem, że to jest wygenerowane”); Biblioteka audio
+# YouTube tylko jako zapas. Nowy utwór = nowy wpis tutaj (pochodzenie, data, sha256), nigdy plik obok.
+# ADR: .ai/decisions/2026-12-18-muzyka-allowlista-content-id.md
+MUSIC_ALLOWED = {   # ścieżka względem assets/: (pochodzenie, data dodania, sha256 — pierwsze 16 znaków)
+    "music/tlo.mp3": ("ElevenLabs Music, wygenerowane dla MK", "2026-11-21", "81409301f4084b2e"),
+    "music/tlo2.mp3": ("ElevenLabs Music, wygenerowane dla MK", "2026-11-21", "0f9eaad3b88624a8"),
+    "music/jingle-2.mp3": ("ElevenLabs Music, wygenerowane dla MK", "2026-11-21", "f95831a9c05289fa"),
+    "music/jingle-tlo.mp3": ("ElevenLabs Music, wygenerowane dla MK", "2026-11-21", "230580eae54ca030"),
+    "music/jingle-przedstawienie.mp3": ("ElevenLabs Music, wygenerowane dla MK", "2026-11-21", "92414981f41f7663"),
+    "jingle/intro-4-uruchomienie-systemu.mp3": ("Mirelo przez Higgsfield, wygenerowane (intro rolek)", "2026-12-13",
+                                                "30523d6f7bf6e909"),
+    "jingle/jingiel-koniec-przedstawienie.mp3": ("wycinek 2,6–6,2 s z music/jingle-przedstawienie.mp3 (ElevenLabs)",
+                                                 "2026-12-18", "27210e6e03e068fe"),
+    "music/simon-herody-way-back-home.mp3": ("Biblioteka audio YouTube, ZAPAS (tag kodera „Google”)", "2026-11-10",
+                                             "4f2e03a6f80be32d"),
+}
+# Usunięte z repo 18.12 (MK: „wywal te pliki w cholerę”). Nazwy zostają, żeby błąd powiedział DLACZEGO, gdyby plik
+# wrócił (także pod przedrostkiem z biblioteki ~/Repo/video-mentions/music, np. „_tez_dobre_…”).
+MUSIC_BLOCKED = {
+    "the-mountain-technology-562622": "Pixabay „The Mountain” — roszczenie Content ID We Are Era Music AB (10.11.2026)",
+    "jonasblakewood-technology-startup-533868": "Pixabay Jonas Blakewood — roszczenie Content ID „Technology "
+                                                "Corporate Digital…” na odcinku VacuActiv (18.12.2026)",
+    "jingle-odcinek-startup": "to jonasblakewood-technology-startup-533868 (Pixabay) pod nazwą jingla — "
+                              "roszczenie Content ID 18.12.2026",
+    "jingiel-koniec-startup": "wycinek 25,2–28,8 s jonasblakewood-technology-startup-533868 (Pixabay)",
+    "verclub-technology-550887": "Pixabay, brak potwierdzenia licencji bez Content ID",
+    "verclub_music-technology-550887": "Pixabay, brak potwierdzenia licencji bez Content ID",
+    "paulyudin-technology-tech-music-513016": "Pixabay, brak potwierdzenia licencji bez Content ID",
+    "paulyudin-tutorial-technology-182513": "Pixabay, brak potwierdzenia licencji bez Content ID",
+    "monume-technology-570701": "Pixabay, brak potwierdzenia licencji bez Content ID",
+    "alex-morgan-jingle-podcast-intro-radio-music-583250": "Pixabay, brak potwierdzenia licencji bez Content ID",
+    "atlasaudio-upbeat-corporate-578425": "Pixabay, brak potwierdzenia licencji bez Content ID",
+}
+
+
+class UnlicensedMusic(SystemExit):
+    """Render przerwany: plik muzyki spoza allowlisty MUSIC_ALLOWED (ryzyko roszczenia Content ID)."""
+
+
+def _sha256_prefix(path):
+    import hashlib
+    return hashlib.sha256(Path(path).read_bytes()).hexdigest()[:16]
+
+
+def require_licensed_music(path):
+    """Zwraca ścieżkę, jeśli plik jest na allowliście i ma zgodną treść; inaczej kończy render czytelnym błędem."""
+    path = Path(path)
+    if not path.is_absolute():
+        path = PROJECT / path
+    stem = path.stem.lower()
+    blocked = next((why for name, why in MUSIC_BLOCKED.items() if name in stem), None)
+    try:
+        key = path.resolve().relative_to(ASSETS_DIR.resolve()).as_posix()
+    except ValueError:
+        key = None
+    entry = MUSIC_ALLOWED.get(key) if key else None
+    if blocked or not entry:
+        reason = blocked or "brak na allowliście (MUSIC_ALLOWED w tools/package.py)"
+        raise UnlicensedMusic(
+            f"STOP muzyka: {path.name} — {reason}.\n"
+            f"Dozwolone są tylko utwory z MUSIC_ALLOWED: generowane (ElevenLabs/Mirelo) i, jako zapas, Biblioteka "
+            f"audio YouTube. Zmień \"music\"/\"jingle\"/\"sound_layers\" w storyboardzie na plik z listy:\n  "
+            + "\n  ".join(f"{k} — {v[0]}" for k, v in MUSIC_ALLOWED.items()))
+    if not path.exists():
+        raise UnlicensedMusic(f"STOP muzyka: brak pliku {key} (jest na allowliście, ale nie ma go na dysku)")
+    if _sha256_prefix(path) != entry[2]:
+        raise UnlicensedMusic(f"STOP muzyka: {key} ma inną treść niż na allowliście (sha256 {_sha256_prefix(path)} "
+                              f"≠ {entry[2]}). Podmiana pliku pod dozwoloną nazwą = nowy utwór: dopisz go do "
+                              f"MUSIC_ALLOWED z pochodzeniem i datą.")
+    return path
+
+
+# 10.11: The Mountain (Pixabay) → Way Back Home (Biblioteka audio YouTube); 18.12: domyślnie tło generowane (ElevenLabs).
+MUSIC_DEFAULT = "tlo.mp3"
+MUSIC_OFFSET = {"simon-herody-way-back-home.mp3": 17.0,   # Way Back Home: ~10 s ciszy, pełne brzmienie od ~17 s
                 # 21.11 ElevenLabs (MK): cisza na starcie zmierzona silencedetect −40 dB
                 "tlo.mp3": 1.4, "tlo2.mp3": 0.2, "jingle-2.mp3": 0.25, "jingle-tlo.mp3": 0.35,
-                "jingle-przedstawienie.mp3": 0.0,
-                "jingle-odcinek-startup.mp3": 1.6}   # ciąg dalszy po stopklatce (STING_LEN 1,6 s)   # Way Back Home: ~10 s ciszy, pełne brzmienie od ~17 s   # ciche intro utworów (zmierzone RMS)
+                "jingle-przedstawienie.mp3": 0.0}
 MUSIC_LUFS = -28.0        # poziom ścieżki muzycznej przed automatyką; 12.10 −22 → −28 (−6 dB): „za głośno, zagłusza mówienie”
 MUSIC_INTRO = (2.2, 1.0)  # (do której sekundy pełne wejście, czas zejścia do tła)
 MUSIC_INTRO_DB = -4.0     # 13.10 „początek mocno wjeżdża” — wejście −4 dB i narastanie 0,6 s
@@ -1951,11 +2026,11 @@ def music_plan(board, clip_len):
     # końcową na jego naturalnym wyciszeniu (02.11: ep-8-wdrozen po wydłużeniu, plansza −45 LUFS zamiast −23)
     # przerywnik wklejany w środek odcinka: bez wejścia muzyki (od razu ciche tło, jak w odcinku)
     # i z korekcją głosu z innego mikrofonu/pomieszczenia (storyboard "voice_filter")
-    return {"file": MUSIC_DIR / track, "offset": float(board.get("musicOffset", MUSIC_OFFSET.get(track, 0.0))), "clip_len": clip_len,
+    return {"file": require_licensed_music(MUSIC_DIR / track), "offset": float(board.get("musicOffset", MUSIC_OFFSET.get(track, 0.0))), "clip_len": clip_len,
             "lufs": MUSIC_LUFS + float(board.get("musicGainDb", 0.0)),   # 02.11: ściszenie per film (ad-19-ra1, ad-25-e5 −3 dB)
             "intro": board.get("music_intro", True), "voice_filter": board.get("voice_filter"),
             "gain_db": board.get("music_db", 0.0), "bed": board.get("music_bed", True),
-            "jingle": MUSIC_DIR / board["jingle"] if board.get("jingle") else None,
+            "jingle": require_licensed_music(MUSIC_DIR / board["jingle"]) if board.get("jingle") else None,
             "jingle_offset": board.get("jingle_offset", 0.0)}   # 05.11 odcinki YouTube: −6 dB („dalej za głośno na całym filmie”)
 
 
