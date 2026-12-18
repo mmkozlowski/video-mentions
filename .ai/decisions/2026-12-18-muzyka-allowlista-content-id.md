@@ -69,5 +69,28 @@ W gotowym odcinku (skan korelacji ścieżki z plikami źródłowymi):
 - „Bez Content ID” sprawdza się u źródła: Pixabay nie gwarantuje, że autor nie zgłosi utworu do Content ID.
   Bezpieczne są tylko muzyka wygenerowana na nasze konto i Biblioteka audio YouTube.
 
+## Przerender 18.12 i skan gotowych plików
+
+Skan ścieżki (`tools/music_scan.py`, test `test_music_scan.py`) na pięciu usuniętych plikach Pixabay wyciągniętych
+z `8364d87^`. Zwykła znormalizowana korelacja nie wystarczyła: jingiel Jonasa pod muzyką planszy dawał 0,26 przy
+szumie 0,14. Korelacja z wybieleniem widma (GCC-PHAT, wynik w odchyleniach standardowych) rozdziela czysto:
+pliki z Jonasem 32–69, czyste ≤ 12,6, próg 20.
+
+| Plik (przed 18.12) | Wynik | Utwór |
+|---|---|---|
+| `ch-vacu-1-…--pion--anim` (Studio) | 40,7 od 44,4 s | `jingiel-koniec-startup` (ostatnie 3,5 s) |
+| `ch-vacu-2-…--pion--anim` (Studio) | 41,2 od 24,1 s | `jingiel-koniec-startup` |
+| `ins-intro__youtube-F.mp4` (worktree `cmo-produkcja-wideo`) | 69,1 | Jonas pod przedstawieniem |
+| bazy `--pion`, `ins-intro` w Studiu (2,1 MB) | ≤ 12,6 | czyste |
+
+Przerenderowane na main 8364d87 (`package.py` baza `--pion` z `"flash": false` → `--anim`, `package.py ins-intro`),
+B1–B3 ✓ (ch-vacu-1 B2 D 28,38 s = fałszywy trop, wyjątek z powodem w `qa/`), Studio przez `studio_publish.py`
+(ch-vacu-1 v6, ch-vacu-2 v3), pliki w tailnecie `vacuactiv-premiera/` podmienione pod tymi samymi nazwami. Skan nowych
+plików: max 12,2. Nowy jingiel (`jingiel-koniec-przedstawienie.mp3`) wykryty w tym samym miejscu (25,6 i 27,3).
+
+**Zostaje:** gotowy odcinek `ep-vacuactiv__youtube-F--with-inserts.mp4` w Studiu nadal ma Jonasa (skan pierwszych
+60 s: 56,7); master 1440p z tego samego renderu nie był skanowany — wymaga ponownego złożenia odcinka (`assemble_episode.py`, STING_FILE już z allowlisty) i decyzji MK
+o podmianie na YouTube. Biblioteki `~/Repo/video-mentions/music` (Kosz) skan nie miał jako wzorców.
+
 Powiązane: [rolki --anim](2026-12-13-rolki-z-animacjami-wariant-anim.md), pamięć
 [`muzyka-tylko-z-allowlisty`](../memory/muzyka-tylko-z-allowlisty.md).

@@ -1,8 +1,8 @@
 {
  "id": "ch-vacu-1-chatgpt-zapomina--pion",
  "file": "final/samples/ch-vacu-1-chatgpt-zapomina--pion--anim__reels-F.mp4",
- "checked_at": "2026-12-17T12:35:54",
- "ok": true,
+ "checked_at": "2026-12-18T10:38:40",
+ "ok": false,
  "items": {
   "A": {
    "ok": true,
@@ -20,25 +20,25 @@
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Brak zdań wyrwanych z kontekstu ani samotnych słów-poprawek."
+   "note": "Brak fragmentów wyrwanych z kontekstu ani samotnych słów-poprawek."
   },
   "D": {
-   "ok": true,
-   "time": null,
-   "quote": "języku potocznym",
-   "note": "Trop z 4,1 s to szum Whispera. „języku” trwa ok. 1,2 s przed „że…”, ale to zwykłe zawahanie przed definicją, a nie zająknięcie. Transkrypt z podpowiedzią nie pokazuje yyy/eee ani powtórzonej frazy. Powtórki „ten czat zaczyna…” są retoryczne."
+   "ok": false,
+   "time": 28.38,
+   "quote": "Kontekst możemy powiedzieć w takim mniej więcej języku potocznym, że...",
+   "note": "Trop z detektora wskazuje słowo „języku” rozciągnięte do 1,28 s w środku zdania (28,4–29,6 w transkrypcie rolki), a w transkrypcie z podpowiedzią widać w tym miejscu urwane „że...”. To wygląda na zająknięcie albo wypełniacz wchłonięty przez Whispera. Druga sklejka (28,67) leży w tym samym miejscu."
   },
   "E": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Hook „Jaki był problem?” jest domknięty i spłacony. Żadnej zbitki po sklejkach nie widać."
+   "note": "Brak zbitek ani zdań bez sensu. Ostatnie zdanie jest domknięte."
   },
   "F": {
    "ok": true,
    "time": null,
-   "quote": "ograniczony kontekst",
-   "note": "Kontekst tłumaczy mowa („pamięć, która się kończy”), a plansza „PAMIĘĆ CZATU… KOŃCZY.” to domyka."
+   "quote": "",
+   "note": "„Kontekst” jest wyjaśniony w mowie („pamięć, która się kończy”) i na planszy („Ograniczony kontekst”, „PAMIĘĆ CZATU”). „Halucynować” jest oczywiste z kontekstu."
   },
   "G": {
    "ok": true,
@@ -82,11 +82,11 @@
   {
    "word": "Jaki",
    "start": 0.0,
-   "end": 0.5
+   "end": 0.52
   },
   {
    "word": "był",
-   "start": 0.5,
+   "start": 0.52,
    "end": 0.66
   },
   {
@@ -111,12 +111,12 @@
   },
   {
    "word": "że",
-   "start": 1.78,
-   "end": 1.9
+   "start": 1.8,
+   "end": 1.92
   },
   {
    "word": "właściciel",
-   "start": 1.9,
+   "start": 1.92,
    "end": 2.88
   },
   {
@@ -127,11 +127,11 @@
   {
    "word": "korzystając",
    "start": 3.1,
-   "end": 3.84
+   "end": 3.86
   },
   {
    "word": "z",
-   "start": 3.84,
+   "start": 3.86,
    "end": 4.1
   },
   {
@@ -160,13 +160,8 @@
    "end": 6.6
   },
   {
-   "word": "chat",
+   "word": "ChatGPT",
    "start": 6.6,
-   "end": 6.78
-  },
-  {
-   "word": "GPT",
-   "start": 6.78,
    "end": 7.24
   },
   {
@@ -177,21 +172,21 @@
   {
    "word": "prostu",
    "start": 7.74,
-   "end": 7.96
+   "end": 7.98
   },
   {
    "word": "miał",
-   "start": 7.96,
+   "start": 7.98,
    "end": 8.52
   },
   {
    "word": "dosyć",
    "start": 8.52,
-   "end": 8.92
+   "end": 8.94
   },
   {
    "word": "dużo",
-   "start": 8.92,
+   "start": 8.94,
    "end": 9.16
   },
   {
@@ -237,11 +232,11 @@
   {
    "word": "momencie",
    "start": 11.76,
-   "end": 12.02
+   "end": 12.04
   },
   {
    "word": "przestaje",
-   "start": 12.02,
+   "start": 12.04,
    "end": 12.54
   },
   {
@@ -261,7 +256,7 @@
   },
   {
    "word": "Ten",
-   "start": 14.04,
+   "start": 14.08,
    "end": 14.5
   },
   {
@@ -297,11 +292,11 @@
   {
    "word": "i",
    "start": 17.52,
-   "end": 17.74
+   "end": 17.72
   },
   {
    "word": "to",
-   "start": 17.74,
+   "start": 17.72,
    "end": 17.84
   },
   {
@@ -356,7 +351,7 @@
   },
   {
    "word": "że",
-   "start": 21.44,
+   "start": 21.42,
    "end": 21.64
   },
   {
@@ -400,18 +395,13 @@
    "end": 26.44
   },
   {
-   "word": "to",
-   "start": 26.44,
-   "end": 26.56
-  },
-  {
    "word": "możemy",
-   "start": 26.56,
-   "end": 26.72
+   "start": 26.44,
+   "end": 26.66
   },
   {
    "word": "powiedzieć",
-   "start": 26.72,
+   "start": 26.66,
    "end": 27.14
   },
   {
@@ -422,11 +412,11 @@
   {
    "word": "takim",
    "start": 27.32,
-   "end": 27.5
+   "end": 27.52
   },
   {
    "word": "mniej",
-   "start": 27.5,
+   "start": 27.52,
    "end": 28.04
   },
   {
@@ -457,11 +447,11 @@
   {
    "word": "jest",
    "start": 30.46,
-   "end": 30.6
+   "end": 30.62
   },
   {
    "word": "po",
-   "start": 30.6,
+   "start": 30.62,
    "end": 30.76
   },
   {
@@ -501,7 +491,7 @@
   },
   {
    "word": "Siedząc",
-   "start": 33.14,
+   "start": 33.12,
    "end": 33.54
   },
   {
@@ -522,16 +512,16 @@
   {
    "word": "kilkanaście",
    "start": 34.28,
-   "end": 35.26
+   "end": 35.28
   },
   {
    "word": "miesięcy,",
-   "start": 35.26,
+   "start": 35.28,
    "end": 35.94
   },
   {
    "word": "ten",
-   "start": 36.16,
+   "start": 36.1,
    "end": 36.72
   },
   {
@@ -572,11 +562,11 @@
   {
    "word": "zaczyna",
    "start": 38.78,
-   "end": 39.2
+   "end": 39.22
   },
   {
    "word": "nam",
-   "start": 39.2,
+   "start": 39.22,
    "end": 39.5
   },
   {
@@ -586,7 +576,7 @@
   },
   {
    "word": "ten",
-   "start": 40.54,
+   "start": 40.56,
    "end": 40.68
   },
   {
@@ -607,11 +597,11 @@
   {
    "word": "i",
    "start": 42.06,
-   "end": 42.32
+   "end": 42.3
   },
   {
    "word": "powoduje",
-   "start": 42.32,
+   "start": 42.3,
    "end": 42.94
   },
   {
@@ -651,5 +641,10 @@
     "języku po..."
    ]
   }
- ]
+ ],
+ "override": {
+  "reason": "18.12 przerender tylko muzyki (Content ID): D 28,38 s to fałszywy trop — sprawdzone na pliku: po „więcej” cisza −45…−57 dB 28,5–28,85 s na sklejce 28,67, „języku” od ~28,9 s, bez wypełniacza; Whisper rozciągnął słowo na pauzę. Mowa i cięcia 1:1 z wersji zaakceptowanej 17.12 (wtedy B2 ✓), B3 18.12 ✓ „słowa i sklejki są czyste”",
+  "by": "Mateusz",
+  "at": "2026-12-18T10:43:13"
+ }
 }

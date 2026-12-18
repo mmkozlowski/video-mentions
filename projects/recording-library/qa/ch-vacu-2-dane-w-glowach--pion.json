@@ -1,7 +1,7 @@
 {
  "id": "ch-vacu-2-dane-w-glowach--pion",
  "file": "final/samples/ch-vacu-2-dane-w-glowach--pion--anim__reels-F.mp4",
- "checked_at": "2026-12-17T12:39:41",
+ "checked_at": "2026-12-18T10:39:11",
  "ok": true,
  "items": {
   "A": {
@@ -20,25 +20,25 @@
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Brak wyrwanego fragmentu ani słowa-poprawki. Zdania są domknięte."
+   "note": "Brak zdań wyrwanych z kontekstu ani samotnych słów-poprawek."
   },
   "D": {
    "ok": true,
    "time": null,
-   "quote": "dane[3.5] … w[4.9] głowach[5.7]",
-   "note": "Tropy są szumne. „dane” 0,8 s i „AI” 0,8 s to zwykłe rozciągnięcie, a transkrypt z podpowiedzią nie pokazuje yyy/eee. „czyli… AI” to retoryczne doprecyzowanie, nie zająknięcie."
+   "quote": "dane[3.5] … AI[20.5]",
+   "note": "Oba tropy to szum: „dane” trwa 0,8 s, a „AI” 0,8–0,9 s, czyli poniżej progu 1,2 s. Połówki („Zdane…”, „A ja muszy”) to halucynacje Whispera. Transkrypt z podpowiedzią nie pokazuje yyy ani eee, tylko krótką pauzę po „czyli”."
   },
   "E": {
    "ok": true,
    "time": null,
    "quote": "",
-   "note": "Sklejki (3,76, 7,34, 9,57, 12,76) dają zrozumiałe zdania. Nie widać zbitki."
+   "note": "Wszystkie zdania są domknięte i zrozumiałe. Sklejki w 3,76, 7,34, 9,57 i 12,76 s nie zostawiają zbitek."
   },
   "F": {
    "ok": true,
    "time": null,
-   "quote": "",
-   "note": "„Fundamenty pod AI” tłumaczy plansza „Fundamenty pod AI / NAJPIERW dane, POTEM AGENT”. Pojęcie „agent AI” jest jasne w kontekście."
+   "quote": "Fundamenty pod AI",
+   "note": "Pojęcie „fundamenty” tłumaczy mowa („AI musi mieć skąd te dane pobierać”), a plansza „Fundamenty pod AI / NAJPIERW dane, POTEM AGENT” je dopełnia."
   },
   "G": {
    "ok": true,
@@ -82,16 +82,16 @@
   {
    "word": "W",
    "start": 0.0,
-   "end": 0.06
+   "end": 0.04
   },
   {
    "word": "momencie,",
-   "start": 0.06,
+   "start": 0.04,
    "end": 0.22
   },
   {
    "word": "kiedy",
-   "start": 0.26,
+   "start": 0.24,
    "end": 0.46
   },
   {
@@ -127,11 +127,11 @@
   {
    "word": "że",
    "start": 3.26,
-   "end": 3.5
+   "end": 3.48
   },
   {
    "word": "dane",
-   "start": 3.5,
+   "start": 3.48,
    "end": 4.26
   },
   {
@@ -157,7 +157,7 @@
   {
    "word": "kartkach,",
    "start": 6.64,
-   "end": 7.2
+   "end": 7.18
   },
   {
    "word": "na",
@@ -212,21 +212,21 @@
   {
    "word": "danych",
    "start": 11.74,
-   "end": 12.08
+   "end": 12.06
   },
   {
    "word": "pobierać.",
-   "start": 12.08,
+   "start": 12.06,
    "end": 12.72
   },
   {
    "word": "I",
-   "start": 12.84,
-   "end": 13.1
+   "start": 12.82,
+   "end": 13.08
   },
   {
    "word": "trzeba",
-   "start": 13.1,
+   "start": 13.08,
    "end": 13.52
   },
   {
@@ -291,23 +291,23 @@
   },
   {
    "word": "że",
-   "start": 17.82,
+   "start": 17.8,
    "end": 17.94
   },
   {
    "word": "trzeba",
    "start": 17.94,
-   "end": 18.14
+   "end": 18.16
   },
   {
    "word": "zbudować",
-   "start": 18.14,
+   "start": 18.16,
    "end": 18.5
   },
   {
    "word": "fundamenty.",
    "start": 18.5,
-   "end": 19.08
+   "end": 19.1
   },
   {
    "word": "Fundamenty",
@@ -332,26 +332,26 @@
   {
    "word": "AI",
    "start": 20.46,
-   "end": 21.3
+   "end": 21.28
   },
   {
    "word": "musi",
-   "start": 21.3,
-   "end": 21.82
+   "start": 21.28,
+   "end": 21.8
   },
   {
    "word": "mieć",
-   "start": 21.82,
+   "start": 21.8,
    "end": 22.22
   },
   {
    "word": "skąd",
    "start": 22.22,
-   "end": 22.78
+   "end": 22.76
   },
   {
    "word": "te",
-   "start": 22.78,
+   "start": 22.76,
    "end": 22.94
   },
   {

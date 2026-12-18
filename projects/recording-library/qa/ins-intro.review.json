@@ -1,0 +1,95 @@
+{
+ "id": "ins-intro",
+ "file": "final/samples/ins-intro__youtube-F.mp4",
+ "model": "opus",
+ "checked_at": "2026-12-18T10:43:04",
+ "ok": true,
+ "items": {
+  "A": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Żadne słowo nie jest urwane na końcu rolki ani przy cięciach 10.49, 15.60, 19.49 i 22.45 s. „Działa.” jest pełne."
+  },
+  "B": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Rolka zaczyna się od pełnego „Cześć”. Po każdym cięciu słowo startuje od początku („Open”, „80”, „a resztę”, „Wasza”). „Właśnie” na początku zapisu przy cięciu 2 to Whisper, który źle odczytał „własnego”, a nie słowo w montażu."
+  },
+  "C": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "D": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Whisper oznaczył jako rozciągnięte „Cześć” na starcie i „Wasza” w 22.4–23.2 s. W zapisie ze słuchu nie ma przy nich żadnego yyy ani eee, a końcówki słów są poprawne. Wypełniacza nie słychać."
+  },
+  "E": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Każde zdanie jest domknięte. „Dzięki za oglądanie!” w 30.0 s ma zerową długość i nie ma go w zapisie ze słuchu, więc to wymysł Whispera na końcu nagrania."
+  },
+  "F": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Open Mercato jest wyjaśnione w tej samej scenie. Mowa mówi „fundament do zbudowania własnego systemu”, a plansza „Fundament, nie program z pudełka”."
+  },
+  "G": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Wszystkie cztery cięcia wypadają na ekranie planszy z makietą systemu, bez twarzy. Przy cięciu 3 plansza zmienia tytuł z przejściem, więc przeskoku nie widać."
+  },
+  "H": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Na planszach nie ma ceny, licencji, płatnej funkcji ani znacznika roboczego. „80% systemu już gotowe” to stała teza z narracji, a nie cennik."
+  },
+  "I": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "J": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "K": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "L": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "M": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "N": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  }
+ },
+ "notatka_mk": "",
+ "uwagi": []
+}
