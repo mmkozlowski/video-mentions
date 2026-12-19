@@ -53,6 +53,17 @@ z mastera mówił tylko „brak segments.json — cięcia w środku niesprawdzon
   renderu `--include-outside-files --no-best-effort` (niewczytane media zatrzymują render), test `tools/test_hf_render_flags.py`.
 - **Tytuł z interpunkcją na początku zdania** („Stanowisko · narzędzie · zł/mies. · *da się zastąpić?”) wywracał
   `Clock.at` (pusta fraza → IndexError). Poprawione w `package.py`, test `tools/test_package_clock.py`.
+- **Storyboard odcinka z surówki ma czasy liczbowe — po każdej zmianie cięć przelicz go `tools/storyboard_remap.py`**
+  (stara `mapa.json` → źródło → nowa mapa). Zakresy źródła nie idą po kolei (zajawka z dalszych minut stoi na początku),
+  więc przeliczenie „po kolei” zrzuciło 19.12 30 plansz odcinka 22 na jedną chwilę (308,9 s) i tak poszło do renderu.
+  Starą mapę kopiuj PRZED `--master`. Test `tools/test_storyboard_remap.py`.
+- **Wypełniacze („yyy/eee/mmm”) w środku długich zakresów B0.5 nie widzi, a B2 zgłasza je partiami** (runda 1: 10 miejsc,
+  runda 2: kolejne 10 w 22 i 16 w 23). Przed pierwszym renderem puść skan całego mastera
+  `qa_review.filler_text(master, words)` (okna 8 s z podpowiedzią) i wytnij wszystko naraz — jeden render zamiast trzech.
+  Miejsce wypełniacza wyznaczaj profilem RMS (płaska obwiednia ±3 dB) i testem transkrypcji sklejki: transkrypcja
+  krótkiego kawałka z podpowiedzią zwraca samą podpowiedź („Eee, yyy, mmm, no, więc.”) albo pętlę — to znak, że to nie słowo.
+- `assemble_episode.py`: render bywa tylko 0,3 s dłuższy niż master — pusty ogon po wstawkach END jest pomijany
+  (wcześniej ffmpeg: „-to value smaller than -ss”).
 
 Powiązane: [[2026-12-17-broll-we-wspolnym-folderze-guard-storyboardow]] (projects/recording-library/ai/decisions),
 skill `montaz-wideo` (bramki B0–B5).

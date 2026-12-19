@@ -162,7 +162,8 @@ def build_master(clip_id, plan, ranges, described):
                         "parent": None, "client": None, "title": plan.get("title", clip_id), "brand": "flowbiz",
                         "ranges": [list(r) for r in ranges], "duration": round(total, 3), "splices": len(joins),
                         "origin": "tools/rough_cut.py --master (surówka, plan packaging/rough-cuts)"}
-    reg.write_text(json.dumps([entries[k] for k in sorted(entries)], ensure_ascii=False, indent=1) + "\n")
+    # 19.12: kolejność wpisów jak w pliku (nowy na końcu) — sortowanie przestawiało cały rejestr w diffie
+    reg.write_text(json.dumps(list(entries.values()), ensure_ascii=False, indent=1) + "\n")
     print(f"✓ {folder / 'master.mp4'} ({int(total) // 60}:{int(total) % 60:02d}, sklejek {len(joins)})")
 
 

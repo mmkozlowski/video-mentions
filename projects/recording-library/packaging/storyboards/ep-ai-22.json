@@ -1,0 +1,694 @@
+{
+ "clip": "ep-ai-22",
+ "brand": "flowbiz",
+ "formats": [
+  "youtube"
+ ],
+ "topic": {
+  "kicker": "AI dla przedsiębiorców · odc. 22",
+  "text": "Jak wdrożyć AI *w firmie w 2027",
+  "sub": "czego nauczył mnie 2026"
+ },
+ "cta": {
+  "chip": "AI dla przedsiębiorców · flowbiz.pl"
+ },
+ "music_db": -6.0,
+ "music_bed": false,
+ "enters": "auto",
+ "chapters": [
+  [
+   "Firma ma ChatGPT",
+   "AI w całej firmie naraz to utopia"
+  ],
+  [
+   "Po całym 2026",
+   "7 rzeczy, które sprawdzam zawsze"
+  ],
+  [
+   "Zanim cokolwiek kupisz",
+   "1. Minimalny audyt, zanim cokolwiek kupisz"
+  ],
+  [
+   "Pierwsza rzecz to są nadgodziny",
+   "2. Pięć sygnałów: gdzie zacząć"
+  ],
+  [
+   "Z tych pięciu wybierasz jeden",
+   "Jeden proces od początku do końca"
+  ],
+  [
+   "System to nie zawsze AI",
+   "3. System albo skrypt zamiast AI"
+  ],
+  [
+   "uważać",
+   "4. Na co uważać"
+  ],
+  [
+   "jedno źródło prawdy i kto co może",
+   "5. Jedno źródło prawdy"
+  ],
+  [
+   "jak ja się zabezpieczam",
+   "6. Agent pisze szkic, nie wysyła"
+  ],
+  [
+   "teraz najważniejszy",
+   "7. Test na najtrudniejszym i pomiar"
+  ],
+  [
+   "weź kartkę",
+   "Podsumowanie: weź kartkę"
+  ]
+ ],
+ "events": [
+  {
+   "type": "title",
+   "at": 33.0,
+   "until": "+6",
+   "zone": "lower",
+   "kicker": "Teza odcinka",
+   "text": "AI w całej firmie naraz *to utopia"
+  },
+  {
+   "type": "title",
+   "at": 41.0,
+   "until": "+8",
+   "zone": "lower",
+   "kicker": "Od czego zacząć",
+   "text": "Najpierw *wąskie gardło"
+  },
+  {
+   "type": "beat",
+   "style": "reveal",
+   "at": 76.4,
+   "until": "+5",
+   "label": "Narzędzia bez porządku",
+   "lines": [
+    "*Większy chaos",
+    "więcej danych i narzędzi"
+   ],
+   "at_lines": [
+    "większy",
+    "większa"
+   ]
+  },
+  {
+   "type": "slate",
+   "at": 92.41,
+   "until": "+3.6",
+   "kicker": "Rozdział 2",
+   "text": "7 rzeczy, które sprawdzam zawsze",
+   "pip": false
+  },
+  {
+   "type": "list",
+   "at": 100.26,
+   "until": 138.66,
+   "kicker": "7 rzeczy na 2027",
+   "items": [
+    {
+     "text": "Minimalny audyt",
+     "at": 102.36
+    },
+    {
+     "text": "Pięć sygnałów",
+     "at": 107.26
+    },
+    {
+     "text": "System, skrypt czy AI",
+     "at": 111.26
+    },
+    {
+     "text": "Na co uważać",
+     "at": 115.36
+    },
+    {
+     "text": "Jedno źródło prawdy",
+     "at": 121.76
+    },
+    {
+     "text": "Szkic, nie wysyłka",
+     "at": 128.06
+    },
+    {
+     "text": "Test i pomiar",
+     "at": 133.86
+    }
+   ]
+  },
+  {
+   "type": "slate",
+   "at": 138.94,
+   "until": "+3.6",
+   "kicker": "Rozdział 3",
+   "text": "1. Minimalny audyt, zanim cokolwiek kupisz",
+   "pip": false
+  },
+  {
+   "type": "title",
+   "at": 147.46,
+   "until": "+8",
+   "zone": "lower",
+   "kicker": "Prompt na start",
+   "text": "AI w roli *audytora"
+  },
+  {
+   "type": "title",
+   "at": 186.96,
+   "until": "+7",
+   "zone": "lower",
+   "kicker": "Audyt: co już masz",
+   "text": "Narzędzia, CRM-y, *API?"
+  },
+  {
+   "type": "title",
+   "at": 202.76,
+   "until": "+8",
+   "zone": "lower",
+   "kicker": "Subiekt bez API",
+   "text": "Serwer → *program pośredniczący → agent"
+  },
+  {
+   "type": "title",
+   "at": 261.28,
+   "until": "+10",
+   "zone": "lower",
+   "kicker": "Z praktyki",
+   "text": "Hasła w arkuszu, *prywatne Gmaile"
+  },
+  {
+   "type": "slate",
+   "at": 277.72,
+   "until": "+3.6",
+   "kicker": "Rozdział 4",
+   "text": "2. Pięć sygnałów: gdzie zacząć",
+   "pip": false
+  },
+  {
+   "type": "list",
+   "at": 279.05,
+   "until": "+6",
+   "kicker": "Sygnał 1 z 5",
+   "items": [
+    {
+     "text": "Nadgodziny",
+     "at": 279.25
+    },
+    {
+     "text": "Papierologia",
+     "at": "+999"
+    },
+    {
+     "text": "Odkładane decyzje",
+     "at": "+999"
+    },
+    {
+     "text": "Dane rozproszone",
+     "at": "+999"
+    },
+    {
+     "text": "Szef zbiera dane",
+     "at": "+999"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "at": 309.6,
+   "until": "+7",
+   "zone": "lower",
+   "kicker": "Po wdrożeniu",
+   "text": "Deklaracja *tworzy się sama"
+  },
+  {
+   "type": "list",
+   "at": 336.8,
+   "until": "+6",
+   "kicker": "Sygnał 2 z 5",
+   "items": [
+    {
+     "text": "Nadgodziny",
+     "at": 337.0
+    },
+    {
+     "text": "Papierologia",
+     "at": 337.15
+    },
+    {
+     "text": "Odkładane decyzje",
+     "at": "+999"
+    },
+    {
+     "text": "Dane rozproszone",
+     "at": "+999"
+    },
+    {
+     "text": "Szef zbiera dane",
+     "at": "+999"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "at": 357.8,
+   "until": "+6",
+   "kicker": "Sygnał 3 z 5",
+   "items": [
+    {
+     "text": "Nadgodziny",
+     "at": 358.0
+    },
+    {
+     "text": "Papierologia",
+     "at": 358.15
+    },
+    {
+     "text": "Odkładane decyzje",
+     "at": 358.3
+    },
+    {
+     "text": "Dane rozproszone",
+     "at": "+999"
+    },
+    {
+     "text": "Szef zbiera dane",
+     "at": "+999"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "at": 380.0,
+   "until": "+6",
+   "kicker": "Sygnał 4 z 5",
+   "items": [
+    {
+     "text": "Nadgodziny",
+     "at": 380.2
+    },
+    {
+     "text": "Papierologia",
+     "at": 380.35
+    },
+    {
+     "text": "Odkładane decyzje",
+     "at": 380.5
+    },
+    {
+     "text": "Dane rozproszone",
+     "at": 380.65
+    },
+    {
+     "text": "Szef zbiera dane",
+     "at": "+999"
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "style": "reveal",
+   "at": 441.2,
+   "until": "+4",
+   "label": "Z praktyki Flowbiz",
+   "lines": [
+    "Zamówienie z Excela:",
+    "4 dni → *10 min"
+   ]
+  },
+  {
+   "type": "list",
+   "at": 452.1,
+   "until": "+6",
+   "kicker": "Sygnał 5 z 5",
+   "items": [
+    {
+     "text": "Nadgodziny",
+     "at": 452.3
+    },
+    {
+     "text": "Papierologia",
+     "at": 452.44
+    },
+    {
+     "text": "Odkładane decyzje",
+     "at": 452.6
+    },
+    {
+     "text": "Dane rozproszone",
+     "at": 452.74
+    },
+    {
+     "text": "Szef zbiera dane",
+     "at": 452.89
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "style": "burst",
+   "at": 480.8,
+   "until": "+3.4",
+   "label": "Etykiety w firmie handlowej",
+   "num": "~100 H",
+   "bottom": "mniej ręcznej pracy miesięcznie",
+   "pip": true
+  },
+  {
+   "type": "slate",
+   "at": 483.47,
+   "until": "+3.6",
+   "kicker": "Rozdział 5",
+   "text": "Jeden proces od początku do końca",
+   "pip": false
+  },
+  {
+   "type": "list",
+   "at": 537.2,
+   "until": "+16",
+   "kicker": "Proces musi być domknięty",
+   "items": [
+    {
+     "text": "Faktura",
+     "at": 537.49
+    },
+    {
+     "text": "Przyjęcie",
+     "at": 542.2
+    },
+    {
+     "text": "Przesunięcie MM",
+     "at": 555.74
+    },
+    {
+     "text": "Wydanie i dalej",
+     "at": 559.74
+    }
+   ]
+  },
+  {
+   "type": "slate",
+   "at": 579.58,
+   "until": "+3.6",
+   "kicker": "Rozdział 6",
+   "text": "3. System albo skrypt zamiast AI",
+   "pip": false
+  },
+  {
+   "type": "list",
+   "at": 585.75,
+   "until": "+50",
+   "kicker": "Co do czego",
+   "items": [
+    {
+     "text": "AI czyta i rozumie",
+     "at": 585.95
+    },
+    {
+     "text": "System trzyma dane",
+     "at": 593.75
+    },
+    {
+     "text": "Skrypt powtarza",
+     "at": 624.66
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "at": 637.55,
+   "until": "+6",
+   "zone": "lower",
+   "kicker": "Skrypt, nie AI",
+   "text": "Monitoring strony *co 5 minut"
+  },
+  {
+   "type": "slate",
+   "at": 653.04,
+   "until": "+3.6",
+   "kicker": "Rozdział 7",
+   "text": "4. Na co uważać",
+   "pip": false
+  },
+  {
+   "type": "list",
+   "at": 655.39,
+   "until": "+6",
+   "kicker": "Na co uważać",
+   "items": [
+    {
+     "text": "Decyzje u człowieka",
+     "at": 655.59
+    },
+    {
+     "text": "Czas nauki agenta",
+     "at": "+999"
+    },
+    {
+     "text": "10 osobnych aplikacji",
+     "at": "+999"
+    },
+    {
+     "text": "Sprawdź, co już masz",
+     "at": "+999"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "at": 671.79,
+   "until": "+7",
+   "zone": "lower",
+   "kicker": "Zaufanie",
+   "text": "10–15 razy dobrze → *zaczynasz ufać"
+  },
+  {
+   "type": "list",
+   "at": 689.39,
+   "until": "+6",
+   "kicker": "Na co uważać",
+   "items": [
+    {
+     "text": "Decyzje u człowieka",
+     "at": 689.59
+    },
+    {
+     "text": "Czas nauki agenta",
+     "at": 689.74
+    },
+    {
+     "text": "10 osobnych aplikacji",
+     "at": "+999"
+    },
+    {
+     "text": "Sprawdź, co już masz",
+     "at": "+999"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "at": 715.39,
+   "until": "+4.4",
+   "kicker": "Agent do zamówień z Excela",
+   "from": 70,
+   "to": 94,
+   "suffix": "%",
+   "label": "skuteczność: start → po miesiącu"
+  },
+  {
+   "type": "list",
+   "at": 719.09,
+   "until": "+6",
+   "kicker": "Na co uważać",
+   "items": [
+    {
+     "text": "Decyzje u człowieka",
+     "at": 719.29
+    },
+    {
+     "text": "Czas nauki agenta",
+     "at": 719.44
+    },
+    {
+     "text": "10 osobnych aplikacji",
+     "at": 719.59
+    },
+    {
+     "text": "Sprawdź, co już masz",
+     "at": "+999"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "at": 732.79,
+   "until": "+8",
+   "zone": "lower",
+   "kicker": "Aplikacje pisane z AI",
+   "text": "Każda osobno, *żadna nie gada z inną"
+  },
+  {
+   "type": "list",
+   "at": 768.19,
+   "until": "+6",
+   "kicker": "Na co uważać",
+   "items": [
+    {
+     "text": "Decyzje u człowieka",
+     "at": 768.39
+    },
+    {
+     "text": "Czas nauki agenta",
+     "at": 768.54
+    },
+    {
+     "text": "10 osobnych aplikacji",
+     "at": 768.69
+    },
+    {
+     "text": "Sprawdź, co już masz",
+     "at": 768.84
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "at": 793.79,
+   "until": "+9",
+   "zone": "lower",
+   "kicker": "Poprawka do nagrania",
+   "text": "Gemini w Dysku i Dokumentach: *od pakietu Standard"
+  },
+  {
+   "type": "slate",
+   "at": 828.89,
+   "until": "+3.6",
+   "kicker": "Rozdział 8",
+   "text": "5. Jedno źródło prawdy",
+   "pip": false
+  },
+  {
+   "type": "title",
+   "at": 845.39,
+   "until": "+6",
+   "zone": "lower",
+   "kicker": "Słowo klucz",
+   "text": "Jedno źródło prawdy: *centralizacja"
+  },
+  {
+   "type": "title",
+   "at": 852.89,
+   "until": "+9",
+   "zone": "lower",
+   "kicker": "Mapa uprawnień",
+   "text": "Kto czyta, *kto zapisuje"
+  },
+  {
+   "type": "slate",
+   "at": 900.81,
+   "until": "+3.6",
+   "kicker": "Rozdział 9",
+   "text": "6. Agent pisze szkic, nie wysyła",
+   "pip": false
+  },
+  {
+   "type": "title",
+   "at": 903.56,
+   "until": "+8",
+   "zone": "lower",
+   "kicker": "Najprostsza blokada",
+   "text": "Agent tworzy szkic, *wysyłasz Ty"
+  },
+  {
+   "type": "beat",
+   "style": "slam",
+   "at": 944.12,
+   "until": "+3.6",
+   "label": "Prompt injection",
+   "lines": [
+    "POLECENIE",
+    "ukryte",
+    "W MAILU."
+   ]
+  },
+  {
+   "type": "title",
+   "at": 964.02,
+   "until": "+8",
+   "zone": "lower",
+   "kicker": "Agent pod konkretną pracę",
+   "text": "Spotkanie → szkic → *handlowiec zatwierdza"
+  },
+  {
+   "type": "slate",
+   "at": 986.62,
+   "until": "+3.6",
+   "kicker": "Rozdział 10",
+   "text": "7. Test na najtrudniejszym i pomiar",
+   "pip": false
+  },
+  {
+   "type": "title",
+   "at": 989.02,
+   "until": "+7",
+   "zone": "lower",
+   "kicker": "Test",
+   "text": "Najtrudniejszy przypadek, *nie demo"
+  },
+  {
+   "type": "title",
+   "at": 1078.36,
+   "until": "+8",
+   "zone": "lower",
+   "kicker": "Niedoceniane źródło",
+   "text": "Poczta: *czas od oferty do akceptacji"
+  },
+  {
+   "type": "title",
+   "at": 1111.76,
+   "until": "+4.4",
+   "zone": "lower",
+   "kicker": "Z analizy poczty",
+   "text": "Akceptacja oferty *po dwóch tygodniach"
+  },
+  {
+   "type": "slate",
+   "at": 1117.64,
+   "until": "+3.6",
+   "kicker": "Rozdział 11",
+   "text": "Podsumowanie: weź kartkę",
+   "pip": false
+  },
+  {
+   "type": "title",
+   "at": 1119.36,
+   "until": "+9",
+   "zone": "lower",
+   "kicker": "Payoff",
+   "text": "Weź kartkę: *5 sygnałów × Twoja firma"
+  }
+ ],
+ "facts": [
+  {
+   "text": "od pakietu Standard",
+   "verified": "2026-12-14",
+   "source": "vault: _nagrania-2026-12-13-decyzje-ai-22-23.md #6 (Business Starter: tylko Gmail + czat)"
+  },
+  {
+   "text": "4 DNI → 10 MIN",
+   "verified": "2026-12-19",
+   "source": "vault: case zamówienie z Excela (decyzja MK 19.12 #5)"
+  },
+  {
+   "text": "94",
+   "verified": "2026-12-19",
+   "source": "vault: case zamówienia z Excela 70→94% (decyzja MK #5 ✅)"
+  },
+  {
+   "text": "~100 H",
+   "verified": "2026-12-19",
+   "source": "case-study 02, etykiety"
+  }
+ ]
+}

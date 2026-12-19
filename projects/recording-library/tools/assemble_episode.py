@@ -82,6 +82,13 @@ TEASERS = {
                      (365.455, 371.955)],  # „Ale nauka i wdrożenie tego kierownika produkcji naprawdę, uwierzcie mi, że zajęła godzinę.”
                      # 14.12 MK „dziwne przyspieszenia i ucina »zajęła godzi…«”: stary fragment 2 („Duże systemy…”) miał 3 sklejki
                      # w 4,4 s, koniec 3. fragmentu był 0,19 s przed końcem „godzinę”. Fragmenty teasera: bez sklejek, koniec w ciszy.
+    # 19.12: AI 22/23 z surówki 13.12 (rough_cut.py --master) — zajawka to pierwsze fragmenty mastera, więc fragmenty
+    # teasera leżą na początku osi renderu, a odcinek po powrocie startuje za nimi (SKIP_GREETING)
+    "ep-ai-22": [(0.0, 3.91),  # „AI w całej firmie naraz to utopia.”
+                 (3.91, 11.87),  # „Agent zaczynał od 70%, po miesiącu miał 94% skuteczności.”
+                 (11.87, 20.06)],  # „Na demo wygląda wszystko efektownie… demo nigdy nie bierze pod uwagę.”
+    "ep-ai-23": [(0.0, 13.77),  # „…sama licencja na AI nie wystarczy. Samo wykupienie Chata GPT to jest za mało.”
+                 (13.77, 21.06)],  # „Tokeny to najmniejsza pozycja… skrypt napisany raz może nie palić ani złotówki”
     "ep-module": [(52.43, 55.73),  # „Odpalają agenta, proszą o system, dostają system.”
                 (181.56, 188.59),  # „Tej jednej kartki dotyka kilka, czasem kilkadziesiąt osób w zależno…”
                 (409.28, 414.56),  # „Zaczynasz od kart technicznych, a po miesiącu budujesz wielkiego ER…”
@@ -108,7 +115,9 @@ TEASER_LABEL = P.PACK / "overlays" / "teaser-label.png"   # „W tym odcinku” 
 # 22.11: odcinek po „Dobra, wracamy…” startuje od początku — gdy nagranie samo zaczyna się od powitania, ucinamy je
 # (inaczej po przedstawieniu pada drugie „Cześć”). Sekundy od początku renderu, w przerwie po powitaniu.
 SKIP_GREETING = {"ep-8-wdrozen": 1.34,   # „Cześć!” 0,68–1,28 → „Zrobiłem” 1,40
-                 "ep-marpasz": 0.76}     # urywek przed „Bardzo dużo czytam” (0,82) — słychać jak „Dobra, kolejny dzień”
+                 "ep-marpasz": 0.76,    # urywek przed „Bardzo dużo czytam” (0,82) — słychać jak „Dobra, kolejny dzień”
+                 "ep-ai-22": 20.06,     # za zajawką z początku mastera → „Firma ma ChatGPT”
+                 "ep-ai-23": 21.06}     # za zajawką → „Ile naprawdę kosztuje AI w firmie?”
 STING = "jingle-sting"
 STING_LEN = 1.6
 # 18.12: „Technology startup” (13.12) to był utwór z Pixabay (Jonas Blakewood) → roszczenie Content ID na VacuActiv.
@@ -176,6 +185,11 @@ PLAN = {
                      # MK 13.12: gag „przymiotnik” (18:18, 3 s) usunięty
                      ("before:No dobra", "ins-outro")],
     "ep-module": [("START", STING), ("START", "ins-intro"), ("START", "ins-back"), ("Słownik pojęć", "ins-mid-long"), ("END", "ins-outro")],
+    "ep-ai-22": [("START", STING), ("START", "ins-intro"), ("START", "ins-back"), ("4. Na co uważać", "ins-mid"),
+                 ("END", "ins-outro"), ("END", "ins-yt-sub"), ("END", "ins-bye")],
+    "ep-ai-23": [("START", STING), ("START", "ins-intro"), ("START", "ins-back"),
+                 ("4. Ile kosztuje wdrożenie: nasze ceny", "ins-mid"),
+                 ("END", "ins-outro"), ("END", "ins-yt-sub"), ("END", "ins-bye")],
 }
 
 
@@ -369,7 +383,11 @@ def plan_segments(clip_id):
     # 17.11: po wstawkach END wracał ogon treści (0,35 s twarzy z planszą) przed logo — po „Do zobaczenia” mignięcie
     # twarzy. Jak w shortach: plansza końcowa wraca od chwili, gdy jest już w pełni widoczna (content_end + 0,35 s)
     ends_with_end = any(where == "END" for where, _ in PLAN[clip_id])
-    segments.append(("episode", round(content_end + 0.35, 3) if ends_with_end else cursor, duration(render)))
+    tail_start = round(content_end + 0.35, 3) if ends_with_end else cursor
+    # 19.12 (ep-ai-22): render bywa tylko 0,31 s dłuższy niż master — ogon zaczynałby się za końcem pliku (ffmpeg:
+    # „-to value smaller than -ss”). Pusty ogon pomijamy; plansza końcowa i tak jest w ins-bye.
+    if tail_start < duration(render) - 0.04:
+        segments.append(("episode", tail_start, duration(render)))
     skip = SKIP_GREETING.get(clip_id, 0.0)
     if skip and segments[0][0] == "insert" and segments[0][3] == 0.0:
         segments = [("episode", skip, seg[2]) if seg[0] == "episode" and seg[1] == 0.0 else seg for seg in segments]

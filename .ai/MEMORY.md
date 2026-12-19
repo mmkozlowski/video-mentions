@@ -107,3 +107,4 @@ jednego klienta/produktu leżą w `projects/<nazwa>/ai/`, nie tutaj.
 - [Wariant --anim dziedziczy bramki oryginału](memory/anim-dziedziczy-bramki-oryginalu.md) — rolki sprzed 08.12 bez B2/B3; najpierw poprawka cięć, potem animacje
 - [HyperFrames pomija symlinkowane media](memory/hyperframes-symlinki-poza-projektem.md) — render bez głosu/czarny; od 19.12 package.hf() dokłada --include-outside-files --no-best-effort
 - [Whisper za wcześnie na surówkach 13.12](memory/whisper-przesuniecie-krawedzi-surowki.md) — krawędzie po RMS + test transkrypcji wycinka; po --master przejrzyj words.json na granicach
+- [Storyboard: przelicz po zmianie cięć](memory/storyboard-remap-po-zmianie-ciec.md) — tools/storyboard_remap.py ze starą mapą sprzed --master; „po kolei” zrzuca plansze w jedno miejsce

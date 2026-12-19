@@ -44,8 +44,13 @@
   ],
   [
    125.4,
-   140.1,
-   "„Jest większa liczba danych… jak ten cały chaos działa.” (wypikane „pierdolnika”, MK #7); bez powiedzenia 02:21–02:51"
+   135.21,
+   "!„Jest większa liczba danych… za przeproszeniem [pik], za”"
+  ],
+  [
+   136.45,
+   140.22,
+   "!„zrozumieniem tego, jak ten cały chaos działa.” (19.12 B2 runda 2: wycięty wypełniacz „yyy” 135,26–135,91; pik „pierdolnika” bez zmian)"
   ],
   [
    178.3,
@@ -79,8 +84,13 @@
   ],
   [
    364.95,
+   372.43,
+   "!„tak zwaną strefą, oprogramowaniem dodatkowym… z zewnątrz”"
+  ],
+  [
+   372.91,
    395.98,
-   "!„tak zwaną strefą, oprogramowaniem dodatkowym”, licencje"
+   "!„z różnymi systemami”, licencje (19.12 B2 runda 2: wycięty wypełniacz „yyy” 372,49–372,90)"
   ],
   [
    396.1,
@@ -98,9 +108,14 @@
    "!„Całe szczęście nie na darmowym” (19.12 B2: koniec przed „eee”; „koncie” Whispera to „eee”)"
   ],
   [
-   825.25,
-   857.95,
-   "2. Pięć sygnałów: nadgodziny (ustawienie, PPWR, „do 19, 20”)"
+   825.27,
+   833.1,
+   "!2. Pięć sygnałów: nadgodziny … „który dział ma nadgodziny.”"
+  ],
+  [
+   834.55,
+   857.9,
+   "!„I znajdźcie te momenty” (PPWR, „do 19, 20”) (19.12 B2 runda 2: wycięty wypełniacz „eee” 833,24–834,18)"
   ],
   [
    3090.0,
@@ -168,9 +183,14 @@
    "! magazyn: „Czyli jeżeli chcemy zautomatyzować magazyn… nie ma w ogóle sukcesu,” (start w ciszy −68 dB, koniec w pauzie −46 dB)"
   ],
   [
-   1645.35,
-   1673.1,
-   "„Przecież z tego magazynu musi wyjść… Ten proces musi być zamknięty.”"
+   1645.57,
+   1648.7,
+   "!„Przecież z tego magazynu musi”"
+  ],
+  [
+   1649.15,
+   1673.155,
+   "!„wyjść jakieś przesunięcie… Ten proces musi być zamknięty.” (19.12 B2 runda 2: wycięty wypełniacz „yyy” 1648,9–1649,1)"
   ],
   [
    1686.0,
@@ -183,9 +203,9 @@
    "„Agenta możemy ułożyć do napisania skryptu…” (podejście 28:50)"
   ],
   [
-   1816.0,
+   1817.2,
    1829.53,
-   "! „A skrypt, gdy to samo dzieje się co tydzień…”"
+   "!„Skrypt, gdy to samo dzieje się co tydzień…” (19.12 B2 runda 2: wycięty falstart „A skrypt, czy my”)"
   ],
   [
    1834.33,
@@ -249,8 +269,13 @@
   ],
   [
    2362.9,
-   2379.6,
-   "5. Jedno źródło prawdy: pliki niezależne od narzędzia"
+   2366.45,
+   "!5. Jedno źródło prawdy: „…kto co może, tak.”"
+  ],
+  [
+   2367.8,
+   2379.51,
+   "!pliki niezależne od narzędzia (19.12 B2 runda 2: wycięty wypełniacz „eee” 2366,5–2367,2) (B1: start w ciszy przed „Staramy”, bez urywka 100 ms)"
   ],
   [
    2423.0,
@@ -269,18 +294,33 @@
   ],
   [
    2505.9,
+   2521.17,
+   "! „Jeśli mamy środowisko niezależne… na co dzień”"
+  ],
+  [
+   2522.0,
    2526.03,
-   "! „Jeśli mamy środowisko niezależne… z tej samej bazy.”"
+   "!„korzystać zawsze z tej samej bazy.” (19.12 B2 runda 2: wycięty wypełniacz „yyy” 2521,2–2521,7)"
   ],
   [
    2529.4,
-   2573.3,
-   "! 6. Szkic tak, wysyłka nie: blokada skryptem + uprawnienia konektora; „prompt injection”"
+   2550.39,
+   "! 6. Szkic tak, wysyłka nie: blokada skryptem + … „w ustawieniach Clouda też”"
   ],
   [
-   2603.2,
-   2620.85,
-   "prompt injection: polecenie ukryte w mailu"
+   2551.03,
+   2573.3,
+   "!„możesz się zablokować konkretne uprawnienia…”; „prompt injection” (19.12 B2 runda 2: wycięte powtórzone „możesz”)"
+  ],
+  [
+   2603.38,
+   2608.9,
+   "!prompt injection: polecenie ukryte w mailu … „aby stworzył”"
+  ],
+  [
+   2609.8,
+   2621.04,
+   "!„tutaj jakieś oprogramowanie…” (19.12 B2 runda 2: wycięty wypełniacz „eee” 2609,15–2609,76)"
   ],
   [
    2622.2,
@@ -294,8 +334,13 @@
   ],
   [
    2654.0,
+   2704.25,
+   "! 7. Test na najtrudniejszym + pomiar … „nakładając pomiary,”"
+  ],
+  [
+   2705.5,
    2734.48,
-   "! 7. Test na najtrudniejszym + pomiar"
+   "!„odbierając projekt od wykonawcy…” (19.12 B2 runda 2: wycięty wypełniacz „mmm” i „od…” 2704,55–2705,47)"
   ],
   [
    2735.36,
@@ -399,6 +444,30 @@
   [
    2355.5,
    "stuk: trafienie na 2355,63 to nagłos „na” (test transkrypcji: „…którą macie na Google'u”), nie blat"
+  ],
+  [
+   1739.75,
+   "19.12: „kdy/gdzie” to „gdy” po cięciu — test transkrypcji sklejki 1813,0–1816,45 + 1817,20: „…jeszcze wrócimy. Skrypt, gdy to samo dzieje się” — słowa pełne"
+  ],
+  [
+   2704.25,
+   "19.12: „odbierając” leży PO sklejce (od 2705,55) i zostaje; test transkrypcji 2702,5–2704,25 + 2705,50: „nakładając pomiary, odbierając…” — słowa pełne, „mmm” i „od…” wycięte"
+  ],
+  [
+   1817.2,
+   "B1: przed startem „…czy my” (wycięty falstart), mowa bez przerwy; „Skrypt, gdy to samo…” pełne — test transkrypcji sklejki 19.12 — słowa pełne"
+  ],
+  [
+   136.45,
+   "stuk: trafienie 136,51 to nagłos „z” w „zrozumieniem” po wyciętym „yyy” (nie blat) — test transkrypcji sklejki 19.12 — słowa pełne"
+  ],
+  [
+   2609.8,
+   "stuk: trafienie 2609,84 to zwarcie „t” w „tutaj” po wyciętym „eee” (nie blat) — test transkrypcji sklejki 19.12 — słowa pełne"
+  ],
+  [
+   2705.5,
+   "stuk: trafienia 2705,61–2705,65 to nagłos „od-” w „odbierając” po wyciętym „mmm, od…” (nie blat) — test transkrypcji sklejki 19.12 — słowa pełne"
   ]
  ]
 }

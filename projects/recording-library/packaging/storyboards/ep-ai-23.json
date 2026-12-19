@@ -1,0 +1,672 @@
+{
+ "clip": "ep-ai-23",
+ "brand": "flowbiz",
+ "formats": [
+  "youtube"
+ ],
+ "topic": {
+  "kicker": "AI dla przedsiębiorców · odc. 23",
+  "text": "Ile kosztuje AI *w firmie w 2027",
+  "sub": "pokazuję nasze ceny"
+ },
+ "cta": {
+  "chip": "AI dla przedsiębiorców · flowbiz.pl"
+ },
+ "music_db": -6.0,
+ "music_bed": false,
+ "enters": "auto",
+ "tablet_slot": {
+  "chapter": "6. Jak policzyć, czy się opłaca",
+  "until_phrase": "druga miara",
+  "note": "dogrywka tabletu 20.12 (tablet-skrypt.md) zastępuje zakres od początku rozdziału 6 do „ale jest druga miara”"
+ },
+ "chapters": [
+  [
+   "Ile naprawdę kosztuje",
+   "Ile naprawdę kosztuje AI w firmie"
+  ],
+  [
+   "Przejdźmy w takim razie",
+   "7 rzeczy o kosztach AI"
+  ],
+  [
+   "Czyli jednorazowo",
+   "1. Raz czy co miesiąc"
+  ],
+  [
+   "I tutaj ceny",
+   "2. Abonamenty i zużycie"
+  ],
+  [
+   "Kolejny krok to jest przegląd",
+   "3. Przegląd subskrypcji: z czego zrezygnowałem"
+  ],
+  [
+   "ile takie wdrożenie AI",
+   "4. Ile kosztuje wdrożenie: nasze ceny"
+  ],
+  [
+   "Tutaj jest taki mały",
+   "5. Tani agent i skrypty bez tokenów"
+  ],
+  [
+   "koszty miesięczne",
+   "6. Jak policzyć, czy się opłaca"
+  ],
+  [
+   "Więc na razie nie inwestowałbym",
+   "7. Na co nie wydawać w 2027"
+  ],
+  [
+   "weź kartkę",
+   "Podsumowanie: dwie kolumny"
+  ]
+ ],
+ "events": [
+  {
+   "type": "slate",
+   "at": 44.16,
+   "until": "+3.6",
+   "kicker": "Rozdział 2",
+   "text": "7 rzeczy o kosztach AI",
+   "pip": false
+  },
+  {
+   "type": "list",
+   "at": 45.66,
+   "until": 96.65,
+   "kicker": "7 rzeczy na 2027",
+   "items": [
+    {
+     "text": "Raz czy co miesiąc",
+     "at": 47.9
+    },
+    {
+     "text": "Abonamenty i zużycie",
+     "at": 53.38
+    },
+    {
+     "text": "Przegląd subskrypcji",
+     "at": 58.64
+    },
+    {
+     "text": "Ile kosztuje wdrożenie",
+     "at": 66.52
+    },
+    {
+     "text": "Tani agent i skrypty",
+     "at": 75.22
+    },
+    {
+     "text": "Czy się opłaca",
+     "at": 84.34
+    },
+    {
+     "text": "Na co nie wydawać",
+     "at": 91.22
+    }
+   ]
+  },
+  {
+   "type": "slate",
+   "at": 97.05,
+   "until": "+3.6",
+   "kicker": "Rozdział 3",
+   "text": "1. Raz czy co miesiąc",
+   "pip": false
+  },
+  {
+   "type": "list",
+   "at": 100.85,
+   "until": "+10",
+   "kicker": "Płacisz raz",
+   "items": [
+    {
+     "text": "Audyt",
+     "at": 107.65
+    },
+    {
+     "text": "Konsultacje",
+     "at": 108.65
+    },
+    {
+     "text": "Wdrożenie",
+     "at": 110.15
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "at": 119.46,
+   "until": "+12",
+   "kicker": "Płacisz co miesiąc",
+   "items": [
+    {
+     "text": "Subskrypcje",
+     "at": 121.8
+    },
+    {
+     "text": "API (tokeny)",
+     "at": 142.92
+    },
+    {
+     "text": "Serwer i utrzymanie",
+     "at": 164.57
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "at": 164.57,
+   "until": "+8",
+   "zone": "lower",
+   "kicker": "Dwa liczniki",
+   "text": "Abonament za osobę · *API liczy tokeny"
+  },
+  {
+   "type": "slate",
+   "at": 192.53,
+   "until": "+3.6",
+   "kicker": "Rozdział 4",
+   "text": "2. Abonamenty i zużycie",
+   "pip": false
+  },
+  {
+   "type": "list",
+   "at": 193.53,
+   "until": "+14",
+   "kicker": "Abonament za osobę / mies., netto",
+   "items": [
+    {
+     "text": "ChatGPT Biz 71–89 zł",
+     "at": "Business~"
+    },
+    {
+     "text": "Claude Team 83–103 zł",
+     "at": "Team~"
+    },
+    {
+     "text": "Workspace 31,5–99 zł",
+     "at": "Workspace~"
+    },
+    {
+     "text": "Premium 355–517 zł",
+     "at": "wszystko"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "at": 246.45,
+   "until": "+7",
+   "zone": "lower",
+   "kicker": "Pamięć zamiast czatu od zera",
+   "text": "Mniej tokenów, *gdy AI zna kontekst"
+  },
+  {
+   "type": "list",
+   "at": 257.63,
+   "until": "+11",
+   "kicker": "Agent: 1000 faktur / mies., samo API",
+   "items": [
+    {
+     "text": "Haiku ≈ 2–3 zł",
+     "at": "faktur~"
+    },
+    {
+     "text": "GPT-5.4 mini 18–27 zł",
+     "at": "kilku"
+    },
+    {
+     "text": "Sonnet ≈ 45–66 zł",
+     "at": "do"
+    },
+    {
+     "text": "Opus ≈ 91–132 zł",
+     "at": "130"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "at": 277.27,
+   "until": "+6",
+   "zone": "lower",
+   "kicker": "Serwer pod agenta (VPS)",
+   "text": "ok. 25–90 zł *miesięcznie"
+  },
+  {
+   "type": "title",
+   "at": 301.24,
+   "until": "+6",
+   "zone": "lower",
+   "kicker": "Słyszałem o przypadku",
+   "text": "Klucz API w sieci → *2,5 tys. zł w 1–2 dni"
+  },
+  {
+   "type": "title",
+   "at": 349.86,
+   "until": "+6",
+   "zone": "lower",
+   "kicker": "Od 1.01.2027",
+   "text": "Gemini 3.8 Flash: *0,75 → 1,50 $ / 1 mln tokenów"
+  },
+  {
+   "type": "slate",
+   "at": 352.6,
+   "until": "+3.6",
+   "kicker": "Rozdział 5",
+   "text": "3. Przegląd subskrypcji: z czego zrezygnowałem",
+   "pip": false
+  },
+  {
+   "type": "title",
+   "at": 356.6,
+   "until": "+9",
+   "zone": "lower",
+   "kicker": "Do wypełnienia",
+   "text": "Stanowisko · narzędzie · zł/mies. · *da się zastąpić?"
+  },
+  {
+   "type": "title",
+   "at": 426.35,
+   "until": "+7",
+   "zone": "lower",
+   "kicker": "To, co zawsze powtarzam",
+   "text": "Narzędzie do firmy, *nie firma do narzędzia"
+  },
+  {
+   "type": "list",
+   "at": 466.77,
+   "until": "+34",
+   "kicker": "Z czego zrezygnowałem",
+   "items": [
+    {
+     "text": "Ankiety NPS (~20 $)",
+     "at": 469.25
+    },
+    {
+     "text": "Notion",
+     "at": 483.36
+    },
+    {
+     "text": "Canva",
+     "at": 497.02
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "at": 509.11,
+   "until": "+8",
+   "zone": "lower",
+   "kicker": "Zostaje albo doszło",
+   "text": "Notatki ze spotkań, *Google Workspace z Gemini"
+  },
+  {
+   "type": "slate",
+   "at": 530.28,
+   "until": "+3.6",
+   "kicker": "Rozdział 6",
+   "text": "4. Ile kosztuje wdrożenie: nasze ceny",
+   "pip": false
+  },
+  {
+   "type": "title",
+   "at": 557.2,
+   "until": "+6",
+   "zone": "lower",
+   "kicker": "Nie podasz ceny?",
+   "text": "AI wymyśli ją *za Ciebie"
+  },
+  {
+   "type": "list",
+   "at": 583.02,
+   "until": "+10",
+   "kicker": "U nas, ceny netto",
+   "items": [
+    {
+     "text": "Audyt od ok. 6 tys. zł",
+     "at": 583.62
+    },
+    {
+     "text": "Pilotaż od 15 tys. zł",
+     "at": 584.62
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "at": 607.43,
+   "until": "+7",
+   "zone": "lower",
+   "kicker": "Pilotaż",
+   "text": "4 osoby · najtrudniejszy proces · *Twoje dane"
+  },
+  {
+   "type": "list",
+   "at": 644.91,
+   "until": "+20",
+   "kicker": "Od czego zależy cena",
+   "items": [
+    {
+     "text": "Ile narzędzi",
+     "at": 646.72
+    },
+    {
+     "text": "Ile integracji",
+     "at": 647.48
+    },
+    {
+     "text": "Skąd dane",
+     "at": 648.99
+    },
+    {
+     "text": "Czy proces jest opisany",
+     "at": 658.07
+    },
+    {
+     "text": "Poziom agenta",
+     "at": 660.5
+    },
+    {
+     "text": "Ile osób",
+     "at": 663.83
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "at": 667.8,
+   "until": "+16",
+   "kicker": "Trzy poziomy agenta",
+   "items": [
+    {
+     "text": "Czyta i przygotowuje",
+     "at": 667.8
+    },
+    {
+     "text": "Działa po akceptacji",
+     "at": 677.92
+    },
+    {
+     "text": "Sam, w granicach",
+     "at": 731.16
+    }
+   ]
+  },
+  {
+   "type": "chat",
+   "at": 699.18,
+   "until": "+12",
+   "app": "telegram",
+   "bot": "Agent poczty",
+   "messages": [
+    {
+     "side": "bot",
+     "text": "Nowy mail od dystrybutora. Szkic odpowiedzi gotowy (bez wysyłki).",
+     "buttons": true,
+     "at": 699.68
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "at": 737.16,
+   "until": "+7",
+   "zone": "lower",
+   "kicker": "U mnie",
+   "text": "Notatka → orkiestrator → *sprzedaż i operacje"
+  },
+  {
+   "type": "slate",
+   "at": 756.75,
+   "until": "+3.6",
+   "kicker": "Rozdział 7",
+   "text": "5. Tani agent i skrypty bez tokenów",
+   "pip": false
+  },
+  {
+   "type": "title",
+   "at": 766.37,
+   "until": "+7",
+   "zone": "lower",
+   "kicker": "Zanim podepniesz abonament",
+   "text": "Sprawdź *regulamin swojego planu"
+  },
+  {
+   "type": "title",
+   "at": 809.17,
+   "until": "+7",
+   "zone": "lower",
+   "kicker": "Open source",
+   "text": "Kto za tym stoi · aktualizacje · *ilu użytkowników"
+  },
+  {
+   "type": "title",
+   "at": 820.83,
+   "until": "+7",
+   "zone": "lower",
+   "kicker": "Skrypt deterministyczny",
+   "text": "Raz napisany, *0 tokenów"
+  },
+  {
+   "type": "slate",
+   "at": 873.18,
+   "until": "+3.6",
+   "kicker": "Rozdział 8",
+   "text": "6. Jak policzyć, czy się opłaca",
+   "pip": false
+  },
+  {
+   "type": "list",
+   "at": 873.18,
+   "until": "+22",
+   "kicker": "Koszt miesięczny",
+   "items": [
+    {
+     "text": "Abonament × osoby",
+     "at": 874.06
+    },
+    {
+     "text": "Użycie × 3",
+     "at": 876.62
+    },
+    {
+     "text": "Serwer",
+     "at": 878.5
+    },
+    {
+     "text": "Akceptacje i utrzymanie",
+     "at": 879.78
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "style": "reveal",
+   "at": 912.65,
+   "until": "+4",
+   "label": "Firma na 10 osób (przykład)",
+   "lines": [
+    "Abonamenty ok. 700 zł",
+    "*więcej niż agent ok. 400 zł"
+   ],
+   "at_lines": [
+    "Abonamenty",
+    "więcej"
+   ]
+  },
+  {
+   "type": "title",
+   "at": 920.0,
+   "until": "+7",
+   "zone": "lower",
+   "kicker": "Druga miara",
+   "text": "Głowa, *nie tylko Excel"
+  },
+  {
+   "type": "title",
+   "at": 982.03,
+   "until": "+7",
+   "zone": "lower",
+   "kicker": "Dobór modeli",
+   "text": "Tani model segreguje, *drogi robi trudne"
+  },
+  {
+   "type": "slate",
+   "at": 1011.08,
+   "until": "+3.6",
+   "kicker": "Rozdział 9",
+   "text": "7. Na co nie wydawać w 2027",
+   "pip": false
+  },
+  {
+   "type": "beat",
+   "style": "slam",
+   "at": 1011.38,
+   "until": "+3.6",
+   "label": "Na co nie wydawać",
+   "lines": [
+    "WŁASNE SERWERY AI",
+    "w 2027:",
+    "JESZCZE NIE."
+   ]
+  },
+  {
+   "type": "slate",
+   "at": 1077.78,
+   "until": "+3.6",
+   "kicker": "Rozdział 10",
+   "text": "Podsumowanie: dwie kolumny",
+   "pip": false
+  },
+  {
+   "type": "list",
+   "at": 1079.28,
+   "until": "+22",
+   "kicker": "Twoja kartka",
+   "items": [
+    {
+     "text": "Jednorazowo",
+     "at": 1079.96
+    },
+    {
+     "text": "Co miesiąc",
+     "at": 1084.48
+    },
+    {
+     "text": "Za darmo",
+     "at": 1090.99
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "text": "Audyt od ok. 6 tys. zł",
+   "verified": "2026-12-19",
+   "source": "decyzja MK 19.12 (vault _nagrania-2026-12-13-decyzje-ai-22-23.md)"
+  },
+  {
+   "text": "Pilotaż od 15 tys. zł",
+   "verified": "2026-12-19",
+   "source": "decyzja MK 19.12"
+  },
+  {
+   "text": "71–89 zł",
+   "verified": "2026-12-13",
+   "source": "vault 23-…/research-ceny.md"
+  },
+  {
+   "text": "83–103 zł",
+   "verified": "2026-12-13",
+   "source": "research-ceny.md"
+  },
+  {
+   "text": "31,5–99 zł",
+   "verified": "2026-12-13",
+   "source": "research-ceny.md"
+  },
+  {
+   "text": "355–517 zł",
+   "verified": "2026-12-13",
+   "source": "research-ceny.md"
+  },
+  {
+   "text": "2–3 zł",
+   "verified": "2026-12-13",
+   "source": "research-ceny.md"
+  },
+  {
+   "text": "18–27 zł",
+   "verified": "2026-12-13",
+   "source": "research-ceny.md"
+  },
+  {
+   "text": "45–66 zł",
+   "verified": "2026-12-13",
+   "source": "research-ceny.md"
+  },
+  {
+   "text": "91–132 zł",
+   "verified": "2026-12-13",
+   "source": "research-ceny.md"
+  },
+  {
+   "text": "25–90 zł",
+   "verified": "2026-12-13",
+   "source": "research-ceny.md (Hetzner)"
+  },
+  {
+   "text": "0,75 → 1,50 $",
+   "verified": "2026-12-13",
+   "source": "research-ceny.md (Gemini 3.8 Flash od 1.01.2027)"
+  },
+  {
+   "text": "700 zł",
+   "verified": "2026-12-19",
+   "source": "przykład poglądowy z nagrania"
+  },
+  {
+   "text": "400 zł",
+   "verified": "2026-12-19",
+   "source": "przykład poglądowy z nagrania"
+  },
+  {
+   "text": "2. Abonamenty i zużycie",
+   "verified": "2026-12-19",
+   "source": "nagłówek bez kwoty ani warunku licencji (kwoty obok mają własne wpisy); treść zgodna z nagraniem 13.12 i decyzją MK 19.12"
+  },
+  {
+   "text": "3. Przegląd subskrypcji: z czego zrezygnowałem",
+   "verified": "2026-12-19",
+   "source": "nagłówek bez kwoty ani warunku licencji (kwoty obok mają własne wpisy); treść zgodna z nagraniem 13.12 i decyzją MK 19.12"
+  },
+  {
+   "text": "4. Ile kosztuje wdrożenie: nasze ceny",
+   "verified": "2026-12-19",
+   "source": "nagłówek bez kwoty ani warunku licencji (kwoty obok mają własne wpisy); treść zgodna z nagraniem 13.12 i decyzją MK 19.12"
+  },
+  {
+   "text": "Abonament za osobę / mies., netto",
+   "verified": "2026-12-19",
+   "source": "nagłówek bez kwoty ani warunku licencji (kwoty obok mają własne wpisy); treść zgodna z nagraniem 13.12 i decyzją MK 19.12"
+  },
+  {
+   "text": "Abonament za osobę · API liczy tokeny",
+   "verified": "2026-12-19",
+   "source": "nagłówek bez kwoty ani warunku licencji (kwoty obok mają własne wpisy); treść zgodna z nagraniem 13.12 i decyzją MK 19.12"
+  },
+  {
+   "text": "Ile kosztuje AI w firmie w 2027",
+   "verified": "2026-12-19",
+   "source": "nagłówek bez kwoty ani warunku licencji (kwoty obok mają własne wpisy); treść zgodna z nagraniem 13.12 i decyzją MK 19.12"
+  },
+  {
+   "text": "Zanim podepniesz abonament",
+   "verified": "2026-12-19",
+   "source": "nagłówek bez kwoty ani warunku licencji (kwoty obok mają własne wpisy); treść zgodna z nagraniem 13.12 i decyzją MK 19.12"
+  }
+ ]
+}
