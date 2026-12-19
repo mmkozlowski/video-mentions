@@ -51,6 +51,10 @@ SOURCES = {
     # ch-offers-1, ch-marpasz-2 (13–14.12): master biblioteki v1 jako źródło poprawek cięć, skrypt _robocze/master_recut.py
     "offers1m": YT_DIR / "27-11",
     "marpasz2m": YT_DIR / "27-11",  # ch-marpasz-2 (14.12), tak samo
+    # AI 22 i AI 23 (nagrania 13.12, 720p): odcinki z surówki przez tools/rough_cut.py --master (19.12, decyzje MK
+    # w vaulcie: marketing/content/youtube/ai-dla-przedsiebiorcow/_nagrania-2026-12-13-decyzje-ai-22-23.md)
+    "ai22": YT_DIR / "nagrywki 13.12.2026" / "bez nazwy.mov",
+    "ai23": YT_DIR / "nagrywki 13.12.2026" / "odcinek kolejny.mov",
 }
 
 # Kadr źródła: 1280×720, kamera statyczna, twarz w okolicy x≈700–720.
@@ -88,6 +92,8 @@ FACE_CENTER_X = {
     "rezonm": 720,   # master v1 bez kadrowania — twarz jak w sesji
     "offers1m": 720,  # jak „session”
     "marpasz2m": 720,  # jak „session”
+    "ai22": 740,   # kadr szeroki 13.12, twarz lekko w prawo
+    "ai23": 630,
 }
 
 

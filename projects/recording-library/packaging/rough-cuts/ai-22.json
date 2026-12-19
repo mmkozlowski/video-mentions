@@ -1,0 +1,404 @@
+{
+ "source": "~/Youtube Projects/nagrywki 13.12.2026/bez nazwy.mov",
+ "source_key": "ai22",
+ "title": "AI 22 — Jak wdrożyć AI w firmie w 2027",
+ "decisions": "vault marketing/content/youtube/ai-dla-przedsiebiorcow/_nagrania-2026-12-13-decyzje-ai-22-23.md (Odpowiedź MK 19.12: ok. 20 min); duble: 22-…/transkrypt.md",
+ "teaser_end": 54.9,
+ "beeps": [
+  [
+   132.85,
+   134.4,
+   "pierdolnika"
+  ]
+ ],
+ "ranges": [
+  [
+   22.9,
+   26.7,
+   "zajawka: „AI w całej firmie naraz to utopia.”"
+  ],
+  [
+   38.3,
+   46.2,
+   "zajawka: „Agent zaczynał od 70%, po miesiącu miał 94% skuteczności.”"
+  ],
+  [
+   46.3,
+   54.49,
+   "! zajawka: „Na demo… nigdy nie bierze pod uwagę.” (bez „bo nie chcą tego Ci pokazać”)"
+  ],
+  [
+   61.5,
+   81.4,
+   "hook „Firma ma ChatGPT…” (podejście 01:02) + utopia"
+  ],
+  [
+   86.3,
+   102.6,
+   "„Trzeba wyjść od najbardziej wąskiego gardła” (01:26) … „Nie zaczynajcie od narzędzi”"
+  ],
+  [
+   102.8,
+   124.9,
+   "„bo później… większy chaos niż był wcześniej.”"
+  ],
+  [
+   125.4,
+   140.1,
+   "„Jest większa liczba danych… jak ten cały chaos działa.” (wypikane „pierdolnika”, MK #7); bez powiedzenia 02:21–02:51"
+  ],
+  [
+   178.3,
+   200.8,
+   "zapowiedź 7 punktów: 1–3"
+  ],
+  [
+   214.1,
+   220.3,
+   "zapowiedź: 4 (podejście 03:34)"
+  ],
+  [
+   227.0,
+   244.1,
+   "zapowiedź: 5–7 (bez „kiedy, kiedy”, bez powtórki „metryki”)"
+  ],
+  [
+   273.3,
+   329.92,
+   "! 1. Minimalny audyt: AI jako audytor + „Musisz się dowiedzieć… CRM-y… przez API,” (koniec w dołku RMS 329,87–329,93)"
+  ],
+  [
+   339.82,
+   359.55,
+   "!bez API: Subiekt przez oprogramowanie pośredniczące („z API”, 19.12 B2: wycięty wypełniacz „yyy”)"
+  ],
+  [
+   360.4,
+   363.8,
+   "!„to mamy możliwość podłączenia się tutaj” (19.12 B2: wycięty wypełniacz „eee”)"
+  ],
+  [
+   364.95,
+   395.98,
+   "!„tak zwaną strefą, oprogramowaniem dodatkowym”, licencje"
+  ],
+  [
+   396.1,
+   407.6,
+   "„Widzę to po firmach… duży chaos… przypadkowości”"
+  ],
+  [
+   656.5,
+   670.5,
+   "przykłady: sklep internetowy, serwis przemysłowy (podejście 10:57)"
+  ],
+  [
+   705.18,
+   707.65,
+   "!„Całe szczęście nie na darmowym” (19.12 B2: koniec przed „eee”; „koncie” Whispera to „eee”)"
+  ],
+  [
+   825.25,
+   857.95,
+   "2. Pięć sygnałów: nadgodziny (ustawienie, PPWR, „do 19, 20”)"
+  ],
+  [
+   3090.0,
+   3117.6,
+   "nadgodziny — efekt, dogrywka bliska 51:30"
+  ],
+  [
+   915.6,
+   920.1,
+   "„Druga rzecz, to jest papierologia.”"
+  ],
+  [
+   925.4,
+   941.8,
+   "papierologia: biurko, dokumenty, Excele"
+  ],
+  [
+   1018.66,
+   1024.33,
+   "! „Trzecia rzecz, decyzje, które leżą…”"
+  ],
+  [
+   1027.4,
+   1043.55,
+   "decyzje: przytłoczony raportami, a potrzebujemy decyzji"
+  ],
+  [
+   1105.18,
+   1142.03,
+   "! 4. dane rozproszone (do „…nie daje możliwości tego robić.”)"
+  ],
+  [
+   3189.4,
+   3223.6,
+   "najszybszy zwrot: raporty — dogrywka 52:49 (bez „z 4 dni do 10–15 min”, MK #5 → plansza)"
+  ],
+  [
+   1418.6,
+   1429.0,
+   "5. szef zbiera dane"
+  ],
+  [
+   1430.79,
+   1439.78,
+   "! „nieraz najlepiej zacząć od samego właściciela”"
+  ],
+  [
+   1482.75,
+   1495.7,
+   "etykiety: ~100 h/mies."
+  ],
+  [
+   1513.3,
+   1518.3,
+   "„I teraz najważniejsze. Z tych pięciu wybierasz jeden.”"
+  ],
+  [
+   1520.35,
+   1541.55,
+   "jeden proces od początku do końca (bez „I o co tu chodzi… domknięty”)"
+  ],
+  [
+   1557.22,
+   1599.75,
+   "! magazyn: „Czyli jeżeli chcemy zautomatyzować magazyn… nie ma w ogóle sukcesu,” (start w ciszy −68 dB, koniec w pauzie −46 dB)"
+  ],
+  [
+   1645.35,
+   1673.1,
+   "„Przecież z tego magazynu musi wyjść… Ten proces musi być zamknięty.”"
+  ],
+  [
+   1686.0,
+   1720.75,
+   "3. System to nie zawsze AI"
+  ],
+  [
+   1729.7,
+   1739.45,
+   "„Agenta możemy ułożyć do napisania skryptu…” (podejście 28:50)"
+  ],
+  [
+   1816.0,
+   1829.53,
+   "! „A skrypt, gdy to samo dzieje się co tydzień…”"
+  ],
+  [
+   1834.33,
+   1849.0,
+   "! monitoring strony co 5 minut („że strona”)"
+  ],
+  [
+   1849.84,
+   1851.22,
+   "!„odpowiada i działa” (19.12 B2: wycięty wypełniacz „eee” 1849,2–1849,8)"
+  ],
+  [
+   1910.62,
+   1912.82,
+   "!4. „I teraz tak, na co uważać?” (19.12 B2: wycięty falstart „I teraz tak, na co u… i teraz”)"
+  ],
+  [
+   1932.5,
+   1966.4,
+   "decyzje: szkic, zatwierdzasz sam; „10, 15 razy dobrze — zaczynamy ufać” (podejście 32:35, bez „autonomicznie”)"
+  ],
+  [
+   2056.3,
+   2086.0,
+   "czas nauki: 70% → 94% (podejście 34:16)"
+  ],
+  [
+   2176.1,
+   2182.35,
+   "„No i trzecia moja ulubiona rzecz to 10 osobnych aplikacji.”"
+  ],
+  [
+   3268.7,
+   3292.69,
+   "! vibe coding — dogrywka bliska 54:29: „…stali się programistami”"
+  ],
+  [
+   3327.8,
+   3346.4,
+   "„czyli tworzysz tych narzędzi nawet 6, 8, 10…” (bez rozmowy prywatnej od 55:46)"
+  ],
+  [
+   2276.2,
+   2292.0,
+   "! „zanim kupisz kolejne AI, sprawdź co już masz… dostęp do Gemini, a”"
+  ],
+  [
+   2295.19,
+   2300.72,
+   "! „z jakiegoś powodu w firmie używany jest darmowy ChatGPT.” (bez „eee, a” przed powtórką)"
+  ],
+  [
+   2314.25,
+   2353.45,
+   "! Gemini w Workspace (plansza z poprawką: Dysk i Dokumenty od pakietu Standard) … „którą macie”"
+  ],
+  [
+   2355.5,
+   2356.16,
+   "!„na Google'u” (19.12 B2: wycięte „na, yyy,” — jedno „na” zostaje)"
+  ],
+  [
+   2362.9,
+   2379.6,
+   "5. Jedno źródło prawdy: pliki niezależne od narzędzia"
+  ],
+  [
+   2423.0,
+   2429.7,
+   "„słowo klucz to centralizacja… jedno źródło prawdy”"
+  ],
+  [
+   2462.4,
+   2479.85,
+   "mapa: kto zapisuje, kto czyta"
+  ],
+  [
+   2484.9,
+   2497.4,
+   "…ludzie zapisują czy czytają, właściciel do wszystkiego"
+  ],
+  [
+   2505.9,
+   2526.03,
+   "! „Jeśli mamy środowisko niezależne… z tej samej bazy.”"
+  ],
+  [
+   2529.4,
+   2573.3,
+   "! 6. Szkic tak, wysyłka nie: blokada skryptem + uprawnienia konektora; „prompt injection”"
+  ],
+  [
+   2603.2,
+   2620.85,
+   "prompt injection: polecenie ukryte w mailu"
+  ],
+  [
+   2622.2,
+   2624.2,
+   "„I jeszcze jedno,”"
+  ],
+  [
+   2625.84,
+   2649.38,
+   "! agent pod konkretną pracę"
+  ],
+  [
+   2654.0,
+   2734.48,
+   "! 7. Test na najtrudniejszym + pomiar"
+  ],
+  [
+   2735.36,
+   2736.98,
+   "! „czy coś się w ogóle opłacało.”"
+  ],
+  [
+   2738.9,
+   2748.75,
+   "„skąd ja te dane mam mieć?”"
+  ],
+  [
+   2765.8,
+   2772.6,
+   "!„Tutaj uważam, że niedocenianą wiedzą jest poczta” (19.12 B2: wycięte „No i więc, eee,” — „eee” to płaska mowa 2765,20–2765,74 (−19 dB), „tutaj” od 2765,85)"
+  ],
+  [
+   2794.86,
+   2822.18,
+   "! analiza poczty: czas od wysłania do akceptacji"
+  ],
+  [
+   2829.6,
+   2833.85,
+   "„oferta… dopiero po dwóch tygodniach”"
+  ],
+  [
+   2921.4,
+   2922.5,
+   "„No więc tak,”"
+  ],
+  [
+   2923.48,
+   2939.8,
+   "!payoff: weź kartkę (ujęcie bliskie) … „najwięcej”"
+  ],
+  [
+   2940.86,
+   2949.83,
+   "!„tak, albo ten sam dział…” (19.12 B2: wycięty wypełniacz „eee”; koniec po oddechu, cisza 2949,8)"
+  ],
+  [
+   2959.4,
+   2978.95,
+   "!„Ten jeden proces…” (podejście 49:19) + zapowiedź odc. 23 (koniec w ciszy po „2027 roku.”, 2978,7)"
+  ]
+ ],
+ "guard_ok": [
+  [
+   38.3,
+   "zajawka: start w ciszy (−78 dB), „Agent” od 38,59; Whisper zapętla się na 2 s kontekstu („ihan”)"
+  ],
+  [
+   1431.0,
+   "celowo wycięty falstart „Nieraz najlepiej zacząć od sam,” — zostaje „i tutaj to też jest ten punkt…”"
+  ],
+  [
+   2505.9,
+   "celowo wycięte „też tak może być… tylko do wybranego fragmentu, tak.” — zostaje „Jeśli mamy środowisko niezależne…”"
+  ],
+  [
+   2529.4,
+   "start w ciszy (−80 dB), „I teraz” od 2529,91; Whisper zapętla się („ihan”)"
+  ],
+  [
+   54.49,
+   "koniec zajawki → hook: te kawałki nigdy nie lecą po sobie (zajawka pomijana w treści, SKIP w assemble_episode); Whisper zapętla się"
+  ],
+  [
+   2625.84,
+   "start w dołku −34 dB między „do,” a „tutaj” (mowa ciągła; wycięty falstart „nie agent do,”)"
+  ],
+  [
+   2735.36,
+   "wycięte powtórzone „i zastanowić się,”: dołki −42 dB w mowie ciągłej"
+  ],
+  [
+   1834.33,
+   "wycięty falstart „Chcemy sprawdzać, czy nasza strona,”; przed „chcemy” szum −27 dB; stuk: trafienie detektora na 1834,43 to dźwięczny nagłos „chcemy” (250–500 Hz, ZCR 5–10/10 ms), nie blat"
+  ],
+  [
+   1429.01,
+   "stuk: koniec „systemów.” — cięcie na 1428,72 gubi słowo (test transkrypcji 19.12), na 1429,01 słowo pełne, spadek do −52 dB"
+  ],
+  [
+   2353.45,
+   "19.12: Whisper zapętla się na 2 s kontekstu („Trail Trail”); test transkrypcji sklejki 2351,45–2353,45 + 2355,50: „…aplikacji, którą macie na Google'u” — słowa pełne, wypełniacz „na, yyy,” wycięty"
+  ],
+  [
+   2939.8,
+   "19.12: Whisper zapętla się; test transkrypcji sklejki 2937,0–2939,80 + 2940,86: „Tam, gdzie wpisałeś najwięcej, tak, albo ten sam…” — słowa pełne, „eee” wycięte"
+  ],
+  [
+   359.55,
+   "19.12 B1: koniec „API” (−30 dB to wybrzmienie „i”, od 359,61 płaskie „yyy”, wycięte); test transkrypcji sklejki 357,6–359,55 + 360,40: „bezpośrednio z API, to mamy” — słowo pełne"
+  ],
+  [
+   364.95,
+   "stuk: trafienie na 365,12 to zwarcie „t” w „tak” (test transkrypcji: „Tak zwaną strefą”), nie blat"
+  ],
+  [
+   2355.5,
+   "stuk: trafienie na 2355,63 to nagłos „na” (test transkrypcji: „…którą macie na Google'u”), nie blat"
+  ]
+ ]
+}

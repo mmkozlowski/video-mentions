@@ -203,7 +203,9 @@ class Clock:
         if value.startswith("+"):
             return (base if base is not None else self.cursor) + float(value[1:])
         phrase, _, nth = value.partition("#")
-        target = [(norm(p), p.endswith("~")) for p in phrase.split()]
+        target = [(norm(p), p.endswith("~")) for p in phrase.split() if norm(p)]
+        if not target:  # 19.12: „· *da się…” — sam znak interpunkcyjny nie jest słowem (wcześniej IndexError)
+            raise SystemExit(f"nie ma słowa „{value}” w klipie")
         hits = []
         for i in range(len(self.words) - len(target) + 1):
             if all(self.match(self.words[i + k]["word"], target[k]) for k in range(len(target))):
@@ -1898,10 +1900,19 @@ def stage(comp, folder):
         os.symlink(src, link)
 
 
+# 19.12: hyperframes 0.10.52 domyślnie pomija pliki spoza folderu projektu — a media/face.mp4 to dowiązanie do
+# wspólnego build/library (media_link). Render ep-ai-22 wyszedł czarny i bez dźwięku, a padł dopiero na miksie
+# muzyki. Bez „best-effort” niewczytane media zatrzymują render, zamiast dać czarny plik.
+RENDER_FLAGS = ["--include-outside-files", "--no-best-effort"]
+
+
+def hf_command(args):
+    return ["npx", "-y", "hyperframes@latest", *args, *(RENDER_FLAGS if args[:1] == ["render"] else [])]
+
+
 def hf(args, cwd):
     env = dict(os.environ, PATH=f"{NODE22}:{os.environ['PATH']}", PRODUCER_BROWSER_GPU_MODE="hardware")
-    return subprocess.run(["npx", "-y", "hyperframes@latest", *args], cwd=cwd, env=env,
-                          capture_output=True, text=True)
+    return subprocess.run(hf_command(args), cwd=cwd, env=env, capture_output=True, text=True)
 
 
 def probe_duration(path, stream):

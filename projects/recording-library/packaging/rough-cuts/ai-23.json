@@ -1,0 +1,350 @@
+{
+ "source": "~/Youtube Projects/nagrywki 13.12.2026/odcinek kolejny.mov",
+ "source_key": "ai23",
+ "title": "AI 23 — Ile kosztuje AI w firmie w 2027",
+ "decisions": "vault marketing/content/youtube/ai-dla-przedsiebiorcow/_nagrania-2026-12-13-decyzje-ai-22-23.md, sekcja „Odpowiedź MK 19.12”: ok. 20 min; na antenie tylko audyt od ok. 6 tys. i pilotaż od 15 tys. netto (plansza „U nas”); bez bana Hermesa; bez 18:37–19:05; 40:16–41:10 = slot tabletu (dogrywka 20.12)",
+ "teaser_end": 20.5,
+ "tablet_slot": {
+  "source": [
+   2418.3,
+   2473.6
+  ],
+  "script": "23-ile-kosztuje-wdrozenie-ai-2027/tablet-skrypt.md",
+  "recorded": "2026-12-20"
+ },
+ "ranges": [
+  [
+   94.3,
+   107.8,
+   "zajawka: „sama licencja nie wystarczy… tokeny to najmniejsza pozycja”"
+  ],
+  [
+   200.7,
+   208.1,
+   "zajawka: „skrypt… raz z AI może nie palić ani złotówki” (podejście 03:20)"
+  ],
+  [
+   215.2,
+   220.79,
+   "!hook ze skryptu (podejście 03:35)"
+  ],
+  [
+   224.44,
+   241.75,
+   "!„2027 rok?… czyli nasze ceny” (bez 3,8 s pauzy)"
+  ],
+  [
+   244.6,
+   297.4,
+   "zapowiedź 7 punktów"
+  ],
+  [
+   307.3,
+   308.6,
+   "!1. Raz czy co miesiąc: „Czyli”"
+  ],
+  [
+   310.2,
+   325.35,
+   "!„jednorazowo…” (19.12 B2: wycięty wypełniacz „eee” 308,74–309,23)"
+  ],
+  [
+   337.3,
+   343.28,
+   "!agencje z abonamentem (podejście 05:34)"
+  ],
+  [
+   357.0,
+   403.5,
+   "!co miesiąc: subskrypcje, wyjątek API"
+  ],
+  [
+   507.72,
+   535.5,
+   "!abonament a użycie, utrzymanie (bez dygresji o banie 06:43–08:23)"
+  ],
+  [
+   605.3,
+   637.2,
+   "2. Abonamenty i użycie: 20–400 (plansza w zł)"
+  ],
+  [
+   641.2,
+   645.55,
+   "!pamięć: „…gdzie używam dużo”"
+  ],
+  [
+   647.25,
+   662.145,
+   "!„sztucznej inteligencji…”, nie wykupuję kilku kont (19.12 B2: wycięty wypełniacz „yyy, eee” 645,6–647,1)"
+  ],
+  [
+   697.88,
+   712.06,
+   "!bez kontekstu palimy tokeny od groma"
+  ],
+  [
+   764.25,
+   775.85,
+   "!agent 100 maili / 1000 faktur: kilka–130 zł (podejście 12:44)"
+  ],
+  [
+   862.0,
+   872.35,
+   "!serwer pod agenta: „…pod tego agenta.”"
+  ],
+  [
+   873.35,
+   875.7,
+   "!„To znowu wychodzi około” (19.12 B2: wycięty wypełniacz „eee” 872,7–873,1)"
+  ],
+  [
+   876.47,
+   884.22,
+   "!„w zależności od serwera” 40–100 zł (19.12 B2: wycięty wypełniacz „eee” 875,8–876,4)"
+  ],
+  [
+   912.2,
+   923.95,
+   "!tokeny najmniejsza pozycja … „gdzieś Wam popłynie”"
+  ],
+  [
+   925.26,
+   953.98,
+   "!„albo wykradną Wam klucze”, klucz API wystawiony publicznie (19.12 B2: wycięty wypełniacz „yyy” 924,8–925,2)"
+  ],
+  [
+   956.1,
+   982.6,
+   "większe są czas ludzi i integracje, podwyżka od 1 stycznia (16:14)"
+  ],
+  [
+   1146.04,
+   1180.3,
+   "!3. Przegląd subskrypcji"
+  ],
+  [
+   1186.5,
+   1209.4,
+   "nie tylko narzędzia AI: sasy"
+  ],
+  [
+   1299.2,
+   1314.35,
+   "lista → co czym zastąpić"
+  ],
+  [
+   1334.45,
+   1336.45,
+   "„Czyli to, co zawsze powtarzam,”"
+  ],
+  [
+   1347.9,
+   1360.3,
+   "!„mamy teraz tą idealną sytuację… dostosować narzędzie do nas”"
+  ],
+  [
+   1395.75,
+   1423.35,
+   "narzędzia niszowe 100 zł (podejście 23:12)"
+  ],
+  [
+   1428.6,
+   1443.6,
+   "!ankiety NPS … „po co płacić za to?”"
+  ],
+  [
+   1444.26,
+   1456.49,
+   "!„Kolejne zrezygnowałem z Notion” (19.12 B2: wycięty wypełniacz „eee” 1443,9–1444,2)"
+  ],
+  [
+   1456.4,
+   1464.15,
+   "Canva: przestałem płacić"
+  ],
+  [
+   1612.79,
+   1628.6,
+   "!Fireflies"
+  ],
+  [
+   1673.2,
+   1685.45,
+   "Google Workspace z Gemini"
+  ],
+  [
+   1700.6,
+   1705.55,
+   "4. Ile kosztuje wdrożenie"
+  ],
+  [
+   1710.54,
+   1719.78,
+   "!dlaczego mówię o cenach: AI wymyśli"
+  ],
+  [
+   1742.98,
+   1764.05,
+   "!AI chce dać odpowiedź, ludzie nie klikają dalej (bez „od 20 / od 3 tysięcy”)"
+  ],
+  [
+   1862.8,
+   1880.6,
+   "uważaj na słowo AI (bez cen rynkowych 29:38–31:00)"
+  ],
+  [
+   1887.25,
+   1890.5,
+   "„Więc teraz jak to wygląda u nas?” → plansza: audyt od ok. 6 tys., pilotaż od 15 tys. netto"
+  ],
+  [
+   1935.4,
+   1973.45,
+   "pilotaż: definicja (bez „od 5 do 20”, „agenci od 5”, „od 10”)"
+  ],
+  [
+   1981.47,
+   2003.76,
+   "!pilotaż daje odpowiedź (bez „50, 60, 150 tysięcy”)"
+  ],
+  [
+   2031.75,
+   2042.05,
+   "zachęcam do mówienia o cenach (bez „system od 15”)"
+  ],
+  [
+   2042.6,
+   2087.1,
+   "od czego zależy, poziom 1 i 2"
+  ],
+  [
+   2098.1,
+   2141.3,
+   "producent sprzętu fitness, Telegram"
+  ],
+  [
+   2165.36,
+   2191.5,
+   "!poziom 3: orkiestrator"
+  ],
+  [
+   2202.3,
+   2220.2,
+   "!5. Tani agent: ChatGPT + Hermes (plansza: sprawdź regulamin planu) … „OpenClaw, która”"
+  ],
+  [
+   2221.15,
+   2222.0,
+   "!„pozwala” (19.12 B2: wycięty wypełniacz „eee” 2220,4–2221,1)"
+  ],
+  [
+   2225.0,
+   2226.82,
+   "!„podłączyć czata GPT i” (19.12 B2: wycięte „do… o, o, właśnie, yyy”)"
+  ],
+  [
+   2227.76,
+   2264.92,
+   "!„mieć dosyć gdzieś tu na wierzchu…” + open source: zweryfikuj dostawcę (19.12 B2: pauza 1 s z cichym „yyy” wycięta)"
+  ],
+  [
+   2331.0,
+   2376.8,
+   "skrypty deterministyczne, cron"
+  ],
+  [
+   2387.66,
+   2400.64,
+   "!montaż wideo na skryptach"
+  ],
+  [
+   2418.3,
+   2444.92,
+   "!6. Czy się opłaca: wzór [SLOT TABLETU 40:16–41:10] — do „stanowiska, tak.” (bez dubla „zmyślona firma 10 osób”)"
+  ],
+  [
+   2453.17,
+   2473.9,
+   "!firma na 10 osób (podejście 40:48) [SLOT TABLETU]"
+  ],
+  [
+   2479.45,
+   2496.6,
+   "druga miara: głowa"
+  ],
+  [
+   2507.0,
+   2518.9,
+   "dobry moment, nie tylko liczbowy"
+  ],
+  [
+   2519.5,
+   2522.25,
+   "„Agent działa, to po co abonament?”"
+  ],
+  [
+   2523.6,
+   2583.12,
+   "utrzymanie: modele, tani i drogi model, koszty API"
+  ],
+  [
+   2583.5,
+   2651.95,
+   "!7. Na co nie wydawać + własne serwery AI"
+  ],
+  [
+   2655.45,
+   2668.55,
+   "!payoff: kartka w 2 kolumnach"
+  ],
+  [
+   2670.8,
+   2689.35,
+   "za darmo, lista ukrytych kosztów (bez „nie wiem, co znaczy te akceptacje”)"
+  ],
+  [
+   2691.0,
+   2695.95,
+   "!„Więc od czego zacząć wdrożenie? Mówiłem w poprzednim odcinku.”"
+  ]
+ ],
+ "guard_ok": [
+  [
+   357.0,
+   "celowo bez „Tak?” z wyciętej dygresji 05:43–05:56"
+  ],
+  [
+   220.79,
+   "„na” domknięte (−48 dB przy 220,79), dalej 3,8 s zawahania wycięte"
+  ],
+  [
+   1742.98,
+   "start na nagłosie „AI”; przed nim przeciągnięte „bo” celowo wycięte"
+  ],
+  [
+   1612.79,
+   "start po „eee” przed „Na pewno”; wypełniacz celowo poza cięciem"
+  ],
+  [
+   325.35,
+   "„jednorazowe.” → „są też agencje”: brak ciszy między słowami, celowe cięcie przed „Są”"
+  ],
+  [
+   637.02,
+   "stuk: trafienie na 636,77–636,93 to dźwięczne „-nych” z „przepalanych” (200–450 Hz, ZCR 4–6/10 ms), nie blat; słowo pełne (test transkrypcji)"
+  ],
+  [
+   1764.05,
+   "koniec „pozycjach.” bez ciszy — od razu „liczba wyświetleń” (wycięte); słowo pełne w teście transkrypcji wycinka"
+  ],
+  [
+   507.72,
+   "stuk: trafienie na 507,82–507,86 to zwarcie „b” w „abonament” (150 Hz), nagłos „a” od 507,74 — mowa, nie blat"
+  ],
+  [
+   308.6,
+   "19.12: „taci?” w wersji naturalnej to Whisper na wyciętym „eee” (308,74–309,23); test transkrypcji sklejki 307,3–308,60 + 310,20: „Czyli jednorazowo…” — słowa pełne"
+  ]
+ ]
+}
