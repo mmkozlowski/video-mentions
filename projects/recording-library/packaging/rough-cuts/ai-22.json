@@ -38,9 +38,14 @@
    "„Trzeba wyjść od najbardziej wąskiego gardła” (01:26) … „Nie zaczynajcie od narzędzi”"
   ],
   [
-   102.8,
-   124.9,
-   "„bo później… większy chaos niż był wcześniej.”"
+   102.91,
+   118.45,
+   "!„bo później… większy chaos niż był wcześniej.” (19.12 B2: część 1)"
+  ],
+  [
+   120.55,
+   125.01,
+   "!„bo później… większy chaos niż był wcześniej.” (19.12 B2: część 2; wycięte: mmm po „LLM”)"
   ],
   [
    125.4,
@@ -54,8 +59,13 @@
   ],
   [
    178.3,
-   200.8,
-   "zapowiedź 7 punktów: 1–3"
+   189.38,
+   "!zapowiedź 7 punktów: 1–3 (19.12 B2: część 1)"
+  ],
+  [
+   190.24,
+   201.066667,
+   "!zapowiedź 7 punktów: 1–3 (19.12 B2: część 2; wycięte: „minimum,” przed „minimalny”)"
   ],
   [
    214.1,
@@ -63,9 +73,9 @@
    "zapowiedź: 4 (podejście 03:34)"
   ],
   [
-   227.0,
-   244.1,
-   "zapowiedź: 5–7 (bez „kiedy, kiedy”, bez powtórki „metryki”)"
+   227.41,
+   244.4,
+   "!zapowiedź: 5–7 (bez „kiedy, kiedy”, bez powtórki „metryki”; 19.12 B2: start ręcznie 227,41 (dołek -51 dB) — dociąganie do ciszy zostawiało „kiedy” z 226,85)"
   ],
   [
    273.3,
@@ -128,9 +138,9 @@
    "nadgodziny — efekt, dogrywka bliska 51:30"
   ],
   [
-   915.6,
+   916.95,
    920.1,
-   "„Druga rzecz, to jest papierologia.”"
+   "„Druga rzecz, to jest papierologia.” (19.12 B3: wycięte pierwsze „Druga rzecz”)"
   ],
   [
    925.4,
@@ -199,8 +209,13 @@
   ],
   [
    1649.15,
+   1668.67,
+   "!„wyjść jakieś przesunięcie… Ten proces musi być zamknięty.” (19.12 B2 runda 2: wycięty wypełniacz „yyy” 1648,9–1649,1) (19.12 B2: część 1)"
+  ],
+  [
+   1670.7,
    1673.155,
-   "!„wyjść jakieś przesunięcie… Ten proces musi być zamknięty.” (19.12 B2 runda 2: wycięty wypełniacz „yyy” 1648,9–1649,1)"
+   "!„wyjść jakieś przesunięcie… Ten proces musi być zamknięty.” (19.12 B2 runda 2: wycięty wypełniacz „yyy” 1648,9–1649,1) (19.12 B2: część 2; wycięte: pierwsze „Ten proces musi”)"
   ],
   [
    1686.0,
@@ -208,9 +223,9 @@
    "3. System to nie zawsze AI"
   ],
   [
-   1729.7,
+   1730.4,
    1739.45,
-   "„Agenta możemy ułożyć do napisania skryptu…” (podejście 28:50)"
+   "„Agenta możemy ułożyć do napisania skryptu…” (podejście 28:50) (19.12 B3: wycięte „Agent,” przed „Agenta”)"
   ],
   [
    1817.2,
@@ -233,9 +248,9 @@
    "!4. „I teraz tak, na co uważać?” (19.12 B2: wycięty falstart „I teraz tak, na co u… i teraz”)"
   ],
   [
-   1932.5,
+   1933.12,
    1966.4,
-   "decyzje: szkic, zatwierdzasz sam; „10, 15 razy dobrze — zaczynamy ufać” (podejście 32:35, bez „autonomicznie”)"
+   "decyzje: szkic, zatwierdzasz sam; „10, 15 razy dobrze — zaczynamy ufać” (podejście 32:35, bez „autonomicznie”) (19.12 B2 runda 3: wycięte „yyy” przed „Pierwsza”)"
   ],
   [
    2056.3,
@@ -254,8 +269,13 @@
   ],
   [
    3268.7,
+   3271.86,
+   "!vibe coding — dogrywka bliska 54:29: „…stali się programistami” (19.12 B2: część 1)"
+  ],
+  [
+   3272.08,
    3292.69,
-   "! vibe coding — dogrywka bliska 54:29: „…stali się programistami”"
+   "!vibe coding — dogrywka bliska 54:29: „…stali się programistami” (19.12 B2: część 2; wycięte: yyy po „moment”)"
   ],
   [
    3327.8,
@@ -264,8 +284,13 @@
   ],
   [
    2276.2,
+   2277.88,
+   "!„zanim kupisz kolejne AI, sprawdź co już masz… dostęp do Gemini, a” (19.12 B2: część 1)"
+  ],
+  [
+   2278.4,
    2292.0,
-   "! „zanim kupisz kolejne AI, sprawdź co już masz… dostęp do Gemini, a”"
+   "!„zanim kupisz kolejne AI, sprawdź co już masz… dostęp do Gemini, a” (19.12 B2: część 2; wycięte: eee po „rzecz”)"
   ],
   [
    2295.19,
@@ -274,8 +299,13 @@
   ],
   [
    2314.25,
+   2341.45,
+   "!Gemini w Workspace (plansza z poprawką: Dysk i Dokumenty od pakietu Standard) … „którą macie” (19.12 B2: część 1)"
+  ],
+  [
+   2341.9,
    2353.45,
-   "! Gemini w Workspace (plansza z poprawką: Dysk i Dokumenty od pakietu Standard) … „którą macie”"
+   "!Gemini w Workspace (plansza z poprawką: Dysk i Dokumenty od pakietu Standard) … „którą macie” (19.12 B2: część 2; wycięte: mmm po „prawdopodobnie”)"
   ],
   [
    2355.5,
@@ -324,8 +354,13 @@
   ],
   [
    2551.03,
+   2568.98,
+   "!„możesz się zablokować konkretne uprawnienia…”; „prompt injection” (19.12 B2 runda 2: wycięte powtórzone „możesz”) (19.12 B2: część 1)"
+  ],
+  [
+   2569.58,
    2573.3,
-   "!„możesz się zablokować konkretne uprawnienia…”; „prompt injection” (19.12 B2 runda 2: wycięte powtórzone „możesz”)"
+   "!„możesz się zablokować konkretne uprawnienia…”; „prompt injection” (19.12 B2 runda 2: wycięte powtórzone „możesz”) (19.12 B2: część 2; wycięte: mmm po „Bo jest”)"
   ],
   [
    2603.38,
@@ -354,8 +389,13 @@
   ],
   [
    2705.5,
+   2711.8,
+   "!„odbierając projekt od wykonawcy…” (19.12 B2 runda 2: wycięty wypełniacz „mmm” i „od…” 2704,55–2705,47) (19.12 B2: część 1)"
+  ],
+  [
+   2712.48,
    2734.48,
-   "!„odbierając projekt od wykonawcy…” (19.12 B2 runda 2: wycięty wypełniacz „mmm” i „od…” 2704,55–2705,47)"
+   "!„odbierając projekt od wykonawcy…” (19.12 B2 runda 2: wycięty wypełniacz „mmm” i „od…” 2704,55–2705,47) (19.12 B2: część 2; wycięte: powtórzone „wiedzieć”)"
   ],
   [
    2735.36,
@@ -374,8 +414,13 @@
   ],
   [
    2794.86,
+   2818.52,
+   "!analiza poczty: czas od wysłania do akceptacji (19.12 B2: część 1)"
+  ],
+  [
+   2818.95,
    2822.18,
-   "! analiza poczty: czas od wysłania do akceptacji"
+   "!analiza poczty: czas od wysłania do akceptacji (19.12 B2: część 2; wycięte: powtórzone „mamy”)"
   ],
   [
    2829.6,
@@ -398,9 +443,9 @@
    "!„tak, albo ten sam dział…” (19.12 B2: wycięty wypełniacz „eee”; koniec po oddechu, cisza 2949,8)"
   ],
   [
-   2959.4,
+   2961.8,
    2979.15,
-   "!„Ten jeden proces…” (podejście 49:19) + zapowiedź odc. 23 (koniec w ciszy po „2027 roku.”, 2978,7; koniec 2979,15 — assemble tnie 0,35 s przed końcem, cisza do „Albo” 2979,27)"
+   "!„Ten jeden proces…” (podejście 49:19) + zapowiedź odc. 23 (koniec w ciszy po „2027 roku.”, 2978,7; koniec 2979,15 — assemble tnie 0,35 s przed końcem, cisza do „Albo” 2979,27) (19.12 B2 runda 3: wycięte powtórzone „Ten jeden proces”)"
   ]
  ],
  "guard_ok": [
@@ -483,6 +528,34 @@
   [
    2705.5,
    "stuk: trafienia 2705,61–2705,65 to nagłos „od-” w „odbierając” po wyciętym „mmm, od…” (nie blat) — test transkrypcji sklejki 19.12 — słowa pełne"
+  ],
+  [
+   3271.87,
+   "B1: wycięte „yyy” między „moment,” a „czyli” w płynnej mowie (bez pauzy) — „najlepszy moment, czyli” — test transkrypcji sklejki 19.12 — słowa pełne"
+  ],
+  [
+   3272.08,
+   "B1: start „czyli” po wyciętym „yyy” w płynnej mowie — „najlepszy moment, czyli” — test transkrypcji sklejki 19.12 — słowa pełne"
+  ],
+  [
+   2568.96,
+   "B1: koniec „jest” przed wyciętym „mmm” (bez pauzy) — „bo jest coś takiego jak” — test transkrypcji sklejki 19.12 — słowa pełne"
+  ],
+  [
+   190.32,
+   "stuk: nagłos „minimalny” po wyciętym „minimum,” (mowa, nie blat) — „Pierwsze, minimalny audyt” — test transkrypcji sklejki 19.12 — słowa pełne"
+  ],
+  [
+   1670.88,
+   "stuk: zwarcie „t” w „Ten proces musi być” po wyciętej powtórce (nie blat) — test transkrypcji sklejki 19.12 — słowa pełne"
+  ],
+  [
+   2961.92,
+   "stuk: zwarcie „t” w „Ten jeden proces” po wyciętej powtórce (nie blat) — test transkrypcji sklejki 19.12 — słowa pełne"
+  ],
+  [
+   227.47,
+   "stuk: nagłos „jedno” po wyciętym „kiedy, kiedy” (mowa, nie blat) — „dziesiątki aplikacji. Jedno źródło prawdy” — test transkrypcji sklejki 19.12 — słowa pełne"
   ]
  ]
 }

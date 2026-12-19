@@ -72,6 +72,14 @@ z mastera mówił tylko „brak segments.json — cięcia w środku niesprawdzon
   klatkach, z dwóch granic klatki cichsza w źródle), `setpts=PTS-STARTPTS … trim=end_frame=N` i `master_drift`
   (oś ≠ suma zakresów o > 0,1 s → master nie jest podmieniany). `edge_check` liczy wycinek tekstu od osi ffprobe.
   Testy: `tools/test_rough_cut_segments.py`, `tools/test_edge_check_duration.py`.
+- **Koniec ostatniego zakresu: ≥ 0,45 s ciszy po ostatnim słowie.** `assemble_episode` tnie END 0,35 s przed końcem
+  mastera (bez mignięcia logo), a sprawdza koniec słowa z transkrypcji renderu. Przy rozjechanej osi problem był
+  ukryty; po poprawce oś = mapa i oba odcinki stanęły na „ucina ostatnie słowo”.
+- **Zakres bez „!” jest dociągany do ciszy (`quietest`) i potrafi wejść w słowo** — „Czyli to, co zawsze
+  powtarzam” (23) skurczyło się do „…powta-”. Krótkie zakresy z jednym zdaniem dawaj z „!” i krawędzią z profilu RMS.
+- **B2 i B3 zgłaszają wypełniacze i powtórki partiami** (22: cztery rundy). Między rundami szukaj cięcia automatem:
+  pary dołków ciszy w oknie, transkrypcja sklejki, wzorzec „ma zostać / ma zniknąć” — szybciej niż ręczne próby.
+  Zgłoszenia nie do odtworzenia na gotowym pliku (transkrypcja okna 6 s) idą do raportu „do odsłuchu MK”.
 
 Powiązane: [[2026-12-17-broll-we-wspolnym-folderze-guard-storyboardow]] (projects/recording-library/ai/decisions),
 skill `montaz-wideo` (bramki B0–B5).

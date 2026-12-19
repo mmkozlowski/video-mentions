@@ -50,8 +50,13 @@
   ],
   [
    337.3,
+   338.34,
+   "!agencje z abonamentem (podejście 05:34) (19.12 B2: część 1)"
+  ],
+  [
+   338.55,
    343.28,
-   "!agencje z abonamentem (podejście 05:34)"
+   "!agencje z abonamentem (podejście 05:34) (19.12 B2: część 2; wycięte: eee po „agencje”)"
   ],
   [
    357.0,
@@ -90,8 +95,13 @@
   ],
   [
    647.25,
-   662.145,
-   "!„sztucznej inteligencji…”, nie wykupuję kilku kont (19.12 B2: wycięty wypełniacz „yyy, eee” 645,6–647,1)"
+   652.89,
+   "!„sztucznej inteligencji…”, nie wykupuję kilku kont (19.12 B2: wycięty wypełniacz „yyy, eee” 645,6–647,1) (19.12 B2: część 1)"
+  ],
+  [
+   653.64,
+   662.53,
+   "!„sztucznej inteligencji…”, nie wykupuję kilku kont (19.12 B2: wycięty wypełniacz „yyy, eee” 645,6–647,1) (19.12 B2: część 2; wycięte: yyy po „problemów”) (19.12 B2: koniec po całym „starcza.”)"
   ],
   [
    697.88,
@@ -99,9 +109,9 @@
    "!bez kontekstu palimy tokeny od groma"
   ],
   [
-   764.25,
+   764.53,
    775.85,
-   "!agent 100 maili / 1000 faktur: kilka–130 zł (podejście 12:44)"
+   "!agent 100 maili / 1000 faktur: kilka–130 zł (podejście 12:44) (19.12 B3: start za porzuconym „To ma,” 764,25–764,5)"
   ],
   [
    862.0,
@@ -135,8 +145,13 @@
   ],
   [
    931.28,
+   938.31,
+   "!„albo wykradną Wam klucze”, klucz API wystawiony publicznie (19.12 B2: wycięty wypełniacz „yyy” 924,8–925,2) (19.12 B2: część 2; wycięte: „eee” po „gdzie”) (19.12 B2: część 1)"
+  ],
+  [
+   938.47,
    953.98,
-   "!„albo wykradną Wam klucze”, klucz API wystawiony publicznie (19.12 B2: wycięty wypełniacz „yyy” 924,8–925,2) (19.12 B2: część 2; wycięte: „eee” po „gdzie”)"
+   "!„albo wykradną Wam klucze”, klucz API wystawiony publicznie (19.12 B2: wycięty wypełniacz „yyy” 924,8–925,2) (19.12 B2: część 2; wycięte: „eee” po „gdzie”) (19.12 B2: część 2; wycięte: powtórzone „ale”)"
   ],
   [
    957.14,
@@ -145,8 +160,13 @@
   ],
   [
    960.67,
+   972.56,
+   "!większe są czas ludzi i integracje, podwyżka od 1 stycznia (16:14) (19.12 B2: część 2) (19.12 B2: część 1)"
+  ],
+  [
+   972.97,
    980.17,
-   "!większe są czas ludzi i integracje, podwyżka od 1 stycznia (16:14) (19.12 B2: część 2)"
+   "!większe są czas ludzi i integracje, podwyżka od 1 stycznia (16:14) (19.12 B2: część 2) (19.12 B2: część 2; wycięte: porzucone „to jest,”)"
   ],
   [
    980.85,
@@ -155,8 +175,18 @@
   ],
   [
    1146.04,
+   1155.7,
+   "!3. Przegląd subskrypcji (19.12 B2: część 1)"
+  ],
+  [
+   1156.89,
+   1157.37,
+   "!3. Przegląd subskrypcji (19.12 B2: część 2) (19.12 G: koniec 1157,37 — odstęp sklejek ≥ 0,45 s)"
+  ],
+  [
+   1157.75,
    1180.3,
-   "!3. Przegląd subskrypcji"
+   "!3. Przegląd subskrypcji (19.12 B2: część 3; wycięte: yyy po „korzysta”; eee po „osoba”)"
   ],
   [
    1186.5,
@@ -165,13 +195,13 @@
   ],
   [
    1299.2,
-   1314.35,
-   "lista → co czym zastąpić"
+   1314.62,
+   "!lista → co czym zastąpić (19.12 B3: koniec po całym „dyskusji”, cisza 1314,61)"
   ],
   [
-   1334.45,
-   1336.45,
-   "„Czyli to, co zawsze powtarzam,”"
+   1335.0,
+   1336.78,
+   "!„Czyli to, co zawsze powtarzam,” (19.12 B3: start za „tak,” 1334,4–1334,6; bez dociągania — ucinało „powtarzam”; cisza od 1336,73)"
   ],
   [
    1347.9,
@@ -200,8 +230,8 @@
   ],
   [
    1456.4,
-   1464.15,
-   "Canva: przestałem płacić"
+   1464.21,
+   "!Canva: przestałem płacić (19.12 B2: koniec ręcznie po „płacić.”, dociąganie ucinało słowo)"
   ],
   [
    1612.79,
@@ -370,8 +400,13 @@
   ],
   [
    2610.11,
+   2619.8,
+   "!7. Na co nie wydawać + własne serwery AI (19.12 B2: część 2) (19.12 B2: część 1)"
+  ],
+  [
+   2621.12,
    2636.8,
-   "!7. Na co nie wydawać + własne serwery AI (19.12 B2: część 2)"
+   "!7. Na co nie wydawać + własne serwery AI (19.12 B2: część 2) (19.12 B2: część 2; wycięte: yyy, yyy po „tutaj”)"
   ],
   [
    2637.57,
@@ -389,9 +424,9 @@
    "!za darmo, lista ukrytych kosztów (bez „nie wiem, co znaczy te akceptacje”) (19.12 B2: część 1)"
   ],
   [
-   2681.0,
+   2682.75,
    2689.63,
-   "!za darmo, lista ukrytych kosztów (bez „nie wiem, co znaczy te akceptacje”) (19.12 B2: część 2; wycięte: eee, się)"
+   "!za darmo, lista ukrytych kosztów (bez „nie wiem, co znaczy te akceptacje”) (19.12 B2: część 2; wycięte: eee, się) (19.12 B2: start za całym „yyy” 2681,0–2682,6)"
   ],
   [
    2691.0,
@@ -457,8 +492,36 @@
    "stuk: trafienie 1984,10 to zwarcie „t” w „Ten pilotaż” (nie blat) — test transkrypcji sklejki 19.12 — słowa pełne"
   ],
   [
-   2681.0,
-   "wypełniacz: Whisper zwraca podpowiedź „Eee, yyy, mmm, więc.” (pętla); sklejka „open source, więc tutaj” czysta — test transkrypcji sklejki 19.12 — słowa pełne"
+   1156.89,
+   "B0.5: „dana” po wyciętym „yyy” (płaska obwiednia 1156,2–1156,7) — „korzysta dana osoba, ile za to płacić” — test transkrypcji sklejki 19.12 — słowa pełne"
+  ],
+  [
+   1335.0,
+   "B0.5/B1: celowo bez „tak,” przed „Czyli” — „poddać dyskusji. Czyli to, co zawsze powtarzam, mamy teraz” — test transkrypcji sklejki 19.12 — słowa pełne"
+  ],
+  [
+   1314.62,
+   "B1: ogon -58 dB po „dyskusji” to oddech przed „Nie chodzi” (wycięte), słowo pełne — test transkrypcji sklejki 19.12 — słowa pełne"
+  ],
+  [
+   338.55,
+   "B1: start na nagłosie „które” po wyciętym „eee” — „agencje, które tworzą” — test transkrypcji sklejki 19.12 — słowa pełne"
+  ],
+  [
+   2619.8,
+   "B1: koniec „tutaj” przechodzi bez pauzy w „yyy, yyy” (wycięte) — „mieć tutaj dostęp do tych narzędzi” — test transkrypcji sklejki 19.12 — słowa pełne"
+  ],
+  [
+   653.64,
+   "stuk: zwarcie „k” w „klientów” po wyciętym „yyy” (nie blat) — „problemów klientów” — test transkrypcji sklejki 19.12 — słowa pełne"
+  ],
+  [
+   2682.75,
+   "B0.5: start „więc” po wyciętym długim „yyy” (płaska obwiednia 2681,0–2682,6) — „open source, więc tutaj można” — test transkrypcji sklejki 19.12 — słowa pełne"
+  ],
+  [
+   764.53,
+   "B1: start „Czyli” za wyciętym „To ma,” (mowa płynna) — „palimy od groma. Czyli agent, który czyta” — test transkrypcji sklejki 19.12 — słowa pełne"
   ]
  ]
 }
