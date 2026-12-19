@@ -60,8 +60,13 @@
   ],
   [
    393.87,
+   397.33,
+   "!co miesiąc: subskrypcje, wyjątek API (19.12 B2: część 2) (19.12 B2: część 1)"
+  ],
+  [
+   397.99,
    399.05,
-   "!co miesiąc: subskrypcje, wyjątek API (19.12 B2: część 2)"
+   "!co miesiąc: subskrypcje, wyjątek API (19.12 B2: część 2) (19.12 B2: część 2; wycięte: eee)"
   ],
   [
    399.79,
@@ -134,9 +139,9 @@
    "!„albo wykradną Wam klucze”, klucz API wystawiony publicznie (19.12 B2: wycięty wypełniacz „yyy” 924,8–925,2) (19.12 B2: część 2; wycięte: „eee” po „gdzie”)"
   ],
   [
-   956.1,
+   957.14,
    959.34,
-   "!większe są czas ludzi i integracje, podwyżka od 1 stycznia (16:14) (19.12 B2: część 1)"
+   "!większe są czas ludzi i integracje, podwyżka od 1 stycznia (16:14) (19.12 B2: część 1; wycięte „yyy” na starcie)"
   ],
   [
    960.67,
@@ -205,8 +210,13 @@
   ],
   [
    1673.2,
-   1685.45,
-   "Google Workspace z Gemini"
+   1683.05,
+   "!Google Workspace z Gemini (19.12 B2: część 1)"
+  ],
+  [
+   1684.12,
+   1685.52,
+   "!Google Workspace z Gemini (19.12 B2: część 2; wycięte: eee)"
   ],
   [
    1700.6,
@@ -269,9 +279,14 @@
    "!od czego zależy, poziom 1 i 2 (19.12 B2: część 2; wycięte: „yyy” przed „czy ten proces”)"
   ],
   [
-   2098.1,
-   2141.3,
-   "producent sprzętu fitness, Telegram"
+   2098.29,
+   2105.3,
+   "!producent sprzętu fitness, Telegram (19.12 B2: część 1)"
+  ],
+  [
+   2106.44,
+   2141.58,
+   "!producent sprzętu fitness, Telegram (19.12 B2: część 2; wycięte: eee)"
   ],
   [
    2165.36,
@@ -369,13 +384,18 @@
    "!payoff: kartka w 2 kolumnach"
   ],
   [
-   2670.8,
-   2689.35,
-   "za darmo, lista ukrytych kosztów (bez „nie wiem, co znaczy te akceptacje”)"
+   2670.98,
+   2680.45,
+   "!za darmo, lista ukrytych kosztów (bez „nie wiem, co znaczy te akceptacje”) (19.12 B2: część 1)"
+  ],
+  [
+   2681.0,
+   2689.63,
+   "!za darmo, lista ukrytych kosztów (bez „nie wiem, co znaczy te akceptacje”) (19.12 B2: część 2; wycięte: eee, się)"
   ],
   [
    2691.0,
-   2695.95,
+   2696.3,
    "!„Więc od czego zacząć wdrożenie? Mówiłem w poprzednim odcinku.”"
   ]
  ],
@@ -435,6 +455,10 @@
   [
    1983.97,
    "stuk: trafienie 1984,10 to zwarcie „t” w „Ten pilotaż” (nie blat) — test transkrypcji sklejki 19.12 — słowa pełne"
+  ],
+  [
+   2681.0,
+   "wypełniacz: Whisper zwraca podpowiedź „Eee, yyy, mmm, więc.” (pętla); sklejka „open source, więc tutaj” czysta — test transkrypcji sklejki 19.12 — słowa pełne"
   ]
  ]
 }

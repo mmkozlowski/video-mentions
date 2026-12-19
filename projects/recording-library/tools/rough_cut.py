@@ -28,6 +28,7 @@ sklejenie bez ponownego kodowania obrazu. Opis zakresu zaczynający się od „!
 """
 import argparse
 import json
+import math
 import subprocess
 import tempfile
 from pathlib import Path
@@ -106,11 +107,45 @@ def source_segments(source, ranges, source_words, guard_ok):
         segments.append(seg)
     return segments
 
+def frame_exact(ranges, fps=30, loudness=None):
+    """Długość każdego zakresu do pełnych klatek: koniec na sąsiedniej granicy klatki (≤ 1 klatka).
+    19.12 (ep-ai-22/23): obraz segmentu był dłuższy od dźwięku (całe klatki + klatka startu z surówki VFR);
+    concat wstawiał w dźwięk przerwy do końca obrazu i oś mastera rosła o kilka sekund (+3,7 s na 78 zakresach),
+    a words.json i plansze liczone z sumy zakresów rozjeżdżały się z mową.
+    `loudness(t)` (dB źródła wokół t): z dwóch granic klatki wybierana cichsza — zaokrąglenie „do najbliższej”
+    wjeżdżało o 10 ms w nagłos następnego słowa (B1 „słowo brzmi dalej”)."""
+    out = []
+    for x, y in ranges:
+        frames = (y - x) * fps
+        if abs(frames - round(frames)) < 1e-6:   # 1,40 × 30 = 42,0000000002 — to już pełne klatki
+            frames = round(frames)
+        ends = sorted({x + math.floor(frames) / fps, x + math.ceil(frames) / fps}, key=lambda e: abs(e - y))
+        ends = [e for e in ends if e > x] or [x + 1 / fps]
+        best = min(ends, key=loudness) if loudness and len(ends) > 1 else ends[0]
+        out.append((x, round(best, 6)))
+    return out
+
+
+def loudness_at(source, t, half=0.01):
+    """Poziom dB źródła w oknie ±half wokół t."""
+    samples = pcm(source, t - half, t + half)
+    return 20 * np.log10(np.sqrt(np.mean(samples ** 2)) + 1e-9) if len(samples) else -120.0
+
+
+def master_drift(path, total, tolerance=0.1):
+    """Długość osi (obraz i dźwięk z ffprobe), gdy odbiega od sumy zakresów o więcej niż `tolerance`; inaczej None."""
+    out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "stream=duration", "-of", "csv=p=0", str(path)],
+                         capture_output=True, text=True, check=True).stdout.split()
+    longest = max(float(x) for x in out if x not in ("", "N/A"))
+    return longest if abs(longest - total) > tolerance else None
+
+
 def build_master(clip_id, plan, ranges, described):
     import cut
     from sources import DATA, LIBRARY, SOURCES, load_words
     src_key = plan["source_key"]
     source = SOURCES[src_key]
+    ranges = frame_exact(ranges, loudness=lambda t: loudness_at(source, t))
     beeps = plan.get("beeps", [])
     folder = LIBRARY / clip_id
     folder.mkdir(parents=True, exist_ok=True)
@@ -119,12 +154,15 @@ def build_master(clip_id, plan, ranges, described):
         listing = []
         for i, (x, y) in enumerate(ranges):
             part = tmp / f"p{i:03d}.mov"
-            inputs = ["-ss", f"{x:.3f}", "-t", f"{y - x:.3f}", "-i", str(source)]
+            inputs = ["-ss", f"{x:.3f}", "-t", f"{y - x:.6f}", "-i", str(source)]
             afilter = audio_filter(x, y, beeps)
-            graph = f"[0:v]{cut.COLOR_GRADE},fps=30,setsar=1[v];[0:a]{afilter}[a0]"
+            frames = round((y - x) * 30)   # 19.12: surówka VFR — po -ss obraz startuje klatkę później i segment miał
+            # o klatkę więcej niż dźwięk; setpts od zera + trim do liczby klatek = obraz i dźwięk tej samej długości
+            graph = (f"[0:v]setpts=PTS-STARTPTS,{cut.COLOR_GRADE},fps=30,setsar=1,trim=end_frame={frames}[v];"
+                     f"[0:a]{afilter}[a0]")
             hits = [(max(b0, x) - x, min(b1, y) - x) for b0, b1, *_ in beeps if min(b1, y) > max(b0, x)]
             if hits:   # ton pod wyciszonym słowem
-                inputs += ["-f", "lavfi", "-t", f"{y - x:.3f}", "-i", f"sine=frequency={BEEP_HZ}:sample_rate=48000"]
+                inputs += ["-f", "lavfi", "-t", f"{y - x:.6f}", "-i", f"sine=frequency={BEEP_HZ}:sample_rate=48000"]
                 tone = "+".join(f"between(t,{s0:.3f},{s1:.3f})" for s0, s1 in hits)
                 graph += (f";[1:a]volume={BEEP_DB}dB,volume=enable='not({tone})':volume=0,aformat=channel_layouts=mono[t];"
                           f"[a0]aformat=sample_rates=48000:channel_layouts=mono[am];[am][t]amix=inputs=2:normalize=0:duration=first[a]")
@@ -140,8 +178,12 @@ def build_master(clip_id, plan, ranges, described):
         subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(tmp / "list.txt"),
                         "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart",
                         str(tmp_out)], check=True)
+        total = sum(y - x for x, y in ranges)
+        timeline = master_drift(tmp_out, total)
+        if timeline is not None:
+            raise SystemExit(f"✗ oś mastera {timeline:.2f} s ≠ suma zakresów {total:.2f} s — words.json i plansze "
+                             "rozjechałyby się z mową; master nie podmieniony")
         tmp_out.replace(folder / "master.mp4")   # podmiana jednym ruchem (plik bywa podlinkowany w Studiu)
-    total = sum(y - x for x, y in ranges)
     words = cut.words_in(load_words(src_key), ranges)
     json.dump(words, open(folder / "words.json", "w"), ensure_ascii=False, indent=0)
     joins = [round(sum(y - x for x, y in ranges[:i]), 3) for i in range(1, len(ranges))]

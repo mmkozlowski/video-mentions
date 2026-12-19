@@ -34,6 +34,12 @@ class RemapTimeTest(unittest.TestCase):
         self.assertEqual(remap_time(10.0, old, new), 8.0)
 
 
+    def test_just_past_frame_snapped_end_stays_at_end(self):
+        # koniec 20,0 → 19,98 (pełna klatka); 19,99 s źródła daje koniec zakresu, nie ValueError
+        snapped = [[300.0, 305.0], [10.0, 19.98], [60.0, 70.0]]
+        self.assertEqual(remap_time(14.99, OLD, snapped), 14.98)
+
+
 class RemapBoardTest(unittest.TestCase):
     def test_items_and_until_follow(self):
         board = {"events": [{"at": 13.0, "until": 20.0, "items": [{"at": 13.0}, {"at": "słowo"}]}]}

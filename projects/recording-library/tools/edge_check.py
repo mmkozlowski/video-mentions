@@ -63,6 +63,16 @@ def envelope(samples):
     return out
 
 
+def stream_duration(path):
+    """Długość ścieżki dźwięku na osi czasu (ffprobe); None, gdy nie da się odczytać."""
+    out = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "a:0", "-show_entries", "stream=duration",
+                          "-of", "csv=p=0", str(path)], capture_output=True, text=True).stdout.strip()
+    try:
+        return float(out)
+    except ValueError:
+        return None
+
+
 def norm(word):
     return re.sub(r"[^\wąćęłńóśźż]", "", word.lower())
 
@@ -111,8 +121,12 @@ def check(path, splices=(), label=None, with_text=True, full_words=None):
                 warn.append(f"sklejka {t:.2f} s: mowa {side} cięciem ({level(windows):.1f} dB) — odsłuchaj")
     head_text = tail_text = ""
     if with_text:
-        head_text = transcribe(path, 0, min(2.0, duration))
-        tail_text = transcribe(path, max(0, duration - 2.0), duration)
+        # 19.12 (ep-ai-22): master z rough_cut ma w dźwięku przerwy znaczników czasu na sklejkach (~1 klatka
+        # na segment), więc długość z próbek PCM jest krótsza od osi filmu o kilka sekund. Wycinek tekstu
+        # liczony od końca osi, inaczej „ostatnie 2 s” trafiają w środek zdania („w 2027 roku” → „w 2000”).
+        end = stream_duration(path) or duration
+        head_text = transcribe(path, 0, min(2.0, end))
+        tail_text = transcribe(path, max(0, end - 2.0), end)
         if tail_text and not tail_text.rstrip("”\"' ").endswith(SENTENCE_END):
             # 14.12 (ep-vacuactiv v8): Whisper na 2-s wycinku bywa bez kropki („…i do usłyszenia”), choć pełna
             # transkrypcja klipu ma ją na tym samym słowie, a koniec jest ciszą (pkt 1). Wtedy to ostrzeżenie, nie FAIL.

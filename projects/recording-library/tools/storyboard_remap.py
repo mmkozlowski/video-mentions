@@ -40,6 +40,10 @@ def remap_time(t, old, new):
     inside = [ns + (s - a) for (a, b), ns in zip(new, new_starts) if a - 1e-6 <= s <= b + 1e-6]
     if inside:
         return round(min(inside, key=lambda x: abs(x - t)), 2)
+    # tuż za końcem zakresu (koniec dociągnięty do pełnej klatki, ≤ 50 ms) → koniec tego zakresu
+    near_end = [ns + (b - a) for (a, b), ns in zip(new, new_starts) if 0 < s - b <= 0.05]
+    if near_end:
+        return round(near_end[0], 2)
     # sekunda źródła wycięta → początek zakresu, który zaczyna się najbliżej po niej (w źródle do 20 s)
     after = [(a - s, ns) for (a, b), ns in zip(new, new_starts) if 0 < a - s < 20]
     if after:

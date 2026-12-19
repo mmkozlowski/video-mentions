@@ -64,6 +64,14 @@ z mastera mówił tylko „brak segments.json — cięcia w środku niesprawdzon
   krótkiego kawałka z podpowiedzią zwraca samą podpowiedź („Eee, yyy, mmm, no, więc.”) albo pętlę — to znak, że to nie słowo.
 - `assemble_episode.py`: render bywa tylko 0,3 s dłuższy niż master — pusty ogon po wstawkach END jest pomijany
   (wcześniej ffmpeg: „-to value smaller than -ss”).
+- **Oś mastera dłuższa od mapy o kilka sekund (surówka VFR).** Segment cięty `-ss x -t (y−x)` dostawał obraz od
+  klatki 0,033 s i całe klatki, a dźwięk dokładnie y−x; concat wstawiał w dźwięk przerwy do końca obrazu. Oś rosła
+  o ~1 klatkę na sklejkę (22: +3,7 s, 23: +3,0 s), a `words.json`, plansze i rozdziały liczone z sumy zakresów
+  wypadały coraz wcześniej niż mowa. Wykryło to B1: „ostatnie 2 s” z długości PCM trafiały w środek zdania
+  („w 2027 roku” → „w 2000”). Poprawka w `rough_cut.build_master`: `frame_exact` (długość zakresu w pełnych
+  klatkach, z dwóch granic klatki cichsza w źródle), `setpts=PTS-STARTPTS … trim=end_frame=N` i `master_drift`
+  (oś ≠ suma zakresów o > 0,1 s → master nie jest podmieniany). `edge_check` liczy wycinek tekstu od osi ffprobe.
+  Testy: `tools/test_rough_cut_segments.py`, `tools/test_edge_check_duration.py`.
 
 Powiązane: [[2026-12-17-broll-we-wspolnym-folderze-guard-storyboardow]] (projects/recording-library/ai/decisions),
 skill `montaz-wideo` (bramki B0–B5).

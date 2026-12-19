@@ -64,7 +64,7 @@
  "events": [
   {
    "type": "title",
-   "at": 33.0,
+   "at": 33.01,
    "until": "+6",
    "zone": "lower",
    "kicker": "Teza odcinka",
@@ -72,7 +72,7 @@
   },
   {
    "type": "title",
-   "at": 41.0,
+   "at": 41.02,
    "until": "+8",
    "zone": "lower",
    "kicker": "Od czego zacząć",
@@ -81,7 +81,7 @@
   {
    "type": "beat",
    "style": "reveal",
-   "at": 76.4,
+   "at": 76.43,
    "until": "+5",
    "label": "Narzędzia bez porządku",
    "lines": [
@@ -95,7 +95,7 @@
   },
   {
    "type": "slate",
-   "at": 92.41,
+   "at": 92.5,
    "until": "+3.6",
    "kicker": "Rozdział 2",
    "text": "7 rzeczy, które sprawdzam zawsze",
@@ -103,43 +103,43 @@
   },
   {
    "type": "list",
-   "at": 100.26,
-   "until": 138.66,
+   "at": 100.35,
+   "until": 138.77,
    "kicker": "7 rzeczy na 2027",
    "items": [
     {
      "text": "Minimalny audyt",
-     "at": 102.36
+     "at": 102.45
     },
     {
      "text": "Pięć sygnałów",
-     "at": 107.26
+     "at": 107.35
     },
     {
      "text": "System, skrypt czy AI",
-     "at": 111.26
+     "at": 111.35
     },
     {
      "text": "Na co uważać",
-     "at": 115.36
+     "at": 115.48
     },
     {
      "text": "Jedno źródło prawdy",
-     "at": 121.76
+     "at": 121.87
     },
     {
      "text": "Szkic, nie wysyłka",
-     "at": 128.06
+     "at": 128.17
     },
     {
      "text": "Test i pomiar",
-     "at": 133.86
+     "at": 133.97
     }
    ]
   },
   {
    "type": "slate",
-   "at": 138.94,
+   "at": 139.06,
    "until": "+3.6",
    "kicker": "Rozdział 3",
    "text": "1. Minimalny audyt, zanim cokolwiek kupisz",
@@ -147,7 +147,7 @@
   },
   {
    "type": "title",
-   "at": 147.46,
+   "at": 147.58,
    "until": "+8",
    "zone": "lower",
    "kicker": "Prompt na start",
@@ -155,7 +155,7 @@
   },
   {
    "type": "title",
-   "at": 186.96,
+   "at": 187.08,
    "until": "+7",
    "zone": "lower",
    "kicker": "Audyt: co już masz",
@@ -163,7 +163,7 @@
   },
   {
    "type": "title",
-   "at": 202.76,
+   "at": 202.9,
    "until": "+8",
    "zone": "lower",
    "kicker": "Subiekt bez API",
@@ -171,7 +171,7 @@
   },
   {
    "type": "title",
-   "at": 261.28,
+   "at": 260.84,
    "until": "+10",
    "zone": "lower",
    "kicker": "Z praktyki",
@@ -179,7 +179,7 @@
   },
   {
    "type": "slate",
-   "at": 277.72,
+   "at": 277.3,
    "until": "+3.6",
    "kicker": "Rozdział 4",
    "text": "2. Pięć sygnałów: gdzie zacząć",
@@ -187,13 +187,13 @@
   },
   {
    "type": "list",
-   "at": 279.05,
+   "at": 278.66,
    "until": "+6",
    "kicker": "Sygnał 1 z 5",
    "items": [
     {
      "text": "Nadgodziny",
-     "at": 279.25
+     "at": 278.86
     },
     {
      "text": "Papierologia",
@@ -215,7 +215,7 @@
   },
   {
    "type": "title",
-   "at": 309.6,
+   "at": 309.23,
    "until": "+7",
    "zone": "lower",
    "kicker": "Po wdrożeniu",
@@ -223,17 +223,17 @@
   },
   {
    "type": "list",
-   "at": 336.8,
+   "at": 336.43,
    "until": "+6",
    "kicker": "Sygnał 2 z 5",
    "items": [
     {
      "text": "Nadgodziny",
-     "at": 337.0
+     "at": 336.63
     },
     {
      "text": "Papierologia",
-     "at": 337.15
+     "at": 336.78
     },
     {
      "text": "Odkładane decyzje",
@@ -251,21 +251,21 @@
   },
   {
    "type": "list",
-   "at": 357.8,
+   "at": 357.45,
    "until": "+6",
    "kicker": "Sygnał 3 z 5",
    "items": [
     {
      "text": "Nadgodziny",
-     "at": 358.0
+     "at": 357.67
     },
     {
      "text": "Papierologia",
-     "at": 358.15
+     "at": 357.82
     },
     {
      "text": "Odkładane decyzje",
-     "at": 358.3
+     "at": 357.97
     },
     {
      "text": "Dane rozproszone",
@@ -279,25 +279,25 @@
   },
   {
    "type": "list",
-   "at": 380.0,
+   "at": 379.71,
    "until": "+6",
    "kicker": "Sygnał 4 z 5",
    "items": [
     {
      "text": "Nadgodziny",
-     "at": 380.2
+     "at": 379.91
     },
     {
      "text": "Papierologia",
-     "at": 380.35
+     "at": 380.06
     },
     {
      "text": "Odkładane decyzje",
-     "at": 380.5
+     "at": 380.21
     },
     {
      "text": "Dane rozproszone",
-     "at": 380.65
+     "at": 380.36
     },
     {
      "text": "Szef zbiera dane",
@@ -308,7 +308,7 @@
   {
    "type": "beat",
    "style": "reveal",
-   "at": 441.2,
+   "at": 440.89,
    "until": "+4",
    "label": "Z praktyki Flowbiz",
    "lines": [
@@ -318,36 +318,36 @@
   },
   {
    "type": "list",
-   "at": 452.1,
+   "at": 451.81,
    "until": "+6",
    "kicker": "Sygnał 5 z 5",
    "items": [
     {
      "text": "Nadgodziny",
-     "at": 452.3
+     "at": 452.01
     },
     {
      "text": "Papierologia",
-     "at": 452.44
+     "at": 452.15
     },
     {
      "text": "Odkładane decyzje",
-     "at": 452.6
+     "at": 452.31
     },
     {
      "text": "Dane rozproszone",
-     "at": 452.74
+     "at": 452.45
     },
     {
      "text": "Szef zbiera dane",
-     "at": 452.89
+     "at": 452.6
     }
    ]
   },
   {
    "type": "beat",
    "style": "burst",
-   "at": 480.8,
+   "at": 480.51,
    "until": "+3.4",
    "label": "Etykiety w firmie handlowej",
    "num": "~100 H",
@@ -356,7 +356,7 @@
   },
   {
    "type": "slate",
-   "at": 483.47,
+   "at": 483.18,
    "until": "+3.6",
    "kicker": "Rozdział 5",
    "text": "Jeden proces od początku do końca",
@@ -364,31 +364,31 @@
   },
   {
    "type": "list",
-   "at": 537.2,
+   "at": 536.47,
    "until": "+16",
    "kicker": "Proces musi być domknięty",
    "items": [
     {
      "text": "Faktura",
-     "at": 537.49
+     "at": 536.76
     },
     {
      "text": "Przyjęcie",
-     "at": 542.2
+     "at": 541.47
     },
     {
      "text": "Przesunięcie MM",
-     "at": 555.74
+     "at": 555.0
     },
     {
      "text": "Wydanie i dalej",
-     "at": 559.74
+     "at": 559.0
     }
    ]
   },
   {
    "type": "slate",
-   "at": 579.58,
+   "at": 578.84,
    "until": "+3.6",
    "kicker": "Rozdział 6",
    "text": "3. System albo skrypt zamiast AI",
@@ -396,27 +396,27 @@
   },
   {
    "type": "list",
-   "at": 585.75,
+   "at": 585.01,
    "until": "+50",
    "kicker": "Co do czego",
    "items": [
     {
      "text": "AI czyta i rozumie",
-     "at": 585.95
+     "at": 585.21
     },
     {
      "text": "System trzyma dane",
-     "at": 593.75
+     "at": 593.01
     },
     {
      "text": "Skrypt powtarza",
-     "at": 624.66
+     "at": 623.9
     }
    ]
   },
   {
    "type": "title",
-   "at": 637.55,
+   "at": 636.8,
    "until": "+6",
    "zone": "lower",
    "kicker": "Skrypt, nie AI",
@@ -424,7 +424,7 @@
   },
   {
    "type": "slate",
-   "at": 653.04,
+   "at": 652.33,
    "until": "+3.6",
    "kicker": "Rozdział 7",
    "text": "4. Na co uważać",
@@ -432,13 +432,13 @@
   },
   {
    "type": "list",
-   "at": 655.39,
+   "at": 654.69,
    "until": "+6",
    "kicker": "Na co uważać",
    "items": [
     {
      "text": "Decyzje u człowieka",
-     "at": 655.59
+     "at": 654.89
     },
     {
      "text": "Czas nauki agenta",
@@ -456,7 +456,7 @@
   },
   {
    "type": "title",
-   "at": 671.79,
+   "at": 671.09,
    "until": "+7",
    "zone": "lower",
    "kicker": "Zaufanie",
@@ -464,17 +464,17 @@
   },
   {
    "type": "list",
-   "at": 689.39,
+   "at": 688.7,
    "until": "+6",
    "kicker": "Na co uważać",
    "items": [
     {
      "text": "Decyzje u człowieka",
-     "at": 689.59
+     "at": 688.9
     },
     {
      "text": "Czas nauki agenta",
-     "at": 689.74
+     "at": 689.05
     },
     {
      "text": "10 osobnych aplikacji",
@@ -488,7 +488,7 @@
   },
   {
    "type": "stat",
-   "at": 715.39,
+   "at": 714.7,
    "until": "+4.4",
    "kicker": "Agent do zamówień z Excela",
    "from": 70,
@@ -498,21 +498,21 @@
   },
   {
    "type": "list",
-   "at": 719.09,
+   "at": 718.42,
    "until": "+6",
    "kicker": "Na co uważać",
    "items": [
     {
      "text": "Decyzje u człowieka",
-     "at": 719.29
+     "at": 718.62
     },
     {
      "text": "Czas nauki agenta",
-     "at": 719.44
+     "at": 718.77
     },
     {
      "text": "10 osobnych aplikacji",
-     "at": 719.59
+     "at": 718.92
     },
     {
      "text": "Sprawdź, co już masz",
@@ -522,7 +522,7 @@
   },
   {
    "type": "title",
-   "at": 732.79,
+   "at": 731.31,
    "until": "+8",
    "zone": "lower",
    "kicker": "Aplikacje pisane z AI",
@@ -530,31 +530,31 @@
   },
   {
    "type": "list",
-   "at": 768.19,
+   "at": 766.73,
    "until": "+6",
    "kicker": "Na co uważać",
    "items": [
     {
      "text": "Decyzje u człowieka",
-     "at": 768.39
+     "at": 766.93
     },
     {
      "text": "Czas nauki agenta",
-     "at": 768.54
+     "at": 767.08
     },
     {
      "text": "10 osobnych aplikacji",
-     "at": 768.69
+     "at": 767.23
     },
     {
      "text": "Sprawdź, co już masz",
-     "at": 768.84
+     "at": 767.38
     }
    ]
   },
   {
    "type": "title",
-   "at": 793.79,
+   "at": 792.32,
    "until": "+9",
    "zone": "lower",
    "kicker": "Poprawka do nagrania",
@@ -562,7 +562,7 @@
   },
   {
    "type": "slate",
-   "at": 828.89,
+   "at": 827.44,
    "until": "+3.6",
    "kicker": "Rozdział 8",
    "text": "5. Jedno źródło prawdy",
@@ -570,7 +570,7 @@
   },
   {
    "type": "title",
-   "at": 845.39,
+   "at": 843.91,
    "until": "+6",
    "zone": "lower",
    "kicker": "Słowo klucz",
@@ -578,7 +578,7 @@
   },
   {
    "type": "title",
-   "at": 852.89,
+   "at": 851.39,
    "until": "+9",
    "zone": "lower",
    "kicker": "Mapa uprawnień",
@@ -586,7 +586,7 @@
   },
   {
    "type": "slate",
-   "at": 900.81,
+   "at": 899.34,
    "until": "+3.6",
    "kicker": "Rozdział 9",
    "text": "6. Agent pisze szkic, nie wysyła",
@@ -594,7 +594,7 @@
   },
   {
    "type": "title",
-   "at": 903.56,
+   "at": 902.09,
    "until": "+8",
    "zone": "lower",
    "kicker": "Najprostsza blokada",
@@ -603,7 +603,7 @@
   {
    "type": "beat",
    "style": "slam",
-   "at": 944.12,
+   "at": 942.68,
    "until": "+3.6",
    "label": "Prompt injection",
    "lines": [
@@ -614,7 +614,7 @@
   },
   {
    "type": "title",
-   "at": 964.02,
+   "at": 962.61,
    "until": "+8",
    "zone": "lower",
    "kicker": "Agent pod konkretną pracę",
@@ -622,7 +622,7 @@
   },
   {
    "type": "slate",
-   "at": 986.62,
+   "at": 985.24,
    "until": "+3.6",
    "kicker": "Rozdział 10",
    "text": "7. Test na najtrudniejszym i pomiar",
@@ -630,7 +630,7 @@
   },
   {
    "type": "title",
-   "at": 989.02,
+   "at": 987.64,
    "until": "+7",
    "zone": "lower",
    "kicker": "Test",
@@ -638,7 +638,7 @@
   },
   {
    "type": "title",
-   "at": 1078.36,
+   "at": 1077.01,
    "until": "+8",
    "zone": "lower",
    "kicker": "Niedoceniane źródło",
@@ -646,7 +646,7 @@
   },
   {
    "type": "title",
-   "at": 1111.76,
+   "at": 1110.42,
    "until": "+4.4",
    "zone": "lower",
    "kicker": "Z analizy poczty",
@@ -654,7 +654,7 @@
   },
   {
    "type": "slate",
-   "at": 1117.64,
+   "at": 1116.3,
    "until": "+3.6",
    "kicker": "Rozdział 11",
    "text": "Podsumowanie: weź kartkę",
@@ -662,7 +662,7 @@
   },
   {
    "type": "title",
-   "at": 1119.36,
+   "at": 1118.02,
    "until": "+9",
    "zone": "lower",
    "kicker": "Payoff",
