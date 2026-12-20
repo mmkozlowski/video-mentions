@@ -305,8 +305,8 @@
   ],
   [
    2056.29,
-   2087.095,
-   "!od czego zależy, poziom 1 i 2 (19.12 B2: część 2; wycięte: „yyy” przed „czy ten proces”)"
+   2087.7,
+   "!od czego zależy, poziom 1 i 2 (19.12 B2: część 2; wycięte: „yyy” przed „czy ten proces”) (20.12 B3: koniec po „akceptacji.”, było urwane „dopiero po…”)"
   ],
   [
    2098.29,
@@ -394,9 +394,9 @@
    "utrzymanie: modele, tani i drogi model, koszty API"
   ],
   [
-   2583.5,
+   2593.03,
    2608.94,
-   "!7. Na co nie wydawać + własne serwery AI (19.12 B2: część 1)"
+   "!7. Na co nie wydawać + własne serwery AI (19.12 B2: część 1) (20.12 B3: start od „Ja na pewno nie inwestowałbym…” — bez pierwszego, porzuconego podejścia; tytuł rozdziału na planszy)"
   ],
   [
    2610.11,
@@ -522,6 +522,10 @@
   [
    764.53,
    "B1: start „Czyli” za wyciętym „To ma,” (mowa płynna) — „palimy od groma. Czyli agent, który czyta” — test transkrypcji sklejki 19.12 — słowa pełne"
+  ],
+  [
+   2593.03,
+   "B1: start „Ja na pewno” w krótkim dołku przed nagłosem — „Ja na pewno nie inwestowałbym we własne serwery pod AI” — test transkrypcji sklejki 20.12 — słowa pełne"
   ]
  ]
 }

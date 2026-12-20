@@ -318,6 +318,13 @@ def sting_graph(n_video, t, n_audio, i):
             f"volume={STING_DB}dB,afade=t=in:d=0.03,apad=whole_dur={L}[a{i}];")
 
 
+def last_spoken_end(words, content_end):
+    """Koniec ostatniego słowa TREŚCI. 20.12 (ep-ai-22): Whisper dopisał na muzyce planszy końcowej
+    „Dziękuję za oglądanie.” (start 1148,9 s przy masterze 1147 s) i END stanął na „ucina ostatnie słowo” —
+    słowa zaczynające się za końcem mastera nie są mową z nagrania."""
+    return max((w["end"] for w in words if w["start"] < content_end), default=0.0)
+
+
 def plan_segments(clip_id):
     render = FINAL / f"{clip_id}__youtube-F.mp4"
     content_end = round(duration(LIBRARY / clip_id / "master.mp4"), 3)
@@ -333,7 +340,7 @@ def plan_segments(clip_id):
             # plansza końcowa renderu wchodzi przenikaniem ~0,3 s PRZED końcem treści — cięcie dokładnie
             # w content_end pokazywało mignięcie logo flowbiz przed zamknięciem (Rezon, Marpasz…)
             cut = round(content_end - END_GUARD, 3)
-            last_word_end = max((w["end"] for w in rw), default=0.0)
+            last_word_end = last_spoken_end(rw, content_end)
             if last_word_end + 0.05 > cut:
                 # 16.11: „…dobrze pójdzie.” urywało się w połowie — klip ma za krótkie wybrzmienie; popraw koniec w EDL
                 raise SystemExit(f"{clip_id}: cięcie END {cut:.2f} s ucina ostatnie słowo (kończy się {last_word_end:.2f} s) — "

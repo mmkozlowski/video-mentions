@@ -410,13 +410,13 @@
     },
     {
      "text": "Skrypt powtarza",
-     "at": 616.47
+     "at": 616.2
     }
    ]
   },
   {
    "type": "title",
-   "at": 629.37,
+   "at": 629.1,
    "until": "+6",
    "zone": "lower",
    "kicker": "Skrypt, nie AI",
@@ -424,7 +424,7 @@
   },
   {
    "type": "slate",
-   "at": 644.9,
+   "at": 644.63,
    "until": "+3.6",
    "kicker": "Rozdział 7",
    "text": "4. Na co uważać",
@@ -432,13 +432,13 @@
   },
   {
    "type": "list",
-   "at": 647.1,
+   "at": 646.83,
    "until": "+6",
    "kicker": "Na co uważać",
    "items": [
     {
      "text": "Decyzje u człowieka",
-     "at": 647.1
+     "at": 646.83
     },
     {
      "text": "Czas nauki agenta",
@@ -456,7 +456,7 @@
   },
   {
    "type": "title",
-   "at": 663.04,
+   "at": 662.77,
    "until": "+7",
    "zone": "lower",
    "kicker": "Zaufanie",
@@ -464,17 +464,17 @@
   },
   {
    "type": "list",
-   "at": 680.63,
+   "at": 680.36,
    "until": "+6",
    "kicker": "Na co uważać",
    "items": [
     {
      "text": "Decyzje u człowieka",
-     "at": 680.83
+     "at": 680.56
     },
     {
      "text": "Czas nauki agenta",
-     "at": 680.98
+     "at": 680.71
     },
     {
      "text": "10 osobnych aplikacji",
@@ -488,7 +488,7 @@
   },
   {
    "type": "stat",
-   "at": 706.63,
+   "at": 706.36,
    "until": "+4.4",
    "kicker": "Agent do zamówień z Excela",
    "from": 70,
@@ -498,21 +498,21 @@
   },
   {
    "type": "list",
-   "at": 710.35,
+   "at": 710.08,
    "until": "+6",
    "kicker": "Na co uważać",
    "items": [
     {
      "text": "Decyzje u człowieka",
-     "at": 710.55
+     "at": 710.28
     },
     {
      "text": "Czas nauki agenta",
-     "at": 710.7
+     "at": 710.43
     },
     {
      "text": "10 osobnych aplikacji",
-     "at": 710.85
+     "at": 710.58
     },
     {
      "text": "Sprawdź, co już masz",
@@ -522,7 +522,7 @@
   },
   {
    "type": "title",
-   "at": 723.03,
+   "at": 722.76,
    "until": "+8",
    "zone": "lower",
    "kicker": "Aplikacje pisane z AI",
@@ -530,31 +530,31 @@
   },
   {
    "type": "list",
-   "at": 758.43,
+   "at": 758.16,
    "until": "+6",
    "kicker": "Na co uważać",
    "items": [
     {
      "text": "Decyzje u człowieka",
-     "at": 758.63
+     "at": 758.36
     },
     {
      "text": "Czas nauki agenta",
-     "at": 758.78
+     "at": 758.51
     },
     {
      "text": "10 osobnych aplikacji",
-     "at": 758.93
+     "at": 758.66
     },
     {
      "text": "Sprawdź, co już masz",
-     "at": 759.08
+     "at": 758.81
     }
    ]
   },
   {
    "type": "title",
-   "at": 783.52,
+   "at": 783.25,
    "until": "+9",
    "zone": "lower",
    "kicker": "Poprawka do nagrania",
@@ -562,7 +562,7 @@
   },
   {
    "type": "slate",
-   "at": 818.17,
+   "at": 817.9,
    "until": "+3.6",
    "kicker": "Rozdział 8",
    "text": "5. Jedno źródło prawdy",
@@ -570,7 +570,7 @@
   },
   {
    "type": "title",
-   "at": 834.64,
+   "at": 834.37,
    "until": "+6",
    "zone": "lower",
    "kicker": "Słowo klucz",
@@ -578,7 +578,7 @@
   },
   {
    "type": "title",
-   "at": 842.12,
+   "at": 841.85,
    "until": "+9",
    "zone": "lower",
    "kicker": "Mapa uprawnień",
@@ -586,7 +586,7 @@
   },
   {
    "type": "slate",
-   "at": 890.07,
+   "at": 889.8,
    "until": "+3.6",
    "kicker": "Rozdział 9",
    "text": "6. Agent pisze szkic, nie wysyła",
@@ -594,7 +594,7 @@
   },
   {
    "type": "title",
-   "at": 892.82,
+   "at": 892.55,
    "until": "+8",
    "zone": "lower",
    "kicker": "Najprostsza blokada",
@@ -603,7 +603,7 @@
   {
    "type": "beat",
    "style": "slam",
-   "at": 932.78,
+   "at": 932.51,
    "until": "+3.6",
    "label": "Prompt injection",
    "lines": [
@@ -614,7 +614,7 @@
   },
   {
    "type": "title",
-   "at": 952.71,
+   "at": 952.44,
    "until": "+8",
    "zone": "lower",
    "kicker": "Agent pod konkretną pracę",
@@ -622,7 +622,7 @@
   },
   {
    "type": "slate",
-   "at": 975.34,
+   "at": 975.07,
    "until": "+3.6",
    "kicker": "Rozdział 10",
    "text": "7. Test na najtrudniejszym i pomiar",
@@ -630,7 +630,7 @@
   },
   {
    "type": "title",
-   "at": 977.74,
+   "at": 977.47,
    "until": "+7",
    "zone": "lower",
    "kicker": "Test",
@@ -638,7 +638,7 @@
   },
   {
    "type": "title",
-   "at": 1066.41,
+   "at": 1065.44,
    "until": "+8",
    "zone": "lower",
    "kicker": "Niedoceniane źródło",
@@ -646,7 +646,7 @@
   },
   {
    "type": "title",
-   "at": 1099.39,
+   "at": 1098.42,
    "until": "+4.4",
    "zone": "lower",
    "kicker": "Z analizy poczty",
@@ -654,7 +654,7 @@
   },
   {
    "type": "slate",
-   "at": 1105.27,
+   "at": 1104.3,
    "until": "+3.6",
    "kicker": "Rozdział 11",
    "text": "Podsumowanie: weź kartkę",
@@ -662,7 +662,7 @@
   },
   {
    "type": "title",
-   "at": 1106.99,
+   "at": 1106.02,
    "until": "+9",
    "zone": "lower",
    "kicker": "Payoff",

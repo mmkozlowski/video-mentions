@@ -391,13 +391,13 @@
     },
     {
      "text": "Sam, w granicach",
-     "at": 725.6
+     "at": 726.2
     }
    ]
   },
   {
    "type": "chat",
-   "at": 693.59,
+   "at": 694.19,
    "until": "+12",
    "app": "telegram",
    "bot": "Agent poczty",
@@ -406,13 +406,13 @@
      "side": "bot",
      "text": "Nowy mail od dystrybutora. Szkic odpowiedzi gotowy (bez wysyłki).",
      "buttons": true,
-     "at": 694.09
+     "at": 694.69
     }
    ]
   },
   {
    "type": "title",
-   "at": 731.61,
+   "at": 732.21,
    "until": "+7",
    "zone": "lower",
    "kicker": "U mnie",
@@ -420,7 +420,7 @@
   },
   {
    "type": "slate",
-   "at": 751.19,
+   "at": 751.79,
    "until": "+3.6",
    "kicker": "Rozdział 7",
    "text": "5. Tani agent i skrypty bez tokenów",
@@ -428,7 +428,7 @@
   },
   {
    "type": "title",
-   "at": 760.81,
+   "at": 761.41,
    "until": "+7",
    "zone": "lower",
    "kicker": "Zanim podepniesz abonament",
@@ -436,7 +436,7 @@
   },
   {
    "type": "title",
-   "at": 803.62,
+   "at": 804.22,
    "until": "+7",
    "zone": "lower",
    "kicker": "Open source",
@@ -444,7 +444,7 @@
   },
   {
    "type": "title",
-   "at": 815.29,
+   "at": 815.89,
    "until": "+7",
    "zone": "lower",
    "kicker": "Skrypt deterministyczny",
@@ -452,7 +452,7 @@
   },
   {
    "type": "slate",
-   "at": 867.63,
+   "at": 868.23,
    "until": "+3.6",
    "kicker": "Rozdział 8",
    "text": "6. Jak policzyć, czy się opłaca",
@@ -460,32 +460,32 @@
   },
   {
    "type": "list",
-   "at": 867.63,
+   "at": 868.23,
    "until": "+22",
    "kicker": "Koszt miesięczny",
    "items": [
     {
      "text": "Abonament × osoby",
-     "at": 868.51
+     "at": 869.11
     },
     {
      "text": "Użycie × 3",
-     "at": 871.07
+     "at": 871.67
     },
     {
      "text": "Serwer",
-     "at": 872.95
+     "at": 873.55
     },
     {
      "text": "Akceptacje i utrzymanie",
-     "at": 874.23
+     "at": 874.83
     }
    ]
   },
   {
    "type": "beat",
    "style": "reveal",
-   "at": 907.12,
+   "at": 907.72,
    "until": "+4",
    "label": "Firma na 10 osób (przykład)",
    "lines": [
@@ -499,7 +499,7 @@
   },
   {
    "type": "title",
-   "at": 914.47,
+   "at": 915.07,
    "until": "+7",
    "zone": "lower",
    "kicker": "Druga miara",
@@ -507,7 +507,7 @@
   },
   {
    "type": "title",
-   "at": 976.5,
+   "at": 977.1,
    "until": "+7",
    "zone": "lower",
    "kicker": "Dobór modeli",
@@ -515,7 +515,7 @@
   },
   {
    "type": "slate",
-   "at": 1005.56,
+   "at": 1006.07,
    "until": "+3.6",
    "kicker": "Rozdział 9",
    "text": "7. Na co nie wydawać w 2027",
@@ -524,7 +524,7 @@
   {
    "type": "beat",
    "style": "slam",
-   "at": 1005.86,
+   "at": 1006.07,
    "until": "+3.6",
    "label": "Na co nie wydawać",
    "lines": [
@@ -535,7 +535,7 @@
   },
   {
    "type": "slate",
-   "at": 1070.94,
+   "at": 1062.01,
    "until": "+3.6",
    "kicker": "Rozdział 10",
    "text": "Podsumowanie: dwie kolumny",
@@ -543,21 +543,21 @@
   },
   {
    "type": "list",
-   "at": 1072.44,
+   "at": 1063.51,
    "until": "+22",
    "kicker": "Twoja kartka",
    "items": [
     {
      "text": "Jednorazowo",
-     "at": 1073.12
+     "at": 1064.19
     },
     {
      "text": "Co miesiąc",
-     "at": 1077.64
+     "at": 1068.71
     },
     {
      "text": "Za darmo",
-     "at": 1084.16
+     "at": 1075.23
     }
    ]
   }
