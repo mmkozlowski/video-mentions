@@ -109,3 +109,4 @@ jednego klienta/produktu leżą w `projects/<nazwa>/ai/`, nie tutaj.
 - [Whisper za wcześnie na surówkach 13.12](memory/whisper-przesuniecie-krawedzi-surowki.md) — krawędzie po RMS + test transkrypcji wycinka; po --master przejrzyj words.json na granicach
 - [Storyboard: przelicz po zmianie cięć](memory/storyboard-remap-po-zmianie-ciec.md) — tools/storyboard_remap.py ze starą mapą sprzed --master; „po kolei” zrzuca plansze w jedno miejsce
 - [Oś mastera = suma zakresów](memory/master-vfr-dryf-osi.md) — surówka VFR dawała +3 s dryfu plansz; master_drift w rough_cut, B1 po --master
+- [Retencja kasuje wstawki z worktree](memory/retencja-kasuje-wstawki-z-worktree.md) — niedziela 04:30 znikają ins-mid/outro/yt-sub; assemble_episode.insert_file sięga do wspólnego folderu

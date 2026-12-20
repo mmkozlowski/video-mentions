@@ -15,8 +15,8 @@
  "ranges": [
   [
    94.3,
-   107.8,
-   "zajawka: „sama licencja nie wystarczy… tokeny to najmniejsza pozycja”"
+   107.97,
+   "!zajawka: „sama licencja nie wystarczy… tokeny to najmniejsza pozycja” (20.12: koniec za całym „rachunku” — stary koniec ucinał końcówkę słowa)"
   ],
   [
    200.7,
@@ -39,14 +39,9 @@
    "zapowiedź 7 punktów"
   ],
   [
-   307.3,
-   308.6,
-   "!1. Raz czy co miesiąc: „Czyli”"
-  ],
-  [
-   310.2,
-   325.35,
-   "!„jednorazowo…” (19.12 B2: wycięty wypełniacz „eee” 308,74–309,23)"
+   316.9,
+   325.63,
+   "!1. Raz czy co miesiąc: „Za co trzeba zapłacić jednorazowo?” (20.12 B3: bez falstartu „Czyli jednorazowo…” 307,3–311,3 i 5,5 s ciszy) (20.12: koniec za całym „jednorazowe” — stary koniec ucinał końcówkę słowa)"
   ],
   [
    337.3,
@@ -55,18 +50,28 @@
   ],
   [
    338.55,
-   343.28,
-   "!agencje z abonamentem (podejście 05:34) (19.12 B2: część 2; wycięte: eee po „agencje”)"
+   343.6,
+   "!agencje z abonamentem (podejście 05:34) (19.12 B2: część 2; wycięte: eee po „agencje”) (20.12: koniec za całym „abonamentowej” — stary koniec ucinał końcówkę słowa)"
   ],
   [
    357.0,
-   393.36,
-   "!co miesiąc: subskrypcje, wyjątek API (19.12 B2: część 1)"
+   364.16,
+   "!co miesiąc: subskrypcje, wyjątek API (19.12 B2: część 1) (19.12 B2: część 1)"
   ],
   [
-   393.87,
+   364.76,
+   384.0,
+   "!co miesiąc: subskrypcje, wyjątek API (19.12 B2: część 1) (19.12 B2: część 2)"
+  ],
+  [
+   384.96,
+   393.36,
+   "!co miesiąc: subskrypcje, wyjątek API (19.12 B2: część 1) (19.12 B2: część 3; wycięte: „eee” (20.12 przegląd płaskich bloków); „mmm” między „system” a „do interfejsu” (20.12 przegląd))"
+  ],
+  [
+   394.36,
    397.33,
-   "!co miesiąc: subskrypcje, wyjątek API (19.12 B2: część 2) (19.12 B2: część 1)"
+   "!co miesiąc: subskrypcje, wyjątek API (19.12 B2: część 2) (19.12 B2: część 1) (20.12 B2: start za „mmm” 393,4–394,3)"
   ],
   [
    397.99,
@@ -85,8 +90,8 @@
   ],
   [
    605.3,
-   637.2,
-   "2. Abonamenty i użycie: 20–400 (plansza w zł)"
+   637.38,
+   "!2. Abonamenty i użycie: 20–400 (plansza w zł) (20.12: koniec za całym „przepalanych” — stary koniec ucinał końcówkę słowa)"
   ],
   [
    641.2,
@@ -170,8 +175,8 @@
   ],
   [
    980.85,
-   982.6,
-   "!większe są czas ludzi i integracje, podwyżka od 1 stycznia (16:14) (19.12 B2: część 3; wycięte: „mmm” po „dlaczego”; „yyy” przed „1 stycznia”)"
+   983.04,
+   "!większe są czas ludzi i integracje, podwyżka od 1 stycznia (16:14) (19.12 B2: część 3; wycięte: „mmm” po „dlaczego”; „yyy” przed „1 stycznia”) (20.12: koniec za całym „dwa razy tyle” — stary koniec ucinał końcówkę słowa)"
   ],
   [
    1146.04,
@@ -205,8 +210,18 @@
   ],
   [
    1347.9,
+   1352.44,
+   "!„mamy teraz tą idealną sytuację… dostosować narzędzie do nas” (19.12 B2: część 1)"
+  ],
+  [
+   1353.33,
+   1358.85,
+   "!„mamy teraz tą idealną sytuację… dostosować narzędzie do nas” (19.12 B2: część 2)"
+  ],
+  [
+   1359.5,
    1360.3,
-   "!„mamy teraz tą idealną sytuację… dostosować narzędzie do nas”"
+   "!„mamy teraz tą idealną sytuację… dostosować narzędzie do nas” (19.12 B2: część 3; wycięte: „eee” przed „dostosować” (20.12 przegląd); „eee” w „dostosować do… narzędzia” (20.12 B3))"
   ],
   [
    1395.75,
@@ -235,13 +250,13 @@
   ],
   [
    1612.79,
-   1628.6,
-   "!Fireflies"
+   1622.91,
+   "!Fireflies (20.12 B2/B3: bez porzuconego „Bez tego uważam, że też ciężko się w tych czasach [obyć]” 1623,0–1628,6 — przełącznik dla MK)"
   ],
   [
-   1673.2,
+   1674.41,
    1683.05,
-   "!Google Workspace z Gemini (19.12 B2: część 1)"
+   "!Google Workspace z Gemini (19.12 B2: część 1) (19.12 B2: część 2; wycięte: „mmm” przed „więc tutaj wracając” (20.12 B3)) (20.12: bez przeciągniętego „Więc” 1673,2–1674,4 — okruch 0,14 s usunięty)"
   ],
   [
    1684.12,
@@ -260,13 +275,18 @@
   ],
   [
    1742.98,
-   1764.05,
-   "!AI chce dać odpowiedź, ludzie nie klikają dalej (bez „od 20 / od 3 tysięcy”)"
+   1764.22,
+   "!AI chce dać odpowiedź, ludzie nie klikają dalej (bez „od 20 / od 3 tysięcy”) (20.12: koniec za całym „pozycjach” — stary koniec ucinał końcówkę słowa)"
   ],
   [
-   1862.8,
-   1880.6,
-   "uważaj na słowo AI (bez cen rynkowych 29:38–31:00)"
+   1863.04,
+   1866.6,
+   "!uważaj na słowo AI (bez cen rynkowych 29:38–31:00) (19.12 B2: część 1)"
+  ],
+  [
+   1868.2,
+   1880.506667,
+   "!uważaj na słowo AI (bez cen rynkowych 29:38–31:00) (19.12 B2: część 2; wycięte: „Eee” przed „Nie definiuje” (20.12 B2, 10:22))"
   ],
   [
    1887.25,
@@ -285,13 +305,23 @@
   ],
   [
    1969.87,
+   1971.17,
+   "!pilotaż: definicja (bez „od 5 do 20”, „agenci od 5”, „od 10”) (19.12 B2: część 3; wycięte: pierwsze „najbardziej problematycznych, eee,” (powtórka); „tak, żeby obniżyć próg bezpie… znaczy,” (porzucone)) (19.12 B2: część 1)"
+  ],
+  [
+   1972.43,
    1973.78,
-   "!pilotaż: definicja (bez „od 5 do 20”, „agenci od 5”, „od 10”) (19.12 B2: część 3; wycięte: pierwsze „najbardziej problematycznych, eee,” (powtórka); „tak, żeby obniżyć próg bezpie… znaczy,” (porzucone))"
+   "!pilotaż: definicja (bez „od 5 do 20”, „agenci od 5”, „od 10”) (19.12 B2: część 3; wycięte: pierwsze „najbardziej problematycznych, eee,” (powtórka); „tak, żeby obniżyć próg bezpie… znaczy,” (porzucone)) (19.12 B2: część 2; wycięte: „yyy” przed „poczucie bezpieczeństwa” (20.12 B2/B3))"
   ],
   [
    1983.97,
+   2000.0,
+   "!pilotaż daje odpowiedź (bez „50, 60, 150 tysięcy”) (19.12 B2: start od „Ten pilotaż da nam odpowiedź” — wycięte pierwsze „da nam odpowiedź,”) (19.12 B2: część 1)"
+  ],
+  [
+   2000.9,
    2003.76,
-   "!pilotaż daje odpowiedź (bez „50, 60, 150 tysięcy”) (19.12 B2: start od „Ten pilotaż da nam odpowiedź” — wycięte pierwsze „da nam odpowiedź,”)"
+   "!pilotaż daje odpowiedź (bez „50, 60, 150 tysięcy”) (19.12 B2: start od „Ten pilotaż da nam odpowiedź” — wycięte pierwsze „da nam odpowiedź,”) (19.12 B2: część 2; wycięte: „eee” w „szybko odkryć” (20.12 przegląd))"
   ],
   [
    2031.75,
@@ -325,13 +355,18 @@
   ],
   [
    2169.56,
-   2191.5,
-   "!poziom 3: orkiestrator (19.12 B2: część 3; wycięte: „yyy” po „które mu”)"
+   2191.78,
+   "!poziom 3: orkiestrator (19.12 B2: część 3; wycięte: „yyy” po „które mu”) (20.12: koniec za całym „klientowi” — stary koniec ucinał końcówkę słowa)"
   ],
   [
    2202.3,
+   2214.62,
+   "!5. Tani agent: ChatGPT + Hermes (plansza: sprawdź regulamin planu) … „OpenClaw, która” (19.12 B2: część 1)"
+  ],
+  [
+   2219.25,
    2220.2,
-   "!5. Tani agent: ChatGPT + Hermes (plansza: sprawdź regulamin planu) … „OpenClaw, która”"
+   "!5. Tani agent: ChatGPT + Hermes (plansza: sprawdź regulamin planu) … „OpenClaw, która” (19.12 B2: część 2; wycięte: powtórzone „OpenClaw, Claw, Claw, OpenClaw” (20.12 B2/B3, 13:30))"
   ],
   [
    2221.15,
@@ -350,13 +385,33 @@
   ],
   [
    2229.6,
+   2246.99,
+   "!„mieć dosyć gdzieś tu na wierzchu…” + open source: zweryfikuj dostawcę (19.12 B2: pauza 1 s z cichym „yyy” wycięta) (19.12 B2: część 2; wycięte: „eee” po „dosyć”) (19.12 B2: część 1)"
+  ],
+  [
+   2248.46,
    2264.92,
-   "!„mieć dosyć gdzieś tu na wierzchu…” + open source: zweryfikuj dostawcę (19.12 B2: pauza 1 s z cichym „yyy” wycięta) (19.12 B2: część 2; wycięte: „eee” po „dosyć”)"
+   "!„mieć dosyć gdzieś tu na wierzchu…” + open source: zweryfikuj dostawcę (19.12 B2: pauza 1 s z cichym „yyy” wycięta) (19.12 B2: część 2; wycięte: „eee” po „dosyć”) (19.12 B2: część 2; wycięte: „Eee” przed „informatycznych” (20.12 B2, 14:10))"
   ],
   [
    2331.0,
-   2376.8,
-   "skrypty deterministyczne, cron"
+   2332.0,
+   "!skrypty deterministyczne, cron (19.12 B2: część 1)"
+  ],
+  [
+   2332.75,
+   2335.0,
+   "!skrypty deterministyczne, cron (19.12 B2: część 2)"
+  ],
+  [
+   2335.81,
+   2360.45,
+   "!skrypty deterministyczne, cron (19.12 B2: część 3; wycięte: „eee” po „I teraz” (20.12 B2 r8, 14:22); „eee” przed „też tego” (20.12 B2 r8)) (19.12 B2: część 1)"
+  ],
+  [
+   2361.45,
+   2377.07,
+   "!skrypty deterministyczne, cron (19.12 B2: część 3; wycięte: „eee” po „I teraz” (20.12 B2 r8, 14:22); „eee” przed „też tego” (20.12 B2 r8)) (19.12 B2: część 2; wycięte: „eee” między „się” a „bez jakiegokolwiek AI” (20.12 B2 r8, 14:32)) (20.12 B2 r10: koniec za całym „crona” — 2376,63 ucinało słowo w dołku między sylabami)"
   ],
   [
    2387.66,
@@ -375,23 +430,28 @@
   ],
   [
    2479.45,
-   2496.6,
-   "druga miara: głowa"
+   2496.8,
+   "!druga miara: głowa (20.12: koniec za całym „bezsilność” — stary koniec ucinał końcówkę słowa)"
   ],
   [
    2507.0,
-   2518.9,
-   "dobry moment, nie tylko liczbowy"
+   2516.51,
+   "!dobry moment, nie tylko liczbowy (19.12 B2: część 1)"
+  ],
+  [
+   2517.86,
+   2519.033333,
+   "!dobry moment, nie tylko liczbowy (19.12 B2: część 2; wycięte: „Eee” przed „pracowników” (20.12 B2, 16:41))"
   ],
   [
    2519.5,
-   2522.25,
-   "„Agent działa, to po co abonament?”"
+   2522.41,
+   "!„Agent działa, to po co abonament?” (20.12: koniec za całym „abonament” — stary koniec ucinał końcówkę słowa)"
   ],
   [
    2523.6,
-   2583.12,
-   "utrzymanie: modele, tani i drogi model, koszty API"
+   2583.37,
+   "!utrzymanie: modele, tani i drogi model, koszty API (20.12: koniec za całym „zapędzić” — stary koniec ucinał końcówkę słowa)"
   ],
   [
    2593.03,
@@ -410,13 +470,18 @@
   ],
   [
    2637.57,
-   2651.95,
-   "!7. Na co nie wydawać + własne serwery AI (19.12 B2: część 3; wycięte: „mmm” po „że”; „eee” przed „No i ryzyko”)"
+   2652.24,
+   "!7. Na co nie wydawać + własne serwery AI (19.12 B2: część 3; wycięte: „mmm” po „że”; „eee” przed „No i ryzyko”) (20.12: koniec za całym „razy dwa, razy trzy” — stary koniec ucinał końcówkę słowa)"
   ],
   [
    2655.45,
+   2665.7,
+   "!payoff: kartka w 2 kolumnach (19.12 B2: część 1)"
+  ],
+  [
+   2666.65,
    2668.55,
-   "!payoff: kartka w 2 kolumnach"
+   "!payoff: kartka w 2 kolumnach (19.12 B2: część 2; wycięte: „eee” 2666,17–2666,65 przed „serwer” (20.12 B2/B3, 18:51))"
   ],
   [
    2670.98,
@@ -526,6 +591,190 @@
   [
    2593.03,
    "B1: start „Ja na pewno” w krótkim dołku przed nagłosem — „Ja na pewno nie inwestowałbym we własne serwery pod AI” — test transkrypcji sklejki 20.12 — słowa pełne"
+  ],
+  [
+   1868.2,
+   "B0.5/B1: start „Nie definiuje” w szumie po wyciętym „Eee” (brak dołka przed nagłosem) — „samo słowo AI nie definiuje to, co” — test transkrypcji sklejki 20.12 — słowa pełne"
+  ],
+  [
+   1866.6,
+   "B0.5/B1: koniec „AI.” w dołku ciszy przed wyciętym „Eee” — test transkrypcji sklejki 20.12"
+  ],
+  [
+   2248.46,
+   "B0.5/B1: start „informatycznych” w płytkim dołku (-40 dB) po wyciętym „Eee” — „w narzędziach informatycznych, IT, że” — test transkrypcji sklejki 20.12 — słowa pełne"
+  ],
+  [
+   2246.99,
+   "B0.5/B1: koniec „narzędziach” w dołku przed wyciętym „Eee” — test transkrypcji sklejki 20.12"
+  ],
+  [
+   2517.86,
+   "B0.5/B1: start „pracowników” po wyciętym „Eee” (2517,0–2517,86) — „i głowy naszych pracowników” — test transkrypcji sklejki 20.12 — słowa pełne"
+  ],
+  [
+   2516.51,
+   "B0.5/B1: koniec „naszych” w dołku przed wyciętym „Eee” — test transkrypcji sklejki 20.12"
+  ],
+  [
+   316.9,
+   "B1: start „Za co trzeba” po oddechu (cisza cyfrowa 311,4–316,55) — test transkrypcji 20.12 — słowa pełne"
+  ],
+  [
+   394.36,
+   "B0.5/B1: start „te zużycia” w dołku (-40 dB) za wyciętym „mmm” — „żeby liczyć te zużycia” — test transkrypcji sklejki 20.12 — słowa pełne"
+  ],
+  [
+   1972.43,
+   "B0.5/B1: start „poczucie” za wyciętym „yyy” (1971,2–1972,3) — „cały czas poczucie bezpieczeństwa” — test transkrypcji sklejki 20.12 — słowa pełne"
+  ],
+  [
+   1971.17,
+   "B0.5/B1: koniec „czas” w dołku przed „yyy” — test transkrypcji sklejki 20.12"
+  ],
+  [
+   2666.65,
+   "B0.5/B1: start „serwer” w lokalnym dołku za wyciętym „eee” (płaska obwiednia 2666,17–2666,62) — „zużycie, serwer, akceptację” — test transkrypcji sklejki 20.12 — słowa pełne"
+  ],
+  [
+   2665.7,
+   "B0.5/B1: koniec „zużycie” w ciszy (2665,65–2666,13) — test transkrypcji sklejki 20.12"
+  ],
+  [
+   2332.75,
+   "B0.5/B1: start „ciekawa rzecz” w dołku (-47 dB) za wyciętym „eee” 2332,27–2332,72 — „I teraz ciekawa rzecz” — test transkrypcji sklejki 20.12 — słowa pełne"
+  ],
+  [
+   2332.0,
+   "B0.5/B1: koniec „I teraz” w ciszy przed „eee” — test transkrypcji sklejki 20.12"
+  ],
+  [
+   2335.81,
+   "B0.5/B1: start „też tego” w dołku (-59 dB) za wyciętym „eee” 2335,45–2335,8 — „a propos też tego, co macie” — test transkrypcji sklejki 20.12 — słowa pełne"
+  ],
+  [
+   2335.0,
+   "B0.5/B1: koniec „a propos” w ciszy — test transkrypcji sklejki 20.12"
+  ],
+  [
+   364.16,
+   "B0.5/B1: koniec przed płaskim blokiem wypełniacza (dołek ciszy) — test transkrypcji sklejki 20.12 (tekst bez zmian, bez „eee/mmm”)"
+  ],
+  [
+   364.76,
+   "B0.5/B1: start za płaskim blokiem wypełniacza (dołek ciszy) — test transkrypcji sklejki 20.12 — słowa pełne"
+  ],
+  [
+   384.0,
+   "B0.5/B1: koniec przed płaskim blokiem wypełniacza (dołek ciszy) — test transkrypcji sklejki 20.12 (tekst bez zmian, bez „eee/mmm”)"
+  ],
+  [
+   384.96,
+   "B0.5/B1: start za płaskim blokiem wypełniacza (dołek ciszy) — test transkrypcji sklejki 20.12 — słowa pełne"
+  ],
+  [
+   1352.44,
+   "B0.5/B1: koniec przed płaskim blokiem wypełniacza (dołek ciszy) — test transkrypcji sklejki 20.12 (tekst bez zmian, bez „eee/mmm”)"
+  ],
+  [
+   1353.33,
+   "B0.5/B1: start za płaskim blokiem wypełniacza (dołek ciszy) — test transkrypcji sklejki 20.12 — słowa pełne"
+  ],
+  [
+   1358.85,
+   "B0.5/B1: koniec przed płaskim blokiem wypełniacza (dołek ciszy) — test transkrypcji sklejki 20.12 (tekst bez zmian, bez „eee/mmm”)"
+  ],
+  [
+   1359.5,
+   "B0.5/B1: start za płaskim blokiem wypełniacza (dołek ciszy) — test transkrypcji sklejki 20.12 — słowa pełne"
+  ],
+  [
+   1673.34,
+   "B0.5/B1: koniec przed płaskim blokiem wypełniacza (dołek ciszy) — test transkrypcji sklejki 20.12 (tekst bez zmian, bez „eee/mmm”)"
+  ],
+  [
+   1674.41,
+   "B0.5/B1: start za płaskim blokiem wypełniacza (dołek ciszy) — test transkrypcji sklejki 20.12 — słowa pełne"
+  ],
+  [
+   2000.0,
+   "B0.5/B1: koniec przed płaskim blokiem wypełniacza (dołek ciszy) — test transkrypcji sklejki 20.12 (tekst bez zmian, bez „eee/mmm”)"
+  ],
+  [
+   2000.9,
+   "B0.5/B1: start za płaskim blokiem wypełniacza (dołek ciszy) — test transkrypcji sklejki 20.12 — słowa pełne"
+  ],
+  [
+   2214.62,
+   "B0.5/B1: koniec „dla” w dołku (-41 dB) przed powtórzonym „OpenClaw…” — test transkrypcji sklejki 20.12"
+  ],
+  [
+   2219.25,
+   "B0.5/B1: start ostatniego „OpenClaw” w ciszy (-79 dB) — „konkurencja dla OpenClaw, która pozwala” — test transkrypcji sklejki 20.12 — słowa pełne"
+  ],
+  [
+   1674.41,
+   "B0.5/B1: start „Tutaj wracając” za wyciętym przeciągniętym „Więc” (1673,5–1674,2) — „w tych czasach. Tutaj wracając do Google Workspace” — 20.12"
+  ],
+  [
+   2360.45,
+   "B0.5/B1: koniec „się” w ciszy przed „eee” — test transkrypcji sklejki 20.12"
+  ],
+  [
+   2361.45,
+   "B0.5/B1: start „bez” w dołku (-37 dB) za wyciętym „eee” 2360,79–2361,3 — „wykonują one się bez jakiegokolwiek AI” — test transkrypcji sklejki 20.12 — słowa pełne"
+  ],
+  [
+   1622.91,
+   "B0.5/B1: koniec „Fireflies.” w dołku przed porzuconym zdaniem „Bez tego uważam…” — „narzędzie do tworzenia notatek, Fireflies. Tutaj, wracając do Google Workspace” — test transkrypcji sklejki 20.12"
+  ],
+  [
+   2377.07,
+   "B1: koniec za „crona.” w ciszy (-59 dB); stary koniec 2376,63 wypadał w dołku „cro|na” — „czyli zrobić tak zwanego crona” — test transkrypcji 20.12"
+  ],
+  [
+   325.63,
+   "B1: koniec za całym „jednorazowe” na początku ciszy — przegląd końców zakresów 20.12 (render miał urwaną końcówkę)"
+  ],
+  [
+   343.6,
+   "B1: koniec za całym „abonamentowej” na początku ciszy — przegląd końców zakresów 20.12 (render miał urwaną końcówkę)"
+  ],
+  [
+   637.38,
+   "B1: koniec za całym „przepalanych” na początku ciszy — przegląd końców zakresów 20.12 (render miał urwaną końcówkę)"
+  ],
+  [
+   983.04,
+   "B1: koniec za całym „dwa razy tyle” na początku ciszy — przegląd końców zakresów 20.12 (render miał urwaną końcówkę)"
+  ],
+  [
+   2652.24,
+   "B1: koniec za całym „razy dwa, razy trzy” na początku ciszy — przegląd końców zakresów 20.12 (render miał urwaną końcówkę)"
+  ],
+  [
+   107.97,
+   "B1: koniec za całym „rachunku” na początku ciszy — przegląd końców zakresów 20.12"
+  ],
+  [
+   1764.22,
+   "B1: koniec za całym „pozycjach” na początku ciszy — przegląd końców zakresów 20.12"
+  ],
+  [
+   2191.78,
+   "B1: koniec za całym „klientowi” na początku ciszy — przegląd końców zakresów 20.12"
+  ],
+  [
+   2496.8,
+   "B1: koniec za całym „bezsilność” na początku ciszy — przegląd końców zakresów 20.12"
+  ],
+  [
+   2522.41,
+   "B1: koniec za całym „abonament” na początku ciszy — przegląd końców zakresów 20.12"
+  ],
+  [
+   2583.37,
+   "B1: koniec za całym „zapędzić” na początku ciszy — przegląd końców zakresów 20.12"
   ]
  ]
 }

@@ -80,6 +80,30 @@ z mastera mówił tylko „brak segments.json — cięcia w środku niesprawdzon
 - **B2 i B3 zgłaszają wypełniacze i powtórki partiami** (22: cztery rundy). Między rundami szukaj cięcia automatem:
   pary dołków ciszy w oknie, transkrypcja sklejki, wzorzec „ma zostać / ma zniknąć” — szybciej niż ręczne próby.
   Zgłoszenia nie do odtworzenia na gotowym pliku (transkrypcja okna 6 s) idą do raportu „do odsłuchu MK”.
+- **Whisper w pełnym kontekście połyka „eee”, w krótkim oknie (≤ 1,5 s) je słyszy** (23, 20.12: „AI, nie definiuje”
+  bez śladu wypełniacza, a ten sam fragment sam = „Eee, nie”). Wypełniacz w profilu RMS to płaska obwiednia −11…−25 dB
+  przez 0,4–0,9 s, często PO pauzie, a nie przed nią — przy „zużycie, eee, serwer” pierwsze cięcie trafiło w ciszę
+  przed „eee” i ucięło „-cie”. Kolejność: profil RMS → transkrypcja samego podejrzanego bloku → dopiero para cięć.
+  Okno < 0,6 s Whisper zapętla („maxmaxmax…”), więc go nie interpretuj.
+- **Retencja usuwa wstawki z worktree** (niedziela 04:30, reguła `worktree-dup`: plik o rozmiarze jak w Studiu).
+  20.12 zniknęły `ins-mid/ins-outro/ins-yt-sub` i `assemble_episode` padł na `ffprobe`. Poprawka:
+  `assemble_episode.insert_file()` — wstawka z worktree, a gdy jej nie ma, ze wspólnego folderu Studia
+  (`tools/test_assemble_insert_file.py`). Pamięć: `.ai/memory/retencja-kasuje-wstawki-z-worktree.md`.
+- **Przegląd płaskich bloków zamiast gaszenia partii B2/B3** (23, 20.12): w każdym zakresie mastera szukaj płaskiej
+  obwiedni ≥ 0,3 s (stały poziom > −33 dB), transkrybuj sam blok, potem porównaj kontekst z blokiem i bez. Uwaga na
+  fałszywe trafienia: „AI” wymawiane „ej-aj” i przeciągnięte „więc” też są płaskie — cięcie, po którym zostaje okruch
+  słowa < 0,2 s (23: „W…” z „Więc”), to błąd; po każdym `split` sprawdź zakresy krótsze niż 0,6 s.
+- **Falstart przed łącznikiem rozdziału**: kotwica rozdziału w storyboardzie wskazuje pierwsze słowa rozdziału — po
+  wycięciu falstartu („Czyli jednorazowo…” + 5,5 s ciszy cyfrowej) zmień kotwicę, inaczej `assemble_episode` nie znajdzie
+  rozdziału.
+- **Koniec zakresu: transkrypcja, nie znaczniki Whispera ani detektor stuków** (22, 20.12): Whisper potrafi przesunąć
+  słowa o ~0,3 s („zapomina” kończył u niego na 2379,47, a „Dane” stało na ciszy). Końcówka „-na” po krótkiej przerwie
+  wyglądała w B1 jak stuk, więc cofnąłem koniec i wyszło „zapraszają”. Rozstrzyga porównanie transkrypcji do końca
+  zakresu z transkrypcją do początku ciszy. Zweryfikowany stuk zapisuj w `guard_ok` z powodem zawierającym słowo „stuk”,
+  wtedy `rough_cut` ustawia `verified_thump`.
+- **B3 myli oś pliku z wstawkami z osią mastera** (23 r10): zgłosił „plansze 80–440 s przed zdaniem”, ale każda plansza
+  trafiała w swoje zdanie. Takie zarzuty sprawdzaj na `build/work/final-words/<id>.json` (oś renderu = oś mastera),
+  zanim zaczniesz grzebać w remapie.
 
 Powiązane: [[2026-12-17-broll-we-wspolnym-folderze-guard-storyboardow]] (projects/recording-library/ai/decisions),
 skill `montaz-wideo` (bramki B0–B5).

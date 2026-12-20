@@ -959,7 +959,7 @@
     "ins-bye"
    ]
   ],
-  "chapters": "0:00 W tym odcinku\n0:20 Wstęp\n0:53 AI w całej firmie naraz to utopia\n2:07 7 rzeczy, które sprawdzam zawsze\n2:20 1. Minimalny audyt, zanim cokolwiek kupisz\n5:13 2. Pięć sygnałów: gdzie zacząć\n8:42 Jeden proces od początku do końca\n10:17 3. System albo skrypt zamiast AI\n11:58 4. Na co uważać\n14:54 5. Jedno źródło prawdy\n16:08 6. Agent pisze szkic, nie wysyła\n17:35 7. Test na najtrudniejszym i pomiar\n19:48 Podsumowanie: weź kartkę",
+  "chapters": "0:00 W tym odcinku\n0:20 Wstęp\n0:53 AI w całej firmie naraz to utopia\n2:03 7 rzeczy, które sprawdzam zawsze\n2:15 1. Minimalny audyt, zanim cokolwiek kupisz\n5:07 2. Pięć sygnałów: gdzie zacząć\n8:34 Jeden proces od początku do końca\n10:05 3. System albo skrypt zamiast AI\n11:43 4. Na co uważać\n14:37 5. Jedno źródło prawdy\n15:49 6. Agent pisze szkic, nie wysyła\n17:14 7. Test na najtrudniejszym i pomiar\n19:24 Podsumowanie: weź kartkę",
   "chapter_list": [
    {
     "t": 0.0,
@@ -974,43 +974,43 @@
     "title": "AI w całej firmie naraz to utopia"
    },
    {
-    "t": 127.4,
+    "t": 123.4,
     "title": "7 rzeczy, które sprawdzam zawsze"
    },
    {
-    "t": 140.3,
+    "t": 135.4,
     "title": "1. Minimalny audyt, zanim cokolwiek kupisz"
    },
    {
-    "t": 313.2,
+    "t": 307.0,
     "title": "2. Pięć sygnałów: gdzie zacząć"
    },
    {
-    "t": 522.4,
+    "t": 514.2,
     "title": "Jeden proces od początku do końca"
    },
    {
-    "t": 617.0,
+    "t": 605.8,
     "title": "3. System albo skrypt zamiast AI"
    },
    {
-    "t": 718.2,
+    "t": 703.8,
     "title": "4. Na co uważać"
    },
    {
-    "t": 894.0,
+    "t": 877.4,
     "title": "5. Jedno źródło prawdy"
    },
    {
-    "t": 968.1,
+    "t": 949.6,
     "title": "6. Agent pisze szkic, nie wysyła"
    },
    {
-    "t": 1055.2,
+    "t": 1034.6,
     "title": "7. Test na najtrudniejszym i pomiar"
    },
    {
-    "t": 1188.2,
+    "t": 1164.5,
     "title": "Podsumowanie: weź kartkę"
    }
   ],
@@ -1040,25 +1040,25 @@
     "length": 1.8
    },
    {
-    "t": 692.7,
+    "t": 678.2,
     "id": "ins-mid",
     "label": "wstawka w środku",
     "length": 25.6
    },
    {
-    "t": 1233.3,
+    "t": 1205.2,
     "id": "ins-outro",
     "label": "zakończenie",
     "length": 15.9
    },
    {
-    "t": 1249.2,
+    "t": 1221.1,
     "id": "ins-yt-sub",
     "label": "plansza Subskrybuj",
     "length": 7.9
    },
    {
-    "t": 1257.1,
+    "t": 1229.0,
     "id": "ins-bye",
     "label": "ins-bye",
     "length": 4.9
@@ -1096,7 +1096,7 @@
     "ins-bye"
    ]
   ],
-  "chapters": "0:00 W tym odcinku\n0:21 Wstęp\n0:54 Ile naprawdę kosztuje AI w firmie\n1:17 7 rzeczy o kosztach AI\n2:10 1. Raz czy co miesiąc\n3:47 2. Abonamenty i zużycie\n6:31 3. Przegląd subskrypcji: z czego zrezygnowałem\n9:55 4. Ile kosztuje wdrożenie: nasze ceny\n13:54 5. Tani agent i skrypty bez tokenów\n15:52 6. Jak policzyć, czy się opłaca\n18:10 7. Na co nie wydawać w 2027\n19:18 Podsumowanie: dwie kolumny",
+  "chapters": "0:00 W tym odcinku\n0:21 Wstęp\n0:54 Ile naprawdę kosztuje AI w firmie\n1:17 7 rzeczy o kosztach AI\n2:10 1. Raz czy co miesiąc\n3:35 2. Abonamenty i zużycie\n6:14 3. Przegląd subskrypcji: z czego zrezygnowałem\n9:31 4. Ile kosztuje wdrożenie: nasze ceny\n13:10 5. Tani agent i skrypty bez tokenów\n14:58 6. Jak policzyć, czy się opłaca\n17:15 7. Na co nie wydawać w 2027\n18:11 Podsumowanie: dwie kolumny",
   "chapter_list": [
    {
     "t": 0.0,
@@ -1111,39 +1111,39 @@
     "title": "Ile naprawdę kosztuje AI w firmie"
    },
    {
-    "t": 77.8,
+    "t": 77.7,
     "title": "7 rzeczy o kosztach AI"
    },
    {
-    "t": 130.7,
+    "t": 130.5,
     "title": "1. Raz czy co miesiąc"
    },
    {
-    "t": 227.4,
+    "t": 215.9,
     "title": "2. Abonamenty i zużycie"
    },
    {
-    "t": 391.4,
+    "t": 374.6,
     "title": "3. Przegląd subskrypcji: z czego zrezygnowałem"
    },
    {
-    "t": 595.5,
+    "t": 571.8,
     "title": "4. Ile kosztuje wdrożenie: nasze ceny"
    },
    {
-    "t": 834.8,
+    "t": 790.6,
     "title": "5. Tani agent i skrypty bez tokenów"
    },
    {
-    "t": 952.4,
+    "t": 898.8,
     "title": "6. Jak policzyć, czy się opłaca"
    },
    {
-    "t": 1090.3,
+    "t": 1035.6,
     "title": "7. Na co nie wydawać w 2027"
    },
    {
-    "t": 1158.9,
+    "t": 1091.9,
     "title": "Podsumowanie: dwie kolumny"
    }
   ],
@@ -1173,25 +1173,25 @@
     "length": 1.8
    },
    {
-    "t": 570.0,
+    "t": 546.2,
     "id": "ins-mid",
     "label": "wstawka w środku",
     "length": 25.6
    },
    {
-    "t": 1197.3,
+    "t": 1125.1,
     "id": "ins-outro",
     "label": "zakończenie",
     "length": 15.9
    },
    {
-    "t": 1213.2,
+    "t": 1141.0,
     "id": "ins-yt-sub",
     "label": "plansza Subskrybuj",
     "length": 7.9
    },
    {
-    "t": 1221.1,
+    "t": 1148.9,
     "id": "ins-bye",
     "label": "ins-bye",
     "length": 4.9

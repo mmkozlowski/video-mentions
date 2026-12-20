@@ -17,6 +17,7 @@ po przesunięciu — do opisu odcinka w Studiu).
   python3 tools/assemble_episode.py --dry ep-doram  # tylko punkty cięcia i rozdziały
 """
 import json
+import os
 import re
 import subprocess
 import sys
@@ -28,6 +29,9 @@ from sources import BUILD, DATA, LIBRARY, load_clips
 FINAL_WORDS = BUILD / "work" / "final-words"   # transkrypcja GOTOWEGO renderu (mlx, czasy słów)
 
 FINAL = P.FINAL
+# wspólny folder Studia (export_studio.SAMPLES) — stąd wstawki, gdy w worktree ich nie ma (insert_file)
+STUDIO_SAMPLES = (Path(os.path.expanduser(os.environ.get("STUDIO_SHARED", "~/Media/flowbiz-wideo")))
+                  / "projects" / FINAL.parent.parent.name / "final" / "samples")
 ENDCARD = 2.5          # plansza końcowa youtube (package.py, end_len)
 
 # Paski z „Miniaturki Youtube.mp4” jako maska L (pasek z logo z boku, dolny z CTA „Umów się na
@@ -197,6 +201,18 @@ def duration(path):
     out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(path)],
                          capture_output=True, text=True, check=True).stdout
     return float(out.strip())
+
+
+def insert_file(insert, local=None, shared=None):
+    """Plik wstawki (ins-*): z final/samples worktree, a gdy go tam nie ma — ze wspólnego folderu Studia.
+    20.12: retencja (media_retention, niedziela 04:30) usuwa z worktree kopie plików identycznych ze Studiem;
+    zniknęły ins-mid/ins-outro/ins-yt-sub i składanie odcinka padało na ffprobe."""
+    name = f"{insert}__youtube-F.mp4"
+    path = (local or FINAL) / name
+    if path.exists():
+        return path
+    fallback = (shared or STUDIO_SAMPLES) / name
+    return fallback if fallback.exists() else path
 
 
 def render_words(clip_id):
@@ -384,7 +400,7 @@ def plan_segments(clip_id):
         if t > cursor + 0.01:   # dwie wstawki w jednym miejscu (gag + zamknięcie) — bez pustego kawałka
             segments.append(("episode", cursor, t))
         length = (STING_LEN if insert == STING else GAGS[insert]["length"] if insert in GAGS
-                  else duration(FINAL / f"{insert}__youtube-F.mp4"))
+                  else duration(insert_file(insert)))
         segments.append(("insert", insert, length, t))
         cursor = t
     # 17.11: po wstawkach END wracał ogon treści (0,35 s twarzy z planszą) przed logo — po „Do zobaczenia” mignięcie
@@ -478,7 +494,7 @@ def build(clip_id, dry=False):
     for seg in segments:
         if seg[0] == "insert" and seg[1] not in insert_inputs and seg[1] not in GAGS and seg[1] != STING:
             insert_inputs[seg[1]] = inputs.count("-i")
-            inputs += ["-i", str(FINAL / f"{seg[1]}__youtube-F.mp4")]
+            inputs += ["-i", str(insert_file(seg[1]))]
     master = LIBRARY / clip_id / "master.mp4"   # czysty głos fragmentów, bez podkładu odcinka
 
     def source_slice(path, a, b):

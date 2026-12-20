@@ -30,7 +30,7 @@
    "7 rzeczy o kosztach AI"
   ],
   [
-   "Czyli jednorazowo",
+   "Za co trzeba zapłacić",
    "1. Raz czy co miesiąc"
   ],
   [
@@ -54,7 +54,7 @@
    "6. Jak policzyć, czy się opłaca"
   ],
   [
-   "Więc na razie nie inwestowałbym",
+   "Ja na pewno nie inwestowałbym",
    "7. Na co nie wydawać w 2027"
   ],
   [
@@ -65,7 +65,7 @@
  "events": [
   {
    "type": "slate",
-   "at": 44.24,
+   "at": 44.14,
    "until": "+3.6",
    "kicker": "Rozdział 2",
    "text": "7 rzeczy o kosztach AI",
@@ -73,43 +73,43 @@
   },
   {
    "type": "list",
-   "at": 45.74,
-   "until": 96.73,
+   "at": 45.64,
+   "until": 96.63,
    "kicker": "7 rzeczy na 2027",
    "items": [
     {
      "text": "Raz czy co miesiąc",
-     "at": 47.98
+     "at": 47.88
     },
     {
      "text": "Abonamenty i zużycie",
-     "at": 53.46
+     "at": 53.36
     },
     {
      "text": "Przegląd subskrypcji",
-     "at": 58.72
+     "at": 58.62
     },
     {
      "text": "Ile kosztuje wdrożenie",
-     "at": 66.6
+     "at": 66.5
     },
     {
      "text": "Tani agent i skrypty",
-     "at": 75.3
+     "at": 75.2
     },
     {
      "text": "Czy się opłaca",
-     "at": 84.42
+     "at": 84.32
     },
     {
      "text": "Na co nie wydawać",
-     "at": 91.3
+     "at": 91.2
     }
    ]
   },
   {
    "type": "slate",
-   "at": 97.13,
+   "at": 96.87,
    "until": "+3.6",
    "kicker": "Rozdział 3",
    "text": "1. Raz czy co miesiąc",
@@ -117,47 +117,47 @@
   },
   {
    "type": "list",
-   "at": 100.93,
+   "at": 96.87,
    "until": "+10",
    "kicker": "Płacisz raz",
    "items": [
     {
      "text": "Audyt",
-     "at": 107.73
+     "at": 99.63
     },
     {
      "text": "Konsultacje",
-     "at": 108.73
+     "at": 100.63
     },
     {
      "text": "Wdrożenie",
-     "at": 110.23
+     "at": 102.13
     }
    ]
   },
   {
    "type": "list",
-   "at": 119.34,
+   "at": 111.84,
    "until": "+12",
    "kicker": "Płacisz co miesiąc",
    "items": [
     {
      "text": "Subskrypcje",
-     "at": 121.68
+     "at": 114.18
     },
     {
      "text": "API (tokeny)",
-     "at": 142.8
+     "at": 134.71
     },
     {
      "text": "Serwer i utrzymanie",
-     "at": 163.8
+     "at": 154.3
     }
    ]
   },
   {
    "type": "title",
-   "at": 163.8,
+   "at": 154.3,
    "until": "+8",
    "zone": "lower",
    "kicker": "Dwa liczniki",
@@ -165,7 +165,7 @@
   },
   {
    "type": "slate",
-   "at": 191.78,
+   "at": 182.28,
    "until": "+3.6",
    "kicker": "Rozdział 4",
    "text": "2. Abonamenty i zużycie",
@@ -173,7 +173,7 @@
   },
   {
    "type": "list",
-   "at": 192.78,
+   "at": 183.28,
    "until": "+14",
    "kicker": "Abonament za osobę / mies., netto",
    "items": [
@@ -197,7 +197,7 @@
   },
   {
    "type": "title",
-   "at": 245.34,
+   "at": 236.21,
    "until": "+7",
    "zone": "lower",
    "kicker": "Pamięć zamiast czatu od zera",
@@ -205,7 +205,7 @@
   },
   {
    "type": "list",
-   "at": 256.4,
+   "at": 247.27,
    "until": "+11",
    "kicker": "Agent: 1000 faktur / mies., samo API",
    "items": [
@@ -229,7 +229,7 @@
   },
   {
    "type": "title",
-   "at": 275.91,
+   "at": 266.78,
    "until": "+6",
    "zone": "lower",
    "kicker": "Serwer pod agenta (VPS)",
@@ -237,7 +237,7 @@
   },
   {
    "type": "title",
-   "at": 299.93,
+   "at": 290.8,
    "until": "+6",
    "zone": "lower",
    "kicker": "Słyszałem o przypadku",
@@ -245,7 +245,7 @@
   },
   {
    "type": "title",
-   "at": 346.97,
+   "at": 337.84,
    "until": "+6",
    "zone": "lower",
    "kicker": "Od 1.01.2027",
@@ -253,7 +253,7 @@
   },
   {
    "type": "slate",
-   "at": 349.7,
+   "at": 341.03,
    "until": "+3.6",
    "kicker": "Rozdział 5",
    "text": "3. Przegląd subskrypcji: z czego zrezygnowałem",
@@ -261,7 +261,7 @@
   },
   {
    "type": "title",
-   "at": 353.7,
+   "at": 345.03,
    "until": "+9",
    "zone": "lower",
    "kicker": "Do wypełnienia",
@@ -269,7 +269,7 @@
   },
   {
    "type": "title",
-   "at": 422.52,
+   "at": 413.85,
    "until": "+7",
    "zone": "lower",
    "kicker": "To, co zawsze powtarzam",
@@ -277,27 +277,27 @@
   },
   {
    "type": "list",
-   "at": 462.95,
+   "at": 452.74,
    "until": "+34",
    "kicker": "Z czego zrezygnowałem",
    "items": [
     {
      "text": "Ankiety NPS (~20 $)",
-     "at": 465.43
+     "at": 455.22
     },
     {
      "text": "Notion",
-     "at": 479.54
+     "at": 469.33
     },
     {
      "text": "Canva",
-     "at": 493.29
+     "at": 483.08
     }
    ]
   },
   {
    "type": "title",
-   "at": 505.62,
+   "at": 495.41,
    "until": "+8",
    "zone": "lower",
    "kicker": "Zostaje albo doszło",
@@ -305,7 +305,7 @@
   },
   {
    "type": "slate",
-   "at": 525.72,
+   "at": 508.58,
    "until": "+3.6",
    "kicker": "Rozdział 6",
    "text": "4. Ile kosztuje wdrożenie: nasze ceny",
@@ -313,7 +313,7 @@
   },
   {
    "type": "title",
-   "at": 552.65,
+   "at": 535.51,
    "until": "+6",
    "zone": "lower",
    "kicker": "Nie podasz ceny?",
@@ -321,23 +321,23 @@
   },
   {
    "type": "list",
-   "at": 578.48,
+   "at": 559.95,
    "until": "+10",
    "kicker": "U nas, ceny netto",
    "items": [
     {
      "text": "Audyt od ok. 6 tys. zł",
-     "at": 579.08
+     "at": 560.55
     },
     {
      "text": "Pilotaż od 15 tys. zł",
-     "at": 580.08
+     "at": 561.55
     }
    ]
   },
   {
    "type": "title",
-   "at": 602.91,
+   "at": 584.38,
    "until": "+7",
    "zone": "lower",
    "kicker": "Pilotaż",
@@ -345,59 +345,59 @@
   },
   {
    "type": "list",
-   "at": 640.44,
+   "at": 619.74,
    "until": "+20",
    "kicker": "Od czego zależy cena",
    "items": [
     {
      "text": "Ile narzędzi",
-     "at": 642.25
+     "at": 621.55
     },
     {
      "text": "Ile integracji",
-     "at": 643.01
+     "at": 622.31
     },
     {
      "text": "Skąd dane",
-     "at": 644.52
+     "at": 623.82
     },
     {
      "text": "Czy proces jest opisany",
-     "at": 653.6
+     "at": 632.9
     },
     {
      "text": "Poziom agenta",
-     "at": 656.03
+     "at": 635.33
     },
     {
      "text": "Ile osób",
-     "at": 659.36
+     "at": 638.66
     }
    ]
   },
   {
    "type": "list",
-   "at": 663.33,
+   "at": 642.63,
    "until": "+16",
    "kicker": "Trzy poziomy agenta",
    "items": [
     {
      "text": "Czyta i przygotowuje",
-     "at": 663.33
+     "at": 642.63
     },
     {
      "text": "Działa po akceptacji",
-     "at": 673.45
+     "at": 652.75
     },
     {
      "text": "Sam, w granicach",
-     "at": 726.2
+     "at": 705.5
     }
    ]
   },
   {
    "type": "chat",
-   "at": 694.19,
+   "at": 673.49,
    "until": "+12",
    "app": "telegram",
    "bot": "Agent poczty",
@@ -406,13 +406,13 @@
      "side": "bot",
      "text": "Nowy mail od dystrybutora. Szkic odpowiedzi gotowy (bez wysyłki).",
      "buttons": true,
-     "at": 694.69
+     "at": 673.99
     }
    ]
   },
   {
    "type": "title",
-   "at": 732.21,
+   "at": 711.51,
    "until": "+7",
    "zone": "lower",
    "kicker": "U mnie",
@@ -420,7 +420,7 @@
   },
   {
    "type": "slate",
-   "at": 751.79,
+   "at": 731.39,
    "until": "+3.6",
    "kicker": "Rozdział 7",
    "text": "5. Tani agent i skrypty bez tokenów",
@@ -428,7 +428,7 @@
   },
   {
    "type": "title",
-   "at": 761.41,
+   "at": 741.01,
    "until": "+7",
    "zone": "lower",
    "kicker": "Zanim podepniesz abonament",
@@ -436,7 +436,7 @@
   },
   {
    "type": "title",
-   "at": 804.22,
+   "at": 777.73,
    "until": "+7",
    "zone": "lower",
    "kicker": "Open source",
@@ -444,7 +444,7 @@
   },
   {
    "type": "title",
-   "at": 815.89,
+   "at": 787.84,
    "until": "+7",
    "zone": "lower",
    "kicker": "Skrypt deterministyczny",
@@ -452,7 +452,7 @@
   },
   {
    "type": "slate",
-   "at": 868.23,
+   "at": 839.66,
    "until": "+3.6",
    "kicker": "Rozdział 8",
    "text": "6. Jak policzyć, czy się opłaca",
@@ -460,32 +460,32 @@
   },
   {
    "type": "list",
-   "at": 868.23,
+   "at": 839.66,
    "until": "+22",
    "kicker": "Koszt miesięczny",
    "items": [
     {
      "text": "Abonament × osoby",
-     "at": 869.11
+     "at": 840.54
     },
     {
      "text": "Użycie × 3",
-     "at": 871.67
+     "at": 843.1
     },
     {
      "text": "Serwer",
-     "at": 873.55
+     "at": 844.98
     },
     {
      "text": "Akceptacje i utrzymanie",
-     "at": 874.83
+     "at": 846.26
     }
    ]
   },
   {
    "type": "beat",
    "style": "reveal",
-   "at": 907.72,
+   "at": 879.15,
    "until": "+4",
    "label": "Firma na 10 osób (przykład)",
    "lines": [
@@ -499,7 +499,7 @@
   },
   {
    "type": "title",
-   "at": 915.07,
+   "at": 886.5,
    "until": "+7",
    "zone": "lower",
    "kicker": "Druga miara",
@@ -507,7 +507,7 @@
   },
   {
    "type": "title",
-   "at": 977.1,
+   "at": 947.04,
    "until": "+7",
    "zone": "lower",
    "kicker": "Dobór modeli",
@@ -515,7 +515,7 @@
   },
   {
    "type": "slate",
-   "at": 1006.07,
+   "at": 976.44,
    "until": "+3.6",
    "kicker": "Rozdział 9",
    "text": "7. Na co nie wydawać w 2027",
@@ -524,7 +524,7 @@
   {
    "type": "beat",
    "style": "slam",
-   "at": 1006.07,
+   "at": 976.44,
    "until": "+3.6",
    "label": "Na co nie wydawać",
    "lines": [
@@ -535,7 +535,7 @@
   },
   {
    "type": "slate",
-   "at": 1062.01,
+   "at": 1032.71,
    "until": "+3.6",
    "kicker": "Rozdział 10",
    "text": "Podsumowanie: dwie kolumny",
@@ -543,21 +543,21 @@
   },
   {
    "type": "list",
-   "at": 1063.51,
+   "at": 1034.21,
    "until": "+22",
    "kicker": "Twoja kartka",
    "items": [
     {
      "text": "Jednorazowo",
-     "at": 1064.19
+     "at": 1034.89
     },
     {
      "text": "Co miesiąc",
-     "at": 1068.71
+     "at": 1039.41
     },
     {
      "text": "Za darmo",
-     "at": 1075.23
+     "at": 1044.96
     }
    ]
   }

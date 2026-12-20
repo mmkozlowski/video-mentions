@@ -1,0 +1,95 @@
+{
+ "id": "ep-ai-23",
+ "file": "final/samples/ep-ai-23__youtube-F--with-inserts.mp4",
+ "model": "opus",
+ "checked_at": "2026-12-20T07:03:49",
+ "ok": false,
+ "items": {
+  "A": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Na cięciach nie słychać urwanych słów. Ucięte wyrazy w opisach cięć („to kej”, „nazwę”, „przeszedli”) leżą na brzegu 2-sekundowego okna, nie na sklejce."
+  },
+  "B": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "C": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "„albo wykradną, zostaną Wam klucze” brzmi niezręcznie, ale da się zrozumieć. To przejęzyczenie z nagrania, nie skutek montażu."
+  },
+  "D": {
+   "ok": false,
+   "quote": "…ale też nie muszą, oczywiście, ale, ale wrzucają klucze API…",
+   "time": 334.44,
+   "note": "Po dwóch blisko położonych cięciach (334,00 i 334,44) zostało powtórzone „ale, ale”: okno cięcia 35 je słyszy. Do sprawdzenia przy okazji: w oknie cięcia 11 (139,56) słychać „Są też agencje, eee,”. „Agencje” jest rozciągnięte (1,2 s), a okno cięcia 12 tego „eee” już nie ma, więc nie jest to pewne."
+  },
+  "E": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Hook 0–21 s składa się z pełnych zdań („sama licencja nie wystarczy… skrypt może nie palić ani złotówki”)."
+  },
+  "F": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Hermes, SaaS, cron, VPS i orkiestrator są wyjaśnione w mowie. OpenClaw pada tylko jako punkt odniesienia dla Hermesa."
+  },
+  "G": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Klatki z pary cięcia 35 pokazują planszę „Notatki ze spotkań, Google Workspace z Gemini”, która według storyboardu stoi na osi mastera około 495 s. Wygląda to na rozjazd osi czasu przy wyciąganiu klatek, więc ich porównanie dla G nie jest miarodajne."
+  },
+  "H": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": "Ceny modeli i abonamentów w storyboardzie mają datę weryfikacji 13.12 albo 19.12.2026, czyli mieszczą się w 14 dniach. Nie widać znaczników roboczych."
+  },
+  "I": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "J": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "K": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "L": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "M": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  },
+  "N": {
+   "ok": true,
+   "quote": "",
+   "time": null,
+   "note": ""
+  }
+ },
+ "notatka_mk": "Około 334 s zostało „oczywiście, ale, ale wrzucają”. Wytnij jedno „ale”, żeby było „ale wrzucają klucze API”. Przy 139,5 s posłuchaj, czy po „Są też agencje” nie zostało „eee” przed „które tworzą agentów”.",
+ "uwagi": []
+}
