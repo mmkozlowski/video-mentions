@@ -126,7 +126,7 @@ SKIP_GREETING = {"ep-8-wdrozen": 1.34,   # „Cześć!” 0,68–1,28 → „Zro
 # zamrożony” + „ten cały wstęp zrobiłbym jeszcze przed pokazaniem — nazywam się Mateusz Kozłowski”. Odcinki z tego
 # zbioru zaczynają się od wstawek START (przedstawienie), potem fragmenty „W tym odcinku”, potem odcinek — bez
 # stopklatki z jinglem i bez „Dobra, wracamy do tematu” (z tematu nie wyszliśmy).
-INTRO_FIRST = {"ep-ai-23"}
+INTRO_FIRST = {"ep-ai-22", "ep-ai-23"}   # AI 22: decyzja MK 22.12 („takie samo otwarcie jak AI 23”)
 STING = "jingle-sting"
 STING_LEN = 1.6
 # 18.12: „Technology startup” (13.12) to był utwór z Pixabay (Jonas Blakewood) → roszczenie Content ID na VacuActiv.
@@ -194,7 +194,7 @@ PLAN = {
                      # MK 13.12: gag „przymiotnik” (18:18, 3 s) usunięty
                      ("before:No dobra", "ins-outro")],
     "ep-module": [("START", STING), ("START", "ins-intro"), ("START", "ins-back"), ("Słownik pojęć", "ins-mid-long"), ("END", "ins-outro")],
-    "ep-ai-22": [("START", STING), ("START", "ins-intro"), ("START", "ins-back"), ("4. Na co uważać", "ins-mid"),
+    "ep-ai-22": [("START", "ins-intro"), ("4. Na co uważać", "ins-mid"),   # INTRO_FIRST
                  ("END", "ins-outro"), ("END", "ins-yt-sub"), ("END", "ins-bye")],
     "ep-ai-23": [("START", "ins-intro"),   # INTRO_FIRST: przedstawienie → fragmenty → odcinek
                  ("4. Ile kosztuje wdrożenie: nasze ceny", "ins-mid"),
