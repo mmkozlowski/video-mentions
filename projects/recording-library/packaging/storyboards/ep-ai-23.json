@@ -90,7 +90,8 @@
    "until": "+3.6",
    "kicker": "Rozdział 2",
    "text": "7 rzeczy o kosztach AI",
-   "pip": false
+   "pip": false,
+   "sub": "Za co naprawdę płacisz, wdrażając AI?"
   },
   {
    "type": "list",
@@ -190,7 +191,8 @@
    "until": "+3.6",
    "kicker": "Rozdział 4",
    "text": "2. Abonamenty i zużycie",
-   "pip": false
+   "pip": false,
+   "sub": "Ile kosztuje AI co miesiąc?"
   },
   {
    "type": "list",
@@ -278,7 +280,8 @@
    "until": "+3.6",
    "kicker": "Rozdział 5",
    "text": "3. Przegląd subskrypcji: z czego zrezygnowałem",
-   "pip": false
+   "pip": false,
+   "sub": "Za które narzędzia płacisz niepotrzebnie?"
   },
   {
    "type": "title",
@@ -445,7 +448,8 @@
    "until": "+3.6",
    "kicker": "Rozdział 7",
    "text": "5. Tani agent i skrypty bez tokenów",
-   "pip": false
+   "pip": false,
+   "sub": "Jak mieć agenta, który nie pali tokenów?"
   },
   {
    "type": "title",
@@ -477,7 +481,8 @@
    "until": "+3.6",
    "kicker": "Rozdział 8",
    "text": "6. Jak policzyć, czy się opłaca",
-   "pip": false
+   "pip": false,
+   "sub": "Skąd wiesz, że to się opłaca?"
   },
   {
    "type": "list",
@@ -540,7 +545,8 @@
    "until": "+3.6",
    "kicker": "Rozdział 9",
    "text": "7. Na co nie wydawać w 2027",
-   "pip": false
+   "pip": false,
+   "sub": "Na co szkoda pieniędzy w 2027?"
   },
   {
    "type": "beat",
@@ -560,7 +566,8 @@
    "until": "+3.6",
    "kicker": "Rozdział 10",
    "text": "Podsumowanie: dwie kolumny",
-   "pip": false
+   "pip": false,
+   "sub": "Ile wyjdzie w Twojej firmie?"
   },
   {
    "type": "list",
@@ -693,6 +700,41 @@
    "text": "Sama licencja to za mało",
    "verified": "2026-12-22",
    "source": "nagłówek bez kwoty ani warunku licencji; teza z nagrania 13.12 (zajawka), logo ChatGPT/Claude/Gemini — uwaga MK 20.12 (0:10)"
+  },
+  {
+   "text": "Za co naprawdę płacisz, wdrażając AI?",
+   "verified": "2026-12-22",
+   "source": "pytanie otwierające rozdział (MK 22.12, utrzymanie widza), bez kwoty ani warunku licencji"
+  },
+  {
+   "text": "Ile kosztuje AI co miesiąc?",
+   "verified": "2026-12-22",
+   "source": "pytanie otwierające rozdział (MK 22.12, utrzymanie widza), bez kwoty ani warunku licencji"
+  },
+  {
+   "text": "Za które narzędzia płacisz niepotrzebnie?",
+   "verified": "2026-12-22",
+   "source": "pytanie otwierające rozdział (MK 22.12, utrzymanie widza), bez kwoty ani warunku licencji"
+  },
+  {
+   "text": "Jak mieć agenta, który nie pali tokenów?",
+   "verified": "2026-12-22",
+   "source": "pytanie otwierające rozdział (MK 22.12, utrzymanie widza), bez kwoty ani warunku licencji"
+  },
+  {
+   "text": "Skąd wiesz, że to się opłaca?",
+   "verified": "2026-12-22",
+   "source": "pytanie otwierające rozdział (MK 22.12, utrzymanie widza), bez kwoty ani warunku licencji"
+  },
+  {
+   "text": "Na co szkoda pieniędzy w 2027?",
+   "verified": "2026-12-22",
+   "source": "pytanie otwierające rozdział (MK 22.12, utrzymanie widza), bez kwoty ani warunku licencji"
+  },
+  {
+   "text": "Ile wyjdzie w Twojej firmie?",
+   "verified": "2026-12-22",
+   "source": "pytanie otwierające rozdział (MK 22.12, utrzymanie widza), bez kwoty ani warunku licencji"
   }
  ]
 }

@@ -64,6 +64,24 @@
  "events": [
   {
    "type": "title",
+   "at": 0.2,
+   "until": 3.8,
+   "zone": "lower",
+   "kicker": "Jak wdrożyć AI w firmie",
+   "text": "Wszystko naraz *to utopia",
+   "note": "22.12 MK: do 0:15 problem z tytułu na ekranie"
+  },
+  {
+   "type": "title",
+   "at": 4.0,
+   "until": 11.7,
+   "zone": "lower",
+   "kicker": "Agent po miesiącu",
+   "text": "70% → *94% skuteczności",
+   "note": "22.12 MK: do 0:15 wynik na ekranie"
+  },
+  {
+   "type": "title",
    "at": 33.01,
    "until": "+6",
    "zone": "lower",
@@ -99,7 +117,8 @@
    "until": "+3.6",
    "kicker": "Rozdział 2",
    "text": "7 rzeczy, które sprawdzam zawsze",
-   "pip": false
+   "pip": false,
+   "sub": "Co sprawdzić, zanim wydasz złotówkę na AI?"
   },
   {
    "type": "list",
@@ -143,7 +162,8 @@
    "until": "+3.6",
    "kicker": "Rozdział 3",
    "text": "1. Minimalny audyt, zanim cokolwiek kupisz",
-   "pip": false
+   "pip": false,
+   "sub": "Od czego zacząć, zanim cokolwiek kupisz?"
   },
   {
    "type": "title",
@@ -183,7 +203,8 @@
    "until": "+3.6",
    "kicker": "Rozdział 4",
    "text": "2. Pięć sygnałów: gdzie zacząć",
-   "pip": false
+   "pip": false,
+   "sub": "Gdzie w Twojej firmie AI da najwięcej?"
   },
   {
    "type": "list",
@@ -360,7 +381,8 @@
    "until": "+3.6",
    "kicker": "Rozdział 5",
    "text": "Jeden proces od początku do końca",
-   "pip": false
+   "pip": false,
+   "sub": "Dlaczego jeden proces, a nie pięć?"
   },
   {
    "type": "list",
@@ -392,7 +414,8 @@
    "until": "+3.6",
    "kicker": "Rozdział 6",
    "text": "3. System albo skrypt zamiast AI",
-   "pip": false
+   "pip": false,
+   "sub": "Czy na pewno potrzebujesz AI?"
   },
   {
    "type": "list",
@@ -566,7 +589,8 @@
    "until": "+3.6",
    "kicker": "Rozdział 8",
    "text": "5. Jedno źródło prawdy",
-   "pip": false
+   "pip": false,
+   "sub": "Skąd agent ma wiedzieć, co jest aktualne?"
   },
   {
    "type": "title",
@@ -626,7 +650,8 @@
    "until": "+3.6",
    "kicker": "Rozdział 10",
    "text": "7. Test na najtrudniejszym i pomiar",
-   "pip": false
+   "pip": false,
+   "sub": "Skąd wiesz, że agent naprawdę działa?"
   },
   {
    "type": "title",
@@ -658,7 +683,8 @@
    "until": "+3.6",
    "kicker": "Rozdział 11",
    "text": "Podsumowanie: weź kartkę",
-   "pip": false
+   "pip": false,
+   "sub": "Od czego zaczniesz w swojej firmie?"
   },
   {
    "type": "title",
@@ -689,6 +715,56 @@
    "text": "~100 H",
    "verified": "2026-12-19",
    "source": "case-study 02, etykiety"
+  },
+  {
+   "text": "Co sprawdzić, zanim wydasz złotówkę na AI?",
+   "verified": "2026-12-22",
+   "source": "pytanie otwierające rozdział (MK 22.12, utrzymanie widza), bez kwoty ani warunku licencji"
+  },
+  {
+   "text": "Od czego zacząć, zanim cokolwiek kupisz?",
+   "verified": "2026-12-22",
+   "source": "pytanie otwierające rozdział (MK 22.12, utrzymanie widza), bez kwoty ani warunku licencji"
+  },
+  {
+   "text": "Gdzie w Twojej firmie AI da najwięcej?",
+   "verified": "2026-12-22",
+   "source": "pytanie otwierające rozdział (MK 22.12, utrzymanie widza), bez kwoty ani warunku licencji"
+  },
+  {
+   "text": "Dlaczego jeden proces, a nie pięć?",
+   "verified": "2026-12-22",
+   "source": "pytanie otwierające rozdział (MK 22.12, utrzymanie widza), bez kwoty ani warunku licencji"
+  },
+  {
+   "text": "Czy na pewno potrzebujesz AI?",
+   "verified": "2026-12-22",
+   "source": "pytanie otwierające rozdział (MK 22.12, utrzymanie widza), bez kwoty ani warunku licencji"
+  },
+  {
+   "text": "Skąd agent ma wiedzieć, co jest aktualne?",
+   "verified": "2026-12-22",
+   "source": "pytanie otwierające rozdział (MK 22.12, utrzymanie widza), bez kwoty ani warunku licencji"
+  },
+  {
+   "text": "Skąd wiesz, że agent naprawdę działa?",
+   "verified": "2026-12-22",
+   "source": "pytanie otwierające rozdział (MK 22.12, utrzymanie widza), bez kwoty ani warunku licencji"
+  },
+  {
+   "text": "Od czego zaczniesz w swojej firmie?",
+   "verified": "2026-12-22",
+   "source": "pytanie otwierające rozdział (MK 22.12, utrzymanie widza), bez kwoty ani warunku licencji"
+  },
+  {
+   "text": "Wszystko naraz *to utopia",
+   "verified": "2026-12-22",
+   "source": "teza z nagrania 13.12 (zajawka 0:00), bez kwoty"
+  },
+  {
+   "text": "70% → *94% skuteczności",
+   "verified": "2026-12-22",
+   "source": "wynik z nagrania 13.12 (zajawka 0:04): agent od 70% do 94% po miesiącu, wdrożenie Flowbiz"
   }
  ]
 }
