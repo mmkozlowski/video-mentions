@@ -122,6 +122,11 @@ SKIP_GREETING = {"ep-8-wdrozen": 1.34,   # „Cześć!” 0,68–1,28 → „Zro
                  "ep-marpasz": 0.76,    # urywek przed „Bardzo dużo czytam” (0,82) — słychać jak „Dobra, kolejny dzień”
                  "ep-ai-22": 20.06,     # za zajawką z początku mastera → „Firma ma ChatGPT”
                  "ep-ai-23": 21.06}     # za zajawką → „Ile naprawdę kosztuje AI w firmie?”
+# 22.12 MK (uwagi 20.12 do AI 23, 0:21 i 0:24): „bez sensu że mnie zatrzymujesz i zaczyna lecieć muzyka a ja jestem
+# zamrożony” + „ten cały wstęp zrobiłbym jeszcze przed pokazaniem — nazywam się Mateusz Kozłowski”. Odcinki z tego
+# zbioru zaczynają się od wstawek START (przedstawienie), potem fragmenty „W tym odcinku”, potem odcinek — bez
+# stopklatki z jinglem i bez „Dobra, wracamy do tematu” (z tematu nie wyszliśmy).
+INTRO_FIRST = {"ep-ai-23"}
 STING = "jingle-sting"
 STING_LEN = 1.6
 # 18.12: „Technology startup” (13.12) to był utwór z Pixabay (Jonas Blakewood) → roszczenie Content ID na VacuActiv.
@@ -191,7 +196,7 @@ PLAN = {
     "ep-module": [("START", STING), ("START", "ins-intro"), ("START", "ins-back"), ("Słownik pojęć", "ins-mid-long"), ("END", "ins-outro")],
     "ep-ai-22": [("START", STING), ("START", "ins-intro"), ("START", "ins-back"), ("4. Na co uważać", "ins-mid"),
                  ("END", "ins-outro"), ("END", "ins-yt-sub"), ("END", "ins-bye")],
-    "ep-ai-23": [("START", STING), ("START", "ins-intro"), ("START", "ins-back"),
+    "ep-ai-23": [("START", "ins-intro"),   # INTRO_FIRST: przedstawienie → fragmenty → odcinek
                  ("4. Ile kosztuje wdrożenie: nasze ceny", "ins-mid"),
                  ("END", "ins-outro"), ("END", "ins-yt-sub"), ("END", "ins-bye")],
 }
@@ -341,6 +346,31 @@ def last_spoken_end(words, content_end):
     return max((w["end"] for w in words if w["start"] < content_end), default=0.0)
 
 
+def order_opening(segments, teaser, intro_first):
+    """Fragmenty „W tym odcinku” na początek filmu albo — INTRO_FIRST — za wstawkami START (te stoją na początku listy
+    z czasem 0,0), czyli przedstawienie → fragmenty → odcinek."""
+    if not intro_first:
+        return teaser + segments
+    lead = 0
+    while lead < len(segments) and segments[lead][0] == "insert" and segments[lead][3] == 0.0:
+        lead += 1
+    return segments[:lead] + teaser + segments[lead:]
+
+
+def segment_length(seg):
+    return seg[2] if seg[0] == "insert" else seg[2] - seg[1]
+
+
+def teaser_start(segments):
+    """Sekunda gotowego filmu, w której zaczynają się fragmenty (0,0, gdy film od nich startuje)."""
+    out = 0.0
+    for seg in segments:
+        if seg[0] == "teaser":
+            return out
+        out += segment_length(seg)
+    return 0.0
+
+
 def plan_segments(clip_id):
     render = FINAL / f"{clip_id}__youtube-F.mp4"
     content_end = round(duration(LIBRARY / clip_id / "master.mp4"), 3)
@@ -417,7 +447,7 @@ def plan_segments(clip_id):
     segments = split_for_bars(segments, rw)
     teaser = [("teaser", a, b) for a, b in TEASERS.get(clip_id, [])]
     teaser_len = sum(b - a for _, a, b in teaser)
-    segments = teaser + segments
+    segments = order_opening(segments, teaser, clip_id in INTRO_FIRST)
     # rozdziały po przesunięciu: każdy dostaje sumę długości wstawek wklejonych przed nim
     shifted = []
     for t, title in chapters:
@@ -432,11 +462,14 @@ def plan_segments(clip_id):
                 break
             extra += seg[2]
         shifted.append((round(t + extra + teaser_len - (skip if t >= skip else 0.0), 1), title))
-    if any(where == "START" for where, _ in PLAN[clip_id]):
-        # YouTube wymaga rozdziału od 0:00 — wstęp z dogrywek dostaje własny
-        shifted.insert(0, (round(teaser_len, 1), "Wstęp") if teaser else (0.0, "Wstęp"))
-    if teaser:
-        shifted.insert(0, (0.0, "W tym odcinku"))
+    if teaser and clip_id in INTRO_FIRST:
+        shifted[:0] = [(0.0, "Wstęp"), (round(teaser_start(segments), 1), "W tym odcinku")]
+    else:
+        if any(where == "START" for where, _ in PLAN[clip_id]):
+            # YouTube wymaga rozdziału od 0:00 — wstęp z dogrywek dostaje własny
+            shifted.insert(0, (round(teaser_len, 1), "Wstęp") if teaser else (0.0, "Wstęp"))
+        if teaser:
+            shifted.insert(0, (0.0, "W tym odcinku"))
     return render, segments, shifted
 
 
@@ -448,10 +481,11 @@ INSERT_LABELS = {"ins-intro": "przedstawienie", "ins-back-offers": "powrót do t
 
 def insert_marks(segments):
     """21.11 (MK: „daj mi rozdziały, żebym mógł sprawdzać wstawki”) — gdzie w gotowym odcinku stoi każda wstawka."""
-    marks, out = [], 0.0
+    marks, out, teaser_marked = [], 0.0, False
     for seg in segments:
-        if seg[0] == "teaser" and out == 0.0:
-            marks.append({"t": 0.0, "id": "teaser", "label": "w tym odcinku (fragmenty)", "length": round(
+        if seg[0] == "teaser" and not teaser_marked:
+            teaser_marked = True
+            marks.append({"t": round(out, 1), "id": "teaser", "label": "w tym odcinku (fragmenty)", "length": round(
                 sum(x[2] - x[1] for x in segments if x[0] == "teaser"), 1)})
         if seg[0] == "insert":
             label = INSERT_LABELS.get(seg[1], "łącznik case'u" if seg[1].startswith("ins-case") else
@@ -591,6 +625,7 @@ def build(clip_id, dry=False):
         raise SystemExit(f"{clip_id}: napis przejścia nie trafił w fragment odcinka ({len(placed)} z {len(cards)})")
     teaser_len = sum(seg[2] - seg[1] for seg in segments if seg[0] == "teaser")
     if teaser_len:
+        lead = teaser_start(segments)   # INTRO_FIRST: fragmenty (napis i podkład) dopiero po przedstawieniu
         label_input = inputs.count("-i")
         inputs += ["-loop", "1", "-t", f"{teaser_len:.3f}", "-i", str(TEASER_LABEL)]
         music_input = inputs.count("-i")
@@ -598,10 +633,11 @@ def build(clip_id, dry=False):
         graph += "".join(labels) + f"concat=n={len(segments)}:v=1:a=1[vc][ac];"
         graph += (f"[{music_input}:a]atrim={TEASER_MUSIC_START}:{TEASER_MUSIC_START + teaser_len:.3f},asetpts=PTS-STARTPTS,"
                   f"aresample=48000,aformat=sample_rates=48000:channel_layouts=stereo,volume={TEASER_MUSIC_GAIN_DB}dB,"
-                  f"afade=t=in:d=0.3,afade=t=out:st={max(0.0, teaser_len - 0.8):.3f}:d=0.8[tm];"
+                  f"afade=t=in:d=0.3,afade=t=out:st={max(0.0, teaser_len - 0.8):.3f}:d=0.8,"
+                  f"adelay={round(lead * 1000)}:all=1[tm];"
                   "[ac][tm]amix=inputs=2:normalize=0:duration=first[a];")
         graph += (f"[{label_input}:v]format=rgba,fade=t=in:st=0.15:d=0.3:alpha=1,"
-                  f"fade=t=out:st={max(0.0, teaser_len - 0.35):.3f}:d=0.3:alpha=1[lbl];"
+                  f"fade=t=out:st={max(0.0, teaser_len - 0.35):.3f}:d=0.3:alpha=1,setpts=PTS-STARTPTS+{lead:.3f}/TB[lbl];"
                   "[vc][lbl]overlay=0:0:eof_action=pass[v]")
     else:
         graph += "".join(labels) + f"concat=n={len(segments)}:v=1:a=1[v][a]"

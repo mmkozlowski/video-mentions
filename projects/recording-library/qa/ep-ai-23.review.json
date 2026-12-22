@@ -2,14 +2,14 @@
  "id": "ep-ai-23",
  "file": "final/samples/ep-ai-23__youtube-F--with-inserts.mp4",
  "model": "opus",
- "checked_at": "2026-12-20T07:03:49",
+ "checked_at": "2026-12-22T11:09:09",
  "ok": false,
  "items": {
   "A": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Na cięciach nie słychać urwanych słów. Ucięte wyrazy w opisach cięć („to kej”, „nazwę”, „przeszedli”) leżą na brzegu 2-sekundowego okna, nie na sklejce."
+   "note": "Na żadnym z 60 cięć nie słychać urwanego końca słowa. Końcówki typu „dłuż…” i „od cztery.” to brzegi okna odsłuchu, nie montaż."
   },
   "B": {
    "ok": true,
@@ -18,40 +18,40 @@
    "note": ""
   },
   "C": {
-   "ok": true,
-   "quote": "",
-   "time": null,
-   "note": "„albo wykradną, zostaną Wam klucze” brzmi niezręcznie, ale da się zrozumieć. To przejęzyczenie z nagrania, nie skutek montażu."
+   "ok": false,
+   "quote": "To będzie przegląd subskryptki",
+   "time": 90.4,
+   "note": "Przejęzyczenie „subskryptki” zamiast „subskrypcji”; na planszy obok jest poprawnie „Przegląd subskrypcji”. Drugie przejęzyczenie: „albo wykradną zostanę Wam klucze” (~320,8 s)."
   },
   "D": {
    "ok": false,
-   "quote": "…ale też nie muszą, oczywiście, ale, ale wrzucają klucze API…",
-   "time": 334.44,
-   "note": "Po dwóch blisko położonych cięciach (334,00 i 334,44) zostało powtórzone „ale, ale”: okno cięcia 35 je słyszy. Do sprawdzenia przy okazji: w oknie cięcia 11 (139,56) słychać „Są też agencje, eee,”. „Agencje” jest rozciągnięte (1,2 s), a okno cięcia 12 tego „eee” już nie ma, więc nie jest to pewne."
+   "quote": "Są też agencje, eee, eee, które tworzą agentów w formie abonamentowej | ale, ale wrzucają klucze API | ile takie wdrożenie AI może kosztuje?",
+   "time": 136.0,
+   "note": "Zostały wypełniacze i powtórki: ~136–138 s „eee, eee” (tę dziurę Whisper pominął w słowach, słychać ją w zapisie ze słuchu); 155–159 s „najczęściej… najczęściej, powiedzmy najczęściej”; 332,4 s „ale, ale”; ~454,5–455,3 s przeciągnięte „aaa” przed „Duża część narzędzi” (cięcie 45 wypada w środku rozciągniętego słowa); 482,5–483,8 s „Pierwsza rzecz… Pierwsze, co” z cięciem 50 w rozciągniętym „Pierwsze”; 505–509 s „na, na wierzchu… o tym, yyy, kiedy indziej”; 566–568 s „może ⟨rozciągnięte⟩ kosztuje” (zła końcówka przy przeciągnięciu); 1007–1009 s „w jakimś, w jakim kierunku ma dana… dany proces”; 1030,8–1032,5 s „łatwo eee zapędzić”; 1111 s „śmiało, śmiało”."
   },
   "E": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Hook 0–21 s składa się z pełnych zdań („sama licencja nie wystarczy… skrypt może nie palić ani złotówki”)."
+   "note": "Wątpliwe, ale zostawiam: 517–527 s „Na pewno nie ruszyłbym Google Workspace z płatności, które mi doszły… FireFace” brzmi mętnie, a 256–263 s „nie mam potrzeby wykupowania kilku kont… bo mi limitów nie starcza” jest sprzeczne w treści. Do odsłuchu."
   },
   "F": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Hermes, SaaS, cron, VPS i orkiestrator są wyjaśnione w mowie. OpenClaw pada tylko jako punkt odniesienia dla Hermesa."
+   "note": ""
   },
   "G": {
    "ok": true,
    "quote": "",
    "time": null,
-   "note": "Klatki z pary cięcia 35 pokazują planszę „Notatki ze spotkań, Google Workspace z Gemini”, która według storyboardu stoi na osi mastera około 495 s. Wygląda to na rozjazd osi czasu przy wyciąganiu klatek, więc ich porównanie dla G nie jest miarodajne."
+   "note": "Cięcia w kamerze są przykryte zmianą kadru (zoom-cut) albo planszą."
   },
   "H": {
-   "ok": true,
-   "quote": "",
+   "ok": false,
+   "quote": "Gemini 3.8 Flash: 0,75 → 1,50 $ / 1 mln tokenów · Od 1.01.2027 · ChatGPT Biz 71–89 zł · Claude Team 83–103 zł · Workspace 31,5–99 zł · GPT-5.4 mini 18–27 zł · Premium 355–517 zł",
    "time": null,
-   "note": "Ceny modeli i abonamentów w storyboardzie mają datę weryfikacji 13.12 albo 19.12.2026, czyli mieszczą się w 14 dniach. Nie widać znaczników roboczych."
+   "note": "Na planszach są ceny cudzych produktów i przyszła podwyżka od 1.01.2027. Takie fakty szybko się zmieniają, więc trzeba je sprawdzić na dziś (data weryfikacji nie starsza niż 14 dni). Nasze własne ceny (audyt, pilotaż) zostają bez zmian."
   },
   "I": {
    "ok": true,
@@ -90,6 +90,6 @@
    "note": ""
   }
  },
- "notatka_mk": "Około 334 s zostało „oczywiście, ale, ale wrzucają”. Wytnij jedno „ale”, żeby było „ale wrzucają klucze API”. Przy 139,5 s posłuchaj, czy po „Są też agencje” nie zostało „eee” przed „które tworzą agentów”.",
+ "notatka_mk": "Wytnij wypełniacze i powtórki: „eee, eee” przed „które tworzą agentów” (~136 s), „najczęściej… najczęściej” (~157 s), „ale, ale” (~332 s), „aaa” przed „Duża część” (~455 s), „na, na wierzchu / yyy kiedy indziej” (~505 s), „łatwo eee zapędzić” (~1031 s) i „śmiało, śmiało” (~1111 s). Popraw „może kosztuje” (~567 s) i „subskryptki” (~90 s), jeśli da się wziąć inną próbę albo zasłonić planszą. Ceny ChatGPT, Claude, Workspace i Gemini na planszach sprawdź na dziś, zanim pójdą do publikacji.",
  "uwagi": []
 }

@@ -1069,15 +1069,7 @@
   "plan": [
    [
     "START",
-    "jingle-sting"
-   ],
-   [
-    "START",
     "ins-intro"
-   ],
-   [
-    "START",
-    "ins-back"
    ],
    [
     "4. Ile kosztuje wdrożenie: nasze ceny",
@@ -1096,102 +1088,90 @@
     "ins-bye"
    ]
   ],
-  "chapters": "0:00 W tym odcinku\n0:21 Wstęp\n0:54 Ile naprawdę kosztuje AI w firmie\n1:17 7 rzeczy o kosztach AI\n2:10 1. Raz czy co miesiąc\n3:35 2. Abonamenty i zużycie\n6:14 3. Przegląd subskrypcji: z czego zrezygnowałem\n9:31 4. Ile kosztuje wdrożenie: nasze ceny\n13:10 5. Tani agent i skrypty bez tokenów\n14:58 6. Jak policzyć, czy się opłaca\n17:15 7. Na co nie wydawać w 2027\n18:11 Podsumowanie: dwie kolumny",
+  "chapters": "0:00 Wstęp\n0:30 W tym odcinku\n0:51 Ile naprawdę kosztuje AI w firmie\n1:14 7 rzeczy o kosztach AI\n2:07 1. Raz czy co miesiąc\n3:32 2. Abonamenty i zużycie\n6:11 3. Przegląd subskrypcji: z czego zrezygnowałem\n9:23 4. Ile kosztuje wdrożenie: nasze ceny\n13:07 5. Tani agent i skrypty bez tokenów\n14:55 6. Jak policzyć, czy się opłaca\n17:12 7. Na co nie wydawać w 2027\n18:08 Podsumowanie: dwie kolumny",
   "chapter_list": [
    {
     "t": 0.0,
-    "title": "W tym odcinku"
-   },
-   {
-    "t": 21.1,
     "title": "Wstęp"
    },
    {
-    "t": 54.7,
+    "t": 30.2,
+    "title": "W tym odcinku"
+   },
+   {
+    "t": 51.3,
     "title": "Ile naprawdę kosztuje AI w firmie"
    },
    {
-    "t": 77.7,
+    "t": 74.4,
     "title": "7 rzeczy o kosztach AI"
    },
    {
-    "t": 130.5,
+    "t": 127.1,
     "title": "1. Raz czy co miesiąc"
    },
    {
-    "t": 215.9,
+    "t": 212.5,
     "title": "2. Abonamenty i zużycie"
    },
    {
-    "t": 374.6,
+    "t": 371.3,
     "title": "3. Przegląd subskrypcji: z czego zrezygnowałem"
    },
    {
-    "t": 571.8,
+    "t": 563.4,
     "title": "4. Ile kosztuje wdrożenie: nasze ceny"
    },
    {
-    "t": 790.6,
+    "t": 787.6,
     "title": "5. Tani agent i skrypty bez tokenów"
    },
    {
-    "t": 898.8,
+    "t": 895.9,
     "title": "6. Jak policzyć, czy się opłaca"
    },
    {
-    "t": 1035.6,
+    "t": 1032.6,
     "title": "7. Na co nie wydawać w 2027"
    },
    {
-    "t": 1091.9,
+    "t": 1088.9,
     "title": "Podsumowanie: dwie kolumny"
    }
   ],
   "inserts": [
    {
     "t": 0.0,
-    "id": "teaser",
-    "label": "w tym odcinku (fragmenty)",
-    "length": 21.1
-   },
-   {
-    "t": 21.1,
-    "id": "jingle-sting",
-    "label": "jingle (stopklatka)",
-    "length": 1.6
-   },
-   {
-    "t": 22.7,
     "id": "ins-intro",
     "label": "przedstawienie",
     "length": 30.2
    },
    {
-    "t": 52.9,
-    "id": "ins-back",
-    "label": "powrót do tematu",
-    "length": 1.8
+    "t": 30.2,
+    "id": "teaser",
+    "label": "w tym odcinku (fragmenty)",
+    "length": 21.1
    },
    {
-    "t": 546.2,
+    "t": 537.8,
     "id": "ins-mid",
     "label": "wstawka w środku",
     "length": 25.6
    },
    {
-    "t": 1125.1,
+    "t": 1122.1,
     "id": "ins-outro",
     "label": "zakończenie",
     "length": 15.9
    },
    {
-    "t": 1141.0,
+    "t": 1138.0,
     "id": "ins-yt-sub",
     "label": "plansza Subskrybuj",
     "length": 7.9
    },
    {
-    "t": 1148.9,
+    "t": 1145.9,
     "id": "ins-bye",
     "label": "ins-bye",
     "length": 4.9
